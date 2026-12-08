@@ -1,0 +1,355 @@
+// La tablilla de 19 × 19 con el camino de cada Nombre. Lee TABULA (datos.js, lo escribe generar.py).
+const {lado: N, nombres} = TABULA;
+const T = 44, B = 44, M = 24, X0 = B + M, FIN = X0 + N * T, ANCHO = FIN + X0;  // casilla, franja de la basmala, números
+const SEP = 5.5;  // separación entre los caminos que recorren el mismo tramo
+const COLORES = ['azul', 'bermellón', 'verde', 'rosa', 'ocre'];
+const NS = 'http://www.w3.org/2000/svg';
+
+function el(tag, attrs, padre, texto) {
+  const e = document.createElementNS(NS, tag);
+  for (const k in attrs) e.setAttribute(k, attrs[k]);
+  if (texto != null) e.textContent = texto;
+  return padre.appendChild(e);
+}
+const centro = ([r, c]) => [X0 + c * T + T / 2, X0 + r * T + T / 2];
+const coord = ([r, c]) => `${r + 1}·${N - c}`;  // fila·columna, las columnas contadas desde la derecha, como en el libro
+const porN = Object.fromEntries(nombres.map(x => [x.n, x]));
+const pasan = {};  // 'r,c' → los Nombres que pasan por la casilla
+for (const x of nombres) for (const p of x.camino) (pasan[p] ||= []).push(x.n);
+
+// ---- la tablilla
+const svg = document.getElementById('tabla');
+svg.setAttribute('viewBox', `0 0 ${ANCHO} ${ANCHO}`);
+el('rect', {x: 6, y: 6, width: ANCHO - 12, height: ANCHO - 12, class: 'orla'}, svg);
+el('rect', {x: 12, y: 12, width: ANCHO - 24, height: ANCHO - 24, class: 'orla fina'}, svg);
+el('rect', {x: X0, y: X0, width: N * T, height: N * T, class: 'campo'}, svg);
+const rejilla = el('g', {class: 'rejilla'}, svg);
+for (let i = 1; i < N; i++) {
+  el('line', {x1: X0 + i * T, y1: X0, x2: X0 + i * T, y2: FIN}, rejilla);
+  el('line', {x1: X0, y1: X0 + i * T, x2: FIN, y2: X0 + i * T}, rejilla);
+}
+el('rect', {x: X0, y: X0, width: N * T, height: N * T, class: 'borde'}, svg);
+
+// la basmala, una vez en cada lado y en una sola vuelta: arriba de derecha a izquierda, baja por la izquierda,
+// abajo de izquierda a derecha y sube por la derecha
+const basmala = el('g', {class: 'basmala'}, svg), ext = B / 2 + 8;
+TABULA.basmala.forEach((l, i) => {
+  const a = X0 + (N - 1 - i) * T + T / 2, b = X0 + i * T + T / 2;
+  for (const [x, y] of [[a, ext], [ext, b], [b, ANCHO - ext], [ANCHO - ext, a]]) el('text', {x, y}, basmala, l);
+});
+const numeros = el('g', {class: 'numeros'}, svg);
+for (let i = 0; i < N; i++) {
+  el('text', {x: X0 - 9, y: X0 + i * T + T / 2, class: 'nfila'}, numeros, i + 1);
+  el('text', {x: X0 + (N - 1 - i) * T + T / 2, y: X0 - 12}, numeros, i + 1);
+}
+
+// los caminos: los que recorren un mismo tramo se apartan un poco para que se vean todos
+const tramos = {};
+const clave = (p, q) => [p + '', q + ''].sort().join('/');
+for (const x of nombres) x.camino.slice(1).forEach((q, i) => (tramos[clave(x.camino[i], q)] ||= []).push(x.n));
+const caminos = el('g', {class: 'caminos'}, svg);
+const trazo = {};
+for (const x of nombres) {
+  const g = trazo[x.n] = el('g', {class: 'nombre', style: `--c: var(--c${x.color})`}, caminos);
+  x.camino.slice(1).forEach((q, i) => {
+    const p = x.camino[i], quien = tramos[clave(p, q)];
+    const [u, v] = (p + '' < q + '' ? [p, q] : [q, p]).map(centro);  // el sentido del tramo, igual para todos
+    const d = (quien.indexOf(x.n) - (quien.length - 1) / 2) * SEP, largo = Math.hypot(v[0] - u[0], v[1] - u[1]);
+    const ox = -(v[1] - u[1]) / largo * d, oy = (v[0] - u[0]) / largo * d;
+    const [a, b] = [p, q].map(centro);
+    el('line', {x1: a[0] + ox, y1: a[1] + oy, x2: b[0] + ox, y2: b[1] + oy}, g);
+  });
+  // el banderín (fig. 7): un triángulo con la punta en la primera casilla y la base hacia atrás
+  const [[x0, y0], [x1, y1]] = x.camino.slice(0, 2).map(centro);
+  const ang = Math.atan2(y1 - y0, x1 - x0), t = 8;
+  const bx = x0 - t * 1.3 * Math.cos(ang), by = y0 - t * 1.3 * Math.sin(ang);
+  const px = -Math.sin(ang) * t * .6, py = Math.cos(ang) * t * .6;
+  el('path', {d: `M${x0},${y0} L${bx + px},${by + py} L${bx - px},${by - py} Z`, class: 'banderin'}, g);
+}
+
+const capaEcos = el('g', {class: 'ecos'}, svg);  // los ecos del Nombre elegido, a trazos
+const letras = el('g', {class: 'letras'}, svg), letra = {};
+const alfabeto = new Set(TABULA.alfabeto.map(([p]) => p + ''));
+TABULA.tablilla.forEach((fila, r) => [...fila].forEach((l, c) => {
+  const [x, y] = centro([r, c]);
+  letra[[r, c]] = el('text', {x, y, class: alfabeto.has(r + ',' + c) ? 'alfabeto' : ''}, letras, l);
+}));
+
+const marca = el('rect', {class: 'marca', width: T, height: T, visibility: 'hidden'}, svg);  // la casilla elegida
+const casillas = el('g', {class: 'casillas'}, svg);
+for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+  const h = el('rect', {x: X0 + c * T, y: X0 + r * T, width: T, height: T}, casillas);
+  h.addEventListener('pointerenter', e => {
+    if (e.pointerType === 'mouse') { estado.casilla = [r, c]; estado.rect = h; pintar(); }
+  });
+  h.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') { estado.casilla = null; pintar(); } });
+  h.addEventListener('click', () => fijar({ns: pasan[[r, c]] || [], casilla: [r, c]}));
+}
+
+// ---- el índice
+const UNA = {rectas: 'recta', quiebres: 'quiebre', zigzags: 'zigzag', ganchos: 'gancho', compuestas: 'compuesta'};
+const FIGURA = {rectas: '2,7 12,7', quiebres: '3,2 3,11 12,11', zigzags: '2,3 11,3 3,11 12,11', ganchos: '3,2 3,11 11,11 11,2',
+                compuestas: '2,12 2,3 11,3 11,9 6,9'};  // el dibujo de cada familia en los botones
+const figura = f => `<svg class="figura" viewBox="0 0 14 14" aria-hidden="true"><polyline points="${FIGURA[f]}"/></svg>`;
+const punto = i => `<span class="punto" style="--c: var(--c${i})"></span>`;
+function sello(x, t = 34) {
+  const rs = x.camino.map(p => p[0]), cs = x.camino.map(p => p[1]);
+  const r0 = Math.min(...rs), r1 = Math.max(...rs), c0 = Math.min(...cs), c1 = Math.max(...cs);
+  const e = Math.min((t - 10) / Math.max(r1 - r0, c1 - c0, 1), t / 4);
+  const pts = x.camino.map(([r, c]) => [t / 2 + (c - (c0 + c1) / 2) * e, t / 2 + (r - (r0 + r1) / 2) * e]);
+  return `<svg class="sello" viewBox="0 0 ${t} ${t}" style="--c: var(--c${x.color})" aria-hidden="true">` +
+    `<polyline points="${pts.join(' ')}"/><circle cx="${pts[0][0]}" cy="${pts[0][1]}" r="${t / 13}"/></svg>`;
+}
+// `nota`: cómo se obtiene el sello del primero de su grupo
+const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" style="--c: var(--c${x.color})">${sello(x)}` +
+  `<span class="num">${x.n}</span><span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span>` +
+  `<span class="glosa">${x.glosa}${nota ? ` <span class="nota">· ${nota}</span>` : ''}</span></button>`;
+const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${n} <i>${porN[n].tr}</i></button>`;
+
+const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
+const caja = document.getElementById('ficha-caja');
+caja.querySelector('.cerrar').addEventListener('click', () => { estado.fijo = null; pintar(); });
+caja.querySelector('.ampliar').addEventListener('click', e => {
+  e.currentTarget.setAttribute('aria-expanded', caja.classList.toggle('amplia'));
+});
+const filtros = document.getElementById('filtros');
+const estado = {modo: 'colores', apagados: new Set(), casilla: null, rect: null, sobre: null, fijo: null};
+const unicos = f => nombres.filter(x => x.familia === f && !x.grupo).map(x => x.n);
+
+// los filtros: cada Nombre se ve si ninguna de sus claves está apagada; al cambiar de modo se encienden todas
+const claves = x => [`c${x.color}`, `f:${x.familia}`, x.grupo ? 't:semejantes' : 't:unicos'];
+const seVe = n => !claves(porN[n]).some(k => estado.apagados.has(k));
+const cuantos = f => nombres.filter(f).length;
+const chip = (k, texto, cuenta, marca) =>
+  `<button type="button" class="chip" aria-pressed="true" data-filtro="${k}">${marca}${texto} <small>${cuenta}</small></button>`;
+function ponerFiltros() {
+  filtros.hidden = estado.modo === 'lecturas';
+  filtros.innerHTML = estado.modo === 'lecturas' ? '' : estado.modo === 'colores'
+    ? COLORES.map((t, i) => chip(`c${i}`, t, cuantos(x => x.color === i), punto(i))).join('')
+    : TABULA.familias.map(f => chip(`f:${f}`, f, cuantos(x => x.familia === f), figura(f))).join('') +
+      '<span class="corte"></span>' + chip('t:semejantes', 'con semejantes', cuantos(x => x.grupo), '') +
+      chip('t:unicos', 'únicos', cuantos(x => !x.grupo), '');
+}
+function aplicarFiltros() {
+  for (const x of nombres) trazo[x.n].classList.toggle('apagado', !seVe(x.n));
+  for (const li of lista.querySelectorAll('li[data-n]')) li.hidden = !seVe(li.dataset.n);
+  for (const li of lista.querySelectorAll('li[data-miembros]')) li.hidden = !li.dataset.miembros.split(',').some(seVe);
+}
+
+// la lista: en orden, o (por sello) por familias, cada grupo de semejantes con su número y al final los únicos,
+// como en las láminas XVI–XIX
+function ponerLista() {
+  if (estado.modo === 'colores') {
+    lista.innerHTML = nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('');
+  } else if (estado.modo === 'lecturas') {
+    lista.innerHTML = TABULA.lecturas.map((s, i) => `<li class="cabeza">${s.titulo} <small>cap. ${s.cap}</small></li>` +
+      s.items.map((it, j) => `<li><button type="button" class="titulo lectura" data-lectura="${i}.${j}">` +
+        `${it.titulo}${it.nota ? `<small>${it.nota}</small>` : ''}</button></li>`).join('')).join('');
+  } else {
+    let h = '';
+    for (const f of TABULA.familias) {
+      h += `<li class="cabeza" data-miembros="${nombres.filter(x => x.familia === f).map(x => x.n)}">${figura(f)}` +
+        `${f} <small>${cuantos(x => x.familia === f)}</small></li>`;
+      TABULA.grupos.forEach((g, i) => {
+        if (g.familia !== f) return;
+        h += `<li data-miembros="${g.nombres}"><button type="button" class="titulo" data-grupo="${i + 1}">` +
+          `Grupo ${i + 1} <small>${g.nombres.length} semejantes</small></button></li>` +
+          g.nombres.map(n => `<li data-n="${n}">${fila(porN[n], porN[n].relacion)}</li>`).join('');
+      });
+      const u = unicos(f);
+      if (u.length) h += `<li data-miembros="${u}"><button type="button" class="titulo" data-unicos="${f}">` +
+        `Únicos <small>${u.length}</small></button></li>` + u.map(n => `<li data-n="${n}">${fila(porN[n])}</li>`).join('');
+    }
+    lista.innerHTML = h;
+  }
+  aplicarFiltros();
+  pintar();
+}
+
+filtros.addEventListener('click', e => {
+  const b = e.target.closest('.chip');
+  if (!b) return;
+  const k = b.dataset.filtro, ve = estado.apagados.has(k);
+  estado.apagados[ve ? 'delete' : 'add'](k);
+  b.setAttribute('aria-pressed', ve);
+  aplicarFiltros();
+});
+document.getElementById('modos').addEventListener('click', e => {
+  const b = e.target.closest('[data-modo]');
+  if (!b || b.dataset.modo === estado.modo) return;
+  estado.modo = b.dataset.modo;
+  for (const m of document.querySelectorAll('[data-modo]')) m.setAttribute('aria-pressed', m === b);
+  estado.apagados.clear();
+  ponerFiltros();
+  ponerLista();
+});
+
+document.getElementById('sub').textContent =
+  `${nombres.length} Nombres trazados sobre ${N * N} casillas, con la basmala alrededor`;
+document.getElementById('pie').textContent = `Cada Nombre es un camino de casilla en casilla; el banderín marca la letra ` +
+  `por la que empieza, y sus ecos, a trazos, son los otros sitios donde se lee. Dos Nombres que comparten casilla ` +
+  `nunca llevan el mismo color. Los ${TABULA.fuera} que no caben ` +
+  `en esta tablilla están en la Gran Tabla del capítulo 7.`;
+
+// ---- lo que se resalta: lo que está bajo el cursor; si no hay nada, lo fijado con un clic
+function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de semejantes o los únicos de una familia
+  if (b.dataset.n) return {ns: [+b.dataset.n]};
+  if (b.dataset.grupo) return {ns: TABULA.grupos[b.dataset.grupo - 1].nombres, grupo: +b.dataset.grupo};
+  if (b.dataset.unicos) return {ns: unicos(b.dataset.unicos), unicos: b.dataset.unicos};
+  const it = lectura(b.dataset.lectura)[1];
+  return {ns: it.ns, lectura: b.dataset.lectura, ...(it.casilla && {casilla: it.casilla})};
+}
+const lectura = k => { const [i, j] = k.split('.'), s = TABULA.lecturas[i]; return [s, s.items[j]]; };
+const SELECCIONABLE = 'button[data-n], button[data-grupo], button[data-unicos], button[data-lectura]';
+function vista() {
+  if (estado.casilla) return {ns: pasan[estado.casilla] || [], casilla: estado.casilla};
+  return estado.sobre || estado.fijo || {ns: []};
+}
+const movil = matchMedia('(max-width: 999px)'), quieto = matchMedia('(prefers-reduced-motion: reduce)');
+function fijar(v) {
+  estado.fijo = JSON.stringify(v) === JSON.stringify(estado.fijo) ? null : v;
+  // en el móvil, la página baja hasta que la tablilla queda fija arriba, con la ficha debajo
+  const arriba = document.querySelector('.lamina').getBoundingClientRect().top;
+  if (estado.fijo && movil.matches && arriba > 0) scrollBy({top: arriba, behavior: quieto.matches ? 'auto' : 'smooth'});
+  const f = estado.fijo?.ns.length === 1 && !estado.fijo.casilla && lista.querySelector(`.fila[data-n="${v.ns[0]}"]`);
+  if (f) lista.scrollTo({top: f.offsetTop - lista.clientHeight / 3, behavior: 'smooth'});  // la lista, no la página
+  pintar();
+}
+
+function pintar() {
+  const v = vista(), ns = v.ns;
+  svg.classList.toggle('enfoque', ns.length > 0);
+  for (const n in trazo) trazo[n].classList.toggle('activo', ns.includes(+n));
+  for (const n of ns) caminos.appendChild(trazo[n]);  // los resaltados, encima de los demás
+  for (const k in letra) letra[k].classList.remove('lit', 'eco');
+  capaEcos.replaceChildren();
+  if (ns.length === 1) for (const e of porN[ns[0]].ecos) {
+    const estilo = `--c: var(--c${porN[ns[0]].color})`, [x, y] = centro(e[0]);
+    el('polyline', {points: e.map(centro).join(' '), style: estilo}, capaEcos);
+    el('circle', {cx: x, cy: y, r: 5, style: estilo}, capaEcos);
+    for (const p of e) letra[p].classList.add('eco');
+  }
+  for (const n of ns) for (const p of porN[n].camino) letra[p].classList.add('lit');
+  marca.setAttribute('visibility', v.casilla ? 'visible' : 'hidden');
+  if (v.casilla) { marca.setAttribute('x', X0 + v.casilla[1] * T); marca.setAttribute('y', X0 + v.casilla[0] * T); }
+  const fijos = estado.fijo?.ns || [];
+  for (const b of lista.querySelectorAll('.fila')) {
+    b.classList.toggle('activo', ns.includes(+b.dataset.n));
+    b.classList.toggle('fijo', fijos.includes(+b.dataset.n));
+  }
+  rellenar(v);
+  globo();
+  // en el móvil la ficha es un panel que sube desde abajo mientras hay algo fijado
+  caja.classList.toggle('abierta', !!estado.fijo);
+  document.body.classList.toggle('con-ficha', !!estado.fijo);
+}
+
+function rellenar(v) {
+  const {ns, casilla} = v;
+  if (v.lectura) {
+    const [s, it] = lectura(v.lectura);
+    ficha.innerHTML = `<div class="cab"><h2 class="recto">${it.titulo}</h2></div>` +
+      (it.nota ? `<p>${it.nota}</p>` : '') + `<p class="datos">${s.texto} (capítulo ${s.cap})</p>` + ns.map(n => fila(porN[n])).join('');
+  } else if (casilla) {
+    const [r, c] = casilla;
+    ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}</h2>` +
+      `<span class="grande" lang="ar">${TABULA.tablilla[r][c]}</span></div>` + (ns.length
+        ? `<p class="datos">${ns.length === 1 ? 'La escribe un Nombre' : `La comparten ${ns.length} Nombres`}:</p>` +
+          ns.map(n => fila(porN[n])).join('')
+        : `<p class="datos">Ningún Nombre pasa por ella: su letra la pone la regla 5, con el alfabeto.</p>`);
+  } else if (v.grupo) {
+    const f = TABULA.grupos[v.grupo - 1].familia;
+    ficha.innerHTML = `<div class="cab">${sello(porN[ns[0]], 56)}<h2>Grupo ${v.grupo} de semejantes</h2></div>` +
+      `<p class="datos">${figura(f)} ${ns.length} ${f} con la misma figura: girada, en espejo o recorrida al revés. ` +
+      `Junto a cada uno, cómo se obtiene del primero.</p>` + ns.map(n => fila(porN[n], porN[n].relacion)).join('');
+  } else if (v.unicos) {
+    ficha.innerHTML = `<div class="cab"><h2>Sellos únicos</h2></div>` +
+      `<p class="datos">${figura(v.unicos)} ${ns.length} ${v.unicos}: ningún otro sello de la tablilla tiene su figura.</p>` +
+      ns.map(n => fila(porN[n])).join('');
+  } else if (ns.length === 1) {
+    const x = porN[ns[0]];
+    ficha.innerHTML = `<div class="cab">${sello(x, 56)}<span class="num">${x.n}</span><h2>${x.tr}</h2>` +
+      `<span class="grande" lang="ar" dir="rtl">${x.ar}</span></div><p>${x.glosa}</p>` +
+      `<p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
+      `${coord(x.camino.at(-1))}</p>` +
+      `<p class="datos">${figura(x.familia)} Sello: ${UNA[x.familia]}, ` + (x.grupo
+        ? `del <button type="button" class="enlace" data-grupo="${x.grupo}">grupo ${x.grupo}</button> de semejantes` +
+          (x.relacion ? ` (${x.relacion})` : '')
+        : `<button type="button" class="enlace" data-unicos="${x.familia}">único</button>`) + '</p>' +
+      `<p class="datos">${x.ecos.length ? `Se lee ${x.ecos.length} ${x.ecos.length === 1 ? 'vez' : 'veces'} más fuera de su ` +
+        `camino: sus ecos, a trazos.` : 'No se lee fuera de su camino.'}</p>` +
+      (x.planeta ? `<p class="datos">En el cielo de <i>Nomina Dei</i>: ${x.planeta[1]} ${x.planeta[0]}</p>` : '') +
+      relacionados('Se cruza con', x.toca) + relacionados('Vale lo mismo', parientes(x)) +
+      relacionados('Su contrario', x.contrario ? [x.contrario] : []) +
+      (x.toca.length ? '' : `<p class="datos">No comparte casilla con ningún otro.</p>`);
+  } else {
+    ficha.innerHTML = `<p class="ayuda">Pasa el cursor por una casilla para ver qué Nombres la escriben, o por un ` +
+      `Nombre de la lista para seguir su camino y sus ecos. Un clic lo deja fijo; otro clic o Esc lo suelta.</p>`;
+  }
+}
+
+const parientes = x => nombres.filter(y => y.valor === x.valor && y.n !== x.n).map(y => y.n);
+const relacionados = (titulo, ns) =>
+  ns.length ? `<p class="datos">${titulo}:</p><div class="cruces">${ns.map(cruce).join('')}</div>` : '';
+
+function globo() {
+  const g = document.getElementById('globo');
+  g.hidden = !estado.casilla;
+  if (!estado.casilla) return;
+  const [r, c] = estado.casilla, ns = pasan[estado.casilla] || [];
+  g.innerHTML = `${coord(estado.casilla)} · <span lang="ar">${TABULA.tablilla[r][c]}</span> · ` +
+    (ns.length ? ns.map(n => porN[n].tr).join(', ') : 'sin Nombre');
+  const a = estado.rect.getBoundingClientRect(), b = g.parentNode.getBoundingClientRect();
+  g.style.left = `${a.left + a.width / 2 - b.left}px`;
+  g.style.top = `${a.top - b.top}px`;
+}
+
+function sobre(b) {
+  const v = b && seleccion(b);
+  if (JSON.stringify(v ?? null) !== JSON.stringify(estado.sobre)) { estado.sobre = v ?? null; pintar(); }
+}
+lista.addEventListener('pointerover', e => { if (e.pointerType === 'mouse') sobre(e.target.closest(SELECCIONABLE)); });
+lista.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') sobre(null); });
+// el foco resalta solo con el teclado: en Android un botón tocado se queda con el foco
+lista.addEventListener('focusin', e => { if (e.target.matches(':focus-visible')) sobre(e.target.closest(SELECCIONABLE)); });
+lista.addEventListener('focusout', () => sobre(null));
+document.addEventListener('click', e => {
+  const b = e.target.closest(SELECCIONABLE);
+  if (b) fijar(seleccion(b));
+});
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && estado.fijo) fijar(estado.fijo); });
+ponerFiltros();
+ponerLista();
+
+// ---- el trazado: los Nombres uno tras otro, en el orden de la lista, como se hizo la tablilla
+const primero = {};  // 'r,c' → el índice del primer Nombre que escribe la casilla
+nombres.forEach((x, i) => { for (const p of x.camino) if (!(p in primero)) primero[p] = i; });
+const paso = document.getElementById('paso'), play = document.getElementById('play');
+paso.max = nombres.length;
+function trazar(k) {
+  paso.value = k;
+  nombres.forEach((x, i) => {
+    trazo[x.n].classList.toggle('futuro', i >= k);
+    trazo[x.n].classList.toggle('ultimo', i === k - 1 && k < nombres.length);
+  });
+  // la casilla que no escribe ningún Nombre recibe su letra al final (regla 5)
+  for (const p in letra) letra[p].classList.toggle('futuro', p in primero ? primero[p] >= k : k < nombres.length);
+  document.getElementById('paso-txt').innerHTML = k === 0 ? 'la tablilla vacía'
+    : k < nombres.length ? `${k} · ${nombres[k - 1].tr}` : `${k} Nombres y la alif`;
+}
+let reloj = null;
+function parar() {
+  clearInterval(reloj);
+  reloj = null;
+  play.textContent = '▶';
+  play.setAttribute('aria-label', 'Trazar los Nombres uno tras otro');
+}
+play.addEventListener('click', () => {
+  if (reloj) return parar();
+  if (+paso.value >= nombres.length) trazar(0);
+  play.textContent = '❚❚';
+  play.setAttribute('aria-label', 'Pausa');
+  reloj = setInterval(() => { trazar(+paso.value + 1); if (+paso.value >= nombres.length) parar(); }, 300);
+});
+paso.addEventListener('input', () => { parar(); trazar(+paso.value); });
+trazar(nombres.length);
