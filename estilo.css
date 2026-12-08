@@ -72,8 +72,8 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 .letras text.futuro { visibility: hidden; }
 .nombre.ultimo { opacity: 1; }
 .nombre.ultimo line { stroke-width: 7.5; }
-.ecos { opacity: .45; }  /* los ecos, tenues: se leen ahí, pero no son su camino */
-.ecos polyline { fill: none; stroke: var(--c); stroke-width: 3; stroke-dasharray: 7 6; stroke-linecap: round; stroke-linejoin: round; }
+.ecos { opacity: .72; }  /* los ecos, tenues: se leen ahí, pero no son su camino */
+.ecos polyline { fill: none; stroke: var(--c); stroke-width: 3.6; stroke-dasharray: 7 6; stroke-linecap: round; stroke-linejoin: round; }
 .ecos circle { fill: var(--hoja); stroke: var(--c); stroke-width: 2; }
 .marca { fill: none; stroke: var(--rojo); stroke-width: 3; pointer-events: none; }
 
@@ -86,7 +86,7 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 }
 .letras .alfabeto { fill: var(--tinta-3); }
 .enfoque .letras text { fill: var(--tinta-3); }
-.enfoque .letras text.eco { fill: color-mix(in srgb, var(--rojo) 55%, var(--hoja)); }
+.enfoque .letras text.eco { fill: color-mix(in srgb, var(--rojo) 75%, var(--hoja)); font-weight: 700; }
 .enfoque .letras text.lit { fill: var(--tinta); font-weight: 700; }
 
 .casillas rect { fill: transparent; cursor: pointer; }
