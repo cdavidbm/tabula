@@ -99,7 +99,9 @@ assert sum(len(x['ecos']) for x in datos['nombres']) == 298                     
 assert sum(1 for x in datos['nombres'] if x['planeta']) == 71                       # capítulo 14
 
 # ---- las lecturas: lo que la segunda parte lee en la tablilla, cada cosa con los Nombres (y la casilla) que señala
-item = lambda titulo, ns, nota='', casilla=None: {'titulo': titulo, 'nota': nota, 'ns': ns, 'casilla': casilla}
+# `fuera`: los que no caben en la tablilla (sus índices en datos['fuera']), solo para el cielo
+item = lambda titulo, ns, nota='', casilla=None, fuera=(): ({'titulo': titulo, 'nota': nota, 'ns': ns, 'casilla': casilla} |
+                                                             ({'fuera': fuera} if fuera else {}))
 duenos = defaultdict(list)
 for x in nom:
     for p in x['camino']:
@@ -135,6 +137,15 @@ for x in nom:
     valores[x['valor']].append(x['n'])
 parientes = [v for _, v in sorted(valores.items()) if len(v) > 1]
 assert len(parientes) == 17                                                         # capítulo 12
+def del_cielo(p):
+    """Los Nombres del planeta p: los de la tablilla y, aparte, los que no caben en ella."""
+    return ([x['n'] for x in datos['nombres'] if x['planeta'] and x['planeta'][0] == p],
+            [i for i, x in enumerate(D['fuera']) if (planeta.get(llano(x['tr'])) or [None])[0] == p])
+
+
+cielo = {p: del_cielo(p) for p, _, _ in PLANETAS}
+assert sum(len(f) for _, f in cielo.values()) == 6                                  # los que no caben con planeta
+assert all(len(d) + len(f) == len(l) for p, _, l in PLANETAS for d, f in [cielo[p]])  # el cielo entero de Nomina Dei
 mas_ecos = sorted((x for x in datos['nombres'] if len(x['ecos']) >= 7), key=lambda x: -len(x['ecos']))
 sin_ecos = [x['n'] for x in datos['nombres'] if not x['ecos']]
 
@@ -164,10 +175,11 @@ datos['lecturas'] = [
      'items': [item(f"<i>{x['tr']}</i>", [x['n']], f"{len(x['ecos'])} ecos") for x in mas_ecos] +
               [item('Sin ecos', sin_ecos, 'solo se leen en su propio camino')]},
     {'titulo': 'El cielo', 'cap': 14,
-     'texto': 'Los Nombres de la tablilla a los que <i>Nomina Dei</i> da un planeta. Los planetas no se agrupan en la tablilla.',
-     'items': [item(f'{s} {p}', [x['n'] for x in datos['nombres'] if x['planeta'] and x['planeta'][0] == p],
-                    f"{sum(1 for x in datos['nombres'] if x['planeta'] and x['planeta'][0] == p)} Nombres")
-               for p, s, _ in PLANETAS]},
+     'texto': 'Los Nombres a los que <i>Nomina Dei</i> da un planeta: primero los de la tablilla, luego los que no caben en '
+              'ella. Los planetas no se agrupan en la tablilla.',
+     'items': [item(f'{s} {p}', d, f'{len(d)} en la tablilla' +
+                    (f" y {len(f)} que no cabe{'n' * (len(f) != 1)}" if f else ''), fuera=f)
+               for p, s, _ in PLANETAS for d, f in [cielo[p]]]},
     {'titulo': 'El círculo y la alif', 'cap': 13,
      'texto': f'Los {len(nom)} Nombres ocupan {len(escritas)} casillas, tantas como grados tiene el círculo.',
      'items': [item(f'{coord(alif)} · la casilla sin Nombre', [n_de('al-Wāriṯ')],

@@ -104,6 +104,10 @@ function sello(x, t = 34) {
 const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" style="--c: var(--c${x.color})">${sello(x)}` +
   `<span class="num">${x.n}</span><span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span>` +
   `<span class="glosa">${x.glosa}${nota ? ` <span class="nota">· ${nota}</span>` : ''}</span></button>`;
+// los que no caben: sin camino, ni sello, ni número; no se fijan
+const filaFuera = x => `<div class="fila fuera"><span class="tr">${x.tr}</span>` +
+  `<span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
+  `<span class="nota">· valor ${x.valor}, señala la ${x.senala}</span></span></div>`;
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
@@ -144,9 +148,7 @@ function ponerLista() {
       `<li class="cabeza">Los ${TABULA.fuera.length} que no caben</li><li class="aviso">Desde ninguna casilla encontraron un ` +
       `camino de vecinas libres o con su misma letra, y no se leen en la tablilla ni por casualidad. Todos están en la ` +
       `Gran Tabla del capítulo 7. Junto a cada uno, la casilla que señala su valor.</li>` +
-      TABULA.fuera.map(x => `<li><div class="fila fuera"><span class="tr">${x.tr}</span>` +
-        `<span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
-        `<span class="nota">· valor ${x.valor}, señala la ${x.senala}</span></span></div></li>`).join('');
+      TABULA.fuera.map(x => `<li>${filaFuera(x)}</li>`).join('');
   } else if (estado.modo === 'lecturas') {
     lista.innerHTML = TABULA.lecturas.map((s, i) => `<li class="cabeza">${s.titulo} <small>cap. ${s.cap}</small></li>` +
       s.items.map((it, j) => `<li><button type="button" class="titulo lectura" data-lectura="${i}.${j}">` +
@@ -255,7 +257,8 @@ function rellenar(v) {
   if (v.lectura) {
     const [s, it] = lectura(v.lectura);
     ficha.innerHTML = `<div class="cab"><h2 class="recto">${it.titulo}</h2></div>` +
-      (it.nota ? `<p>${it.nota}</p>` : '') + `<p class="datos">${s.texto} (capítulo ${s.cap})</p>` + ns.map(n => fila(porN[n])).join('');
+      (it.nota ? `<p>${it.nota}</p>` : '') + `<p class="datos">${s.texto} (capítulo ${s.cap})</p>` + ns.map(n => fila(porN[n])).join('') +
+      (it.fuera ? `<p class="datos">No caben en la tablilla:</p>` + it.fuera.map(i => filaFuera(TABULA.fuera[i])).join('') : '');
   } else if (casilla) {
     const [r, c] = casilla;
     ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}</h2>` +
