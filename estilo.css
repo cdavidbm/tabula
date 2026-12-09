@@ -76,7 +76,7 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 .obra { padding-bottom: 1rem; }
 .lamina {
   position: sticky; top: 0; z-index: 5;
-  margin: 0; padding: .25rem .25rem 0;
+  margin: 0; padding: .25rem;
   background: var(--hoja);
   box-shadow: 0 8px 18px -12px rgb(var(--umbra) / .5);
 }
@@ -278,11 +278,10 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
   .sub { display: none; }
   .ficha { max-height: 70vh; max-height: 70dvh; }
   .obra { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; }
-  .lamina { width: calc(100vh - 2.9rem); width: calc(100dvh - 2.9rem); box-shadow: 8px 0 18px -12px rgb(var(--umbra) / .5); }
+  .lamina { width: 100vh; width: 100dvh; box-shadow: 8px 0 18px -12px rgb(var(--umbra) / .5); }
   #tabla, .trazado { max-width: none; }
-  #paso-txt { display: none; }
   .indice { padding-top: .5rem; }
-  .ficha { left: calc(100vh - 2.9rem); left: calc(100dvh - 2.9rem); border-radius: 14px 0 0 0; }
+  .ficha { left: 100vh; left: 100dvh; border-radius: 14px 0 0 0; }
 }
 
 /* ---- la pantalla grande: la lámina a la izquierda y el índice, con su ficha y su lista, a la derecha */
@@ -294,7 +293,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
     display: grid; grid-template-columns: minmax(0, 1fr) 24rem; gap: 2rem; align-items: start;
     max-width: 1420px; margin: 0 auto; padding: 1rem 2rem 2rem;
   }
-  .lamina { position: relative; z-index: auto; padding: .6rem; border-radius: 3px; box-shadow: var(--sombra); }
+  .lamina { position: relative; z-index: auto; padding: .6rem .6rem .4rem; border-radius: 3px; box-shadow: var(--sombra); }
   #tabla, .trazado { max-width: none; }
   #tabla { max-height: calc(100vh - 3rem); }
   .basmala text { font-size: 24px; }

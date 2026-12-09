@@ -382,6 +382,11 @@ ponerLista();
 const primero = {};  // 'r,c' → el índice del primer Nombre que escribe la casilla
 nombres.forEach((x, i) => { for (const p of x.camino) if (!(p in primero)) primero[p] = i; });
 const paso = document.getElementById('paso'), play = document.getElementById('play');
+// en el móvil la barra del trazado va al índice y se va con la página: fija arriba queda solo la tablilla
+const barra = document.querySelector('.trazado');
+const colocarBarra = () => movil.matches ? document.querySelector('.indice').prepend(barra) : document.getElementById('globo').before(barra);
+movil.addEventListener('change', colocarBarra);
+colocarBarra();
 paso.max = nombres.length;
 function trazar(k) {
   paso.value = k;
