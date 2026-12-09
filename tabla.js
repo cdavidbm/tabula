@@ -186,9 +186,11 @@ function ponerLista() {
       `Gran Tabla del capítulo 7. Junto a cada uno, la casilla que señala su valor.</li>` +
       TABULA.fuera.map((x, i) => `<li>${filaFuera(i)}</li>`).join('');
   } else if (estado.modo === 'lecturas') {
-    lista.innerHTML = TABULA.lecturas.map((s, i) => `<li class="cabeza">${s.titulo} <small>cap. ${s.cap}</small></li>` +
+    // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta
+    lista.innerHTML = TABULA.lecturas.map((s, i) => `<li><details name="lecturas"><summary class="cabeza">${s.titulo} ` +
+      `<small>cap. ${s.cap} · ${s.items.length}</small></summary><ol>` +
       s.items.map((it, j) => `<li><button type="button" class="titulo lectura" data-lectura="${i}.${j}">` +
-        `${it.titulo}${it.nota ? `<small>${it.nota}</small>` : ''}</button></li>`).join('')).join('');
+        `${it.titulo}${it.nota ? `<small>${it.nota}</small>` : ''}</button></li>`).join('') + '</ol></details></li>').join('');
   } else {
     let h = '';
     for (const f of TABULA.familias) {

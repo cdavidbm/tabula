@@ -218,6 +218,12 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
   padding: .6rem .9rem .4rem; background: var(--cabeza); color: var(--rojo);
   font-variant: small-caps; letter-spacing: .08em; font-size: 1.02rem; border-bottom: 1px solid var(--regla);
 }
+.lista ol { list-style: none; margin: 0; padding: 0; }
+summary.cabeza { cursor: pointer; list-style: none; }
+summary.cabeza::-webkit-details-marker { display: none; }
+summary.cabeza::before { content: '▸'; color: var(--tinta-3); transition: transform .15s; }
+details[open] > summary.cabeza::before { transform: rotate(90deg); }
+@media (prefers-reduced-motion: reduce) { summary.cabeza::before { transition: none; } }
 .lista .cabeza small, .titulo small { color: var(--tinta-2); font-variant: normal; letter-spacing: 0; }
 .titulo {
   display: flex; align-items: baseline; gap: .5rem; width: 100%; text-align: left; cursor: pointer;
@@ -246,7 +252,7 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 .lista .aviso { padding: .55rem .9rem; font-size: .88rem; font-style: italic; line-height: 1.35; color: var(--tinta-2);
   border-bottom: 1px solid var(--linea); }
 .fila.fijo { background: var(--fijo); box-shadow: inset 3px 0 0 var(--c); }
-#play:focus-visible, .trazado input:focus-visible, .fila:focus-visible, .chip:focus-visible, .cruce:focus-visible, .titulo:focus-visible,
+#play:focus-visible, .trazado input:focus-visible, .fila:focus-visible, .chip:focus-visible, .cruce:focus-visible, .titulo:focus-visible, summary.cabeza:focus-visible,
 .modos button:focus-visible, .enlace:focus-visible, .asa button:focus-visible, .tema:focus-visible { outline: 2px solid var(--rojo); outline-offset: -2px; }
 
 .sello polyline { fill: none; stroke: var(--c); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
@@ -261,7 +267,7 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 /* con cursor: lo que está debajo se resalta */
 @media (hover: hover) {
   .casillas rect:hover { fill: color-mix(in srgb, var(--rojo) 7%, transparent); stroke: var(--rojo); stroke-width: 1; }
-  button.fila:hover, .titulo:hover, .cruce:hover, #play:hover, .tema:hover { background: var(--realce); }
+  button.fila:hover, .titulo:hover, summary.cabeza:hover, .cruce:hover, #play:hover, .tema:hover { background: var(--realce); }
 }
 
 /* el móvil apaisado: la tablilla a la izquierda, a toda la altura, y el índice a la derecha */
