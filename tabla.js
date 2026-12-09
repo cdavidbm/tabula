@@ -140,7 +140,13 @@ function aplicarFiltros() {
 // como en las láminas XVI–XIX
 function ponerLista() {
   if (estado.modo === 'colores') {
-    lista.innerHTML = nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('');
+    lista.innerHTML = nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('') +
+      `<li class="cabeza">Los ${TABULA.fuera.length} que no caben</li><li class="aviso">Desde ninguna casilla encontraron un ` +
+      `camino de vecinas libres o con su misma letra, y no se leen en la tablilla ni por casualidad. Todos están en la ` +
+      `Gran Tabla del capítulo 7. Junto a cada uno, la casilla que señala su valor.</li>` +
+      TABULA.fuera.map(x => `<li><div class="fila fuera"><span class="tr">${x.tr}</span>` +
+        `<span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
+        `<span class="nota">· valor ${x.valor}, señala la ${x.senala}</span></span></div></li>`).join('');
   } else if (estado.modo === 'lecturas') {
     lista.innerHTML = TABULA.lecturas.map((s, i) => `<li class="cabeza">${s.titulo} <small>cap. ${s.cap}</small></li>` +
       s.items.map((it, j) => `<li><button type="button" class="titulo lectura" data-lectura="${i}.${j}">` +
@@ -188,7 +194,7 @@ document.getElementById('sub').textContent =
   `${nombres.length} Nombres trazados sobre ${N * N} casillas, con la basmala alrededor`;
 document.getElementById('pie').textContent = `Cada Nombre es un camino de casilla en casilla; el banderín marca la letra ` +
   `por la que empieza, y sus ecos, a trazos, son los otros sitios donde se lee. Dos Nombres que comparten casilla ` +
-  `nunca llevan el mismo color. Los ${TABULA.fuera} que no caben ` +
+  `nunca llevan el mismo color. Los ${TABULA.fuera.length} que no caben ` +
   `en esta tablilla están en la Gran Tabla del capítulo 7.`;
 
 // ---- lo que se resalta: lo que está bajo el cursor; si no hay nada, lo fijado con un clic

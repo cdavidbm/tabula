@@ -10,7 +10,7 @@ sys.path.insert(0, os.path.join(AQUI, '..', 'scripts'))
 from sellos import FAMILIAS, analizar, familia, pasos, canon, relacion  # familias y semejantes (capítulo 5)
 from ecos import ecos                                                   # capítulo 6 y Apéndice D
 from septenario import PLANETAS                                         # el cielo de Nomina Dei (capítulos 7 y 14)
-from tabula import coord
+from tabula import celda, coord
 
 COLORES = 5   # con 4, un 16 % de los contactos entre vecinos repite color; con 5, un 7 %
 D = json.load(open(os.path.join(AQUI, '..', 'build', 'tabula.json'), encoding='utf-8'))
@@ -82,7 +82,9 @@ datos = {
     'basmala': D['basmala'],
     'tablilla': D['tablilla'],
     'alfabeto': D['alfabeto'],
-    'fuera': len(D['fuera']),
+    # los que no caben (Apéndice A), con la casilla que señala su valor (regla 2)
+    'fuera': [{k: x[k] for k in ('ar', 'tr', 'glosa', 'valor')} | {'senala': coord(celda(x['valor'] % D['lado'] ** 2))}
+              for x in D['fuera']],
     'familias': FAMILIAS,
     'grupos': [{'familia': g['familia'], 'nombres': g['nombres']} for g in A['grupos']],
     'nombres': [{k: x[k] for k in ('n', 'ar', 'tr', 'glosa', 'camino', 'valor', 'toca')} |
@@ -91,6 +93,8 @@ datos = {
                  'planeta': planeta.get(llano(x['tr']))} for x in nom],
 }
 assert sum(1 for x in datos['nombres'] if not x['grupo']) == len(A['unicos'])
+assert len(datos['fuera']) == 24 and not any(x['veces'] for x in D['fuera'])         # capítulo 13: ni por casualidad
+assert datos['fuera'][0]['senala'] == '7·4'                                         # Apéndice A
 assert sum(len(x['ecos']) for x in datos['nombres']) == 298                         # capítulo 6
 assert sum(1 for x in datos['nombres'] if x['planeta']) == 71                       # capítulo 14
 

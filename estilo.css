@@ -203,6 +203,9 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 .fila .ar { grid-area: a; font-family: var(--arabe); font-size: 1.15rem; line-height: 1.2; }
 .fila .glosa { grid-area: g; font-size: .88rem; color: var(--tinta-2); line-height: 1.25; }
 .fila.activo { background: #f4eee2; }
+.fila.fuera { cursor: default; }  /* sin camino: no se fijan */
+.lista .aviso { padding: .55rem .9rem; font-size: .88rem; font-style: italic; line-height: 1.35; color: var(--tinta-2);
+  border-bottom: 1px solid #efe7d8; }
 .fila.fijo { background: #efe4d0; box-shadow: inset 3px 0 0 var(--c); }
 #play:focus-visible, .trazado input:focus-visible, .fila:focus-visible, .chip:focus-visible, .cruce:focus-visible, .titulo:focus-visible,
 .modos button:focus-visible, .enlace:focus-visible, .asa button:focus-visible { outline: 2px solid var(--rojo); outline-offset: -2px; }
@@ -219,7 +222,7 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 /* con cursor: lo que está debajo se resalta */
 @media (hover: hover) {
   .casillas rect:hover { fill: rgb(139 30 30 / .06); stroke: var(--rojo); stroke-width: 1; }
-  .fila:hover, .titulo:hover, .cruce:hover, #play:hover { background: #f4eee2; }
+  button.fila:hover, .titulo:hover, .cruce:hover, #play:hover { background: #f4eee2; }
 }
 
 /* el móvil apaisado: la tablilla a la izquierda, a toda la altura, y el índice a la derecha */
