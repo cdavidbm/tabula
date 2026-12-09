@@ -1,4 +1,4 @@
-// Una tablilla con el camino de cada Nombre: la de 19 × 19 o, con ?t=, una de las otras (las planetarias, la de la Unión,
+// Una tablilla con el camino de cada Nombre: la de 19 × 19 o, con ?t=, una de las otras (las planetarias, la de los Nombres sin esfera,
 // las de los elementos, la Gran Tabla). Lee TABLILLAS y TEXTOS (datos.js, lo escribe generar.py). ?n=, ?f= y ?l= dejan fijo, al abrir,
 // un Nombre, uno de los que no caben o (en la de 19 × 19) una lectura.
 const Q = new URLSearchParams(location.search);

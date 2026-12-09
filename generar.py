@@ -1,7 +1,7 @@
 # Datos de la visualización (index.html): lee ../build/tabula.json, da a cada Nombre uno de COLORES colores de modo que dos
 # Nombres que comparten casilla nunca coincidan y dos que se tocan (casillas vecinas) coincidan lo menos posible, le añade
 # lo que el texto lee en él (sello, ecos, contrario, planeta) y arma las «lecturas» de la segunda parte. Hace lo mismo con
-# las otras tablillas: las planetarias y la de la Unión (../build/septenario.json, capítulo 7) y las de los elementos, de
+# las otras tablillas: las planetarias y la de los Nombres sin esfera (../build/septenario.json, capítulo 7) y las de los elementos, de
 # 7 y de 9, juntas en sus cuadrantes (../datos/elementos.json, capítulo 8). Escribe datos.js: TABLILLAS, cada una con sus
 # caminos, y TEXTOS, lo que se lee de cada Nombre y en qué tablillas está.
 # Uso: python3 generar.py (tras build/compile.sh, si la tablilla cambia).
@@ -326,30 +326,30 @@ TABLILLAS = {'principal': datos}
 OTRAS_PIE = 'Mismas reglas 1 a 4 que la tablilla de 19 × 19, sin la regla 5. '
 SEPT = json.load(open(os.path.join(AQUI, '..', 'build', 'septenario.json'), encoding='utf-8'))['tablillas']
 for t in SEPT:
-    L, union = t['lado'], t['id'] == 'union'
+    L, sin = t['lado'], t['id'] == 'sin_esfera'
     ns, grupos = caminos_de(t['nombres'], t['tablilla'])
     assert sum(1 for p in {tuple(p) for x in ns for p in x['camino']} if sum(p in map(tuple, y['camino']) for y in ns) > 1) == t['cruces']
     TABLILLAS[t['id']] = {
         'lado': L, 'basmala': [], 'tablilla': t['tablilla'], 'alfabeto': [], 'sombra': t['vacias'],
         'nombres': ns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': grupos,
-        'clave': None if union else t['nombre'], 'corto': 'Unión' if union else f"{t['simbolo']} {t['nombre']}",
-        'titulo': 'La Tabla de la Unión' if union else f"La tablilla de {t['nombre']}",
+        'clave': None if sin else t['nombre'], 'corto': 'Sin esfera' if sin else f"{t['simbolo']} {t['nombre']}",
+        'titulo': 'La tablilla de los Nombres sin esfera' if sin else f"La tablilla de {t['nombre']}",
         'sub': f"{len(ns)} Nombres en {L} × {L} casillas, {t['cruces']} de ellas compartidas y {len(t['vacias'])} vacías",
         'vacia': 'Ningún Nombre pasa por ella. En las otras tablillas no se aplica la regla 5: la casilla se queda vacía.',
-        'intro': (f"<p>Los {len(ns)} Nombres de la lista que no tienen planeta, " if union else
+        'intro': (f"<p>Los {len(ns)} Nombres de la lista que no tienen planeta, " if sin else
                   f"<p>Los {len(ns)} Nombres que <i>Nomina Dei</i> da a {t['nombre']} en sus cuadros de síntesis, ") +
                  f"trazados con las reglas 1 a 4 en la tablilla más pequeña en que caben todos: {L} × {L}. Las casillas que "
                  'sobran, sombreadas, se quedan vacías.' +
                  (' Con las siete planetarias forma la <a class="enlace" href="?t=gran">Gran Tabla</a> del capítulo 7, que '
-                  'reúne la lista entera.</p>' if union else ' Con las otras planetarias y la de la Unión forma la '
+                  'reúne la lista entera.</p>' if sin else ' Con las otras planetarias y la de los Nombres sin esfera forma la '
                   '<a class="enlace" href="?t=gran">Gran Tabla</a> del capítulo 7.</p>'),
         'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + OTRAS_PIE + 'Capítulo 7. ' + LETRAS_PIE}
 
 # ---- la Gran Tabla (capítulo 7): las ocho juntas, como en la lámina XXVIII (dibujar.gran_tabla): de derecha a
-# izquierda, los superiores, el Sol con la Unión debajo y los inferiores; cada una con una fila encima para su nombre, y
+# izquierda, los superiores, el Sol con la de los Nombres sin esfera debajo y los inferiores; cada una con una fila encima para su nombre, y
 # una columna libre entre las columnas. Los Nombres van con su número en la lista de 156
 S7 = {t['id']: t for t in SEPT}
-COLS = [['saturno', 'jupiter', 'marte'], ['sol', 'union'], ['venus', 'mercurio', 'luna']]
+COLS = [['saturno', 'jupiter', 'marte'], ['sol', 'sin_esfera'], ['venus', 'mercurio', 'luna']]
 anchos = [max(S7[k]['lado'] for k in col) for col in COLS]
 altos = [sum(S7[k]['lado'] + 1 for k in col) for col in COLS]
 GW, GH = sum(anchos) + len(COLS) - 1, max(altos)
@@ -360,7 +360,7 @@ for col, ac, hc in zip(COLS, anchos, altos):
     for k in col:
         t, r = S7[k], r + 1
         L, oc = t['lado'], c0 + (ac - t['lado']) // 2
-        piezas.append({'id': k, 'r': r, 'c': oc, 'lado': L, 'marca': t['simbolo'] or 'Unión', 'nombre': TABLILLAS[k]['corto']})
+        piezas.append({'id': k, 'r': r, 'c': oc, 'lado': L, 'marca': t['simbolo'] or 'Sin esfera', 'nombre': TABLILLAS[k]['corto']})
         for i, fila in enumerate(t['tablilla']):
             celdas[r + i][oc:oc + L] = fila
         gns += [x | {'n': de_lista[llano(x['tr'])]['n'], 'camino': [[a + r, b + oc] for a, b in x['camino']]}
@@ -382,11 +382,11 @@ TABLILLAS['gran'] = {
     'vacia': 'Ningún Nombre pasa por ella. En las otras tablillas no se aplica la regla 5: la casilla se queda vacía.',
     'intro': '<p>Las ocho tablillas del capítulo 7 juntas, en el orden caldeo leído como se lee el árabe, de derecha a '
              'izquierda. A la derecha, de arriba abajo, los planetas superiores: Saturno, Júpiter y Marte. En el centro, el '
-             'Sol, que es el cuarto de los siete, y debajo de él la Unión. A la izquierda, los inferiores: Venus, Mercurio y '
+             'Sol, que es el cuarto de los siete, y debajo de él la de los Nombres sin esfera. A la izquierda, los inferiores: Venus, Mercurio y '
              'la Luna. La basmala rodea el conjunto en una sola vuelta, con sus diecinueve letras repartidas a lo largo de '
              'cada lado.</p><p>Reúne la lista entera, cada Nombre una sola vez y con su número en ella: '
-             f"{sum(len(t['nombres']) for t in SEPT if t['id'] != 'union')} en las planetarias y "
-             f"{len(S7['union']['nombres'])} en la de la Unión, también los {len(D['fuera'])} que no caben en la de 19 × 19. "
+             f"{sum(len(t['nombres']) for t in SEPT if t['id'] != 'sin_esfera')} en las planetarias y "
+             f"{len(S7['sin_esfera']['nombres'])} en la de los Nombres sin esfera, también los {len(D['fuera'])} que no caben en la de 19 × 19. "
              f'Las ocho suman {casillas_g} casillas para {letras_g} letras, y quedan {len(gsombra)} vacías, sombreadas. '
              'Cada tablilla se trazó por separado; los ecos, a trazos, se buscan en toda la Gran Tabla.</p>',
     'pie': CAMINO_PIE + 'son los otros sitios donde se lee en toda la Gran Tabla. ' + OTRAS_PIE + 'Las ocho tablillas, '
