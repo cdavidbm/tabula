@@ -97,8 +97,9 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 .nombre line { stroke-width: 5.5; stroke-linecap: round; }
 .nombre .banderin { stroke: none; }
 .enfoque .nombre { opacity: .1; }
-.enfoque .nombre.activo { opacity: .95; }
-.enfoque .nombre.activo line { stroke-width: 7; }
+/* el elegido, en su color pleno y más grueso, para que sus ecos a trazos no se confundan con él */
+.enfoque .nombre.activo { opacity: 1; mix-blend-mode: normal; filter: drop-shadow(0 0 2.5px var(--c)); }
+.enfoque .nombre.activo line { stroke-width: 9; }
 .nombre.apagado, .nombre.futuro { display: none; }
 .nombre.ultimo { opacity: 1; }
 .nombre.ultimo line { stroke-width: 7.5; }
@@ -300,7 +301,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
   .basmala text { font-size: 24px; }
   .numeros text { font-size: 12px; }
   .nombre line { stroke-width: 4.5; }
-  .enfoque .nombre.activo line { stroke-width: 6; }
+  .enfoque .nombre.activo line { stroke-width: 8; }
   .letras text { font-size: 25px; stroke-width: 4px; }
   .trazado { gap: .8rem; padding: .5rem .8rem .2rem; font-size: .95rem; }
   #paso-txt { flex: none; width: 15rem; }
