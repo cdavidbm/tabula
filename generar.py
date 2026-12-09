@@ -101,7 +101,7 @@ datos = {
     'basmala': D['basmala'],
     'tablilla': D['tablilla'],
     'alfabeto': D['alfabeto'],
-    # los que no caben (Apéndice A), con la casilla que señala su valor (regla 2, en la tablilla girada)
+    # los que no caben (Apéndice A), con la casilla que señala su valor (regla 2)
     'fuera': [{k: x[k] for k in ('ar', 'tr', 'glosa', 'valor')} | {'senala': coord(senala(x['valor'])),
                'rc': senala(x['valor']), 'planeta': planeta.get(llano(x['tr'])), 'seccion': 'fuera',
                'porque': 'Desde ninguna casilla encontró un camino; está en la Gran Tabla del capítulo 7 y en el lado B.'} for x in D['fuera']],
@@ -440,7 +440,7 @@ for t in E['tablillas']:
                                  'cuatro tablillas fueran mágicas, y se deshizo. Junto a cada uno, la casilla que señala su valor.'}
         for tr in C[e]['fuera']:
             ar = de_lista[llano(tr)]['ar']
-            rc = mover(e, [celda(valor(ar) % L ** 2, L)])[0]
+            rc = mover(e, [senala(valor(ar), L)])[0]
             fuera.append({'tr': tr, 'ar': ar, 'valor': valor(ar), 'rc': rc, 'senala': coord(rc, 2 * L), 'seccion': e,
                           'porque': f'Le toca la tablilla {DEL[e]}, pero con él las casillas libres ya no podían llenarse '
                                     'de modo que las cuatro fueran mágicas, y se deshizo.'})
@@ -472,8 +472,8 @@ for t in E['tablillas']:
                OTRAS_PIE + 'En lugar de esa regla, el relleno hace mágicas las cuatro tablillas. Capítulo 8. ' + LETRAS_PIE}
 assert len(E['empates']) == 52                                                        # capítulo 8
 
-# ---- el reverso, el lado B (capítulos 16 y 17): la primera pasada de la regla 1, la lista en su orden, girada como la
-# principal; y los que no caben en cada cara, solos. Sus lecturas, como las de la principal, con las cifras que comprueba
+# ---- el reverso, el lado B (capítulos 16 y 17): la primera pasada de la regla 1, la lista en su orden, con las mismas
+# reglas; y los que no caben en cada cara, solos. Sus lecturas, como las de la principal, con las cifras que comprueba
 # verificar.py
 RV = json.load(open(os.path.join(AQUI, '..', 'build', 'reverso.json'), encoding='utf-8'))
 rns, rgrupos = caminos_de(RV['nombres'], RV['tablilla'])
@@ -552,8 +552,7 @@ TABLILLAS['lado-b'] = {
     'intro': f"<p>La otra cara de la tabla principal, también de 19 × 19 y con las mismas reglas: es la primera pasada de la "
              f"regla 1, que traza la lista en su orden. Caben {len(rns)} Nombres, entre ellos los noventa y nueve de "
              f"<i>Physicians</i>, y no caben {len(RV['fuera'])}; el lado A los traza los primeros y los tiene todos. Entre las "
-             'dos caras está la lista entera. Está girada como el lado A, de modo que las dos se corresponden casilla a '
-             'casilla. En el cuaderno, este lado es el reverso (capítulos 16 y 17).</p><p>También aquí sobra una sola '
+             'dos caras está la lista entera. Las dos se corresponden casilla a casilla. En el cuaderno, este lado es el reverso (capítulos 16 y 17).</p><p>También aquí sobra una sola '
              f"casilla, la {coord(alif_r)}, y la regla 5 le da la <i>alif</i>. El botón «Dar la vuelta» pasa a la otra cara "
              'con el Nombre que esté fijo.</p>',
     'pie': CAMINO_PIE + 'son los otros sitios donde se lee. Dos Nombres que comparten casilla nunca llevan el mismo color. '
