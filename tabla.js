@@ -1,6 +1,6 @@
 // Una tablilla con el camino de cada Nombre: la de 19 × 19 o, con ?t=, una de las otras (las planetarias, la de los Nombres sin esfera,
-// las de los elementos, la Gran Tabla). Lee TABLILLAS y TEXTOS (datos.js, lo escribe generar.py). ?n=, ?f= y ?l= dejan fijo, al abrir,
-// un Nombre, uno de los que no caben o (en la de 19 × 19) una lectura.
+// las de los elementos, la Gran Tabla, el reverso y los veinticuatro solos). Lee TABLILLAS y TEXTOS (datos.js, lo escribe generar.py).
+// ?n=, ?f= y ?l= dejan fijo, al abrir, un Nombre, uno de los que no caben o (en la de 19 × 19 y en el reverso) una lectura.
 const Q = new URLSearchParams(location.search);
 const ID = Q.get('t') in TABLILLAS ? Q.get('t') : 'principal';
 const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
@@ -156,7 +156,7 @@ const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" st
 const filaFuera = (i, nota, x = TABULA.fuera[i]) => `<button type="button" class="fila fuera" data-fuera="${i}">` +
   `<span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
   `<span class="nota">· ${nota || x.nota || `valor ${x.valor}, señala la ${x.senala}`}</span></span></button>`;
-// la lectura de cada planeta y de cada carta, por su clave ('Sol', 'II'); las lecturas son de la de 19 × 19
+// la lectura de cada planeta y de cada carta, por su clave ('Sol', 'II'); son de la de 19 × 19 (el reverso tiene las suyas)
 const lecturaDe = {};
 PRINCIPAL.lecturas.forEach((s, i) => s.items.forEach((it, j) => { if (it.clave) lecturaDe[it.clave] = `${i}.${j}`; }));
 const tablillaDe = Object.fromEntries(Object.entries(TABLILLAS).filter(([, t]) => t.clave).map(([k, t]) => [t.clave, k]));
@@ -312,7 +312,7 @@ function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de seme
   const it = lectura(b.dataset.lectura)[1];
   return {ns: it.ns, lectura: b.dataset.lectura, ...(it.casilla && {casilla: it.casilla})};
 }
-const lectura = k => { const [i, j] = k.split('.'), s = PRINCIPAL.lecturas[i]; return [s, s.items[j]]; };
+const lectura = k => { const [i, j] = k.split('.'), s = (TABULA.lecturas || PRINCIPAL.lecturas)[i]; return [s, s.items[j]]; };
 const SELECCIONABLE = 'button[data-n], button[data-fuera], button[data-grupo], button[data-unicos], button[data-lectura], button[data-intro]';
 function vista() {
   if (estado.casilla) return {ns: pasan[estado.casilla] || [], casilla: estado.casilla};
@@ -510,4 +510,19 @@ trazar(nombres.length);
 // lo que el enlace pide dejar fijo al abrir
 if (porN[Q.get('n')]) fijar({ns: [+Q.get('n')]});
 else if (TABULA.fuera[Q.get('f')]) fijar(seleccion({dataset: {fuera: Q.get('f')}}));
-else if (ID === 'principal' && Q.get('l')?.includes('.')) fijar(seleccion({dataset: {lectura: Q.get('l')}}));
+else if (TABULA.lecturas && Q.get('l')?.includes('.')) fijar(seleccion({dataset: {lectura: Q.get('l')}}));
+
+// las dos caras (capítulo 16): «Dar la vuelta» pasa de la de 19 × 19 a su reverso y al revés, con lo que esté fijo si está en la otra
+const OTRA = {principal: 'reverso', reverso: 'principal'}[ID], vuelta = document.getElementById('vuelta');
+vuelta.hidden = !OTRA;
+if (OTRA) vuelta.title = OTRA === 'reverso' ? 'Ver el reverso' : 'Ver el anverso';
+vuelta.addEventListener('click', () => {
+  const f = estado.fijo, x = f?.fuera !== undefined ? TABULA.fuera[f.fuera] : f?.ns.length === 1 && !f.lectura ? porN[f.ns[0]] : null;
+  const e = x?.en?.find(([k]) => k === OTRA), q = [OTRA === 'reverso' && 't=reverso', e && `${e[1]}=${e[2]}`].filter(Boolean);
+  const ir = () => location.assign(`?${q.join('&')}`);
+  if (quieto.matches) return ir();
+  try { sessionStorage.setItem('vuelta', '1'); } catch (err) {}
+  svg.classList.add('se-va');
+  setTimeout(ir, 280);
+});
+try { if (sessionStorage.getItem('vuelta')) { sessionStorage.removeItem('vuelta'); svg.classList.add('llega'); } } catch (err) {}

@@ -90,6 +90,11 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 }
 #tabla, .trazado { width: 100%; max-width: min(100%, 58vh); max-width: min(100%, 58dvh); margin: 0 auto; }
 #tabla { display: block; height: auto; }
+/* dar la vuelta a la tablilla: se va de canto y la otra cara llega del otro lado */
+#tabla.se-va { transition: transform .28s ease-in; transform: perspective(2400px) rotateY(90deg); }
+#tabla.llega { animation: llega .28s ease-out; }
+@keyframes llega { from { transform: perspective(2400px) rotateY(-90deg); } }
+@media (prefers-reduced-motion: reduce) { #tabla.llega { animation: none; } }
 
 /* la tablilla */
 .orla { fill: none; stroke: var(--rojo); stroke-width: 2; }
@@ -144,7 +149,7 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
   flex: none; width: 2.3rem; height: 2.3rem; border-radius: 50%; border: 1px solid var(--regla);
   background: var(--hoja); color: var(--rojo); font-size: .85rem; cursor: pointer;
 }
-#solo {
+#solo, #vuelta {
   flex: none; font: inherit; font-size: .85rem; border: 1px solid var(--regla); border-radius: 999px;
   padding: .2rem .7rem .25rem; background: var(--hoja); color: var(--tinta-2); cursor: pointer;
 }
@@ -276,7 +281,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 .lista .aviso { padding: .55rem .9rem; font-size: .88rem; font-style: italic; line-height: 1.35; color: var(--tinta-2);
   border-bottom: 1px solid var(--linea); }
 .fila.fijo { background: var(--fijo); box-shadow: inset 3px 0 0 var(--c); }
-#play:focus-visible, #solo:focus-visible, .trazado input:focus-visible, .fila:focus-visible, .chip:focus-visible, .cruce:focus-visible, .titulo:focus-visible, summary.cabeza:focus-visible,
+#play:focus-visible, #solo:focus-visible, #vuelta:focus-visible, .trazado input:focus-visible, .fila:focus-visible, .chip:focus-visible, .cruce:focus-visible, .titulo:focus-visible, summary.cabeza:focus-visible,
 .modos button:focus-visible, .enlace:focus-visible, .asa button:focus-visible, .tema:focus-visible { outline: 2px solid var(--rojo); outline-offset: -2px; }
 
 .sello polyline { fill: none; stroke: var(--c); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
@@ -291,7 +296,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 /* con cursor: lo que está debajo se resalta */
 @media (hover: hover) {
   .casillas rect:hover { fill: color-mix(in srgb, var(--rojo) 7%, transparent); stroke: var(--rojo); stroke-width: 1; }
-  button.fila:hover, .titulo:hover, summary.cabeza:hover, .cruce:hover, #play:hover, #solo[aria-pressed=false]:hover, .tema:hover,
+  button.fila:hover, .titulo:hover, summary.cabeza:hover, .cruce:hover, #play:hover, #solo[aria-pressed=false]:hover, #vuelta:hover, .tema:hover,
   .tablillas a:not([aria-current]):hover { background: var(--realce); }
 }
 
