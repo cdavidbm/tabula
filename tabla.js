@@ -248,7 +248,8 @@ document.getElementById('pie').textContent = `Cada Nombre es un camino de casill
   `nunca llevan el mismo color. Los ${TABULA.fuera.length} que no caben ` +
   `en esta tablilla están en la Gran Tabla del capítulo 7. Las letras de cada Nombre se reparten entre los cuatro ` +
   `elementos como en al-Būnī (capítulo 8); sus cualidades se leen con el Horologium Sapientiae (capítulos 10 a 12), ` +
-  `la Tetractys Causarum (libro V) y la Gramática sencilla (técnica 1).`;
+  `la Tetractys Causarum (libro V) y la Gramática sencilla (técnica 1). Lo propio de cada letra viene de la ciencia de las ` +
+  `letras: Sulamī, en Böwering (2012); Tustarī, en Garrido (2006), y al-Būnī, en Coullaut (2009).`;
 
 // ---- lo que se resalta: lo que está bajo el cursor; si no hay nada, lo fijado con un clic
 function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de semejantes o los únicos de una familia

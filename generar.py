@@ -205,6 +205,11 @@ for x in datos['nombres'] + datos['fuera']:
     sueltas = set(re.findall(r'(?<![\u0600-\u06ff])[\u0621-\u064a](?![\u0600-\u06ff])', let))
     assert sueltas <= set(letras(x['ar'])), f"nombres.md, {x['tr']}: «Las letras» cita {sueltas - set(letras(x['ar']))}"
     assert not x['predomina'] or x['predomina'] in let.lower(), f"nombres.md, {x['tr']}: «Las letras» no nombra el {x['predomina']}"
+    # segundo párrafo: lo propio de cada letra, con su página (Sulamī en Böwering, Tustarī en Garrido, al-Būnī en Coullaut)
+    assert len(re.split(r'\n\s*\n', let.strip())) >= 2, f"nombres.md, {x['tr']}: «Las letras» sin el párrafo de lo propio de cada letra"
+    for fuente, a, b in (('Böwering', 348, 365), ('Garrido', 93, 97), ('Coullaut', 580, 598)):
+        for cita in re.findall(rf'{fuente}, pp?\. ([^);]*)', let):
+            assert all(a <= int(n) <= b for n in re.findall(r'\d+', cita)), f"nombres.md, {x['tr']}: {fuente}, p. {cita} fuera de {a}–{b}"
     x['rel'] = {r.split(' · ')[0]: html(t, False) for r, t in re.findall(r'^- \*\*([^*]+?):\*\* (.+)$', textos[k], re.M)}
     esperado = ({x['planeta'][0]} if x['planeta'] else set()) | {c[0] for c in x['cartas']}
     assert set(x['rel']) == esperado, f"nombres.md, {x['tr']}: sobra o falta {set(x['rel']) ^ esperado}"
