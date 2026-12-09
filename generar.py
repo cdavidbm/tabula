@@ -98,14 +98,14 @@ datos = {
     # los que no caben (Apéndice A), con la casilla que señala su valor (regla 2)
     'fuera': [{k: x[k] for k in ('ar', 'tr', 'glosa', 'valor')} | {'senala': coord(celda(x['valor'] % D['lado'] ** 2)),
                'rc': celda(x['valor'] % D['lado'] ** 2), 'planeta': planeta.get(llano(x['tr'])), 'seccion': 'fuera',
-               'porque': 'Desde ninguna casilla encontró un camino; está en la Gran Tabla del capítulo 7 y en el reverso.'} for x in D['fuera']],
+               'porque': 'Desde ninguna casilla encontró un camino; está en la Gran Tabla del capítulo 7 y en el lado B.'} for x in D['fuera']],
     'secciones': {'fuera': {'titulo': f"Los {len(D['fuera'])} que no caben",
                             'aviso': 'Desde ninguna casilla encontraron un camino de vecinas libres o con su misma letra, y no '
                                      'se leen en la tablilla ni por casualidad. Todos están en la Gran Tabla del capítulo 7 y en el '
-                                     '<a class="enlace" href="?t=reverso">reverso</a>, que los traza los primeros. '
+                                     '<a class="enlace" href="?t=lado-b">lado B</a> de la principal, que los traza los primeros. '
                                      'Junto a cada uno, la casilla que señala su valor.'}},
-    'corto': '19 × 19', 'titulo': 'La tabla de los Nombres de Dios',
-    'sub': f"{len(nom)} Nombres trazados sobre {D['lado'] ** 2} casillas, con la basmala alrededor",
+    'corto': 'Principal lado A', 'titulo': 'La tabla de los Nombres de Dios',
+    'sub': f"Principal, lado A: {len(nom)} Nombres trazados sobre {D['lado'] ** 2} casillas, con la basmala alrededor",
     'vacia': 'Ningún Nombre pasa por ella: su letra la pone la regla 5, con el alfabeto.',
     'familias': FAMILIAS,
     'grupos': [{'familia': g['familia'], 'nombres': g['nombres']} for g in A['grupos']],
@@ -300,8 +300,8 @@ LETRAS_PIE = ('Las letras de cada Nombre se reparten entre los cuatro elementos 
               '(2012); Tustarī, en Garrido (2006), y al-Būnī, en Coullaut (2009).')
 CAMINO_PIE = 'Cada Nombre es un camino de casilla en casilla; el banderín marca la letra por la que empieza, y sus ecos, a trazos, '
 datos['pie'] = (CAMINO_PIE + 'son los otros sitios donde se lee. Dos Nombres que comparten casilla nunca llevan el mismo color. '
-                f"Los {len(D['fuera'])} que no caben en esta tablilla están en la Gran Tabla del capítulo 7 y en el reverso "
-                '(capítulo 16). ' + LETRAS_PIE)
+                f"Los {len(D['fuera'])} que no caben en esta tablilla están en la Gran Tabla del capítulo 7 y en el lado B "
+                '(capítulo 16, «El reverso»). ' + LETRAS_PIE)
 
 # ---- las otras tablillas, con los mismos datos que la principal. Lo que se lee de cada Nombre va una sola vez, en TEXTOS,
 # con las tablillas en que está: [tablilla, 'n', su número] o [tablilla, 'f', su sitio entre los que no caben]
@@ -326,7 +326,7 @@ def caminos_de(ns, grid, col=None, eco=None):
 
 
 TABLILLAS = {'principal': datos}
-OTRAS_PIE = 'Mismas reglas 1 a 4 que la tablilla de 19 × 19, sin la regla 5. '
+OTRAS_PIE = 'Mismas reglas 1 a 4 que la tabla principal, sin la regla 5. '
 SEPT = json.load(open(os.path.join(AQUI, '..', 'build', 'septenario.json'), encoding='utf-8'))['tablillas']
 for t in SEPT:
     L, sin = t['lado'], t['id'] == 'sin_esfera'
@@ -389,7 +389,7 @@ TABLILLAS['gran'] = {
              'la Luna. La basmala rodea el conjunto en una sola vuelta, con sus diecinueve letras repartidas a lo largo de '
              'cada lado.</p><p>Reúne la lista entera, cada Nombre una sola vez y con su número en ella: '
              f"{sum(len(t['nombres']) for t in SEPT if t['id'] != 'sin_esfera')} en las planetarias y "
-             f"{len(S7['sin_esfera']['nombres'])} en la de los Nombres sin esfera, también los {len(D['fuera'])} que no caben en la de 19 × 19. "
+             f"{len(S7['sin_esfera']['nombres'])} en la de los Nombres sin esfera, también los {len(D['fuera'])} que no caben en el lado A de la principal. "
              f'Las ocho suman {casillas_g} casillas para {letras_g} letras, y quedan {len(gsombra)} vacías, sombreadas. '
              'Cada tablilla se trazó por separado; los ecos, a trazos, se buscan en toda la Gran Tabla.</p>',
     'pie': CAMINO_PIE + 'son los otros sitios donde se lee en toda la Gran Tabla. ' + OTRAS_PIE + 'Las ocho tablillas, '
@@ -478,81 +478,92 @@ assert pasan_r[alif] == [rn['al-Māniʿ']] and [x['tr'] for x in nom if list(ali
 trono = [rn[t] for t in ('al-Awwal', 'al-Ājir', 'al-Ẓāhir', 'al-Bāṭin')]
 LECTURAS_R = [
     {'titulo': 'Los veinticuatro primeros', 'cap': 16,
-     'texto': 'Los que no caben en el anverso se trazan los primeros, en el orden de la lista, y caben todos.',
-     'items': [item('Los veinticuatro', list(range(1, 25)), 'del 1 al 24, los que el anverso no tiene'),
+     'texto': 'Los que no caben en el lado A se trazan los primeros, en el orden de la lista, y caben todos.',
+     'items': [item('Los veinticuatro', list(range(1, 25)), 'del 1 al 24, los que el lado A no tiene'),
                item('Los tres que saltan', saltan, 'su casilla estaba tomada: <i>al-Mumtaḥin</i> y <i>al-Ḏāriʾ</i> '
                     'avanzan una, y <i>al-Šadīd al-Baṭš</i>, dos')]},
     {'titulo': 'Las dos caras', 'cap': 16,
-     'texto': f"El reverso tiene {len(rns)} Nombres; {sum(t in anv for t in rn)} están también en el anverso.",
+     'texto': f"El lado B tiene {len(rns)} Nombres; {sum(t in anv for t in rn)} están también en el lado A.",
      'items': [item('Iguales por las dos caras', iguales, 'las mismas casillas, en el mismo orden')] +
               [item(f'{coord(q)} · {RV["tablilla"][q[0]][q[1]]}', pasan_r[q], 'cinco Nombres en una casilla; en el '
-                    'anverso ninguna pasa de cuatro', list(q)) for q in cinco] +
-              [item('Sin casilla propia', sin_casilla, 'se trazan enteros sobre letras de otros; en el anverso, 23')]},
+                    'lado A ninguna pasa de cuatro', list(q)) for q in cinco] +
+              [item('Sin casilla propia', sin_casilla, 'se trazan enteros sobre letras de otros; en el lado A, 23')]},
     {'titulo': 'Las parejas', 'cap': 17,
-     'texto': 'De las doce parejas de contrarios, el anverso las tiene todas; el reverso, diez.',
+     'texto': 'De las doce parejas de contrarios, el lado A las tiene todas; el lado B, diez.',
      'items': [item('<i>al-Ḍārr</i>, sin <i>al-Nāfiʿ</i>', [rn['al-Ḍārr']],
-                    '<i>Physicians</i> pide decirlos juntos; el que Beneficia no cabe en el reverso',
+                    '<i>Physicians</i> pide decirlos juntos; el que Beneficia no cabe en el lado B',
                     fuera=[rf['al-Nāfiʿ']]),
                item('<i>al-Māniʿ</i>, sin <i>al-Muʿṭī</i>', [rn['al-Māniʿ']],
-                    'juntos estabilizan entre la fortificación y la apertura; el que Concede no cabe en el reverso',
+                    'juntos estabilizan entre la fortificación y la apertura; el que Concede no cabe en el lado B',
                     fuera=[rf['al-Muʿṭī']]),
                item('<i>Ḏū l-Ikrām</i>, sin <i>Ḏū l-Ŷalāl</i>', [rn['Ḏū l-Ikrām']],
-                    'en el anverso es al revés: está <i>Ḏū l-Ŷalāl</i>, y no <i>Ḏū l-Ikrām</i>',
+                    'en el lado A es al revés: está <i>Ḏū l-Ŷalāl</i>, y no <i>Ḏū l-Ikrām</i>',
                     fuera=[rf['Ḏū l-Ŷalāl'], rf['Ḏū l-Ŷalāl wa-l-Ikrām']]),
                item('Las cuatro esquinas del Trono', trono,
-                    'en un rectángulo de 12 × 13: tan dispersas como cuatro Nombres cualesquiera; en el anverso, '
+                    'en un rectángulo de 12 × 13: tan dispersas como cuatro Nombres cualesquiera; en el lado A, '
                     'juntas en un cuadrado de 6 × 6')]},
     {'titulo': 'Allāh', 'cap': 17,
-     'texto': 'En el reverso no tiene casilla propia y se lee diez veces más fuera de su camino.',
+     'texto': 'En el lado B no tiene casilla propia y se lee diez veces más fuera de su camino.',
      'items': [item('<i>Allāh</i> y los cinco que lo escriben', [allah['n']] + allah['toca'],
-                    'sus cuatro letras son de estos cinco; el primero, <i>al-Ilāh al-Wāḥid</i>, es el primero del reverso')]},
+                    'sus cuatro letras son de estos cinco; el primero, <i>al-Ilāh al-Wāḥid</i>, es el primero del lado B')]},
     {'titulo': 'La alif de cada cara', 'cap': 17,
      'texto': 'Cada cara deja una casilla sin Nombre, y la regla 5 le da la alif.',
      'items': [item(f'{coord(alif_r)} · la casilla sin Nombre', vecinos,
-                    'la esquina donde la basmala termina un lado y empieza otro; alrededor, sus vecinos. En el anverso es '
+                    'la esquina donde la basmala termina un lado y empieza otro; alrededor, sus vecinos. En el lado A es '
                     'una <i>ḥāʾ</i> de <i>al-Ḥayy</i>', list(alif_r)),
-               item(f'{coord(alif)} · la del anverso', [rn['al-Māniʿ']],
-                    'en el reverso es una <i>nūn</i> de <i>al-Māniʿ</i>', list(alif))]},
+               item(f'{coord(alif)} · la del lado A', [rn['al-Māniʿ']],
+                    'en el lado B es una <i>nūn</i> de <i>al-Māniʿ</i>', list(alif))]},
 ]
-TABLILLAS['reverso'] = {
+TABLILLAS['lado-b'] = {
     'lado': RV['lado'], 'basmala': RV['basmala'], 'tablilla': RV['tablilla'], 'alfabeto': RV['alfabeto'],
     'nombres': rns, 'familias': FAMILIAS, 'grupos': rgrupos, 'clave': None, 'lecturas': LECTURAS_R,
     'fuera': [{k: x[k] for k in ('ar', 'tr', 'valor')} | {'rc': celda(x['valor'] % RV['lado'] ** 2),
               'senala': coord(celda(x['valor'] % RV['lado'] ** 2)), 'seccion': 'fuera',
-              'porque': 'Cuando le llega el turno, desde ninguna casilla encuentra un camino; está en el anverso.'}
+              'porque': 'Cuando le llega el turno, desde ninguna casilla encuentra un camino; está en el lado A.'}
              for x in RV['fuera']],
     'secciones': {'fuera': {'titulo': f"Los {len(RV['fuera'])} que no caben",
                             'aviso': 'Detrás de los veinticuatro, cuando les llega el turno, desde ninguna casilla encuentran '
-                                     'un camino de vecinas libres o con su misma letra, y no se leen en el reverso ni por '
-                                     'casualidad. Todos están en el <a class="enlace" href="?">anverso</a>. Junto a cada '
+                                     'un camino de vecinas libres o con su misma letra, y no se leen en el lado B ni por '
+                                     'casualidad. Todos están en el <a class="enlace" href="?">lado A</a>. Junto a cada '
                                      'uno, la casilla que señala su valor.'}},
-    'corto': 'Reverso', 'titulo': 'El reverso',
-    'sub': f"La otra cara de la tablilla: {len(rns)} Nombres, primero los {len(D['fuera'])} que no caben en el anverso",
+    'corto': 'Principal lado B', 'titulo': 'La tabla principal, lado B',
+    'sub': f"La otra cara de la principal: {len(rns)} Nombres, primero los {len(D['fuera'])} que no caben en el lado A",
     'vacia': 'Ningún Nombre pasa por ella: su letra la pone la regla 5, con el alfabeto.',
-    'intro': f"<p>La otra cara de la tablilla de 19 × 19, trazada con las mismas cinco reglas y un solo cambio: primero van "
-             f"los {len(D['fuera'])} Nombres que no caben en el anverso, en el orden de la lista, y después los demás, "
-             f"aunque ya estén en el anverso. Los {len(D['fuera'])} caben todos, numerados del 1 al {len(D['fuera'])}; detrás de "
-             f"ellos caben {len(rns) - len(D['fuera'])} de los otros y no caben {len(RV['fuera'])}, que están en el anverso. "
-             'Entre las dos caras está la lista entera.</p><p>También aquí sobra una sola casilla, la 1·19, y la regla 5 le '
+    'intro': f"<p>La otra cara de la tabla principal, también de 19 × 19, trazada con las mismas cinco reglas y un solo cambio: primero van "
+             f"los {len(D['fuera'])} Nombres que no caben en el lado A, en el orden de la lista, y después los demás, "
+             f"aunque ya estén en el lado A. Los {len(D['fuera'])} caben todos, numerados del 1 al {len(D['fuera'])}; detrás de "
+             f"ellos caben {len(rns) - len(D['fuera'])} de los otros y no caben {len(RV['fuera'])}, que están en el lado A. "
+             'Entre las dos caras está la lista entera. En el cuaderno, el lado A es el lado A y este, el lado B (capítulos 16 '
+             'y 17).</p><p>También aquí sobra una sola casilla, la 1·19, y la regla 5 le '
              'da la <i>alif</i>. El botón «Dar la vuelta» pasa a la otra cara con el Nombre que esté fijo.</p>',
     'pie': CAMINO_PIE + 'son los otros sitios donde se lee. Dos Nombres que comparten casilla nunca llevan el mismo color. '
-           f"Los {len(RV['fuera'])} que no caben en el reverso están en el anverso. Capítulos 16 y 17. " + LETRAS_PIE}
-S = RV['solos']
-sns, sgrupos = caminos_de(S['nombres'], S['tablilla'])
-assert [x['tr'] for x in sns] == [x['tr'] for x in rns[:24]] and (S['lado'], len(S['vacias'])) == (13, 44)
-TABLILLAS['solos'] = {
-    'lado': S['lado'], 'basmala': [], 'tablilla': S['tablilla'], 'alfabeto': [], 'sombra': S['vacias'],
-    'nombres': sns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': sgrupos, 'clave': None,
-    'corto': 'Los 24', 'titulo': 'Los veinticuatro solos',
-    'sub': f"Los {len(sns)} que no caben en el anverso, solos: {S['lado']} × {S['lado']} casillas, {S['cruces']} de ellas "
-           f"compartidas y {len(S['vacias'])} vacías",
-    'vacia': 'Ningún Nombre pasa por ella. En las otras tablillas no se aplica la regla 5: la casilla se queda vacía.',
-    'intro': f"<p>Los {len(sns)} Nombres que no caben en el anverso, sin los demás, trazados con las reglas 1 a 4 en la "
-             f"tablilla más pequeña en que caben todos: {S['lado']} × {S['lado']}. Van numerados como en el "
-             '<a class="enlace" href="?t=reverso">reverso</a>, que los traza los primeros. Las casillas que sobran, '
-             'sombreadas, se quedan vacías.</p>',
-    'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + OTRAS_PIE + 'Capítulo 16. ' + LETRAS_PIE}
+           f"Los {len(RV['fuera'])} que no caben en el lado B están en el lado A. Capítulos 16 y 17. " + LETRAS_PIE}
+# los que no caben en cada cara, solos: los 24 numerados como en el lado B, que los traza los primeros; los 20, como en el A
+SOLOS = [('solos', 'Los 24', 'Los veinticuatro solos', 'en el lado A', 'como en el <a class="enlace" href="?t=lado-b">lado B</a> '
+          'de la principal, que los traza los primeros'),
+         ('veinte', 'Los 20', 'Los veinte solos', 'en el lado B', 'como en el <a class="enlace" href="?">lado A</a> de la '
+          'principal, donde están')]
+for clave, corto, titulo, donde, como in SOLOS:
+    S = RV[clave]
+    sns, sgrupos = caminos_de(S['nombres'], S['tablilla'])
+    TABLILLAS[clave] = {
+        'lado': S['lado'], 'basmala': [], 'tablilla': S['tablilla'], 'alfabeto': [], 'sombra': S['vacias'],
+        'nombres': sns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': sgrupos, 'clave': None,
+        'corto': corto, 'titulo': titulo,
+        'sub': f"Los {len(sns)} que no caben {donde}, solos: {S['lado']} × {S['lado']} casillas, {S['cruces']} de ellas "
+               f"compartidas y {len(S['vacias'])} vacías",
+        'vacia': 'Ningún Nombre pasa por ella. En las otras tablillas no se aplica la regla 5: la casilla se queda vacía.',
+        'intro': f"<p>Los {len(sns)} Nombres que no caben {donde} de la principal, sin los demás, trazados con las reglas 1 a 4 "
+                 f"en la tablilla más pequeña en que caben todos: {S['lado']} × {S['lado']}, con {S['letras']} letras. Van "
+                 f"numerados {como}. Las casillas que sobran, sombreadas, se quedan vacías.</p>",
+        'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + OTRAS_PIE + 'Capítulo 16. ' + LETRAS_PIE}
+assert [x['tr'] for x in TABLILLAS['solos']['nombres']] == [x['tr'] for x in rns[:24]]
+assert [x['n'] for x in TABLILLAS['veinte']['nombres']] == [anv[x['tr']]['n'] for x in RV['fuera']]
+assert [(RV[k]['lado'], len(RV[k]['vacias'])) for k in ('solos', 'veinte')] == [(13, 44), (9, 2)]    # capítulo 16
 
+# en la navegación, los dos lados de la principal juntos, con los que no caben en cada uno; luego las demás
+PRIMERAS = ['principal', 'lado-b', 'solos', 'veinte']
+TABLILLAS = {k: TABLILLAS[k] for k in PRIMERAS + [k for k in TABLILLAS if k not in PRIMERAS]}
 for ident, T in TABLILLAS.items():
     for x in T['nombres']:
         TEXTOS[x['tr']].setdefault('en', []).append([ident, 'n', x['n']])
@@ -563,7 +574,7 @@ SEPTENARIO = [t['id'] for t in SEPT]
 assert all(sum(e[0] == 'principal' for e in v['en']) == 1 for v in TEXTOS.values())   # cada uno, una vez en la principal
 assert all(sum(e[0] in SEPTENARIO for e in v['en']) == 1 for v in TEXTOS.values())    # y en una sola de las del capítulo 7
 assert all(sum(e[0] == 'gran' for e in v['en']) == 1 for v in TEXTOS.values())       # y en la Gran Tabla
-assert all(sum(e[0] == 'reverso' for e in v['en']) == 1 for v in TEXTOS.values())    # y en el reverso
+assert all(sum(e[0] == 'lado-b' for e in v['en']) == 1 for v in TEXTOS.values())     # y en el lado B (el reverso)
 
 with open(os.path.join(AQUI, 'datos.js'), 'w', encoding='utf-8') as f:
     f.write('// Generado por generar.py a partir de ../build/tabula.json, ../build/septenario.json, ../datos/elementos.json '
