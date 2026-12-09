@@ -199,6 +199,11 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
   color: var(--rojo); border-top: 1px solid var(--regla); padding-top: .55rem; }
 .ficha h3 i { letter-spacing: 0; }
 .significado p, .ficha .rel { margin: .45rem 0; line-height: 1.5; }
+.elems { display: flex; flex-wrap: wrap; gap: .3rem; margin: .4rem 0 .2rem; }
+.elem { display: inline-flex; flex-direction: column; align-items: center; min-width: 2.7rem; padding: .1rem .3rem .2rem;
+  border: 1px solid var(--regla); border-radius: 4px; }
+.elem b { font-family: var(--arabe); font-weight: 400; font-size: 1.45rem; line-height: 1.5; }
+.elem small { color: var(--tinta-2); font-size: .78rem; line-height: 1; font-family: var(--latin); }
 .cruces { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .3rem; }
 .cruce {
   font: inherit; font-size: .9rem; display: inline-flex; align-items: center; gap: .3rem;

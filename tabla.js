@@ -128,7 +128,19 @@ TABULA.lecturas.forEach((s, i) => s.items.forEach((it, j) => { if (it.clave) lec
 // el significado de un Nombre y lo que aporta a su planeta y a cada una de sus cartas
 const vinculo = (x, k, titulo, rol) => `<p class="rel"><button type="button" class="enlace" data-lectura="${lecturaDe[k]}">` +
   `${titulo}</button>${rol ? ` <span class="nota">(${rol})</span>` : ''}${x.rel?.[k] ? `. ${x.rel[k]}` : ''}</p>`;
-const sentido = x => (x.significado ? `<div class="significado">${x.significado}</div>` : '') +
+// las letras del Nombre con su elemento (al-Būnī, capítulo 8) y lo que sus cualidades dicen del Nombre
+const CUALIDADES = {fuego: 'cálido y seco', aire: 'cálido y húmedo', agua: 'frío y húmedo', tierra: 'frío y seco'};
+function lasLetras(x) {
+  if (!x.letras_txt) return '';
+  const c = {};
+  x.elementos.forEach(([, e]) => { c[e] = (c[e] || 0) + 1; });
+  const cuenta = Object.keys(CUALIDADES).filter(e => c[e]).map(e => `${e} ${c[e]}`).join(' · ');
+  return `<h3>Las letras</h3><p class="elems" lang="ar" dir="rtl">` +
+    x.elementos.map(([l, e]) => `<span class="elem"><b>${l}</b><small lang="es" dir="ltr">${e}</small></span>`).join('') + '</p>' +
+    `<p class="datos">${cuenta}: ${x.predomina ? `predomina el ${x.predomina}, ${CUALIDADES[x.predomina]}` : 'ninguno predomina'}</p>` +
+    `<div class="significado">${x.letras_txt}</div>`;
+}
+const sentido = x => (x.significado ? `<div class="significado">${x.significado}</div>` : '') + lasLetras(x) +
   (x.planeta ? `<h3>En el cielo de <i>Nomina Dei</i></h3>` + vinculo(x, x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
   (x.cartas.length ? `<h3>En las cartas de <i>De Nominibus</i></h3>` +
     x.cartas.map(([num, carta, rol]) => vinculo(x, num, `${num} · ${carta}`, rol)).join('') : '');
@@ -221,7 +233,9 @@ document.getElementById('sub').textContent =
 document.getElementById('pie').textContent = `Cada Nombre es un camino de casilla en casilla; el banderín marca la letra ` +
   `por la que empieza, y sus ecos, a trazos, son los otros sitios donde se lee. Dos Nombres que comparten casilla ` +
   `nunca llevan el mismo color. Los ${TABULA.fuera.length} que no caben ` +
-  `en esta tablilla están en la Gran Tabla del capítulo 7.`;
+  `en esta tablilla están en la Gran Tabla del capítulo 7. Las letras de cada Nombre se reparten entre los cuatro ` +
+  `elementos como en al-Būnī (capítulo 8); sus cualidades se leen con el Horologium Sapientiae (capítulos 10 a 12), ` +
+  `la Tetractys Causarum (libro V) y la Gramática sencilla (técnica 1).`;
 
 // ---- lo que se resalta: lo que está bajo el cursor; si no hay nada, lo fijado con un clic
 function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de semejantes o los únicos de una familia

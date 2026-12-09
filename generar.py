@@ -10,7 +10,8 @@ sys.path.insert(0, os.path.join(AQUI, '..', 'scripts'))
 from sellos import FAMILIAS, analizar, familia, pasos, canon, relacion  # familias y semejantes (capítulo 5)
 from ecos import ecos                                                   # capítulo 6 y Apéndice D
 from septenario import PLANETAS                                         # el cielo de Nomina Dei (capítulos 7 y 14)
-from tabula import celda, coord
+from tabula import celda, coord, letras
+from elementos import DE, elemento                                     # las letras de los elementos (capítulo 8)
 
 COLORES = 5   # con 4, un 16 % de los contactos entre vecinos repite color; con 5, un 7 %
 D = json.load(open(os.path.join(AQUI, '..', 'build', 'tabula.json'), encoding='utf-8'))
@@ -194,7 +195,16 @@ assert set(textos) == {llano(x['tr']) for x in nom + D['fuera']}, 'nombres.md: u
 for x in datos['nombres'] + datos['fuera']:
     k = llano(x['tr'])
     x['cartas'] = de_carta.get(k, [])
-    x['significado'] = html(re.split(r'^- \*\*', textos[k], maxsplit=1, flags=re.M)[0])
+    sig, _, let = re.split(r'^- \*\*', textos[k], maxsplit=1, flags=re.M)[0].partition('### Las letras')
+    x['significado'] = html(sig)
+    # las letras como se trazan, con su elemento; el texto que las lee solo cita letras del Nombre y nombra el que predomina
+    x['elementos'] = [[l, DE[l]] for l in letras(x['ar'])]
+    x['predomina'] = elemento(x)
+    assert let.strip(), f"nombres.md, {x['tr']}: falta «### Las letras»"
+    x['letras_txt'] = html(let)
+    sueltas = set(re.findall(r'(?<![\u0600-\u06ff])[\u0621-\u064a](?![\u0600-\u06ff])', let))
+    assert sueltas <= set(letras(x['ar'])), f"nombres.md, {x['tr']}: «Las letras» cita {sueltas - set(letras(x['ar']))}"
+    assert not x['predomina'] or x['predomina'] in let.lower(), f"nombres.md, {x['tr']}: «Las letras» no nombra el {x['predomina']}"
     x['rel'] = {r.split(' · ')[0]: html(t, False) for r, t in re.findall(r'^- \*\*([^*]+?):\*\* (.+)$', textos[k], re.M)}
     esperado = ({x['planeta'][0]} if x['planeta'] else set()) | {c[0] for c in x['cartas']}
     assert set(x['rel']) == esperado, f"nombres.md, {x['tr']}: sobra o falta {set(x['rel']) ^ esperado}"
