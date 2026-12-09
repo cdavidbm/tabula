@@ -12,7 +12,14 @@
   --tinta-3: #ad9f88;
   --regla: #ddd1ba;
   --rojo: #8b1e1e;
-  --sombra: 0 1px 2px rgb(60 40 20 / .12), 0 14px 40px -14px rgb(60 40 20 / .35);
+  --cabeza: #f1e9d9;
+  --linea: #efe7d8;
+  --realce: #f4eee2;
+  --fijo: #efe4d0;
+  --umbra: 60 40 20;  /* el color de las sombras */
+  --sombra: 0 1px 2px rgb(var(--umbra) / .12), 0 14px 40px -14px rgb(var(--umbra) / .35);
+  --fondo: radial-gradient(ellipse at 50% 0%, #f8f3e8 0%, var(--papel) 55%, #e4d9c2 100%);
+  --mezcla: multiply;  /* los caminos que se cruzan se oscurecen; en el tema oscuro, se aclaran */
   /* los cinco colores de los caminos (Okabe-Ito: se distinguen también con daltonismo) */
   --c0: #0072b2;
   --c1: #d55e00;
@@ -23,12 +30,32 @@
   --arabe: "Noto Naskh Arabic", "Amiri", "Scheherazade New", serif;
   color-scheme: light;
 }
+/* el tema oscuro: el azul se aclara para que contraste con el fondo; los otros cuatro colores se quedan */
+:root[data-tema=oscuro] {
+  --papel: #14110d;
+  --hoja: #1d1914;
+  --tinta: #ece4d4;
+  --tinta-2: #b5a890;
+  --tinta-3: #7d705e;
+  --regla: #3b342b;
+  --rojo: #d9735f;
+  --cabeza: #262019;
+  --linea: #2a241d;
+  --realce: #29231c;
+  --fijo: #322a20;
+  --umbra: 0 0 0;
+  --c0: #4aa0e0;
+  --sombra: 0 1px 2px rgb(var(--umbra) / .4), 0 14px 40px -14px rgb(var(--umbra) / .8);
+  --fondo: radial-gradient(ellipse at 50% 0%, #241f19 0%, var(--papel) 55%, #0b0907 100%);
+  --mezcla: screen;
+  color-scheme: dark;
+}
 
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  background: radial-gradient(ellipse at 50% 0%, #f8f3e8 0%, var(--papel) 55%, #e4d9c2 100%) fixed;
+  background: var(--fondo) fixed;
   color: var(--tinta);
   font: 16px/1.45 var(--latin);
   font-variant-numeric: lining-nums;
@@ -36,7 +63,11 @@ body {
 }
 button, .casillas rect { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 
-.cabecera { text-align: center; padding: 1.4rem 1rem .9rem; }
+.cabecera { position: relative; text-align: center; padding: 1.4rem 1rem .9rem; }
+.tema {
+  position: absolute; top: .6rem; right: .6rem; width: 2.4rem; height: 2.4rem; border-radius: 50%;
+  border: 1px solid var(--regla); background: var(--hoja); color: var(--tinta-2); font-size: 1.1rem; line-height: 1; cursor: pointer;
+}
 .rubrica { margin: 0; color: var(--rojo); font-variant: small-caps; letter-spacing: .3em; font-size: 1rem; }
 h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2.7rem); line-height: 1.15; }
 .sub { margin: 0; color: var(--tinta-2); font-style: italic; font-size: .95rem; }
@@ -47,7 +78,7 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
   position: sticky; top: 0; z-index: 5;
   margin: 0; padding: .25rem .25rem 0;
   background: var(--hoja);
-  box-shadow: 0 8px 18px -12px rgb(60 40 20 / .5);
+  box-shadow: 0 8px 18px -12px rgb(var(--umbra) / .5);
 }
 #tabla, .trazado { width: 100%; max-width: min(100%, 58vh); max-width: min(100%, 58dvh); margin: 0 auto; }
 #tabla { display: block; height: auto; }
@@ -62,7 +93,7 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 .numeros text { font-family: var(--latin); font-variant-numeric: lining-nums; font-size: 16px; fill: var(--tinta-3); text-anchor: middle; dominant-baseline: central; }
 .numeros .nfila { text-anchor: end; }
 
-.nombre { stroke: var(--c); fill: var(--c); opacity: .6; mix-blend-mode: multiply; transition: opacity .18s; }
+.nombre { stroke: var(--c); fill: var(--c); opacity: .6; mix-blend-mode: var(--mezcla); transition: opacity .18s; }
 .nombre line { stroke-width: 5.5; stroke-linecap: round; }
 .nombre .banderin { stroke: none; }
 .enfoque .nombre { opacity: .1; }
@@ -138,7 +169,7 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
   max-height: calc(40vh - 2rem); max-height: calc(40dvh - 2rem); overflow-y: auto; overscroll-behavior: contain;
   padding: 0 1rem calc(.9rem + env(safe-area-inset-bottom));
   background: var(--hoja); border-radius: 14px 14px 0 0;
-  box-shadow: 0 -10px 30px -8px rgb(60 40 20 / .45);
+  box-shadow: 0 -10px 30px -8px rgb(var(--umbra) / .45);
   transform: translateY(105%); visibility: hidden; transition: transform .25s ease, visibility .25s, max-height .25s ease;
 }
 .ficha.abierta { transform: none; visibility: visible; }
@@ -179,7 +210,7 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 .lista li[hidden] { display: none; }
 .lista .cabeza {
   display: flex; align-items: center; gap: .45rem;
-  padding: .6rem .9rem .4rem; background: #f1e9d9; color: var(--rojo);
+  padding: .6rem .9rem .4rem; background: var(--cabeza); color: var(--rojo);
   font-variant: small-caps; letter-spacing: .08em; font-size: 1.02rem; border-bottom: 1px solid var(--regla);
 }
 .lista .cabeza small, .titulo small { color: var(--tinta-2); font-variant: normal; letter-spacing: 0; }
@@ -198,7 +229,7 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 .fila {
   display: grid; grid-template-columns: 34px 2rem minmax(0, 1fr) auto; grid-template-areas: "s n t a" "s n g g";
   column-gap: .6rem; align-items: center; width: 100%; text-align: left;
-  font: inherit; color: var(--tinta); background: none; border: 0; border-bottom: 1px solid #efe7d8;
+  font: inherit; color: var(--tinta); background: none; border: 0; border-bottom: 1px solid var(--linea);
   padding: .5rem .9rem; cursor: pointer;
 }
 .fila .sello { grid-area: s; width: 34px; height: 34px; }
@@ -206,12 +237,12 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 .fila .tr { grid-area: t; font-style: italic; }
 .fila .ar { grid-area: a; font-family: var(--arabe); font-size: 1.15rem; line-height: 1.2; }
 .fila .glosa { grid-area: g; font-size: .88rem; color: var(--tinta-2); line-height: 1.25; }
-.fila.activo { background: #f4eee2; }
+.fila.activo { background: var(--realce); }
 .lista .aviso { padding: .55rem .9rem; font-size: .88rem; font-style: italic; line-height: 1.35; color: var(--tinta-2);
-  border-bottom: 1px solid #efe7d8; }
-.fila.fijo { background: #efe4d0; box-shadow: inset 3px 0 0 var(--c); }
+  border-bottom: 1px solid var(--linea); }
+.fila.fijo { background: var(--fijo); box-shadow: inset 3px 0 0 var(--c); }
 #play:focus-visible, .trazado input:focus-visible, .fila:focus-visible, .chip:focus-visible, .cruce:focus-visible, .titulo:focus-visible,
-.modos button:focus-visible, .enlace:focus-visible, .asa button:focus-visible { outline: 2px solid var(--rojo); outline-offset: -2px; }
+.modos button:focus-visible, .enlace:focus-visible, .asa button:focus-visible, .tema:focus-visible { outline: 2px solid var(--rojo); outline-offset: -2px; }
 
 .sello polyline { fill: none; stroke: var(--c); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
 .sello circle { fill: var(--hoja); stroke: var(--c); stroke-width: 1.6; }
@@ -224,8 +255,8 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 }
 /* con cursor: lo que está debajo se resalta */
 @media (hover: hover) {
-  .casillas rect:hover { fill: rgb(139 30 30 / .06); stroke: var(--rojo); stroke-width: 1; }
-  button.fila:hover, .titulo:hover, .cruce:hover, #play:hover { background: #f4eee2; }
+  .casillas rect:hover { fill: color-mix(in srgb, var(--rojo) 7%, transparent); stroke: var(--rojo); stroke-width: 1; }
+  button.fila:hover, .titulo:hover, .cruce:hover, #play:hover, .tema:hover { background: var(--realce); }
 }
 
 /* el móvil apaisado: la tablilla a la izquierda, a toda la altura, y el índice a la derecha */
@@ -236,7 +267,7 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
   .sub { display: none; }
   .ficha { max-height: 70vh; max-height: 70dvh; }
   .obra { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; }
-  .lamina { width: calc(100vh - 2.9rem); width: calc(100dvh - 2.9rem); box-shadow: 8px 0 18px -12px rgb(60 40 20 / .5); }
+  .lamina { width: calc(100vh - 2.9rem); width: calc(100dvh - 2.9rem); box-shadow: 8px 0 18px -12px rgb(var(--umbra) / .5); }
   #tabla, .trazado { max-width: none; }
   #paso-txt { display: none; }
   .indice { padding-top: .5rem; }

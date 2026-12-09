@@ -5,6 +5,20 @@ const SEP = 5.5;  // separación entre los caminos que recorren el mismo tramo
 const COLORES = ['azul', 'bermellón', 'verde', 'rosa', 'ocre'];
 const NS = 'http://www.w3.org/2000/svg';
 
+// el tema claro u oscuro: se recuerda el elegido (index.html lo pone antes de pintar)
+const botonTema = document.getElementById('tema');
+function ponerTema(t) {
+  document.documentElement.dataset.tema = t;
+  botonTema.setAttribute('aria-pressed', t === 'oscuro');
+  botonTema.textContent = t === 'oscuro' ? '☀' : '☾';
+}
+ponerTema(document.documentElement.dataset.tema === 'oscuro' ? 'oscuro' : 'claro');
+botonTema.addEventListener('click', () => {
+  const t = document.documentElement.dataset.tema === 'oscuro' ? 'claro' : 'oscuro';
+  ponerTema(t);
+  try { localStorage.setItem('tema', t); } catch (e) {}
+});
+
 function el(tag, attrs, padre, texto) {
   const e = document.createElementNS(NS, tag);
   for (const k in attrs) e.setAttribute(k, attrs[k]);
