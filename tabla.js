@@ -471,22 +471,24 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && estado.fij
 ponerFiltros();
 ponerLista();
 
-// ---- el trazado: los caminos uno tras otro, en el orden de la lista, sobre las letras ya escritas
+// ---- el trazado: los caminos uno tras otro, por su casilla de partida en el orden de lectura (cada fila de derecha a
+// izquierda, de arriba abajo), sobre las letras ya escritas
 const paso = document.getElementById('paso'), play = document.getElementById('play');
 // en el móvil la barra del trazado va al índice y se va con la página: fija arriba queda solo la tablilla
 const barra = document.querySelector('.trazado');
 const colocarBarra = () => movil.matches ? document.querySelector('.indice').prepend(barra) : document.getElementById('globo').before(barra);
 movil.addEventListener('change', colocarBarra);
 colocarBarra();
-paso.max = nombres.length;
+const enOrden = [...nombres].sort((a, b) => a.camino[0][0] - b.camino[0][0] || b.camino[0][1] - a.camino[0][1] || a.n - b.n);
+paso.max = enOrden.length;
 function trazar(k) {
   paso.value = k;
-  nombres.forEach((x, i) => {
+  enOrden.forEach((x, i) => {
     trazo[x.n].classList.toggle('futuro', i >= k);
-    trazo[x.n].classList.toggle('ultimo', i === k - 1 && k < nombres.length);
+    trazo[x.n].classList.toggle('ultimo', i === k - 1 && k < enOrden.length);
   });
   document.getElementById('paso-txt').innerHTML = k === 0 ? 'ningún camino'
-    : k < nombres.length ? `${k} · ${nombres[k - 1].tr}` : `${k} Nombres`;
+    : k < enOrden.length ? `${k} · ${enOrden[k - 1].tr}` : `${k} Nombres`;
 }
 let reloj = null;
 function parar() {
@@ -512,8 +514,8 @@ if (porN[Q.get('n')]) fijar({ns: [+Q.get('n')]});
 else if (TABULA.fuera[Q.get('f')]) fijar(seleccion({dataset: {fuera: Q.get('f')}}));
 else if (TABULA.lecturas && Q.get('l')?.includes('.')) fijar(seleccion({dataset: {lectura: Q.get('l')}}));
 
-// las dos caras de la principal, A y B (el anverso y el reverso del capítulo 16): «Dar la vuelta» pasa de una a otra, con lo
-// que esté fijo si está en la otra
+// las dos caras de la principal, A y B (la principal y el reverso del capítulo 16): «Dar la vuelta» pasa de una a otra, con lo
+// que esté fijo si está en la otra. La hoja se vuelve de arriba abajo, como al trasluz del capítulo 16
 const OTRA = {principal: 'lado-b', 'lado-b': 'principal'}[ID], vuelta = document.getElementById('vuelta');
 vuelta.hidden = !OTRA;
 if (OTRA) vuelta.title = OTRA === 'lado-b' ? 'Ver el lado B' : 'Ver el lado A';

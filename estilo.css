@@ -90,10 +90,10 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 }
 #tabla, .trazado { width: 100%; max-width: min(100%, 58vh); max-width: min(100%, 58dvh); margin: 0 auto; }
 #tabla { display: block; height: auto; }
-/* dar la vuelta a la tablilla: se va de canto y la otra cara llega del otro lado */
-#tabla.se-va { transition: transform .28s ease-in; transform: perspective(2400px) rotateY(90deg); }
+/* dar la vuelta a la tablilla de arriba abajo: se va de canto y la otra cara llega del otro lado */
+#tabla.se-va { transition: transform .28s ease-in; transform: perspective(2400px) rotateX(90deg); }
 #tabla.llega { animation: llega .28s ease-out; }
-@keyframes llega { from { transform: perspective(2400px) rotateY(-90deg); } }
+@keyframes llega { from { transform: perspective(2400px) rotateX(-90deg); } }
 @media (prefers-reduced-motion: reduce) { #tabla.llega { animation: none; } }
 
 /* la tablilla */
