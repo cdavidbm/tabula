@@ -173,9 +173,11 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 }
 .ficha.abierta { transform: none; visibility: visible; }
 .ficha.amplia { max-height: 86vh; max-height: 86dvh; }
+.ficha.tirando { transition: none; }
 .asa {
   position: sticky; top: 0; z-index: 1; display: flex; justify-content: center;
   margin: 0 -1rem .3rem; padding: .3rem 0 .1rem; background: var(--hoja);
+  touch-action: none; cursor: ns-resize;  /* se tira de ella para cambiar el alto */
 }
 .asa .ampliar { width: 4rem; height: 1.7rem; border: 0; background: none; cursor: pointer; }
 .asa .ampliar::before { content: ""; display: block; width: 2.6rem; height: 5px; margin: auto; border-radius: 3px; background: var(--regla); }

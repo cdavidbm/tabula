@@ -147,10 +147,21 @@ const sentido = x => (x.significado ? `<div class="significado">${x.significado}
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
-const caja = document.getElementById('ficha-caja');
+const caja = document.getElementById('ficha-caja'), asa = caja.querySelector('.asa'), ampliar = caja.querySelector('.ampliar');
 caja.querySelector('.cerrar').addEventListener('click', () => { estado.fijo = null; pintar(); });
-caja.querySelector('.ampliar').addEventListener('click', e => {
-  e.currentTarget.setAttribute('aria-expanded', caja.classList.toggle('amplia'));
+// la ficha cambia de alto tirando de su borde superior; un toque en el asa la amplía o la devuelve a su alto
+let tiron = null, arrastrada = false;
+asa.addEventListener('pointerdown', e => { tiron = e.target.closest('.cerrar') ? null : e.clientY; arrastrada = false; });
+asa.addEventListener('pointermove', e => {
+  if (tiron === null || (!arrastrada && Math.abs(e.clientY - tiron) < 6)) return;
+  if (!arrastrada) { arrastrada = true; asa.setPointerCapture(e.pointerId); caja.classList.add('tirando'); }
+  caja.style.maxHeight = `${Math.min(innerHeight * .92, Math.max(80, innerHeight - e.clientY))}px`;
+});
+for (const t of ['pointerup', 'pointercancel']) asa.addEventListener(t, () => { tiron = null; caja.classList.remove('tirando'); });
+ampliar.addEventListener('click', () => {
+  if (arrastrada) return;  // fue un tirón, no un toque
+  caja.style.maxHeight = '';
+  ampliar.setAttribute('aria-expanded', caja.classList.toggle('amplia'));
 });
 const filtros = document.getElementById('filtros');
 const estado = {modo: 'colores', apagados: new Set(), casilla: null, rect: null, sobre: null, fijo: null};
@@ -290,6 +301,10 @@ function pintar() {
   globo();
   // en el móvil la ficha es un panel que sube desde abajo mientras hay algo fijado
   caja.classList.toggle('abierta', !!estado.fijo);
+  if (!estado.fijo) {  // cerrada, vuelve a su alto: la próxima no tapa la tablilla
+    caja.style.maxHeight = '';
+    ampliar.setAttribute('aria-expanded', caja.classList.toggle('amplia', false));
+  }
   document.body.classList.toggle('con-ficha', !!estado.fijo);
 }
 
