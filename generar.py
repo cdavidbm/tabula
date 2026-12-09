@@ -125,6 +125,10 @@ assert sum(1 for x in datos['nombres'] if not x['grupo']) == len(A['unicos'])
 assert len(datos['fuera']) == 20 and not any(x['veces'] for x in D['fuera'])         # capítulo 13: ni por casualidad
 assert sum(len(x['ecos']) for x in datos['nombres']) == 239                         # capítulo 6
 assert sum(1 for x in datos['nombres'] if x['planeta']) == 72                       # capítulo 14
+JUP = [[4, 14, 15, 1], [9, 7, 6, 12], [5, 11, 10, 8], [16, 2, 3, 13]]               # grupos.md, Júpiter: Agrippa, II, 22
+BUNI = [[25, 45, 47, 19], [35, 31, 29, 41], [27, 39, 37, 33], [49, 21, 23, 43]]     # y al-Būnī (Coullaut, p. 879)
+assert {sum(f) for f in JUP + [list(c) for c in zip(*JUP)]} == {34} and sum(map(sum, JUP)) == 136 == len(nom)
+assert BUNI == [[2 * k + 17 for k in f] for f in JUP] and next(x['valor'] for x in nom if x['tr'] == 'al-Muʾmin') == 136
 
 # ---- las lecturas: lo que la segunda parte lee en la tablilla, cada cosa con los Nombres (y la casilla) que señala
 # `fuera`: los que no caben en la tablilla (sus índices en datos['fuera']), solo para el cielo
