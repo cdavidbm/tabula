@@ -22,6 +22,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
       <button type="button" id="play" aria-label="Trazar los Nombres uno tras otro">▶</button>
       <input type="range" id="paso" min="0" step="1" aria-label="Nombres trazados">
       <span id="paso-txt" aria-live="polite"></span>
+      <button type="button" id="solo" aria-pressed="false" title="Los caminos aparecen al pasar por una letra">Solo letras</button>
     </div>
     <div id="globo" class="globo" hidden></div>
   </figure>

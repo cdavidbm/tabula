@@ -93,14 +93,16 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 .numeros text { font-family: var(--latin); font-variant-numeric: lining-nums; font-size: 16px; fill: var(--tinta-3); text-anchor: middle; dominant-baseline: central; }
 .numeros .nfila { text-anchor: end; }
 
-.nombre { stroke: var(--c); fill: var(--c); opacity: .6; mix-blend-mode: var(--mezcla); transition: opacity .18s; }
-.nombre line { stroke-width: 5.5; stroke-linecap: round; }
+.nombre { stroke: var(--c); fill: var(--c); opacity: .4; mix-blend-mode: var(--mezcla); transition: opacity .18s; }
+.nombre line { stroke-width: 4.5; stroke-linecap: round; }
 .nombre .banderin { stroke: none; }
 .enfoque .nombre { opacity: .1; }
 /* el elegido, en su color pleno y más grueso, para que sus ecos a trazos no se confundan con él */
 .enfoque .nombre.activo { opacity: 1; mix-blend-mode: normal; filter: drop-shadow(0 0 2.5px var(--c)); }
 .enfoque .nombre.activo line { stroke-width: 9; }
 .nombre.apagado, .nombre.futuro { display: none; }
+/* solo letras: los caminos aparecen al pasar por una casilla o por un Nombre (y el que se traza, en la animación) */
+.solo-letras .nombre:not(.activo):not(.ultimo) { display: none; }
 .nombre.ultimo { opacity: 1; }
 .nombre.ultimo line { stroke-width: 7.5; }
 .ecos { opacity: .72; }  /* los ecos, tenues: se leen ahí, pero no son su camino */
@@ -110,9 +112,9 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 
 /* las letras van encima, con un halo del color de la hoja para que los caminos no las tapen */
 .letras text {
-  font-family: var(--arabe); font-size: 29px; fill: var(--tinta);
+  font-family: var(--arabe); font-size: 33px; font-weight: 700; fill: var(--tinta);
   text-anchor: middle; dominant-baseline: central;
-  stroke: var(--hoja); stroke-width: 3.5px; stroke-linejoin: round; paint-order: stroke;
+  stroke: var(--hoja); stroke-width: 4px; stroke-linejoin: round; paint-order: stroke;
   transition: fill .18s;
 }
 .letras .alfabeto { fill: var(--tinta-3); }
@@ -128,6 +130,11 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
   flex: none; width: 2.3rem; height: 2.3rem; border-radius: 50%; border: 1px solid var(--regla);
   background: var(--hoja); color: var(--rojo); font-size: .85rem; cursor: pointer;
 }
+#solo {
+  flex: none; font: inherit; font-size: .85rem; border: 1px solid var(--regla); border-radius: 999px;
+  padding: .2rem .7rem .25rem; background: var(--hoja); color: var(--tinta-2); cursor: pointer;
+}
+#solo[aria-pressed=true] { background: var(--tinta); border-color: var(--tinta); color: var(--hoja); }
 #paso-txt { flex: 0 1 42%; font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .globo {
   position: absolute; pointer-events: none; transform: translate(-50%, calc(-100% - 6px));
@@ -254,7 +261,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 .lista .aviso { padding: .55rem .9rem; font-size: .88rem; font-style: italic; line-height: 1.35; color: var(--tinta-2);
   border-bottom: 1px solid var(--linea); }
 .fila.fijo { background: var(--fijo); box-shadow: inset 3px 0 0 var(--c); }
-#play:focus-visible, .trazado input:focus-visible, .fila:focus-visible, .chip:focus-visible, .cruce:focus-visible, .titulo:focus-visible, summary.cabeza:focus-visible,
+#play:focus-visible, #solo:focus-visible, .trazado input:focus-visible, .fila:focus-visible, .chip:focus-visible, .cruce:focus-visible, .titulo:focus-visible, summary.cabeza:focus-visible,
 .modos button:focus-visible, .enlace:focus-visible, .asa button:focus-visible, .tema:focus-visible { outline: 2px solid var(--rojo); outline-offset: -2px; }
 
 .sello polyline { fill: none; stroke: var(--c); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
@@ -269,7 +276,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 /* con cursor: lo que está debajo se resalta */
 @media (hover: hover) {
   .casillas rect:hover { fill: color-mix(in srgb, var(--rojo) 7%, transparent); stroke: var(--rojo); stroke-width: 1; }
-  button.fila:hover, .titulo:hover, summary.cabeza:hover, .cruce:hover, #play:hover, .tema:hover { background: var(--realce); }
+  button.fila:hover, .titulo:hover, summary.cabeza:hover, .cruce:hover, #play:hover, #solo[aria-pressed=false]:hover, .tema:hover { background: var(--realce); }
 }
 
 /* el móvil apaisado: la tablilla a la izquierda, a toda la altura, y el índice a la derecha */
@@ -300,9 +307,9 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
   #tabla { max-height: calc(100vh - 3rem); }
   .basmala text { font-size: 24px; }
   .numeros text { font-size: 12px; }
-  .nombre line { stroke-width: 4.5; }
+  .nombre line { stroke-width: 3.8; }
   .enfoque .nombre.activo line { stroke-width: 8; }
-  .letras text { font-size: 25px; stroke-width: 4px; }
+  .letras text { font-size: 29px; stroke-width: 4.5px; }
   .trazado { gap: .8rem; padding: .5rem .8rem .2rem; font-size: .95rem; }
   #paso-txt { flex: none; width: 15rem; }
   .indice { position: sticky; top: 1rem; max-height: calc(100vh - 2rem); padding: 0; gap: .8rem; }

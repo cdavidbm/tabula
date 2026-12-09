@@ -425,4 +425,6 @@ play.addEventListener('click', () => {
   reloj = setInterval(() => { trazar(+paso.value + 1); if (+paso.value >= nombres.length) parar(); }, 300);
 });
 paso.addEventListener('input', () => { parar(); trazar(+paso.value); });
+const solo = document.getElementById('solo');
+solo.addEventListener('click', () => solo.setAttribute('aria-pressed', svg.classList.toggle('solo-letras')));
 trazar(nombres.length);
