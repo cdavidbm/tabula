@@ -100,7 +100,6 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 .enfoque .nombre.activo { opacity: .95; }
 .enfoque .nombre.activo line { stroke-width: 7; }
 .nombre.apagado, .nombre.futuro { display: none; }
-.letras text.futuro { visibility: hidden; }
 .nombre.ultimo { opacity: 1; }
 .nombre.ultimo line { stroke-width: 7.5; }
 .ecos { opacity: .72; }  /* los ecos, tenues: se leen ahí, pero no son su camino */

@@ -378,9 +378,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && estado.fij
 ponerFiltros();
 ponerLista();
 
-// ---- el trazado: los Nombres uno tras otro, en el orden de la lista, como se hizo la tablilla
-const primero = {};  // 'r,c' → el índice del primer Nombre que escribe la casilla
-nombres.forEach((x, i) => { for (const p of x.camino) if (!(p in primero)) primero[p] = i; });
+// ---- el trazado: los caminos uno tras otro, en el orden de la lista, sobre las letras ya escritas
 const paso = document.getElementById('paso'), play = document.getElementById('play');
 // en el móvil la barra del trazado va al índice y se va con la página: fija arriba queda solo la tablilla
 const barra = document.querySelector('.trazado');
@@ -394,10 +392,8 @@ function trazar(k) {
     trazo[x.n].classList.toggle('futuro', i >= k);
     trazo[x.n].classList.toggle('ultimo', i === k - 1 && k < nombres.length);
   });
-  // la casilla que no escribe ningún Nombre recibe su letra al final (regla 5)
-  for (const p in letra) letra[p].classList.toggle('futuro', p in primero ? primero[p] >= k : k < nombres.length);
-  document.getElementById('paso-txt').innerHTML = k === 0 ? 'la tablilla vacía'
-    : k < nombres.length ? `${k} · ${nombres[k - 1].tr}` : `${k} Nombres y la alif`;
+  document.getElementById('paso-txt').innerHTML = k === 0 ? 'ningún camino'
+    : k < nombres.length ? `${k} · ${nombres[k - 1].tr}` : `${k} Nombres`;
 }
 let reloj = null;
 function parar() {
