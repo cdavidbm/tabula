@@ -99,6 +99,8 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 .borde { fill: none; stroke: var(--tinta); stroke-width: 1.4; }
 .sombra { fill: var(--vacia); }
 .cuadrantes line { stroke: var(--tinta); stroke-width: 2.6; }
+.piezas text { font-family: var(--latin); font-size: 22px; fill: var(--tinta-2); text-anchor: middle; dominant-baseline: central; }
+.piezas a:hover text, .piezas a:focus-visible text { fill: var(--rojo); text-decoration: underline; }
 .cuadrantes text { font-family: var(--latin); font-size: 21px; letter-spacing: .25em; text-transform: uppercase; fill: var(--c);
   text-anchor: middle; dominant-baseline: central; }
 .basmala text { font-family: var(--arabe); font-size: 26px; fill: var(--rojo); text-anchor: middle; dominant-baseline: central; }

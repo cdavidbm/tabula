@@ -324,7 +324,8 @@ def caminos_de(ns, grid, col=None, eco=None):
 
 TABLILLAS = {'principal': datos}
 OTRAS_PIE = 'Mismas reglas 1 a 4 que la tablilla de 19 × 19, sin la regla 5. '
-for t in json.load(open(os.path.join(AQUI, '..', 'build', 'septenario.json'), encoding='utf-8'))['tablillas']:
+SEPT = json.load(open(os.path.join(AQUI, '..', 'build', 'septenario.json'), encoding='utf-8'))['tablillas']
+for t in SEPT:
     L, union = t['lado'], t['id'] == 'union'
     ns, grupos = caminos_de(t['nombres'], t['tablilla'])
     assert sum(1 for p in {tuple(p) for x in ns for p in x['camino']} if sum(p in map(tuple, y['camino']) for y in ns) > 1) == t['cruces']
@@ -339,8 +340,57 @@ for t in json.load(open(os.path.join(AQUI, '..', 'build', 'septenario.json'), en
                   f"<p>Los {len(ns)} Nombres que <i>Nomina Dei</i> da a {t['nombre']} en sus cuadros de síntesis, ") +
                  f"trazados con las reglas 1 a 4 en la tablilla más pequeña en que caben todos: {L} × {L}. Las casillas que "
                  'sobran, sombreadas, se quedan vacías.' +
-                 (' Con las siete planetarias forma la Gran Tabla del capítulo 7, que reúne la lista entera.</p>' if union else '</p>'),
+                 (' Con las siete planetarias forma la <a class="enlace" href="?t=gran">Gran Tabla</a> del capítulo 7, que '
+                  'reúne la lista entera.</p>' if union else ' Con las otras planetarias y la de la Unión forma la '
+                  '<a class="enlace" href="?t=gran">Gran Tabla</a> del capítulo 7.</p>'),
         'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + OTRAS_PIE + 'Capítulo 7. ' + LETRAS_PIE}
+
+# ---- la Gran Tabla (capítulo 7): las ocho juntas, como en la lámina XXVIII (dibujar.gran_tabla): de derecha a
+# izquierda, los superiores, el Sol con la Unión debajo y los inferiores; cada una con una fila encima para su nombre, y
+# una columna libre entre las columnas. Los Nombres van con su número en la lista de 156
+S7 = {t['id']: t for t in SEPT}
+COLS = [['saturno', 'jupiter', 'marte'], ['sol', 'union'], ['venus', 'mercurio', 'luna']]
+anchos = [max(S7[k]['lado'] for k in col) for col in COLS]
+altos = [sum(S7[k]['lado'] + 1 for k in col) for col in COLS]
+GW, GH = sum(anchos) + len(COLS) - 1, max(altos)
+celdas, piezas, gns, gsombra, c0 = [[' '] * GW for _ in range(GH)], [], [], [], GW
+for col, ac, hc in zip(COLS, anchos, altos):
+    c0 -= ac
+    r = (GH - hc) // 2
+    for k in col:
+        t, r = S7[k], r + 1
+        L, oc = t['lado'], c0 + (ac - t['lado']) // 2
+        piezas.append({'id': k, 'r': r, 'c': oc, 'lado': L, 'marca': t['simbolo'] or 'Unión', 'nombre': TABLILLAS[k]['corto']})
+        for i, fila in enumerate(t['tablilla']):
+            celdas[r + i][oc:oc + L] = fila
+        gns += [x | {'n': de_lista[llano(x['tr'])]['n'], 'camino': [[a + r, b + oc] for a, b in x['camino']]}
+                for x in t['nombres']]
+        gsombra += [[a + r, b + oc] for a, b in t['vacias']]
+        r += L
+    c0 -= 1
+gns.sort(key=lambda x: x['n'])
+assert [x['n'] for x in gns] == list(range(1, len(de_lista) + 1)), 'la Gran Tabla no reúne la lista entera'
+gtab = [''.join(f) for f in celdas]
+gnsd, ggrupos = caminos_de(gns, gtab)
+casillas_g, letras_g = sum(t['lado'] ** 2 for t in SEPT), sum(t['letras'] for t in SEPT)
+assert (casillas_g, letras_g, len(gsombra)) == (673, 683, 94)                         # capítulo 7, «La Gran Tabla»
+TABLILLAS['gran'] = {
+    'lado': GW, 'basmala': D['basmala'], 'tablilla': gtab, 'alfabeto': [], 'sombra': gsombra, 'piezas': piezas,
+    'nombres': gnsd, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': ggrupos, 'clave': None,
+    'corto': 'Gran Tabla', 'titulo': 'La Gran Tabla',
+    'sub': f'Las ocho tablillas del capítulo 7 juntas: los {len(gnsd)} Nombres de la lista, cada uno una vez',
+    'vacia': 'Ningún Nombre pasa por ella. En las otras tablillas no se aplica la regla 5: la casilla se queda vacía.',
+    'intro': '<p>Las ocho tablillas del capítulo 7 juntas, en el orden caldeo leído como se lee el árabe, de derecha a '
+             'izquierda. A la derecha, de arriba abajo, los planetas superiores: Saturno, Júpiter y Marte. En el centro, el '
+             'Sol, que es el cuarto de los siete, y debajo de él la Unión. A la izquierda, los inferiores: Venus, Mercurio y '
+             'la Luna. La basmala rodea el conjunto en una sola vuelta, con sus diecinueve letras repartidas a lo largo de '
+             'cada lado.</p><p>Reúne la lista entera, cada Nombre una sola vez y con su número en ella: '
+             f"{sum(len(t['nombres']) for t in SEPT if t['id'] != 'union')} en las planetarias y "
+             f"{len(S7['union']['nombres'])} en la de la Unión, también los {len(D['fuera'])} que no caben en la de 19 × 19. "
+             f'Las ocho suman {casillas_g} casillas para {letras_g} letras, y quedan {len(gsombra)} vacías, sombreadas. '
+             'Cada tablilla se trazó por separado; los ecos, a trazos, se buscan en toda la Gran Tabla.</p>',
+    'pie': CAMINO_PIE + 'son los otros sitios donde se lee en toda la Gran Tabla. ' + OTRAS_PIE + 'Las ocho tablillas, '
+           'cada una en el lado mínimo en que caben sus Nombres, se juntan como en la lámina XXVIII. Capítulo 7. ' + LETRAS_PIE}
 
 E = json.load(open(os.path.join(AQUI, '..', 'datos', 'elementos.json'), encoding='utf-8'))
 COLOR_EL = {'agua': 0, 'fuego': 1, 'tierra': 2, 'aire': 4}         # como en las láminas del capítulo 8
@@ -405,9 +455,10 @@ for ident, T in TABLILLAS.items():
     for i, x in enumerate(T['fuera']):
         if x['seccion'] != 'empate':
             TEXTOS[x['tr']].setdefault('en', []).append([ident, 'f', i])
-SEPTENARIO = [k for k in TABLILLAS if k != 'principal' and not k.startswith('elementos')]
+SEPTENARIO = [t['id'] for t in SEPT]
 assert all(sum(e[0] == 'principal' for e in v['en']) == 1 for v in TEXTOS.values())   # cada uno, una vez en la principal
 assert all(sum(e[0] in SEPTENARIO for e in v['en']) == 1 for v in TEXTOS.values())    # y en una sola de las del capítulo 7
+assert all(sum(e[0] == 'gran' for e in v['en']) == 1 for v in TEXTOS.values())       # y en la Gran Tabla
 
 with open(os.path.join(AQUI, 'datos.js'), 'w', encoding='utf-8') as f:
     f.write('// Generado por generar.py a partir de ../build/tabula.json, ../build/septenario.json y ../datos/elementos.json: '

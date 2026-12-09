@@ -1,5 +1,5 @@
 // Una tablilla con el camino de cada Nombre: la de 19 × 19 o, con ?t=, una de las otras (las planetarias, la de la Unión,
-// las de los elementos). Lee TABLILLAS y TEXTOS (datos.js, lo escribe generar.py). ?n=, ?f= y ?l= dejan fijo, al abrir,
+// las de los elementos, la Gran Tabla). Lee TABLILLAS y TEXTOS (datos.js, lo escribe generar.py). ?n=, ?f= y ?l= dejan fijo, al abrir,
 // un Nombre, uno de los que no caben o (en la de 19 × 19) una lectura.
 const Q = new URLSearchParams(location.search);
 const ID = Q.get('t') in TABLILLAS ? Q.get('t') : 'principal';
@@ -7,7 +7,11 @@ const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
 for (const x of [...TABULA.nombres, ...TABULA.fuera]) Object.assign(x, TEXTOS[x.tr]);
 const {lado: N, nombres} = TABULA;
 const B = TABULA.basmala.length || TABULA.cuadrantes ? 44 : 14;  // la franja de la basmala o de los nombres de los elementos
-const T = 44, M = 24, X0 = B + M, FIN = X0 + N * T, ANCHO = FIN + X0;  // casilla, franja, números
+const NF = TABULA.tablilla.length, NC = TABULA.tablilla[0].length;  // filas y columnas: la Gran Tabla no es cuadrada
+const T = 44, M = 24, X0 = B + M, FIN = X0 + NC * T, ANCHO = FIN + X0, ALTO = X0 + NF * T + X0;  // casilla, franja, números
+// las tablillas que forman la figura: una o, en la Gran Tabla, las ocho en sus sitios
+const PIEZAS = TABULA.piezas || [{r: 0, c: 0, lado: N}];
+const pieza = ([r, c]) => PIEZAS.find(p => r >= p.r && r < p.r + p.lado && c >= p.c && c < p.c + p.lado);
 const SEP = 5.5;  // separación entre los caminos que recorren el mismo tramo
 const COLORES = ['azul', 'bermellón', 'verde', 'rosa', 'ocre'];
 const etiqueta = i => TABULA.etiquetas?.[i] ?? COLORES[i];  // en las de los elementos, el color es el elemento
@@ -35,32 +39,43 @@ function el(tag, attrs, padre, texto) {
   return padre.appendChild(e);
 }
 const centro = ([r, c]) => [X0 + c * T + T / 2, X0 + r * T + T / 2];
-const coord = ([r, c]) => `${r + 1}·${N - c}`;  // fila·columna, las columnas contadas desde la derecha, como en el libro
+// fila·columna, las columnas contadas desde la derecha, como en el libro; en la Gran Tabla, dentro de su tablilla
+const coord = ([r, c]) => { const p = pieza([r, c]), k = `${r - p.r + 1}·${p.lado - (c - p.c)}`; return p.marca ? `${p.marca} ${k}` : k; };
 const porN = Object.fromEntries(nombres.map(x => [x.n, x]));
 const pasan = {};  // 'r,c' → los Nombres que pasan por la casilla
 for (const x of nombres) for (const p of x.camino) (pasan[p] ||= []).push(x.n);
 
 // ---- la tablilla
 const svg = document.getElementById('tabla');
-svg.setAttribute('viewBox', `0 0 ${ANCHO} ${ANCHO}`);
-el('rect', {x: 6, y: 6, width: ANCHO - 12, height: ANCHO - 12, class: 'orla'}, svg);
-el('rect', {x: 12, y: 12, width: ANCHO - 24, height: ANCHO - 24, class: 'orla fina'}, svg);
-el('rect', {x: X0, y: X0, width: N * T, height: N * T, class: 'campo'}, svg);
+svg.setAttribute('viewBox', `0 0 ${ANCHO} ${ALTO}`);
+el('rect', {x: 6, y: 6, width: ANCHO - 12, height: ALTO - 12, class: 'orla'}, svg);
+el('rect', {x: 12, y: 12, width: ANCHO - 24, height: ALTO - 24, class: 'orla fina'}, svg);
+const marco = (p, clase, padre = svg) =>
+  el('rect', {x: X0 + p.c * T, y: X0 + p.r * T, width: p.lado * T, height: p.lado * T, class: clase}, padre);
+for (const p of PIEZAS) marco(p, 'campo');
 // sombreadas: las vacías de las planetarias y las que llena el relleno en las de los elementos
 for (const [r, c] of TABULA.sombra || []) el('rect', {x: X0 + c * T, y: X0 + r * T, width: T, height: T, class: 'sombra'}, svg);
 const rejilla = el('g', {class: 'rejilla'}, svg);
-for (let i = 1; i < N; i++) {
-  el('line', {x1: X0 + i * T, y1: X0, x2: X0 + i * T, y2: FIN}, rejilla);
-  el('line', {x1: X0, y1: X0 + i * T, x2: FIN, y2: X0 + i * T}, rejilla);
+for (const p of PIEZAS) for (let i = 1; i < p.lado; i++) {
+  const x0 = X0 + p.c * T, y0 = X0 + p.r * T, fin = p.lado * T;
+  el('line', {x1: x0 + i * T, y1: y0, x2: x0 + i * T, y2: y0 + fin}, rejilla);
+  el('line', {x1: x0, y1: y0 + i * T, x2: x0 + fin, y2: y0 + i * T}, rejilla);
 }
-el('rect', {x: X0, y: X0, width: N * T, height: N * T, class: 'borde'}, svg);
+for (const p of PIEZAS) marco(p, 'borde');
+// en la Gran Tabla, el nombre de cada tablilla encima, con el enlace a ella sola
+if (TABULA.piezas) {
+  const g = el('g', {class: 'piezas'}, svg);
+  for (const p of PIEZAS) el('text', {x: X0 + (p.c + p.lado / 2) * T, y: X0 + (p.r - .5) * T},
+    el('a', {href: `?t=${p.id}`}, g), p.nombre);
+}
 
 // la basmala, una vez en cada lado y en una sola vuelta: arriba de derecha a izquierda, baja por la izquierda,
 // abajo de izquierda a derecha y sube por la derecha
 const basmala = el('g', {class: 'basmala'}, svg), ext = B / 2 + 8;
-TABULA.basmala.forEach((l, i) => {
-  const a = X0 + (N - 1 - i) * T + T / 2, b = X0 + i * T + T / 2;
-  for (const [x, y] of [[a, ext], [ext, b], [b, ANCHO - ext], [ANCHO - ext, a]]) el('text', {x, y}, basmala, l);
+TABULA.basmala.forEach((l, i, todas) => {  // en la de 19 × 19, una letra por columna; en la Gran Tabla, repartidas
+  const k = (i + .5) / todas.length, a = X0 + (1 - k) * NC * T, b = X0 + k * NF * T;
+  const c = X0 + k * NC * T, d = X0 + (1 - k) * NF * T;
+  for (const [x, y] of [[a, ext], [ext, b], [c, ALTO - ext], [ANCHO - ext, d]]) el('text', {x, y}, basmala, l);
 });
 // las de los elementos, juntas en sus cuadrantes, con el nombre de cada una arriba o abajo
 if (TABULA.cuadrantes) {
@@ -71,7 +86,7 @@ if (TABULA.cuadrantes) {
     y: i ? ANCHO - B / 2 - 4 : B / 2 + 4, style: `--c: var(--c${TABULA.colores_el[e]})`}, g, e)));
 }
 const numeros = el('g', {class: 'numeros'}, svg);
-for (let i = 0; i < N; i++) {
+if (!TABULA.piezas) for (let i = 0; i < N; i++) {
   el('text', {x: X0 - 9, y: X0 + i * T + T / 2, class: 'nfila'}, numeros, i + 1);
   el('text', {x: X0 + (N - 1 - i) * T + T / 2, y: X0 - 12}, numeros, i + 1);
 }
@@ -110,7 +125,7 @@ TABULA.tablilla.forEach((fila, r) => [...fila].forEach((l, c) => {
 
 const marca = el('rect', {class: 'marca', width: T, height: T, visibility: 'hidden'}, svg);  // la casilla elegida
 const casillas = el('g', {class: 'casillas'}, svg);
-for (let r = 0; r < N; r++) for (let c = 0; c < N; c++) {
+for (const p of PIEZAS) for (let r = p.r; r < p.r + p.lado; r++) for (let c = p.c; c < p.c + p.lado; c++) {
   const h = el('rect', {x: X0 + c * T, y: X0 + r * T, width: T, height: T}, casillas);
   h.addEventListener('pointerenter', e => {
     if (e.pointerType === 'mouse') { estado.casilla = [r, c]; estado.rect = h; pintar(); }
