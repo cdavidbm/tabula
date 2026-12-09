@@ -105,9 +105,19 @@ const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" st
   `<span class="num">${x.n}</span><span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span>` +
   `<span class="glosa">${x.glosa}${nota ? ` <span class="nota">· ${nota}</span>` : ''}</span></button>`;
 // los que no caben: sin camino, ni sello, ni número; no se fijan
-const filaFuera = (x, nota) => `<div class="fila fuera"><span class="tr">${x.tr}</span>` +
-  `<span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
-  `<span class="nota">· ${nota || `valor ${x.valor}, señala la ${x.senala}`}</span></span></div>`;
+const filaFuera = (i, nota, x = TABULA.fuera[i]) => `<button type="button" class="fila fuera" data-fuera="${i}">` +
+  `<span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
+  `<span class="nota">· ${nota || `valor ${x.valor}, señala la ${x.senala}`}</span></span></button>`;
+// la lectura de cada planeta y de cada carta, por su clave ('Sol', 'II')
+const lecturaDe = {};
+TABULA.lecturas.forEach((s, i) => s.items.forEach((it, j) => { if (it.clave) lecturaDe[it.clave] = `${i}.${j}`; }));
+// el significado de un Nombre y lo que aporta a su planeta y a cada una de sus cartas
+const vinculo = (x, k, titulo, rol) => `<p class="rel"><button type="button" class="enlace" data-lectura="${lecturaDe[k]}">` +
+  `${titulo}</button>${rol ? ` <span class="nota">(${rol})</span>` : ''}${x.rel?.[k] ? `. ${x.rel[k]}` : ''}</p>`;
+const sentido = x => (x.significado ? `<div class="significado">${x.significado}</div>` : '') +
+  (x.planeta ? `<h3>En el cielo de <i>Nomina Dei</i></h3>` + vinculo(x, x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
+  (x.cartas.length ? `<h3>En las cartas de <i>De Nominibus</i></h3>` +
+    x.cartas.map(([num, carta, rol]) => vinculo(x, num, `${num} · ${carta}`, rol)).join('') : '');
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
@@ -148,7 +158,7 @@ function ponerLista() {
       `<li class="cabeza">Los ${TABULA.fuera.length} que no caben</li><li class="aviso">Desde ninguna casilla encontraron un ` +
       `camino de vecinas libres o con su misma letra, y no se leen en la tablilla ni por casualidad. Todos están en la ` +
       `Gran Tabla del capítulo 7. Junto a cada uno, la casilla que señala su valor.</li>` +
-      TABULA.fuera.map(x => `<li>${filaFuera(x)}</li>`).join('');
+      TABULA.fuera.map((x, i) => `<li>${filaFuera(i)}</li>`).join('');
   } else if (estado.modo === 'lecturas') {
     lista.innerHTML = TABULA.lecturas.map((s, i) => `<li class="cabeza">${s.titulo} <small>cap. ${s.cap}</small></li>` +
       s.items.map((it, j) => `<li><button type="button" class="titulo lectura" data-lectura="${i}.${j}">` +
@@ -202,13 +212,14 @@ document.getElementById('pie').textContent = `Cada Nombre es un camino de casill
 // ---- lo que se resalta: lo que está bajo el cursor; si no hay nada, lo fijado con un clic
 function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de semejantes o los únicos de una familia
   if (b.dataset.n) return {ns: [+b.dataset.n]};
+  if (b.dataset.fuera) return {ns: [], fuera: +b.dataset.fuera, casilla: TABULA.fuera[b.dataset.fuera].rc};
   if (b.dataset.grupo) return {ns: TABULA.grupos[b.dataset.grupo - 1].nombres, grupo: +b.dataset.grupo};
   if (b.dataset.unicos) return {ns: unicos(b.dataset.unicos), unicos: b.dataset.unicos};
   const it = lectura(b.dataset.lectura)[1];
   return {ns: it.ns, lectura: b.dataset.lectura, ...(it.casilla && {casilla: it.casilla})};
 }
 const lectura = k => { const [i, j] = k.split('.'), s = TABULA.lecturas[i]; return [s, s.items[j]]; };
-const SELECCIONABLE = 'button[data-n], button[data-grupo], button[data-unicos], button[data-lectura]';
+const SELECCIONABLE = 'button[data-n], button[data-fuera], button[data-grupo], button[data-unicos], button[data-lectura]';
 function vista() {
   if (estado.casilla) return {ns: pasan[estado.casilla] || [], casilla: estado.casilla};
   return estado.sobre || estado.fijo || {ns: []};
@@ -243,7 +254,7 @@ function pintar() {
   const fijos = estado.fijo?.ns || [];
   for (const b of lista.querySelectorAll('.fila')) {
     b.classList.toggle('activo', ns.includes(+b.dataset.n));
-    b.classList.toggle('fijo', fijos.includes(+b.dataset.n));
+    b.classList.toggle('fijo', b.dataset.fuera ? estado.fijo?.fuera === +b.dataset.fuera : fijos.includes(+b.dataset.n));
   }
   rellenar(v);
   globo();
@@ -254,12 +265,17 @@ function pintar() {
 
 function rellenar(v) {
   const {ns, casilla} = v;
-  if (v.lectura) {
+  if (v.fuera !== undefined) {
+    const x = TABULA.fuera[v.fuera];
+    ficha.innerHTML = `<div class="cab"><h2>${x.tr}</h2><span class="grande" lang="ar" dir="rtl">${x.ar}</span></div>` +
+      `<p>${x.glosa}</p>` + sentido(x) + `<h3>Fuera de la tablilla</h3><p class="datos">Valor ${x.valor}: señala la ` +
+      `${x.senala}, marcada. Desde ninguna casilla encontró un camino; está en la Gran Tabla del capítulo 7.</p>`;
+  } else if (v.lectura) {
     const [s, it] = lectura(v.lectura);
     ficha.innerHTML = `<div class="cab"><h2 class="recto">${it.titulo}</h2></div>` +
-      (it.nota ? `<p>${it.nota}</p>` : '') + `<p class="datos">${s.texto} (capítulo ${s.cap})</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
+      (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.nota ? `<p>${it.nota}</p>` : '') + `<p class="datos">${s.texto} (capítulo ${s.cap})</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
       (it.fuera ? `<p class="datos">No caben en la tablilla:</p>` +
-        it.fuera.map(i => filaFuera(TABULA.fuera[i], it.papel?.[`f${i}`])).join('') : '') +
+        it.fuera.map(i => filaFuera(i, it.papel?.[`f${i}`])).join('') : '') +
       (it.otros?.length ? `<p class="datos">No están en la lista: ` +
         it.otros.map(([t, r]) => `<i>${t}</i> (${r})`).join(', ') + '.</p>' : '');
   } else if (casilla) {
@@ -281,8 +297,8 @@ function rellenar(v) {
   } else if (ns.length === 1) {
     const x = porN[ns[0]];
     ficha.innerHTML = `<div class="cab">${sello(x, 56)}<span class="num">${x.n}</span><h2>${x.tr}</h2>` +
-      `<span class="grande" lang="ar" dir="rtl">${x.ar}</span></div><p>${x.glosa}</p>` +
-      `<p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
+      `<span class="grande" lang="ar" dir="rtl">${x.ar}</span></div><p>${x.glosa}</p>` + sentido(x) +
+      `<h3>En la tablilla</h3><p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
       `${coord(x.camino.at(-1))}</p>` +
       `<p class="datos">${figura(x.familia)} Sello: ${UNA[x.familia]}, ` + (x.grupo
         ? `del <button type="button" class="enlace" data-grupo="${x.grupo}">grupo ${x.grupo}</button> de semejantes` +
@@ -290,7 +306,6 @@ function rellenar(v) {
         : `<button type="button" class="enlace" data-unicos="${x.familia}">único</button>`) + '</p>' +
       `<p class="datos">${x.ecos.length ? `Se lee ${x.ecos.length} ${x.ecos.length === 1 ? 'vez' : 'veces'} más fuera de su ` +
         `camino: sus ecos, a trazos.` : 'No se lee fuera de su camino.'}</p>` +
-      (x.planeta ? `<p class="datos">En el cielo de <i>Nomina Dei</i>: ${x.planeta[1]} ${x.planeta[0]}</p>` : '') +
       relacionados('Se cruza con', x.toca) + relacionados('Vale lo mismo', parientes(x)) +
       relacionados('Su contrario', x.contrario ? [x.contrario] : []) +
       (x.toca.length ? '' : `<p class="datos">No comparte casilla con ningún otro.</p>`);

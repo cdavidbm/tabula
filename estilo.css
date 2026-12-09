@@ -164,6 +164,10 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 .ficha .datos { color: var(--tinta-2); font-size: .92rem; }
 .ficha h2.recto { font-style: normal; }
 .ficha .ayuda { color: var(--tinta-2); font-style: italic; }
+.ficha h3 { margin: 1rem 0 .25rem; font-weight: 400; font-size: 1rem; font-variant: small-caps; letter-spacing: .06em;
+  color: var(--rojo); border-top: 1px solid var(--regla); padding-top: .55rem; }
+.ficha h3 i { letter-spacing: 0; }
+.significado p, .ficha .rel { margin: .45rem 0; line-height: 1.5; }
 .cruces { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .3rem; }
 .cruce {
   font: inherit; font-size: .9rem; display: inline-flex; align-items: center; gap: .3rem;
@@ -203,7 +207,6 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 .fila .ar { grid-area: a; font-family: var(--arabe); font-size: 1.15rem; line-height: 1.2; }
 .fila .glosa { grid-area: g; font-size: .88rem; color: var(--tinta-2); line-height: 1.25; }
 .fila.activo { background: #f4eee2; }
-.fila.fuera { cursor: default; }  /* sin camino: no se fijan */
 .lista .aviso { padding: .55rem .9rem; font-size: .88rem; font-style: italic; line-height: 1.35; color: var(--tinta-2);
   border-bottom: 1px solid #efe7d8; }
 .fila.fijo { background: #efe4d0; box-shadow: inset 3px 0 0 var(--c); }

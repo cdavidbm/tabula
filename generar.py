@@ -83,8 +83,8 @@ datos = {
     'tablilla': D['tablilla'],
     'alfabeto': D['alfabeto'],
     # los que no caben (Apéndice A), con la casilla que señala su valor (regla 2)
-    'fuera': [{k: x[k] for k in ('ar', 'tr', 'glosa', 'valor')} | {'senala': coord(celda(x['valor'] % D['lado'] ** 2))}
-              for x in D['fuera']],
+    'fuera': [{k: x[k] for k in ('ar', 'tr', 'glosa', 'valor')} | {'senala': coord(celda(x['valor'] % D['lado'] ** 2)),
+               'rc': celda(x['valor'] % D['lado'] ** 2), 'planeta': planeta.get(llano(x['tr']))} for x in D['fuera']],
     'familias': FAMILIAS,
     'grupos': [{'familia': g['familia'], 'nombres': g['nombres']} for g in A['grupos']],
     'nombres': [{k: x[k] for k in ('n', 'ar', 'tr', 'glosa', 'camino', 'valor', 'toca')} |
@@ -168,6 +168,37 @@ for linea in open(TAROT, encoding='utf-8'):
 pares = [(a, b) for *_, p in arcanos for a, b in itertools.combinations([en_tablilla[k] for k in p if k in en_tablilla], 2)]
 assert len(arcanos) == 22 and (len(pares), sum(dist(a, b) == 0 for a, b in pares)) == (711, 10)  # capítulo 14
 
+# ---- los textos (arte/significados/): el significado de cada Nombre y lo que aporta a su planeta y a sus cartas
+# (nombres.md), y el de cada planeta y cada carta (grupos.md). Se escriben a mano desde las fuentes que reúne
+# investigacion/significados/fuentes.py.
+def html(s, parrafos=True):
+    """El poco markdown de los textos: párrafos y *cursiva*."""
+    s = re.sub(r'\*([^*\n]+)\*', r'<i>\1</i>', s.strip())
+    return ''.join(f'<p>{p.strip()}</p>' for p in re.split(r'\n\s*\n', s) if p.strip()) if parrafos else s
+
+
+def apartados(nombre):
+    ruta = os.path.join(AQUI, 'significados', nombre)
+    partes = re.split(r'^## (.+)$', open(ruta, encoding='utf-8').read(), flags=re.M) if os.path.exists(ruta) else []
+    return {t.strip(): c for t, c in zip(partes[1::2], partes[2::2])}
+
+
+largo = {t.split(' · ')[0]: html(c) for t, c in apartados('grupos.md').items()}   # 'Saturno', 'I', …
+assert set(largo) == {p for p, _, _ in PLANETAS} | {a[0] for a in arcanos}, 'grupos.md: un apartado por planeta y por carta'
+de_carta = {}
+for num, carta, papel in arcanos:
+    for k, (t, rol) in papel.items():
+        de_carta.setdefault(k, []).append([num, carta, rol])
+textos = {llano(t): c for t, c in apartados('nombres.md').items()}
+assert set(textos) == {llano(x['tr']) for x in nom + D['fuera']}, 'nombres.md: un apartado por cada Nombre de la lista'
+for x in datos['nombres'] + datos['fuera']:
+    k = llano(x['tr'])
+    x['cartas'] = de_carta.get(k, [])
+    x['significado'] = html(re.split(r'^- \*\*', textos[k], maxsplit=1, flags=re.M)[0])
+    x['rel'] = {r.split(' · ')[0]: html(t, False) for r, t in re.findall(r'^- \*\*([^*]+?):\*\* (.+)$', textos[k], re.M)}
+    esperado = ({x['planeta'][0]} if x['planeta'] else set()) | {c[0] for c in x['cartas']}
+    assert set(x['rel']) == esperado, f"nombres.md, {x['tr']}: sobra o falta {set(x['rel']) ^ esperado}"
+
 
 def arcano(num, carta, papel):
     ns = [en_tablilla[k] for k in papel if k in en_tablilla]
@@ -177,7 +208,8 @@ def arcano(num, carta, papel):
     return item(f'{num} · {carta}', ns, f'regente {regente}; {len(ns)} en la tablilla' +
                 (f" y {len(fu)} que no cabe{'n' * (len(fu) != 1)}" if fu else ''), fuera=fu) | {
         'papel': {**{n: papel[k][1] for k, n in en_tablilla.items() if k in papel},
-                  **{f'f{i}': papel[k][1] for k, i in en_fuera.items() if k in papel}}, 'otros': otros}
+                  **{f'f{i}': papel[k][1] for k, i in en_fuera.items() if k in papel}}, 'otros': otros,
+        'clave': num, 'largo': largo.get(num, '')}
 
 
 mas_ecos = sorted((x for x in datos['nombres'] if len(x['ecos']) >= 7), key=lambda x: -len(x['ecos']))
@@ -212,8 +244,8 @@ datos['lecturas'] = [
      'texto': 'Los Nombres a los que <i>Nomina Dei</i> da un planeta: primero los de la tablilla, luego los que no caben en '
               'ella. Los planetas no se agrupan en la tablilla.',
      'items': [item(f'{s} {p}', d, f'{len(d)} en la tablilla' +
-                    (f" y {len(f)} que no cabe{'n' * (len(f) != 1)}" if f else ''), fuera=f)
-               for p, s, _ in PLANETAS for d, f in [cielo[p]]]},
+                    (f" y {len(f)} que no cabe{'n' * (len(f) != 1)}" if f else ''), fuera=f) |
+               {'clave': p, 'largo': largo.get(p, '')} for p, s, _ in PLANETAS for d, f in [cielo[p]]]},
     {'titulo': 'Los arcanos', 'cap': 14,
      'texto': 'Las veintidós cartas de <i>De Nominibus</i> con sus Nombres (su Apéndice A): el regente, la polaridad y su '
               'trascendente, la corte y el temple. Primero los de la tablilla, luego los que no caben en ella y los que no '
