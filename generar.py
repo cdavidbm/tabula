@@ -2,7 +2,7 @@
 # Nombres que comparten casilla nunca coincidan y dos que se tocan (casillas vecinas) coincidan lo menos posible, le añade
 # lo que el texto lee en él (sello, ecos, contrario, planeta) y arma las «lecturas» de la segunda parte; escribe datos.js.
 # Uso: python3 generar.py (tras build/compile.sh, si la tablilla cambia).
-import itertools, json, os, random, sys, unicodedata
+import itertools, json, os, random, re, sys, unicodedata
 from collections import defaultdict
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -146,6 +146,40 @@ def del_cielo(p):
 cielo = {p: del_cielo(p) for p, _, _ in PLANETAS}
 assert sum(len(f) for _, f in cielo.values()) == 6                                  # los que no caben con planeta
 assert all(len(d) + len(f) == len(l) for p, _, l in PLANETAS for d, f in [cielo[p]])  # el cielo entero de Nomina Dei
+# los arcanos de De Nominibus, de su Apéndice A, leídos como en verificar.py: regente, polaridad (y, tras «→», su
+# trascendente), corte y temple; cada Nombre una vez por carta, con el primero de sus papeles
+TAROT = os.path.join(AQUI, '..', '..', '08. De Nominibus et Imaginibus - Los 22 arcanos y los Nombres divinos', '02_libro',
+                     '31_Apendice_A_Tabla_general.md')
+en_tablilla = {llano(x['tr']): x['n'] for x in nom}
+en_fuera = {llano(x['tr']): i for i, x in enumerate(D['fuera'])}
+arcanos = []
+for linea in open(TAROT, encoding='utf-8'):
+    m = re.match(r'\| ([IVXL]+) · ([^|]+?) \|(.*)', linea)
+    if not m:
+        continue
+    reg, pol, corte, temple = m.group(3).split('|')[:4]
+    pol, _, trasc = pol.partition('→')
+    papel = {}
+    for celda, rol in ((reg, 'regente'), (pol, 'polaridad'), (trasc, 'trascendente'), (corte, 'corte'), (temple, 'temple')):
+        # Yaqīn (corte del Colgado) va sin artículo; no está en la lista, así que no cambia las cuentas de verificar.py
+        for t in re.findall(r"(?:al-|Ḏū l-|Mālik al-)[^;,→\[\]|()]+|Yaqīn", celda):
+            papel.setdefault(llano(t.strip()), (t.strip(), rol))
+    arcanos.append((m.group(1), m.group(2), papel))
+pares = [(a, b) for *_, p in arcanos for a, b in itertools.combinations([en_tablilla[k] for k in p if k in en_tablilla], 2)]
+assert len(arcanos) == 22 and (len(pares), sum(dist(a, b) == 0 for a, b in pares)) == (711, 10)  # capítulo 14
+
+
+def arcano(num, carta, papel):
+    ns = [en_tablilla[k] for k in papel if k in en_tablilla]
+    fu = [en_fuera[k] for k in papel if k in en_fuera]
+    otros = [list(v) for k, v in papel.items() if k not in en_tablilla and k not in en_fuera]
+    regente = ', '.join(f'<i>{t}</i>' for t, r in papel.values() if r == 'regente')
+    return item(f'{num} · {carta}', ns, f'regente {regente}; {len(ns)} en la tablilla' +
+                (f" y {len(fu)} que no cabe{'n' * (len(fu) != 1)}" if fu else ''), fuera=fu) | {
+        'papel': {**{n: papel[k][1] for k, n in en_tablilla.items() if k in papel},
+                  **{f'f{i}': papel[k][1] for k, i in en_fuera.items() if k in papel}}, 'otros': otros}
+
+
 mas_ecos = sorted((x for x in datos['nombres'] if len(x['ecos']) >= 7), key=lambda x: -len(x['ecos']))
 sin_ecos = [x['n'] for x in datos['nombres'] if not x['ecos']]
 
@@ -180,6 +214,11 @@ datos['lecturas'] = [
      'items': [item(f'{s} {p}', d, f'{len(d)} en la tablilla' +
                     (f" y {len(f)} que no cabe{'n' * (len(f) != 1)}" if f else ''), fuera=f)
                for p, s, _ in PLANETAS for d, f in [cielo[p]]]},
+    {'titulo': 'Los arcanos', 'cap': 14,
+     'texto': 'Las veintidós cartas de <i>De Nominibus</i> con sus Nombres (su Apéndice A): el regente, la polaridad y su '
+              'trascendente, la corte y el temple. Primero los de la tablilla, luego los que no caben en ella y los que no '
+              'están en la lista. Como los planetas, las cartas no se agrupan en la tablilla.',
+     'items': [arcano(*a) for a in arcanos]},
     {'titulo': 'El círculo y la alif', 'cap': 13,
      'texto': f'Los {len(nom)} Nombres ocupan {len(escritas)} casillas, tantas como grados tiene el círculo.',
      'items': [item(f'{coord(alif)} · la casilla sin Nombre', [n_de('al-Wāriṯ')],

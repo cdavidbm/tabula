@@ -105,9 +105,9 @@ const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" st
   `<span class="num">${x.n}</span><span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span>` +
   `<span class="glosa">${x.glosa}${nota ? ` <span class="nota">· ${nota}</span>` : ''}</span></button>`;
 // los que no caben: sin camino, ni sello, ni número; no se fijan
-const filaFuera = x => `<div class="fila fuera"><span class="tr">${x.tr}</span>` +
+const filaFuera = (x, nota) => `<div class="fila fuera"><span class="tr">${x.tr}</span>` +
   `<span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
-  `<span class="nota">· valor ${x.valor}, señala la ${x.senala}</span></span></div>`;
+  `<span class="nota">· ${nota || `valor ${x.valor}, señala la ${x.senala}`}</span></span></div>`;
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
@@ -257,8 +257,11 @@ function rellenar(v) {
   if (v.lectura) {
     const [s, it] = lectura(v.lectura);
     ficha.innerHTML = `<div class="cab"><h2 class="recto">${it.titulo}</h2></div>` +
-      (it.nota ? `<p>${it.nota}</p>` : '') + `<p class="datos">${s.texto} (capítulo ${s.cap})</p>` + ns.map(n => fila(porN[n])).join('') +
-      (it.fuera ? `<p class="datos">No caben en la tablilla:</p>` + it.fuera.map(i => filaFuera(TABULA.fuera[i])).join('') : '');
+      (it.nota ? `<p>${it.nota}</p>` : '') + `<p class="datos">${s.texto} (capítulo ${s.cap})</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
+      (it.fuera ? `<p class="datos">No caben en la tablilla:</p>` +
+        it.fuera.map(i => filaFuera(TABULA.fuera[i], it.papel?.[`f${i}`])).join('') : '') +
+      (it.otros?.length ? `<p class="datos">No están en la lista: ` +
+        it.otros.map(([t, r]) => `<i>${t}</i> (${r})`).join(', ') + '.</p>' : '');
   } else if (casilla) {
     const [r, c] = casilla;
     ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}</h2>` +
