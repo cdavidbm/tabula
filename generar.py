@@ -1,6 +1,9 @@
 # Datos de la visualización (index.html): lee ../build/tabula.json, da a cada Nombre uno de COLORES colores de modo que dos
 # Nombres que comparten casilla nunca coincidan y dos que se tocan (casillas vecinas) coincidan lo menos posible, le añade
-# lo que el texto lee en él (sello, ecos, contrario, planeta) y arma las «lecturas» de la segunda parte; escribe datos.js.
+# lo que el texto lee en él (sello, ecos, contrario, planeta) y arma las «lecturas» de la segunda parte. Hace lo mismo con
+# las otras tablillas: las planetarias y la de la Unión (../build/septenario.json, capítulo 7) y las de los elementos, de
+# 7 y de 9, juntas en sus cuadrantes (../datos/elementos.json, capítulo 8). Escribe datos.js: TABLILLAS, cada una con sus
+# caminos, y TEXTOS, lo que se lee de cada Nombre y en qué tablillas está.
 # Uso: python3 generar.py (tras build/compile.sh, si la tablilla cambia).
 import itertools, json, os, random, re, sys, unicodedata
 from collections import defaultdict
@@ -10,8 +13,9 @@ sys.path.insert(0, os.path.join(AQUI, '..', 'scripts'))
 from sellos import FAMILIAS, analizar, familia, pasos, canon, relacion  # familias y semejantes (capítulo 5)
 from ecos import ecos                                                   # capítulo 6 y Apéndice D
 from septenario import PLANETAS                                         # el cielo de Nomina Dei (capítulos 7 y 14)
-from tabula import celda, coord, letras
-from elementos import DE, elemento                                     # las letras de los elementos (capítulo 8)
+from tabula import celda, coord, letras, ABJAD
+from elementos import DE, elemento, CUADRANTES, SUMA, sumas, grande  # las letras de los elementos (capítulo 8)
+from nombres import leer, resto
 
 COLORES = 5   # con 4, un 16 % de los contactos entre vecinos repite color; con 5, un 7 %
 D = json.load(open(os.path.join(AQUI, '..', 'build', 'tabula.json'), encoding='utf-8'))
@@ -19,42 +23,49 @@ nom = D['nombres']
 por = {x['n']: x for x in nom}
 cas = {x['n']: {tuple(p) for p in x['camino']} for x in nom}
 
-# peso de cada par: compartir casilla pesa 1000 (no debe repetir color); cada contacto de vecindad, 1
-peso = {}
-for a, b in itertools.combinations(cas, 2):
-    if cas[a] & cas[b]:
-        peso[a, b] = 1000
-    else:
-        k = sum(max(abs(p[0] - q[0]), abs(p[1] - q[1])) == 1 for p in cas[a] for q in cas[b])
-        if k:
-            peso[a, b] = k
-vecinos = {n: [] for n in cas}
-for (a, b), w in peso.items():
-    vecinos[a].append((b, w))
-    vecinos[b].append((a, w))
+
+def colores(cas):
+    """Un color por Nombre: compartir casilla pesa 1000 (no debe repetir color); cada contacto de vecindad, 1. Búsqueda
+    local desde 40 semillas: cada Nombre toma el color que menos choca con sus vecinos, hasta que nadie cambia."""
+    peso = {}
+    for a, b in itertools.combinations(cas, 2):
+        if cas[a] & cas[b]:
+            peso[a, b] = 1000
+        else:
+            k = sum(max(abs(p[0] - q[0]), abs(p[1] - q[1])) == 1 for p in cas[a] for q in cas[b])
+            if k:
+                peso[a, b] = k
+    vecinos = {n: [] for n in cas}
+    for (a, b), w in peso.items():
+        vecinos[a].append((b, w))
+        vecinos[b].append((a, w))
+
+    def colorear(semilla):
+        rnd = random.Random(semilla)
+        col = {n: rnd.randrange(COLORES) for n in cas}
+        cambio = True
+        while cambio:
+            cambio = False
+            for n in rnd.sample(list(cas), len(cas)):
+                coste = [sum(w for m, w in vecinos[n] if col[m] == c) for c in range(COLORES)]
+                if coste[col[n]] > min(coste):
+                    col[n], cambio = coste.index(min(coste)), True
+        return sum(w for (a, b), w in peso.items() if col[a] == col[b]), col
+
+    choques, col = min((colorear(s) for s in range(40)), key=lambda t: t[0])
+    assert all(col[a] != col[b] for (a, b), w in peso.items() if w == 1000), 'dos Nombres que se cruzan tienen el mismo color'
+    return col, choques, peso
 
 
-def colorear(semilla):
-    """Búsqueda local: cada Nombre toma el color que menos choca con sus vecinos, hasta que nadie cambia."""
-    rnd = random.Random(semilla)
-    col = {n: rnd.randrange(COLORES) for n in cas}
-    cambio = True
-    while cambio:
-        cambio = False
-        for n in rnd.sample(list(cas), len(cas)):
-            coste = [sum(w for m, w in vecinos[n] if col[m] == c) for c in range(COLORES)]
-            if coste[col[n]] > min(coste):
-                col[n], cambio = coste.index(min(coste)), True
-    return sum(w for (a, b), w in peso.items() if col[a] == col[b]), col
+def semejantes(ns):
+    """El grupo de semejantes de cada Nombre (numerado como en las láminas) y cómo se obtiene su sello del primero."""
+    A = analizar(ns)
+    return A, {n: (i + 1, r if j else None) for i, g in enumerate(A['grupos'])
+               for j, (n, r) in enumerate(zip(g['nombres'], g['relacion']))}
 
 
-choques, col = min((colorear(s) for s in range(40)), key=lambda t: t[0])
-assert all(col[a] != col[b] for (a, b), w in peso.items() if w == 1000), 'dos Nombres que se cruzan tienen el mismo color'
-
-# el grupo de semejantes de cada Nombre (numerado como en las láminas) y cómo se obtiene su sello del primero del grupo
-A = analizar(nom)
-grupo = {n: (i + 1, r if j else None) for i, g in enumerate(A['grupos'])
-         for j, (n, r) in enumerate(zip(g['nombres'], g['relacion']))}
+col, choques, peso = colores(cas)
+A, grupo = semejantes(nom)
 
 
 def llano(s):
@@ -85,7 +96,15 @@ datos = {
     'alfabeto': D['alfabeto'],
     # los que no caben (Apéndice A), con la casilla que señala su valor (regla 2)
     'fuera': [{k: x[k] for k in ('ar', 'tr', 'glosa', 'valor')} | {'senala': coord(celda(x['valor'] % D['lado'] ** 2)),
-               'rc': celda(x['valor'] % D['lado'] ** 2), 'planeta': planeta.get(llano(x['tr']))} for x in D['fuera']],
+               'rc': celda(x['valor'] % D['lado'] ** 2), 'planeta': planeta.get(llano(x['tr'])), 'seccion': 'fuera',
+               'porque': 'Desde ninguna casilla encontró un camino; está en la Gran Tabla del capítulo 7.'} for x in D['fuera']],
+    'secciones': {'fuera': {'titulo': f"Los {len(D['fuera'])} que no caben",
+                            'aviso': 'Desde ninguna casilla encontraron un camino de vecinas libres o con su misma letra, y no '
+                                     'se leen en la tablilla ni por casualidad. Todos están en la Gran Tabla del capítulo 7. '
+                                     'Junto a cada uno, la casilla que señala su valor.'}},
+    'corto': '19 × 19', 'titulo': 'La tabla de los Nombres de Dios',
+    'sub': f"{len(nom)} Nombres trazados sobre {D['lado'] ** 2} casillas, con la basmala alrededor",
+    'vacia': 'Ningún Nombre pasa por ella: su letra la pone la regla 5, con el alfabeto.',
     'familias': FAMILIAS,
     'grupos': [{'familia': g['familia'], 'nombres': g['nombres']} for g in A['grupos']],
     'nombres': [{k: x[k] for k in ('n', 'ar', 'tr', 'glosa', 'camino', 'valor', 'toca')} |
@@ -161,9 +180,9 @@ for linea in open(TAROT, encoding='utf-8'):
     reg, pol, corte, temple = m.group(3).split('|')[:4]
     pol, _, trasc = pol.partition('→')
     papel = {}
-    for celda, rol in ((reg, 'regente'), (pol, 'polaridad'), (trasc, 'trascendente'), (corte, 'corte'), (temple, 'temple')):
+    for campo, rol in ((reg, 'regente'), (pol, 'polaridad'), (trasc, 'trascendente'), (corte, 'corte'), (temple, 'temple')):
         # Yaqīn (corte del Colgado) va sin artículo; no está en la lista, así que no cambia las cuentas de verificar.py
-        for t in re.findall(r"(?:al-|Ḏū l-|Mālik al-)[^;,→\[\]|()]+|Yaqīn", celda):
+        for t in re.findall(r"(?:al-|Ḏū l-|Mālik al-)[^;,→\[\]|()]+|Yaqīn", campo):
             papel.setdefault(llano(t.strip()), (t.strip(), rol))
     arcanos.append((m.group(1), m.group(2), papel))
 pares = [(a, b) for *_, p in arcanos for a, b in itertools.combinations([en_tablilla[k] for k in p if k in en_tablilla], 2)]
@@ -273,8 +292,127 @@ datos['lecturas'] = [
                item('Los que caben sin ocupar sitio', sin_nueva, 'se trazan enteros sobre letras ya escritas')]},
 ]
 
+LETRAS_PIE = ('Las letras de cada Nombre se reparten entre los cuatro elementos como en al-Būnī (capítulo 8); sus '
+              'cualidades se leen con el Horologium Sapientiae (capítulos 10 a 12), la Tetractys Causarum (libro V) y la '
+              'Gramática sencilla (técnica 1). Lo propio de cada letra viene de la ciencia de las letras: Sulamī, en Böwering '
+              '(2012); Tustarī, en Garrido (2006), y al-Būnī, en Coullaut (2009).')
+CAMINO_PIE = 'Cada Nombre es un camino de casilla en casilla; el banderín marca la letra por la que empieza, y sus ecos, a trazos, '
+datos['pie'] = (CAMINO_PIE + 'son los otros sitios donde se lee. Dos Nombres que comparten casilla nunca llevan el mismo color. '
+                f"Los {len(D['fuera'])} que no caben en esta tablilla están en la Gran Tabla del capítulo 7. " + LETRAS_PIE)
+
+# ---- las otras tablillas, con los mismos datos que la principal. Lo que se lee de cada Nombre va una sola vez, en TEXTOS,
+# con las tablillas en que está: [tablilla, 'n', su número] o [tablilla, 'f', su sitio entre los que no caben]
+CAMPOS = ('glosa', 'planeta', 'cartas', 'significado', 'elementos', 'predomina', 'letras_txt', 'rel')
+TEXTOS = {x['tr']: {k: x.pop(k) for k in CAMPOS} for x in datos['nombres'] + datos['fuera']}
+contra_tr = {por[a]['tr']: por[b]['tr'] for a, b in contrario.items()}
+de_lista = {llano(x['tr']): x for x in leer() + resto()}   # su número en la lista de 156 y su árabe
+
+
+def caminos_de(ns, grid, col=None, eco=None):
+    """Lo que la ficha y el trazado necesitan de cada Nombre de una tablilla: color, sello, cruces, ecos y contrario."""
+    cas = {x['n']: {tuple(p) for p in x['camino']} for x in ns}
+    col = col or colores(cas)[0]
+    A, grupo = semejantes(ns)
+    n_de_tr = {x['tr']: x['n'] for x in ns}
+    out = [{k: x[k] for k in ('n', 'ar', 'tr', 'camino', 'valor')} |
+           {'toca': sorted(m for m in cas if m != x['n'] and cas[m] & cas[x['n']]), 'color': col[x['n']],
+            'familia': familia(pasos(x)), 'grupo': grupo.get(x['n'], (None,))[0],
+            'relacion': grupo.get(x['n'], (None, None))[1], 'ecos': eco(x) if eco else ecos(x, grid),
+            'contrario': n_de_tr.get(contra_tr.get(x['tr']))} for x in ns]
+    return out, [{'familia': g['familia'], 'nombres': g['nombres']} for g in A['grupos']]
+
+
+TABLILLAS = {'principal': datos}
+OTRAS_PIE = 'Mismas reglas 1 a 4 que la tablilla de 19 × 19, sin la regla 5. '
+for t in json.load(open(os.path.join(AQUI, '..', 'build', 'septenario.json'), encoding='utf-8'))['tablillas']:
+    L, union = t['lado'], t['id'] == 'union'
+    ns, grupos = caminos_de(t['nombres'], t['tablilla'])
+    assert sum(1 for p in {tuple(p) for x in ns for p in x['camino']} if sum(p in map(tuple, y['camino']) for y in ns) > 1) == t['cruces']
+    TABLILLAS[t['id']] = {
+        'lado': L, 'basmala': [], 'tablilla': t['tablilla'], 'alfabeto': [], 'sombra': t['vacias'],
+        'nombres': ns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': grupos,
+        'clave': None if union else t['nombre'], 'corto': 'Unión' if union else f"{t['simbolo']} {t['nombre']}",
+        'titulo': 'La Tabla de la Unión' if union else f"La tablilla de {t['nombre']}",
+        'sub': f"{len(ns)} Nombres en {L} × {L} casillas, {t['cruces']} de ellas compartidas y {len(t['vacias'])} vacías",
+        'vacia': 'Ningún Nombre pasa por ella. En las otras tablillas no se aplica la regla 5: la casilla se queda vacía.',
+        'intro': (f"<p>Los {len(ns)} Nombres de la lista que no tienen planeta, " if union else
+                  f"<p>Los {len(ns)} Nombres que <i>Nomina Dei</i> da a {t['nombre']} en sus cuadros de síntesis, ") +
+                 f"trazados con las reglas 1 a 4 en la tablilla más pequeña en que caben todos: {L} × {L}. Las casillas que "
+                 'sobran, sombreadas, se quedan vacías.' +
+                 (' Con las siete planetarias forma la Gran Tabla del capítulo 7, que reúne la lista entera.</p>' if union else '</p>'),
+        'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + OTRAS_PIE + 'Capítulo 7. ' + LETRAS_PIE}
+
+E = json.load(open(os.path.join(AQUI, '..', 'datos', 'elementos.json'), encoding='utf-8'))
+COLOR_EL = {'agua': 0, 'fuego': 1, 'tierra': 2, 'aire': 4}         # como en las láminas del capítulo 8
+DEL = {'fuego': 'del fuego', 'aire': 'del aire', 'agua': 'del agua', 'tierra': 'de la tierra'}
+valor = lambda ar: sum(ABJAD[l] for l in letras(ar))
+for t in E['tablillas']:
+    L, C = t['lado'], t['cuadrados']
+    assert all(sumas(c['tablilla']) == [SUMA] and not c['sin_camino'] and not c['sin_decidir'] for c in C.values())
+    grid = grande({e: c['tablilla'] for e, c in C.items()})
+    assert sumas(grid) == [2 * SUMA], 'las cuatro juntas no son mágicas'
+    off = {e: (i * L, j * L) for i, fila in enumerate(CUADRANTES) for j, e in enumerate(fila)}
+    mover = lambda e, cam: [[r + off[e][0], c + off[e][1]] for r, c in cam]
+    # los dieciséis (o los que quepan) en el orden de la lista, que es el orden en que se trazaron
+    todos = sorted(((e, x) for e, c in C.items() for x in c['nombres']), key=lambda ex: de_lista[llano(ex[1]['tr'])]['n'])
+    ns = [x | {'n': k, 'camino': mover(e, x['camino']), 'cuadrante': e, 'propio': x} for k, (e, x) in enumerate(todos, 1)]
+    nsd, grupos = caminos_de(ns, grid, {x['n']: COLOR_EL[x['cuadrante']] for x in ns},
+                             lambda x: [mover(x['cuadrante'], m) for m in ecos(x['propio'], C[x['cuadrante']]['tablilla'])])
+    for y, x in zip(nsd, ns):
+        y['elemento'] = x['cuadrante']
+    fuera, secciones = [], {}
+    for e in ('fuego', 'aire', 'agua', 'tierra'):
+        secciones[e] = {'titulo': f"Los {len(C[e]['fuera'])} {DEL[e]} que no caben",
+                        'aviso': 'Se trazaban, pero con cada uno las casillas libres ya no podían llenarse de modo que las '
+                                 'cuatro tablillas fueran mágicas, y se deshizo. Junto a cada uno, la casilla que señala su valor.'}
+        for tr in C[e]['fuera']:
+            ar = de_lista[llano(tr)]['ar']
+            rc = mover(e, [celda(valor(ar) % L ** 2, L)])[0]
+            fuera.append({'tr': tr, 'ar': ar, 'valor': valor(ar), 'rc': rc, 'senala': coord(rc, 2 * L), 'seccion': e,
+                          'porque': f'Le toca la tablilla {DEL[e]}, pero con él las casillas libres ya no podían llenarse '
+                                    'de modo que las cuatro fueran mágicas, y se deshizo.'})
+    secciones['empate'] = {'titulo': f"Los {len(E['empates'])} sin elemento",
+                           'aviso': 'Dos elementos o más tienen el mismo número de letras en ellos, y no van a ninguna tablilla.'}
+    fuera += [{'tr': tr, 'ar': de_lista[llano(tr)]['ar'], 'valor': valor(de_lista[llano(tr)]['ar']), 'rc': None,
+               'senala': None, 'seccion': 'empate', 'nota': 'sus letras empatan',
+               'porque': 'Sus letras empatan entre dos elementos o más: no va a ninguna de las cuatro tablillas.'}
+              for tr in E['empates']]
+    cuenta = {e: sum(x['elemento'] == e for x in nsd) for e in DEL}
+    relleno = [p for e, c in C.items() for p in mover(e, c['relleno'])]
+    TABLILLAS[f'elementos{L}'] = {
+        'lado': 2 * L, 'basmala': [], 'tablilla': grid, 'alfabeto': [[p, grid[p[0]][p[1]]] for p in relleno], 'sombra': relleno,
+        'nombres': nsd, 'fuera': fuera, 'secciones': secciones, 'familias': FAMILIAS, 'grupos': grupos,
+        'cuadrantes': CUADRANTES, 'colores_el': COLOR_EL, 'abjad': ABJAD, 'suma': SUMA, 'mitad': L,
+        'etiquetas': {str(i): e for e, i in COLOR_EL.items()}, 'corto': f'Elementos {L} × {L}',
+        'titulo': f'Las tablillas de los elementos, {L} × {L}',
+        'sub': f'{len(nsd)} Nombres en cuatro tablillas mágicas de {L} × {L}: cada línea suma {SUMA}, y juntas, {2 * SUMA}',
+        'vacia': 'Ningún Nombre pasa por ella: su letra la pone el relleno que hace mágicas las cuatro tablillas.',
+        'intro': f'<p>Cuatro tablillas de {L} × {L}, una por elemento, mágicas con letras: cada fila, cada columna y las dos '
+                 f'diagonales suman {SUMA}, el valor de la basmala, contando cada letra por su valor abŷad. Juntas forman una '
+                 f'de {2 * L} × {2 * L} que suma {2 * SUMA}: arriba los cálidos, el aire y el fuego; abajo los fríos, el agua '
+                 'y la tierra; los secos a la derecha, de modo que los contrarios quedan en diagonal. Cada Nombre va a la '
+                 'tablilla del elemento que predomina en sus letras y se traza con las reglas 1 a 4; las casillas libres, '
+                 'sombreadas, las llena el relleno que hace mágicas las cuatro.</p>'
+                 f"<p class=\"datos\">Caben {len(nsd)}: " + ', '.join(f'{e} {cuenta[e]}' for e in DEL) +
+                 f". No caben {len(fuera) - len(E['empates'])}, y {len(E['empates'])} no tienen elemento.</p>",
+        'pie': CAMINO_PIE + 'son los otros sitios donde se leen en su tablilla. Cada camino lleva el color de su elemento. ' +
+               OTRAS_PIE + 'En lugar de esa regla, el relleno hace mágicas las cuatro tablillas. Capítulo 8. ' + LETRAS_PIE}
+assert len(E['empates']) == 52                                                        # capítulo 8
+
+for ident, T in TABLILLAS.items():
+    for x in T['nombres']:
+        TEXTOS[x['tr']].setdefault('en', []).append([ident, 'n', x['n']])
+    for i, x in enumerate(T['fuera']):
+        if x['seccion'] != 'empate':
+            TEXTOS[x['tr']].setdefault('en', []).append([ident, 'f', i])
+SEPTENARIO = [k for k in TABLILLAS if k != 'principal' and not k.startswith('elementos')]
+assert all(sum(e[0] == 'principal' for e in v['en']) == 1 for v in TEXTOS.values())   # cada uno, una vez en la principal
+assert all(sum(e[0] in SEPTENARIO for e in v['en']) == 1 for v in TEXTOS.values())    # y en una sola de las del capítulo 7
+
 with open(os.path.join(AQUI, 'datos.js'), 'w', encoding='utf-8') as f:
-    f.write('// Generado por generar.py a partir de ../build/tabula.json: no se edita a mano.\n')
-    f.write('const TABULA = ' + json.dumps(datos, ensure_ascii=False) + ';\n')
+    f.write('// Generado por generar.py a partir de ../build/tabula.json, ../build/septenario.json y ../datos/elementos.json: '
+            'no se edita a mano.\n')
+    f.write('const TABLILLAS = ' + json.dumps(TABLILLAS, ensure_ascii=False) + ';\n')
+    f.write('const TEXTOS = ' + json.dumps(TEXTOS, ensure_ascii=False) + ';\n')
 print(f'{len(nom)} Nombres en {COLORES} colores; contactos de vecindad del mismo color: {choques} de '
       f'{sum(w for w in peso.values() if w < 1000)}; {sum(len(s["items"]) for s in datos["lecturas"])} lecturas')

@@ -1,8 +1,17 @@
-// La tablilla de 19 × 19 con el camino de cada Nombre. Lee TABULA (datos.js, lo escribe generar.py).
+// Una tablilla con el camino de cada Nombre: la de 19 × 19 o, con ?t=, una de las otras (las planetarias, la de la Unión,
+// las de los elementos). Lee TABLILLAS y TEXTOS (datos.js, lo escribe generar.py). ?n=, ?f= y ?l= dejan fijo, al abrir,
+// un Nombre, uno de los que no caben o (en la de 19 × 19) una lectura.
+const Q = new URLSearchParams(location.search);
+const ID = Q.get('t') in TABLILLAS ? Q.get('t') : 'principal';
+const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
+for (const x of [...TABULA.nombres, ...TABULA.fuera]) Object.assign(x, TEXTOS[x.tr]);
 const {lado: N, nombres} = TABULA;
-const T = 44, B = 44, M = 24, X0 = B + M, FIN = X0 + N * T, ANCHO = FIN + X0;  // casilla, franja de la basmala, números
+const B = TABULA.basmala.length || TABULA.cuadrantes ? 44 : 14;  // la franja de la basmala o de los nombres de los elementos
+const T = 44, M = 24, X0 = B + M, FIN = X0 + N * T, ANCHO = FIN + X0;  // casilla, franja, números
 const SEP = 5.5;  // separación entre los caminos que recorren el mismo tramo
 const COLORES = ['azul', 'bermellón', 'verde', 'rosa', 'ocre'];
+const etiqueta = i => TABULA.etiquetas?.[i] ?? COLORES[i];  // en las de los elementos, el color es el elemento
+const DEL = {fuego: 'del fuego', aire: 'del aire', agua: 'del agua', tierra: 'de la tierra'};
 const NS = 'http://www.w3.org/2000/svg';
 
 // el tema claro u oscuro: se recuerda el elegido (index.html lo pone antes de pintar)
@@ -37,6 +46,8 @@ svg.setAttribute('viewBox', `0 0 ${ANCHO} ${ANCHO}`);
 el('rect', {x: 6, y: 6, width: ANCHO - 12, height: ANCHO - 12, class: 'orla'}, svg);
 el('rect', {x: 12, y: 12, width: ANCHO - 24, height: ANCHO - 24, class: 'orla fina'}, svg);
 el('rect', {x: X0, y: X0, width: N * T, height: N * T, class: 'campo'}, svg);
+// sombreadas: las vacías de las planetarias y las que llena el relleno en las de los elementos
+for (const [r, c] of TABULA.sombra || []) el('rect', {x: X0 + c * T, y: X0 + r * T, width: T, height: T, class: 'sombra'}, svg);
 const rejilla = el('g', {class: 'rejilla'}, svg);
 for (let i = 1; i < N; i++) {
   el('line', {x1: X0 + i * T, y1: X0, x2: X0 + i * T, y2: FIN}, rejilla);
@@ -51,6 +62,14 @@ TABULA.basmala.forEach((l, i) => {
   const a = X0 + (N - 1 - i) * T + T / 2, b = X0 + i * T + T / 2;
   for (const [x, y] of [[a, ext], [ext, b], [b, ANCHO - ext], [ANCHO - ext, a]]) el('text', {x, y}, basmala, l);
 });
+// las de los elementos, juntas en sus cuadrantes, con el nombre de cada una arriba o abajo
+if (TABULA.cuadrantes) {
+  const L = TABULA.mitad, g = el('g', {class: 'cuadrantes'}, svg);
+  el('line', {x1: X0 + L * T, y1: X0, x2: X0 + L * T, y2: FIN}, g);
+  el('line', {x1: X0, y1: X0 + L * T, x2: FIN, y2: X0 + L * T}, g);
+  TABULA.cuadrantes.forEach((fila, i) => fila.forEach((e, j) => el('text', {x: X0 + (j + .5) * L * T,
+    y: i ? ANCHO - B / 2 - 4 : B / 2 + 4, style: `--c: var(--c${TABULA.colores_el[e]})`}, g, e)));
+}
 const numeros = el('g', {class: 'numeros'}, svg);
 for (let i = 0; i < N; i++) {
   el('text', {x: X0 - 9, y: X0 + i * T + T / 2, class: 'nfila'}, numeros, i + 1);
@@ -121,13 +140,25 @@ const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" st
 // los que no caben: sin camino, ni sello, ni número; no se fijan
 const filaFuera = (i, nota, x = TABULA.fuera[i]) => `<button type="button" class="fila fuera" data-fuera="${i}">` +
   `<span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
-  `<span class="nota">· ${nota || `valor ${x.valor}, señala la ${x.senala}`}</span></span></button>`;
-// la lectura de cada planeta y de cada carta, por su clave ('Sol', 'II')
+  `<span class="nota">· ${nota || x.nota || `valor ${x.valor}, señala la ${x.senala}`}</span></span></button>`;
+// la lectura de cada planeta y de cada carta, por su clave ('Sol', 'II'); las lecturas son de la de 19 × 19
 const lecturaDe = {};
-TABULA.lecturas.forEach((s, i) => s.items.forEach((it, j) => { if (it.clave) lecturaDe[it.clave] = `${i}.${j}`; }));
+PRINCIPAL.lecturas.forEach((s, i) => s.items.forEach((it, j) => { if (it.clave) lecturaDe[it.clave] = `${i}.${j}`; }));
+const tablillaDe = Object.fromEntries(Object.entries(TABLILLAS).filter(([, t]) => t.clave).map(([k, t]) => [t.clave, k]));
+// en la de 19 × 19 la lectura se abre en la ficha; desde las otras, allí
+const aLectura = (k, texto) => ID === 'principal' ? `<button type="button" class="enlace" data-lectura="${k}">${texto}</button>`
+  : `<a class="enlace" href="?l=${k}">${texto}</a>`;
 // el significado de un Nombre y lo que aporta a su planeta y a cada una de sus cartas
-const vinculo = (x, k, titulo, rol) => `<p class="rel"><button type="button" class="enlace" data-lectura="${lecturaDe[k]}">` +
-  `${titulo}</button>${rol ? ` <span class="nota">(${rol})</span>` : ''}${x.rel?.[k] ? `. ${x.rel[k]}` : ''}</p>`;
+const vinculo = (x, k, titulo, rol) => `<p class="rel">${aLectura(lecturaDe[k], titulo)}` +
+  `${rol ? ` <span class="nota">(${rol})</span>` : ''}${x.rel?.[k] ? `. ${x.rel[k]}` : ''}</p>`;
+// dónde más está un Nombre: su número en cada una de las otras tablillas, o que no cabe en ella
+function enTablillas(x) {
+  const otras = (x.en || []).filter(([k]) => k !== ID);
+  return `<h3>En las otras tablillas</h3><div class="cruces">` + otras.map(([k, t, i]) =>
+    `<a class="cruce" href="?${k === 'principal' ? '' : `t=${k}&`}${t}=${i}">${TABLILLAS[k].corto}` +
+    `<span class="nota">${t === 'n' ? ` · n.º ${i}` : ' · no cabe'}</span></a>`).join('') + '</div>' +
+    (x.predomina || TABULA.cuadrantes ? '' : '<p class="datos">En ninguna de las de los elementos: sus letras empatan.</p>');
+}
 // las letras del Nombre con su elemento (al-Būnī, capítulo 8) y lo que sus cualidades dicen del Nombre
 const CUALIDADES = {fuego: 'cálido y seco', aire: 'cálido y húmedo', agua: 'frío y húmedo', tierra: 'frío y seco'};
 function lasLetras(x) {
@@ -176,8 +207,8 @@ const chip = (k, texto, cuenta, marca) =>
 function ponerFiltros() {
   filtros.hidden = estado.modo === 'lecturas';
   filtros.innerHTML = estado.modo === 'lecturas' ? '' : estado.modo === 'colores'
-    ? COLORES.map((t, i) => chip(`c${i}`, t, cuantos(x => x.color === i), punto(i))).join('')
-    : TABULA.familias.map(f => chip(`f:${f}`, f, cuantos(x => x.familia === f), figura(f))).join('') +
+    ? COLORES.map((t, i) => cuantos(x => x.color === i) ? chip(`c${i}`, etiqueta(i), cuantos(x => x.color === i), punto(i)) : '').join('')
+    : TABULA.familias.map(f => cuantos(x => x.familia === f) ? chip(`f:${f}`, f, cuantos(x => x.familia === f), figura(f)) : '').join('') +
       '<span class="corte"></span>' + chip('t:semejantes', 'con semejantes', cuantos(x => x.grupo), '') +
       chip('t:unicos', 'únicos', cuantos(x => !x.grupo), '');
 }
@@ -191,11 +222,13 @@ function aplicarFiltros() {
 // como en las láminas XVI–XIX
 function ponerLista() {
   if (estado.modo === 'colores') {
-    lista.innerHTML = nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('') +
-      `<li class="cabeza">Los ${TABULA.fuera.length} que no caben</li><li class="aviso">Desde ninguna casilla encontraron un ` +
-      `camino de vecinas libres o con su misma letra, y no se leen en la tablilla ni por casualidad. Todos están en la ` +
-      `Gran Tabla del capítulo 7. Junto a cada uno, la casilla que señala su valor.</li>` +
-      TABULA.fuera.map((x, i) => `<li>${filaFuera(i)}</li>`).join('');
+    // en las otras, primero la tablilla misma, que se abre en la ficha; al final, por apartados, los que no caben
+    lista.innerHTML = (ID === 'principal' ? '' : `<li><button type="button" class="titulo lectura" data-intro="1">` +
+      `${TABULA.titulo}<small>${TABULA.sub}</small></button></li>`) +
+      nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('') +
+      TABULA.fuera.map((x, i, f) => (i && f[i - 1].seccion === x.seccion ? '' : `<li class="cabeza">` +
+        `${TABULA.secciones[x.seccion].titulo}</li><li class="aviso">${TABULA.secciones[x.seccion].aviso}</li>`) +
+        `<li>${filaFuera(i)}</li>`).join('');
   } else if (estado.modo === 'lecturas') {
     // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta
     lista.innerHTML = TABULA.lecturas.map((s, i) => `<li><details name="lecturas"><summary class="cabeza">${s.titulo} ` +
@@ -205,6 +238,7 @@ function ponerLista() {
   } else {
     let h = '';
     for (const f of TABULA.familias) {
+      if (!cuantos(x => x.familia === f)) continue;  // en las pequeñas falta alguna familia
       h += `<li class="cabeza" data-miembros="${nombres.filter(x => x.familia === f).map(x => x.n)}">${figura(f)}` +
         `${f} <small>${cuantos(x => x.familia === f)}</small></li>`;
       TABULA.grupos.forEach((g, i) => {
@@ -241,27 +275,30 @@ document.getElementById('modos').addEventListener('click', e => {
   ponerLista();
 });
 
-document.getElementById('sub').textContent =
-  `${nombres.length} Nombres trazados sobre ${N * N} casillas, con la basmala alrededor`;
-document.getElementById('pie').textContent = `Cada Nombre es un camino de casilla en casilla; el banderín marca la letra ` +
-  `por la que empieza, y sus ecos, a trazos, son los otros sitios donde se lee. Dos Nombres que comparten casilla ` +
-  `nunca llevan el mismo color. Los ${TABULA.fuera.length} que no caben ` +
-  `en esta tablilla están en la Gran Tabla del capítulo 7. Las letras de cada Nombre se reparten entre los cuatro ` +
-  `elementos como en al-Būnī (capítulo 8); sus cualidades se leen con el Horologium Sapientiae (capítulos 10 a 12), ` +
-  `la Tetractys Causarum (libro V) y la Gramática sencilla (técnica 1). Lo propio de cada letra viene de la ciencia de las ` +
-  `letras: Sulamī, en Böwering (2012); Tustarī, en Garrido (2006), y al-Būnī, en Coullaut (2009).`;
+document.querySelector('h1').textContent = TABULA.titulo;
+document.getElementById('sub').textContent = TABULA.sub;
+document.getElementById('pie').textContent = TABULA.pie;
+if (ID !== 'principal') {
+  document.title = `Tabula Nominum · ${TABULA.titulo.toLowerCase()}`;
+  document.getElementById('tabla-titulo').textContent = `${TABULA.titulo}, con el camino de cada Nombre`;
+}
+document.querySelector('[data-modo=lecturas]').hidden = !TABULA.lecturas;
+// todas las tablillas, para pasar de una a otra
+document.getElementById('tablillas').innerHTML = Object.entries(TABLILLAS).map(([k, t]) =>
+  `<a href="?${k === 'principal' ? '' : `t=${k}`}"${k === ID ? ' aria-current="page"' : ''}>${t.corto}</a>`).join('');
 
 // ---- lo que se resalta: lo que está bajo el cursor; si no hay nada, lo fijado con un clic
 function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de semejantes o los únicos de una familia
   if (b.dataset.n) return {ns: [+b.dataset.n]};
   if (b.dataset.fuera) return {ns: [], fuera: +b.dataset.fuera, casilla: TABULA.fuera[b.dataset.fuera].rc};
+  if (b.dataset.intro) return {ns: [], intro: true};
   if (b.dataset.grupo) return {ns: TABULA.grupos[b.dataset.grupo - 1].nombres, grupo: +b.dataset.grupo};
   if (b.dataset.unicos) return {ns: unicos(b.dataset.unicos), unicos: b.dataset.unicos};
   const it = lectura(b.dataset.lectura)[1];
   return {ns: it.ns, lectura: b.dataset.lectura, ...(it.casilla && {casilla: it.casilla})};
 }
-const lectura = k => { const [i, j] = k.split('.'), s = TABULA.lecturas[i]; return [s, s.items[j]]; };
-const SELECCIONABLE = 'button[data-n], button[data-fuera], button[data-grupo], button[data-unicos], button[data-lectura]';
+const lectura = k => { const [i, j] = k.split('.'), s = PRINCIPAL.lecturas[i]; return [s, s.items[j]]; };
+const SELECCIONABLE = 'button[data-n], button[data-fuera], button[data-grupo], button[data-unicos], button[data-lectura], button[data-intro]';
 function vista() {
   if (estado.casilla) return {ns: pasan[estado.casilla] || [], casilla: estado.casilla};
   return estado.sobre || estado.fijo || {ns: []};
@@ -314,12 +351,17 @@ function rellenar(v) {
   if (v.fuera !== undefined) {
     const x = TABULA.fuera[v.fuera];
     ficha.innerHTML = `<div class="cab"><h2>${x.tr}</h2><span class="grande" lang="ar" dir="rtl">${x.ar}</span></div>` +
-      `<p>${x.glosa}</p>` + sentido(x) + `<h3>Fuera de la tablilla</h3><p class="datos">Valor ${x.valor}: señala la ` +
-      `${x.senala}, marcada. Desde ninguna casilla encontró un camino; está en la Gran Tabla del capítulo 7.</p>`;
+      `<p>${x.glosa}</p>` + sentido(x) + `<h3>Fuera de la tablilla</h3><p class="datos">Valor ${x.valor}` +
+      `${x.senala ? `: señala la ${x.senala}, marcada` : ''}. ${x.porque}</p>` + enTablillas(x);
+  } else if (v.intro) {
+    ficha.innerHTML = intro();
   } else if (v.lectura) {
     const [s, it] = lectura(v.lectura);
     ficha.innerHTML = `<div class="cab"><h2 class="recto">${it.titulo}</h2></div>` +
-      (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.nota ? `<p>${it.nota}</p>` : '') + `<p class="datos">${s.texto} (capítulo ${s.cap})</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
+      (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.nota ? `<p>${it.nota}</p>` : '') +
+      (tablillaDe[it.clave] ? `<p class="datos"><a class="enlace" href="?t=${tablillaDe[it.clave]}">La tablilla de ` +
+        `${it.clave}</a>: sus ${TABLILLAS[tablillaDe[it.clave]].nombres.length} Nombres trazados juntos.</p>` : '') +
+      `<p class="datos">${s.texto} (capítulo ${s.cap})</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
       (it.fuera ? `<p class="datos">No caben en la tablilla:</p>` +
         it.fuera.map(i => filaFuera(i, it.papel?.[`f${i}`])).join('') : '') +
       (it.otros?.length ? `<p class="datos">No están en la lista: ` +
@@ -330,7 +372,7 @@ function rellenar(v) {
       `<span class="grande" lang="ar">${TABULA.tablilla[r][c]}</span></div>` + (ns.length
         ? `<p class="datos">${ns.length === 1 ? 'La escribe un Nombre' : `La comparten ${ns.length} Nombres`}:</p>` +
           ns.map(n => fila(porN[n])).join('')
-        : `<p class="datos">Ningún Nombre pasa por ella: su letra la pone la regla 5, con el alfabeto.</p>`);
+        : `<p class="datos">${TABULA.vacia}</p>`) + (TABULA.cuadrantes ? sumas(casilla) : '');
   } else if (v.grupo) {
     const f = TABULA.grupos[v.grupo - 1].familia;
     ficha.innerHTML = `<div class="cab">${sello(porN[ns[0]], 56)}<h2>Grupo ${v.grupo} de semejantes</h2></div>` +
@@ -344,7 +386,7 @@ function rellenar(v) {
     const x = porN[ns[0]];
     ficha.innerHTML = `<div class="cab">${sello(x, 56)}<span class="num">${x.n}</span><h2>${x.tr}</h2>` +
       `<span class="grande" lang="ar" dir="rtl">${x.ar}</span></div><p>${x.glosa}</p>` + sentido(x) +
-      `<h3>En la tablilla</h3><p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
+      `<h3>En la tablilla${x.elemento ? ` ${DEL[x.elemento]}` : ''}</h3><p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
       `${coord(x.camino.at(-1))}</p>` +
       `<p class="datos">${figura(x.familia)} Sello: ${UNA[x.familia]}, ` + (x.grupo
         ? `del <button type="button" class="enlace" data-grupo="${x.grupo}">grupo ${x.grupo}</button> de semejantes` +
@@ -354,11 +396,31 @@ function rellenar(v) {
         `camino: sus ecos, a trazos.` : 'No se lee fuera de su camino.'}</p>` +
       relacionados('Se cruza con', x.toca) + relacionados('Vale lo mismo', parientes(x)) +
       relacionados('Su contrario', x.contrario ? [x.contrario] : []) +
-      (x.toca.length ? '' : `<p class="datos">No comparte casilla con ningún otro.</p>`);
+      (x.toca.length ? '' : `<p class="datos">No comparte casilla con ningún otro.</p>`) + enTablillas(x);
   } else {
-    ficha.innerHTML = `<p class="ayuda">Pasa el cursor por una casilla para ver qué Nombres la escriben, o por un ` +
-      `Nombre de la lista para seguir su camino y sus ecos. Un clic lo deja fijo; otro clic o Esc lo suelta.</p>`;
+    ficha.innerHTML = (ID === 'principal' ? '' : intro()) + `<p class="ayuda">Pasa el cursor por una casilla para ver ` +
+      `qué Nombres la escriben, o por un Nombre de la lista para seguir su camino y sus ecos. Un clic lo deja fijo; otro ` +
+      `clic o Esc lo suelta.</p>`;
   }
+}
+
+// lo que es la tablilla: de una planetaria, el significado de su planeta (el de la lectura del cielo) y cómo se hizo
+function intro() {
+  const k = TABULA.clave && lecturaDe[TABULA.clave];
+  return `<div class="cab"><h2 class="recto">${TABULA.titulo}</h2></div>` +
+    (k ? `<div class="significado">${lectura(k)[1].largo}</div>` : '') + TABULA.intro +
+    (k ? `<p class="datos">${aLectura(k, `Sus Nombres en la tablilla de 19 × 19`)}</p>` : '');
+}
+
+// en las de los elementos: el valor de la letra y lo que suman su fila y su columna, en su tablilla y en la grande
+function sumas([r, c]) {
+  const L = TABULA.mitad, v = (i, j) => TABULA.abjad[TABULA.tablilla[i][j]], suma = a => a.reduce((s, n) => s + n, 0);
+  const r0 = r - r % L, c0 = c - c % L, e = TABULA.cuadrantes[r0 / L][c0 / L];
+  const fila = [...Array(L)].map((_, k) => v(r, c0 + k)), col = [...Array(L)].map((_, k) => v(r0 + k, c));
+  const filaG = [...Array(N)].map((_, k) => v(r, k)), colG = [...Array(N)].map((_, k) => v(k, c));
+  return `<p class="datos">Su letra vale ${v(r, c)}. En la tablilla ${DEL[e]}, su fila suma ${fila.join(' + ')} = ` +
+    `${suma(fila)}, y su columna, ${col.join(' + ')} = ${suma(col)}. En la grande, la fila y la columna suman ` +
+    `${suma(filaG)} y ${suma(colG)}.</p>`;
 }
 
 const parientes = x => nombres.filter(y => y.valor === x.valor && y.n !== x.n).map(y => y.n);
@@ -429,3 +491,8 @@ paso.addEventListener('input', () => { parar(); trazar(+paso.value); });
 const solo = document.getElementById('solo');
 solo.addEventListener('click', () => solo.setAttribute('aria-pressed', svg.classList.toggle('solo-letras')));
 trazar(nombres.length);
+
+// lo que el enlace pide dejar fijo al abrir
+if (porN[Q.get('n')]) fijar({ns: [+Q.get('n')]});
+else if (TABULA.fuera[Q.get('f')]) fijar(seleccion({dataset: {fuera: Q.get('f')}}));
+else if (ID === 'principal' && Q.get('l')?.includes('.')) fijar(seleccion({dataset: {lectura: Q.get('l')}}));

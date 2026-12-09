@@ -19,7 +19,8 @@
   --umbra: 60 40 20;  /* el color de las sombras */
   --sombra: 0 1px 2px rgb(var(--umbra) / .12), 0 14px 40px -14px rgb(var(--umbra) / .35);
   --fondo: radial-gradient(ellipse at 50% 0%, #f8f3e8 0%, var(--papel) 55%, #e4d9c2 100%);
-  --mezcla: multiply;  /* los caminos que se cruzan se oscurecen; en el tema oscuro, se aclaran */
+  --mezcla: multiply;
+  --vacia: color-mix(in srgb, var(--regla) 55%, var(--hoja));  /* las casillas sombreadas de las otras tablillas */  /* los caminos que se cruzan se oscurecen; en el tema oscuro, se aclaran */
   /* los cinco colores de los caminos (Okabe-Ito: se distinguen también con daltonismo) */
   --c0: #0072b2;
   --c1: #d55e00;
@@ -48,6 +49,7 @@
   --sombra: 0 1px 2px rgb(var(--umbra) / .4), 0 14px 40px -14px rgb(var(--umbra) / .8);
   --fondo: radial-gradient(ellipse at 50% 0%, #241f19 0%, var(--papel) 55%, #0b0907 100%);
   --mezcla: screen;
+  --vacia: #14110d;
   color-scheme: dark;
 }
 
@@ -71,6 +73,12 @@ button, .casillas rect { touch-action: manipulation; -webkit-tap-highlight-color
 .rubrica { margin: 0; color: var(--rojo); font-variant: small-caps; letter-spacing: .3em; font-size: 1rem; }
 h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2.7rem); line-height: 1.15; }
 .sub { margin: 0; color: var(--tinta-2); font-style: italic; font-size: .95rem; }
+/* las tablillas: la de 19 × 19, las planetarias, la de la Unión y las de los elementos */
+.tablillas { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem .35rem; max-width: 48rem; margin: .7rem auto 0; }
+.tablillas a { padding: .05rem .65rem .12rem; border: 1px solid var(--regla); border-radius: 999px; background: var(--hoja);
+  color: var(--tinta-2); font-size: .88rem; text-decoration: none; white-space: nowrap; }
+.tablillas a[aria-current] { background: var(--tinta); border-color: var(--tinta); color: var(--hoja); }
+.tablillas a:focus-visible { outline: 2px solid var(--rojo); outline-offset: 1px; }
 
 /* ---- la lámina: en el móvil, fija arriba mientras la lista corre por debajo */
 .obra { padding-bottom: 1rem; }
@@ -89,6 +97,10 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 .campo { fill: var(--hoja); }
 .rejilla line { stroke: var(--regla); stroke-width: .8; }
 .borde { fill: none; stroke: var(--tinta); stroke-width: 1.4; }
+.sombra { fill: var(--vacia); }
+.cuadrantes line { stroke: var(--tinta); stroke-width: 2.6; }
+.cuadrantes text { font-family: var(--latin); font-size: 21px; letter-spacing: .25em; text-transform: uppercase; fill: var(--c);
+  text-anchor: middle; dominant-baseline: central; }
 .basmala text { font-family: var(--arabe); font-size: 26px; fill: var(--rojo); text-anchor: middle; dominant-baseline: central; }
 .numeros text { font-family: var(--latin); font-variant-numeric: lining-nums; font-size: 16px; fill: var(--tinta-3); text-anchor: middle; dominant-baseline: central; }
 .numeros .nfila { text-anchor: end; }
@@ -214,6 +226,7 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 .elem b { font-family: var(--arabe); font-weight: 400; font-size: 1.45rem; line-height: 1.5; }
 .elem small { color: var(--tinta-2); font-size: .78rem; line-height: 1; font-family: var(--latin); }
 .cruces { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .3rem; }
+a.cruce { text-decoration: none; color: var(--tinta); }
 .cruce {
   font: inherit; font-size: .9rem; display: inline-flex; align-items: center; gap: .3rem;
   border: 1px solid var(--regla); background: none; border-radius: 999px; padding: .3rem .7rem .35rem .5rem;
@@ -276,7 +289,8 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 /* con cursor: lo que está debajo se resalta */
 @media (hover: hover) {
   .casillas rect:hover { fill: color-mix(in srgb, var(--rojo) 7%, transparent); stroke: var(--rojo); stroke-width: 1; }
-  button.fila:hover, .titulo:hover, summary.cabeza:hover, .cruce:hover, #play:hover, #solo[aria-pressed=false]:hover, .tema:hover { background: var(--realce); }
+  button.fila:hover, .titulo:hover, summary.cabeza:hover, .cruce:hover, #play:hover, #solo[aria-pressed=false]:hover, .tema:hover,
+  .tablillas a:not([aria-current]):hover { background: var(--realce); }
 }
 
 /* el móvil apaisado: la tablilla a la izquierda, a toda la altura, y el índice a la derecha */
@@ -285,6 +299,8 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
   .rubrica { font-size: .85rem; }
   h1 { font-size: 1.35rem; }
   .sub { display: none; }
+  .tablillas { margin-top: .35rem; }
+  .tablillas a { font-size: .8rem; }
   .ficha { max-height: 70vh; max-height: 70dvh; }
   .obra { display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: start; }
   .lamina { width: 100vh; width: 100dvh; box-shadow: 8px 0 18px -12px rgb(var(--umbra) / .5); }
