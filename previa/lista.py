@@ -205,6 +205,10 @@ def CIFRAS(P):
     primo = lambda k: k > 1 and all(k % i for i in range(2, int(k ** .5) + 1))
     AGRIPPA = [[4, 14, 15, 1], [9, 7, 6, 12], [5, 11, 10, 8], [16, 2, 3, 13]]           # Agrippa, II, 22
     BUNI = [[25, 45, 47, 19], [35, 31, 29, 41], [27, 39, 37, 33], [49, 21, 23, 43]]     # Coullaut, 2009, p. 879
+    rz = open(os.path.join(AQUI, 'raices.js'), encoding='utf-8').read()   # la capa de raíces (raices.py va antes)
+    RZ = json.loads(rz[rz.index('=') + 1:rz.rindex(';')])
+    leidas = len(RZ['raices'])
+    pct = round(100 * sum(x['v'] for x in RZ['raices']) / RZ['veces_total'])
     return {
         'extremos': ([min(v, key=v.get), min(v.values()), max(v, key=v.get), max(v.values())], ['al-Aḥad', 13, 'Ḏū l-Faḍl', 1647]),
         'suma': (sum(v.values()), 61290),
@@ -228,6 +232,8 @@ def CIFRAS(P):
         'esquinas': ([f(0, P['lado'] - 1), f(P['lado'] - 1, P['lado'] - 1), f(0, 0), f(P['lado'] - 1, 0)],
                      [('ح', ['al-Ḥayy']), ('د', ['al-Wadūd']), ('ر', ['al-Rafīʿ']), ('د', ['al-Muqaddir', 'al-Qādir'])]),
         'centro': (f(9, 9), ('س', ['al-Samīʿ'])),
+        'raices': ([leidas, RZ['total'], pct, RZ['testigo']['n'], RZ['testigo']['media'], RZ['testigo']['mayores']],
+                   [912, 1608, 70, 200, 836, 2]),
         'seis': (sorted(sorted(g) for g in pasan.values() if len(g) == 6),
                  sorted(sorted(g) for g in [['al-Ḥakīm', 'al-Ḥamīd', 'al-Mubdiʾ', 'al-Muḥīṭ', 'al-Wakīl', 'al-Wālī'],
                                             ['al-Ḥannān', 'al-Mannān', 'al-Matīn', 'al-Muhaymin', 'al-Muʾmin', 'al-Māniʿ']])),

@@ -134,7 +134,12 @@ document.addEventListener('click', e => {
 });
 
 const Q = new URLSearchParams(location.search);
-if (Q.get('r') && porRaiz[Q.get('r')]) abrirRaiz(porRaiz[Q.get('r')]);
+const pedida = (Q.get('r') || '').replace(/[\s\u064b-\u0652]/g, '');   // «ر ح م» o «رحم»; sin vocales
+if (pedida && porRaiz[pedida]) abrirRaiz(porRaiz[pedida]);
+else if (pedida) document.getElementById('ficha').innerHTML = `<article id="ficha-vacia" class="ficha-raiz"><p class="datos">` +
+  `La raíz <bdi lang="ar">${esc(pedida)}</bdi> no se lee en la tablilla: ningún camino de tres casillas vecinas la deletrea. ` +
+  `Pasa con varias raíces de los Nombres: las de letra doble se escriben con una sola (<bdi lang="ar">ر ب ب</bdi> en <i>al-Rabb</i>), ` +
+  `y las de letra débil, con otra (<bdi lang="ar">ج و ب</bdi> en <i>al-Muŷīb</i>, que lleva <bdi lang="ar">ي</bdi>).</p></article>`;
 else if (Q.get('c')) {
   const [f, k] = Q.get('c').split('·').map(Number);
   if (f >= 1 && f <= L && k >= 1 && k <= L) abrirCasilla((f - 1) * L + (L - k));

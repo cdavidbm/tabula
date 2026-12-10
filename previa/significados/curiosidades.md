@@ -76,3 +76,7 @@ En la casilla del centro, la 10·10, hay una <bdi lang="ar">س</bdi>, y solo pas
 ## seis · Los dos nudos de seis
 
 Por dos casillas pasan seis Nombres. En la 11·9, una <bdi lang="ar">ن</bdi>: *al-Muʾmin*, *al-Muhaymin*, *al-Mannān*, *al-Ḥannān*, *al-Māniʿ* y *al-Matīn*, los que dan seguridad, custodian, dan, se enternecen, defienden y dan firmeza. En la 8·3: *al-Ḥakīm*, *al-Ḥamīd*, *al-Mubdiʾ*, *al-Muḥīṭ*, *al-Wakīl* y *al-Wālī*.
+
+## raices · El Corán en la tablilla
+
+Además de los Nombres, en la tablilla se leen, de casilla en casilla como en una sopa de letras, 912 de las 1608 raíces de tres letras del Corán, y juntas suman el 70 % de las veces que aparece una raíz en el libro. Parecería que el Corán entero cupiera en 361 letras. La combinatoria lo explica casi todo: hay unos veinte mil caminos de tres casillas para poco más de mil seiscientas raíces, y 200 tablillas con las mismas letras barajadas leen 836 de media; solo 2 llegan a tantas. Lo que sobra viene de que la tablilla está hecha de Nombres, que son palabras del Corán. <a href="raices.html">La capa de raíces</a> deja recorrerlas una por una.

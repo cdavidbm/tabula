@@ -44,6 +44,9 @@ def main():
                     n = len(re.findall(r'class="raiz-casilla"', dom))
                     bien = bien and n == len(por_celda.get(que[1], ()))
                     detalle += f', {n} raíces en la casilla (esperadas {len(por_celda.get(que[1], ()))})'
+                if q == '?r=xyz':   # una raíz que no se lee: lo dice
+                    bien = bien and 'id="ficha-vacia"' in dom
+                    detalle += ', avisa que no se lee' if 'id="ficha-vacia"' in dom else ', NO avisa'
                 print(f"{'ok ' if bien else 'MAL'} raices.html{q}: {detalle}, errores {errores[:2]}")
                 if not bien:
                     fallos.append(q)
