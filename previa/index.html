@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabula Nominum · la tablilla de los Nombres</title>
+<link rel="stylesheet" href="estilo.css">
+<script>/* el tema, antes de pintar: el elegido o, si no, el del sistema */
+try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); } catch (e) {}</script>
+</head>
+<body>
+<header class="cabecera">
+  <button type="button" class="tema" id="tema" aria-label="Tema oscuro" aria-pressed="false"></button>
+  <p class="rubrica">Tabula Nominum</p>
+  <h1>La tabla de los Nombres de Dios</h1>
+  <p class="sub" id="sub"></p>
+  <p class="sub"><a href="nombres.html" style="color: var(--rojo)">La lista de los Nombres, por categorías</a></p>
+  <nav class="tablillas" id="tablillas" aria-label="Las tablillas"></nav>
+</header>
+<main class="obra">
+  <figure class="lamina">
+    <svg id="tabla" role="img" aria-labelledby="tabla-titulo"><title id="tabla-titulo">La tabla principal, lado A, con la basmala alrededor y el camino de cada Nombre</title></svg>
+    <div class="trazado">
+      <button type="button" id="play" aria-label="Trazar los Nombres uno tras otro">▶</button>
+      <input type="range" id="paso" min="0" step="1" aria-label="Nombres trazados">
+      <span id="paso-txt" aria-live="polite"></span>
+      <button type="button" id="solo" aria-pressed="false" title="Los caminos aparecen al pasar por una letra">Solo letras</button>
+    </div>
+    <div id="globo" class="globo" hidden></div>
+  </figure>
+  <aside class="indice">
+    <p class="ayuda-tactil">Toca una casilla o un Nombre para verlo; tócalo otra vez para soltarlo.</p>
+    <div class="modos" id="modos" role="group" aria-label="Navegar">
+      <button type="button" data-modo="colores" aria-pressed="true">Por color</button>
+      <button type="button" data-modo="sellos" aria-pressed="false">Por sello</button>
+      <button type="button" data-modo="lecturas" aria-pressed="false">Lecturas</button>
+    </div>
+    <div class="filtros" id="filtros" role="group" aria-label="Mostrar u ocultar caminos"></div>
+    <section class="ficha" id="ficha-caja">
+      <div class="asa">
+        <button type="button" class="ampliar" aria-label="Ampliar o reducir la ficha" aria-expanded="false"></button>
+        <button type="button" class="cerrar" aria-label="Cerrar la ficha">×</button>
+      </div>
+      <div id="ficha" aria-live="polite"></div>
+    </section>
+    <ol class="lista" id="lista" aria-label="Los Nombres trazados"></ol>
+  </aside>
+</main>
+<footer class="pie" id="pie"></footer>
+<script src="datos.js"></script>
+<script src="tabla.js"></script>
+</body>
+</html>

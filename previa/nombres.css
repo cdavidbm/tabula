@@ -1,0 +1,76 @@
+/* La lista de los Nombres (nombres.html). Usa las variables, las fuentes y la cabecera de estilo.css. Móvil primero. */
+.pagina-lista .bajada { margin: .2rem auto 0; max-width: 40rem; color: var(--tinta-2); font-style: italic; }
+.pagina-lista .bajada a, .listado a { color: var(--rojo); }
+
+.vistas { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem; margin: .9rem auto 0; max-width: 60rem; }
+.vistas button {
+  font: inherit; font-size: .95rem; padding: .3rem .75rem; border: 1px solid var(--regla); border-radius: 999px;
+  background: var(--hoja); color: var(--tinta); cursor: pointer;
+}
+.vistas button[aria-pressed=true] { background: var(--rojo); border-color: var(--rojo); color: var(--hoja); }
+.vistas button:focus-visible { outline: 2px solid var(--rojo); outline-offset: 2px; }
+
+.listado { max-width: 46rem; margin: 0 auto; padding: .5rem .8rem 3rem; overflow-wrap: anywhere; }
+.nota-sistema { color: var(--tinta-2); font-style: italic; text-align: center; }
+/* los grupos, en acordeón: el título es el resumen del <details> */
+details.grupo { border-bottom: 1px solid var(--regla); }
+details.grupo > summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: .5rem; padding: .5rem .2rem; }
+details.grupo > summary::-webkit-details-marker { display: none; }
+details.grupo > summary::before { content: '▸'; color: var(--rojo); transition: transform .15s; flex: none; }
+details.grupo[open] > summary::before { transform: rotate(90deg); }
+details.grupo > summary:hover h2 { color: var(--rojo); }
+details.grupo > summary:focus-visible { outline: 2px solid var(--rojo); outline-offset: 2px; }
+details.grupo[open] { padding-bottom: .8rem; }
+.grupo h2 { font-weight: 400; font-size: 1.3rem; margin: 0; }
+.grupo h2 .cuantos { color: var(--tinta-3); font-size: .9rem; }
+.texto-grupo { color: var(--tinta); margin-bottom: .6rem; }
+.aparte { color: var(--tinta-2); font-size: .9rem; font-style: italic; }
+
+.entrada {
+  background: var(--hoja); border: 1px solid var(--regla); border-radius: 6px; box-shadow: var(--sombra);
+  padding: .6rem .8rem .5rem; margin: .6rem 0; scroll-margin-top: 1rem;
+}
+.entrada:target { outline: 2px solid var(--rojo); }
+.entrada.propuesta { border-style: dashed; }
+.cabeza-nombre { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .6rem; }
+.cabeza-nombre .num { color: var(--rojo); font-variant-numeric: lining-nums; min-width: 2ch; }
+.cabeza-nombre .ar { font-family: var(--arabe); font-size: 1.5rem; line-height: 1.4; }
+.cabeza-nombre .tr { flex: 1 1 12rem; }
+.sigilo { flex: none; margin-left: auto; max-width: 9rem; height: auto; }
+.nota-grupo { margin: .2rem 0; font-size: .92rem; color: var(--tinta-2); }
+.entrada.propuesta .nota-grupo::before { content: 'propuesta · '; color: var(--rojo); font-variant: small-caps; }
+.datos { margin: .15rem 0; font-size: .9rem; color: var(--tinta-2); }
+.dato { display: inline; }
+.dato + .dato::before { content: ' · '; color: var(--tinta-3); }
+.dato [lang=ar] { font-family: var(--arabe); color: var(--tinta); }
+.camino { font-size: .85rem; }
+.significado summary { cursor: pointer; color: var(--rojo); font-size: .92rem; }
+.significado p, .significado li { font-size: .95rem; }
+.ver { margin: .2rem 0 0; text-align: right; font-size: .9rem; }
+
+/* las letras: barras horizontales finas, extremo redondeado, 2 px de aire entre filas (skill dataviz) */
+:root { --barra: #a8432f; }
+:root[data-tema=oscuro] { --barra: #d9735f; }
+.graficos { display: grid; gap: 1.5rem; margin: 1rem 0; }
+.grafico { margin: 0; }
+.grafico figcaption { font-size: .95rem; color: var(--tinta-2); margin-bottom: .4rem; }
+.fila-letra { display: grid; grid-template-columns: 2rem 1fr; align-items: center; margin-bottom: 2px; }
+.fila-letra .letra { font-family: var(--arabe); font-size: 1.15rem; line-height: 1.3; text-align: center; color: var(--tinta); }
+.pista { display: flex; align-items: center; gap: .35rem; }
+.barra { display: block; height: 14px; background: var(--barra); border-radius: 0 4px 4px 0; min-width: 2px; }
+.cifra { font-size: .85rem; color: var(--tinta-2); font-variant-numeric: tabular-nums; }
+.tabla-letras { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; font-size: .95rem; }
+.tabla-letras caption { color: var(--tinta-2); font-style: italic; margin-bottom: .3rem; }
+.tabla-letras th, .tabla-letras td { padding: .15rem .4rem; border-bottom: 1px solid var(--regla); text-align: right; }
+.tabla-letras td[lang=ar] { font-family: var(--arabe); font-size: 1.15rem; text-align: center; }
+.tabla-letras th:nth-child(3), .tabla-letras td:nth-child(3) { text-align: left; }
+
+/* las curiosidades */
+.entrada-curiosidades { color: var(--tinta-2); font-style: italic; margin: 1rem 0; }
+.curiosidad h2 { font-size: 1.2rem; }
+.curiosidad bdi[lang=ar] { font-family: var(--arabe); font-size: 1.15em; white-space: nowrap; }
+
+@media (min-width: 700px) {
+  .graficos { grid-template-columns: 1fr 1fr; }
+  .listado { padding: .5rem 1.5rem 3rem; }
+}
