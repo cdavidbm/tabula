@@ -110,13 +110,13 @@ function grupos(s) {
 // las letras: dos gráficos de barras (uno por cuenta, cada uno con su escala) y la tabla con todas las cifras
 function barras(titulo, cuenta, total) {
   const orden = Object.keys(cuenta).sort((a, b) => cuenta[b] - cuenta[a] || LISTA.letras.orden.indexOf(a) - LISTA.letras.orden.indexOf(b));
-  const max = cuenta[orden[0]], marcadas = new Set([...orden.slice(0, 3), ...orden.slice(-3)]);
+  const max = cuenta[orden[0]];
   const filas = orden.map(l => {
     const pc = (100 * cuenta[l] / total).toLocaleString('es', {maximumFractionDigits: 1});
     return `<div class="fila-letra" title="${l} · ${cuenta[l]} de ${total} (${pc} %)">` +
       `<span class="letra" lang="ar">${l}</span>` +
       `<span class="pista"><span class="barra" style="width: ${(86 * cuenta[l] / max).toFixed(1)}%"></span>` +
-      `${marcadas.has(l) ? `<span class="cifra">${cuenta[l]}</span>` : ''}</span></div>`;
+      `<span class="cifra">${cuenta[l]}</span></span></div>`;
   }).join('');
   return `<figure class="grafico"><figcaption>${titulo}</figcaption>${filas}</figure>`;
 }
@@ -132,10 +132,18 @@ function letras() {
     `y las que menos, ${y(menos(T))} (${T[menos(T)[0]]}). En las 673 letras de los 156 Nombres, la que más es ${y([n[0]])} ` +
     `(${N[n[0]]}), y la que menos, ${y(menos(N))} (${N[menos(N)[0]]}). ` +
     `${faltan.length ? 'Faltan en la tablilla ' + y(faltan) + '.' : 'Las veintiocho letras están en la tablilla.'}</p>`;
-  const tabla = `<table class="tabla-letras"><caption>Las veintiocho letras en el orden del <i>abŷad</i></caption>` +
-    `<thead><tr><th>Letra</th><th>Valor</th><th>Elemento</th><th>En la tablilla</th><th>En los Nombres</th></tr></thead><tbody>` +
-    Le.orden.map(l => `<tr><td lang="ar">${l}</td><td>${Le.valor[l]}</td><td>${esc(Le.elemento[l] || '')}</td>` +
-      `<td>${T[l] || 0}</td><td>${N[l] || 0}</td></tr>`).join('') + '</tbody></table>';
+  // la tabla, por elementos (el reparto de al-Būnī: siete letras cada uno, en orden abjad), con lo que pesa cada uno
+  const pc = (k, t) => (100 * k / t).toLocaleString('es', {maximumFractionDigits: 1}) + ' %';
+  const tabla = `<table class="tabla-letras"><caption>La carga de cada elemento: sus siete letras, en la tablilla y en los ` +
+    `Nombres</caption><thead><tr><th>Letra</th><th>Valor</th><th>En la tablilla</th><th>En los Nombres</th></tr></thead>` +
+    ['fuego', 'aire', 'agua', 'tierra'].map(e => {
+      const ls = Le.orden.filter(l => Le.elemento[l] === e);
+      const st = ls.reduce((a, l) => a + (T[l] || 0), 0), sn = ls.reduce((a, l) => a + (N[l] || 0), 0);
+      return `<tbody><tr class="subtotal"><th scope="rowgroup">${e[0].toUpperCase() + e.slice(1)}</th><td></td>` +
+        `<td>${st} <span class="pc">${pc(st, 361)}</span></td><td>${sn} <span class="pc">${pc(sn, 673)}</span></td></tr>` +
+        ls.map(l => `<tr><td lang="ar">${l}</td><td>${Le.valor[l]}</td><td>${T[l] || 0}</td><td>${N[l] || 0}</td></tr>`).join('') +
+        '</tbody>';
+    }).join('') + '</table>';
   return resumen + `<div class="graficos">${barras('En las casillas de la tablilla (361)', T, 361)}` +
     `${barras('En las letras de los Nombres (673)', N, 673)}</div>` + tabla;
 }

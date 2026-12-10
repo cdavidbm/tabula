@@ -63,7 +63,9 @@ details.grupo[open] { padding-bottom: .8rem; }
 .tabla-letras caption { color: var(--tinta-2); font-style: italic; margin-bottom: .3rem; }
 .tabla-letras th, .tabla-letras td { padding: .15rem .4rem; border-bottom: 1px solid var(--regla); text-align: right; }
 .tabla-letras td[lang=ar] { font-family: var(--arabe); font-size: 1.15rem; text-align: center; }
-.tabla-letras th:nth-child(3), .tabla-letras td:nth-child(3) { text-align: left; }
+.tabla-letras .subtotal th, .tabla-letras .subtotal td { padding-top: .8rem; border-bottom: 1px solid var(--tinta-3); font-weight: 600; }
+.tabla-letras .subtotal th { text-align: left; color: var(--rojo); font-weight: 400; font-size: 1.05rem; }
+.tabla-letras .pc { color: var(--tinta-2); font-weight: 400; font-size: .85rem; }
 
 /* las curiosidades */
 .entrada-curiosidades { color: var(--tinta-2); font-style: italic; margin: 1rem 0; }

@@ -56,6 +56,10 @@ def main(pedidas):
                         and pl == plegables(esperado) and abiertos == 0)
                 if v in ('alfabetico', 'xyz', 'valor', 'letras_n'):
                     bien = bien and n == 156
+                if v == 'letras':   # una cifra en cada barra (28 por gráfico) y la tabla por elementos, con su subtotal
+                    cifras, sub = len(re.findall(r'class="cifra"', dom)), len(re.findall(r'class="subtotal"', dom))
+                    bien = bien and cifras == 56 and sub == 4
+                    print(f'    letras: {cifras} cifras en las barras, {sub} subtotales por elemento')
                 print(f"{'ok ' if bien else 'MAL'} {v}: {n} Nombres, {pl} plegables ({abiertos} abiertos), vista {activo}, ids repetidos {ids[:3]}, errores {errores[:2]}")
                 if not bien:
                     fallos.append(v)
