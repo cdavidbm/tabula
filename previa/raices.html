@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabula Nominum · las raíces del Corán en la tablilla</title>
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="nombres.css">
+<link rel="stylesheet" href="raices.css">
+<script>/* el tema, antes de pintar: el elegido o, si no, el del sistema */
+try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); } catch (e) {}</script>
+</head>
+<body class="pagina-lista pagina-raices">
+<header class="cabecera">
+  <button type="button" class="tema" id="tema" aria-label="Tema oscuro" aria-pressed="false"></button>
+  <p class="rubrica">Tabula Nominum</p>
+  <h1>Las raíces del Corán en la tablilla</h1>
+  <p class="bajada">Otra capa de la misma tablilla: las raíces de tres letras del Corán que se leen en ella, de casilla en
+    casilla, como en una sopa de letras. <a href="index.html">La tablilla</a> · <a href="nombres.html">La lista de los Nombres</a></p>
+</header>
+<main class="listado capa-raices">
+  <figure class="tablero">
+    <svg id="tablero" role="img" aria-label="La tablilla principal con sus 361 letras; toca una casilla para ver qué raíces pasan por ella"></svg>
+    <figcaption id="leyenda">Toca una casilla, o busca una raíz.</figcaption>
+  </figure>
+  <div class="buscar">
+    <label for="busca">Buscar una raíz, por sus letras o por su sentido</label>
+    <input id="busca" type="search" placeholder="رحم, misericordia, saber…" autocomplete="off" lang="es">
+    <div id="resultados" class="botones-raiz"></div>
+  </div>
+  <section id="ficha" aria-live="polite"></section>
+  <div id="listas"></div>
+</main>
+<script src="datos.js"></script>
+<script src="raices.js"></script>
+<script src="raices_vista.js"></script>
+</body>
+</html>

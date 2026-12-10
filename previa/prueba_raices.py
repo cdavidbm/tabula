@@ -1,0 +1,57 @@
+# Prueba de arte/raices.html en Chrome sin cabeza: carga sin errores, dibuja las 361 letras, abre una raíz con ?r= y una
+# casilla con ?c=, y lista las raíces en grupos plegables. Lo esperado sale de arte/raices.js.
+#   python3 arte/prueba_raices.py
+import json, os, re, sys, tempfile, subprocess, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from prueba_nombres import libre, abrir, AQUI
+
+
+def datos():
+    s = open(os.path.join(AQUI, 'raices.js'), encoding='utf-8').read()
+    return json.loads(s[s.index('=') + 1:s.rindex(';')])
+
+
+def main():
+    R = datos()
+    porR = {x['r']: x for x in R['raices']}
+    L = R['lado']
+    celda = lambda i: f'{i // L + 1}·{L - i % L}'
+    por_celda = {}
+    for x in R['raices']:
+        for lec in x['lec']:
+            for i in lec[:3]:
+                por_celda.setdefault(celda(i), set()).add(x['r'])
+    iniciales = {x['l'][0] for x in R['raices']}
+    casos = [('', None), ('?r=رحم', ('raiz', 'رحم')), ('?c=10·10', ('celda', '10·10')), ('?r=xyz', None)]
+    puerto, fallos = libre(), []
+    srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(puerto), '--bind', '127.0.0.1'], cwd=AQUI,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        time.sleep(1)
+        with tempfile.TemporaryDirectory() as perfil:
+            for q, que in casos:
+                dom, errores = abrir(f'http://127.0.0.1:{puerto}/raices.html{q}', perfil)
+                letras = len(re.findall(r'class="letra-casilla"', dom))
+                grupos = len(re.findall(r'<details class="grupo[ "]', dom))
+                bien = not errores and letras == L * L and grupos == 1 + len(iniciales)
+                detalle = f'{letras} letras, {grupos} grupos'
+                if que and que[0] == 'raiz':
+                    x = porR[que[1]]
+                    lecturas = len(re.findall(r'class="lectura[ "]', dom))
+                    bien = bien and lecturas == len(x['lec']) and x['s'] in dom and 'id="ficha-raiz"' in dom
+                    detalle += f', {lecturas} lecturas resaltadas (esperadas {len(x["lec"])})'
+                if que and que[0] == 'celda':
+                    n = len(re.findall(r'class="raiz-casilla"', dom))
+                    bien = bien and n == len(por_celda.get(que[1], ()))
+                    detalle += f', {n} raíces en la casilla (esperadas {len(por_celda.get(que[1], ()))})'
+                print(f"{'ok ' if bien else 'MAL'} raices.html{q}: {detalle}, errores {errores[:2]}")
+                if not bien:
+                    fallos.append(q)
+    finally:
+        srv.terminate()
+    print('todo bien' if not fallos else f'fallan: {fallos}')
+    return not fallos
+
+
+if __name__ == '__main__':
+    sys.exit(0 if main() else 1)
