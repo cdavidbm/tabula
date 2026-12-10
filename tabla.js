@@ -1,6 +1,6 @@
-// Una tablilla con el camino de cada Nombre: la de 19 × 19 o, con ?t=, una de las otras (las planetarias, la de los Nombres sin esfera,
-// las de los elementos, la Gran Tabla, el lado B de la principal y los veinticuatro solos). Lee TABLILLAS y TEXTOS (datos.js, lo escribe generar.py).
-// ?n=, ?f= y ?l= dejan fijo, al abrir, un Nombre, uno de los que no caben o (en la principal, por sus dos lados) una lectura.
+// Una tablilla con el camino de cada Nombre: la principal, de 19 × 19, o, con ?t=, una de las otras (las siete planetarias,
+// ?t=saturno…, y las cuatro de los elementos, ?t=fuego…). Lee TABLILLAS y TEXTOS (datos.js, lo escribe generar.py).
+// ?n= y ?l= dejan fijo, al abrir, un Nombre o una lectura de la principal.
 const Q = new URLSearchParams(location.search);
 const ID = Q.get('t') in TABLILLAS ? Q.get('t') : 'principal';
 const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
@@ -13,7 +13,7 @@ const T = 44, M = 24, X0 = B + M, FIN = X0 + NC * T, ANCHO = FIN + X0, ALTO = X0
 const PIEZAS = TABULA.piezas || [{r: 0, c: 0, lado: N}];
 const pieza = ([r, c]) => PIEZAS.find(p => r >= p.r && r < p.r + p.lado && c >= p.c && c < p.c + p.lado);
 const SEP = 5.5;  // separación entre los caminos que recorren el mismo tramo
-const COLORES = ['azul', 'bermellón', 'verde', 'rosa', 'ocre', 'gris', 'violeta'];  // gris y violeta, solo en la plena
+const COLORES = ['azul', 'bermellón', 'verde', 'rosa', 'ocre', 'gris', 'violeta'];  // gris y violeta, donde una casilla junta a más de cinco
 const etiqueta = i => TABULA.etiquetas?.[i] ?? COLORES[i];  // en las de los elementos, el color es el elemento
 const DEL = {fuego: 'del fuego', aire: 'del aire', agua: 'del agua', tierra: 'de la tierra'};
 const NS = 'http://www.w3.org/2000/svg';
@@ -53,7 +53,7 @@ el('rect', {x: 12, y: 12, width: ANCHO - 24, height: ALTO - 24, class: 'orla fin
 const marco = (p, clase, padre = svg) =>
   el('rect', {x: X0 + p.c * T, y: X0 + p.r * T, width: p.lado * T, height: p.lado * T, class: clase}, padre);
 for (const p of PIEZAS) marco(p, 'campo');
-// sombreadas: las vacías de las planetarias y las que llena el relleno en las de los elementos
+// sombreadas: las que llenan las letras del elemento en las de los elementos
 for (const [r, c] of TABULA.sombra || []) el('rect', {x: X0 + c * T, y: X0 + r * T, width: T, height: T, class: 'sombra'}, svg);
 const rejilla = el('g', {class: 'rejilla'}, svg);
 for (const p of PIEZAS) for (let i = 1; i < p.lado; i++) {
@@ -156,7 +156,7 @@ const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" st
 const filaFuera = (i, nota, x = TABULA.fuera[i]) => `<button type="button" class="fila fuera" data-fuera="${i}">` +
   `<span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
   `<span class="nota">· ${nota || x.nota || `valor ${x.valor}, señala la ${x.senala}`}</span></span></button>`;
-// la lectura de cada planeta y de cada carta, por su clave ('Sol', 'II'); son de la principal (el lado B tiene las suyas)
+// la lectura de cada planeta y de cada carta, por su clave ('Sol', 'II'); son de la principal
 const lecturaDe = {};
 PRINCIPAL.lecturas.forEach((s, i) => s.items.forEach((it, j) => { if (it.clave) lecturaDe[it.clave] = `${i}.${j}`; }));
 const tablillaDe = Object.fromEntries(Object.entries(TABLILLAS).filter(([, t]) => t.clave).map(([k, t]) => [t.clave, k]));
@@ -247,7 +247,7 @@ function ponerLista() {
   } else if (estado.modo === 'lecturas') {
     // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta
     lista.innerHTML = TABULA.lecturas.map((s, i) => `<li><details name="lecturas"><summary class="cabeza">${s.titulo} ` +
-      `<small>cap. ${s.cap} · ${s.items.length}</small></summary><ol>` +
+      `<small>${s.cap ? `cap. ${s.cap} · ` : ''}${s.items.length}</small></summary><ol>` +
       s.items.map((it, j) => `<li><button type="button" class="titulo lectura" data-lectura="${i}.${j}">` +
         `${it.titulo}${it.nota ? `<small>${it.nota}</small>` : ''}</button></li>`).join('') + '</ol></details></li>').join('');
   } else {
@@ -376,7 +376,7 @@ function rellenar(v) {
       (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.nota ? `<p>${it.nota}</p>` : '') +
       (tablillaDe[it.clave] ? `<p class="datos"><a class="enlace" href="?t=${tablillaDe[it.clave]}">La tablilla de ` +
         `${it.clave}</a>: sus ${TABLILLAS[tablillaDe[it.clave]].nombres.length} Nombres trazados juntos.</p>` : '') +
-      `<p class="datos">${s.texto} (capítulo ${s.cap})</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
+      `<p class="datos">${s.texto}${s.cap ? ` (capítulo ${s.cap})` : ''}</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
       (it.fuera ? `<p class="datos">No caben en la tablilla:</p>` +
         it.fuera.map(i => filaFuera(i, it.papel?.[`f${i}`])).join('') : '') +
       (it.otros?.length ? `<p class="datos">No están en la lista: ` +
@@ -513,19 +513,3 @@ trazar(nombres.length);
 if (porN[Q.get('n')]) fijar({ns: [+Q.get('n')]});
 else if (TABULA.fuera[Q.get('f')]) fijar(seleccion({dataset: {fuera: Q.get('f')}}));
 else if (TABULA.lecturas && Q.get('l')?.includes('.')) fijar(seleccion({dataset: {lectura: Q.get('l')}}));
-
-// las dos caras de la principal, A y B (la principal y el reverso del capítulo 16): «Dar la vuelta» pasa de una a otra, con lo
-// que esté fijo si está en la otra. La hoja se vuelve de arriba abajo, como al trasluz del capítulo 16
-const OTRA = {principal: 'lado-b', 'lado-b': 'principal'}[ID], vuelta = document.getElementById('vuelta');
-vuelta.hidden = !OTRA;
-if (OTRA) vuelta.title = OTRA === 'lado-b' ? 'Ver el lado B' : 'Ver el lado A';
-vuelta.addEventListener('click', () => {
-  const f = estado.fijo, x = f?.fuera !== undefined ? TABULA.fuera[f.fuera] : f?.ns.length === 1 && !f.lectura ? porN[f.ns[0]] : null;
-  const e = x?.en?.find(([k]) => k === OTRA), q = [OTRA === 'lado-b' && 't=lado-b', e && `${e[1]}=${e[2]}`].filter(Boolean);
-  const ir = () => location.assign(`?${q.join('&')}`);
-  if (quieto.matches) return ir();
-  try { sessionStorage.setItem('vuelta', '1'); } catch (err) {}
-  svg.classList.add('se-va');
-  setTimeout(ir, 280);
-});
-try { if (sessionStorage.getItem('vuelta')) { sessionStorage.removeItem('vuelta'); svg.classList.add('llega'); } } catch (err) {}

@@ -1562,6 +1562,8 @@ Tiene casi las letras de *al-Qādir*: donde aquel lleva una *alif* de fuego, est
 
 Sulamī hace de la ق la llave de cuatro Nombres y dice con ellos el poder sobre todas las cosas: Dios las estableció con su omnipotencia (*qudra*), de la raíz de este Nombre, y las enderezó con su fuerza (*quwwa*). La ي, que ocupa aquí el lugar de la alif de *al-Qādir*, lleva ese poder al siervo: es la de Dios que fortalece (*yuqawwimuka*) y ayuda. (Sulamī, en Böwering, pp. 362 y 364–365)
 
+- **Marte:** Es el Nombre de su complexión: Marte es el más seco de los planetas, y la sequedad «congela los líquidos», con lo que se realiza lo que el poder produce. Comparte raíz y entrada con *al-Qādir*, que porta el atributo cardinal del Poder.
+
 ## al-Mufḍil
 
 *Al-Mufḍil*, el que Favorece, prefiere a unos sobre otros: «Os he favorecido sobre los mundos». Solo Ibn Barraŷān lo cuenta entre los Nombres.
