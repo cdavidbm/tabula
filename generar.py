@@ -1,4 +1,5 @@
-# Datos de la visualización (index.html): lee ../build/tabula.json (la principal), ../build/septenario.json (las siete
+# Datos de la visualización (index.html): lee ../build/tabula.json (la principal), ../build/noventa.json (la de los 99 de
+# la tradición), ../build/septenario.json (las siete
 # planetarias) y ../build/elementos.json (las cuatro de los elementos). Da a cada Nombre un color de modo que dos Nombres
 # que comparten casilla nunca coincidan y dos que se tocan (casillas vecinas) coincidan lo menos posible, le añade lo que
 # se lee en él (sello, ecos, contrario, planeta, cartas) y arma las «lecturas» de la principal. Escribe datos.js:
@@ -29,7 +30,8 @@ assert len(nom) == len(LISTA) == 156 and not D['fuera'] and not D['alfabeto']
 
 def colores(cas, ncol=COLORES):
     """Un color por Nombre: compartir casilla pesa 1000 (no debe repetir color); cada contacto de vecindad, 1. Búsqueda
-    local desde 40 semillas: cada Nombre toma el color que menos choca con sus vecinos, hasta que nadie cambia."""
+    local desde 40 semillas: cada Nombre toma el color que menos choca con sus vecinos, hasta que nadie cambia. Si así
+    no se evita que dos Nombres que se cruzan compartan color, se prueba con un color más."""
     peso = {}
     for a, b in itertools.combinations(cas, 2):
         if cas[a] & cas[b]:
@@ -56,7 +58,10 @@ def colores(cas, ncol=COLORES):
         return sum(w for (a, b), w in peso.items() if col[a] == col[b]), col
 
     choques, col = min((colorear(s) for s in range(40)), key=lambda t: t[0])
-    assert all(col[a] != col[b] for (a, b), w in peso.items() if w == 1000), 'dos Nombres que se cruzan tienen el mismo color'
+    if any(col[a] == col[b] for (a, b), w in peso.items() if w == 1000):
+        # sin coloreo con esos colores (la de los 99): uno más, hasta los siete de tabla.js y estilo.css
+        assert ncol < 7, 'dos Nombres que se cruzan tienen el mismo color'
+        return colores(cas, ncol + 1)
     return col, choques, peso
 
 
@@ -297,6 +302,23 @@ def caminos_de(ns, grid):
 
 
 TABLILLAS = {'principal': datos}
+# la de los 99 de la tradición (la lista de al-Tirmiḏī con al-Aḥad), tras la principal
+NOV = json.load(open(os.path.join(BUILD, 'noventa.json'), encoding='utf-8'))
+L = NOV['lado']
+ns, grupos = caminos_de(NOV['nombres'], NOV['tablilla'])
+assert len(ns) == 99 and len({tuple(p) for x in ns for p in x['camino']}) == L * L
+TABLILLAS['noventa'] = {
+    'lado': L, 'basmala': [], 'tablilla': NOV['tablilla'], 'alfabeto': [], 'sombra': [],
+    'nombres': ns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': grupos, 'clave': None,
+    'corto': '99', 'titulo': 'La tablilla de los noventa y nueve',
+    'sub': f"Los 99 Nombres de la tradición en las {L * L} casillas de {L} × {L}, sin que sobre ninguna: "
+           f"{NOV['letras']} letras, {NOV['cruces']} casillas compartidas",
+    'vacia': 'Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.',
+    'intro': "<p>Los noventa y nueve Nombres de la lista más difundida, la de al-Tirmiḏī completada con <i>al-Aḥad</i> "
+             "(la de <i>Physicians of the Heart</i> con <i>al-Māŷid</i> en lugar de <i>al-Muʿṭī</i>), trazados con las "
+             f"reglas de la principal en la tablilla más pequeña en que caben todos sin que sobre ninguna casilla: {L} × {L}. "
+             f"{NOV['en_su_casilla']} parten de la casilla exacta de su valor.</p>",
+    'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + REGLAS_PIE + LETRAS_PIE}
 SEPT = json.load(open(os.path.join(BUILD, 'septenario.json'), encoding='utf-8'))['tablillas']
 for t in SEPT:
     L, n = t['lado'], t['nombre']
@@ -351,7 +373,7 @@ assert all(sum(e[0] in PLANETARIAS for e in v['en']) == bool(v['planeta']) for v
 assert all(sum(e[0] in CUATRO for e in v['en']) == bool(v['predomina']) for v in TEXTOS.values())      # y su elemento
 
 with open(os.path.join(AQUI, 'datos.js'), 'w', encoding='utf-8') as f:
-    f.write('// Generado por generar.py a partir de ../build/tabula.json, ../build/septenario.json y ../build/elementos.json: '
+    f.write('// Generado por generar.py a partir de ../build/tabula.json, noventa.json, septenario.json y elementos.json: '
             'no se edita a mano.\n')
     f.write('const TABLILLAS = ' + json.dumps(TABLILLAS, ensure_ascii=False) + ';\n')
     f.write('const TEXTOS = ' + json.dumps(TEXTOS, ensure_ascii=False) + ';\n')

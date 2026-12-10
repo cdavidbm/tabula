@@ -2189,6 +2189,8 @@ Ocho letras, con el fuego y la tierra igualados, tres y tres, y una de aire y ot
 
 El versículo de este Nombre dice que todo pasa y solo permanece la faz de tu Señor. La ج es en Sulamī la de la máxima «da este mundo y el otro por Dios», y la de renunciar (*muŷāwaza*) a toda alegría en lo pasajero: la majestad vista por quien ya sabe qué es lo que permanece. (Sulamī, en Böwering, p. 358)
 
+- **Sol:** Es la primera mitad de *Ḏū l-Ŷalāl wa-l-Ikrām*, el Nombre que *Nomina Dei* da a la combustión y al *cazimi*: la Majestad que no puede mirarse de frente, que el *Kašf* hace corresponder a la incomparabilidad, la de *al-Bāṭin*.
+
 ## Ḏū l-Ikrām
 
 *Ḏū l-Ikrām*, el Poseedor de la Munificencia, es la otra mitad del mismo versículo: «Dueño de la Majestad y la Honra». Honrar es conceder honor, y es más amplio que la generosidad.
@@ -2200,6 +2202,8 @@ Si la honra se entiende como dignidad y nobleza, pertenece a *al-Jāliq*; si no,
 Es la otra mitad del versículo, y en ella el fuego toma la delantera: cinco de sus nueve letras. Honrar es dar honor, y el fuego es lo que se comunica y calienta a quien se acerca, como la intimidad que, según al-Tilimsānī, da este Nombre en el retiro. Comparte con *al-Karīm* tres letras de la raíz, la ك, la ر y la م.
 
 Si la honra es dignidad y nobleza, dice al-Tilimsānī, pertenece a *al-Jāliq*, y la ك es en Sulamī la del mandato «¡Sé!» (*kun*): la dignidad se da con el ser. Invocar este Nombre en el retiro, añade, da intimidad, y la ا es para Ibn ʿAṭāʾ la de la intimidad (*ulfa*) de los místicos con Dios. (Sulamī, en Böwering, pp. 357 y 362)
+
+- **Sol:** Es la segunda mitad de *Ḏū l-Ŷalāl wa-l-Ikrām*, el Nombre de la combustión y el *cazimi*: la Generosidad que se deja ver como el sol en un mediodía despejado, que el *Kašf* hace corresponder a la similitud, la de *al-Ẓāhir*.
 
 ## al-Rāziq
 
