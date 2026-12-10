@@ -13,7 +13,7 @@ const T = 44, M = 24, X0 = B + M, FIN = X0 + NC * T, ANCHO = FIN + X0, ALTO = X0
 const PIEZAS = TABULA.piezas || [{r: 0, c: 0, lado: N}];
 const pieza = ([r, c]) => PIEZAS.find(p => r >= p.r && r < p.r + p.lado && c >= p.c && c < p.c + p.lado);
 const SEP = 5.5;  // separación entre los caminos que recorren el mismo tramo
-const COLORES = ['azul', 'bermellón', 'verde', 'rosa', 'ocre'];
+const COLORES = ['azul', 'bermellón', 'verde', 'rosa', 'ocre', 'gris', 'violeta'];  // gris y violeta, solo en la plena
 const etiqueta = i => TABULA.etiquetas?.[i] ?? COLORES[i];  // en las de los elementos, el color es el elemento
 const DEL = {fuego: 'del fuego', aire: 'del aire', agua: 'del agua', tierra: 'de la tierra'};
 const NS = 'http://www.w3.org/2000/svg';

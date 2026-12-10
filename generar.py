@@ -26,7 +26,7 @@ por = {x['n']: x for x in nom}
 cas = {x['n']: {tuple(p) for p in x['camino']} for x in nom}
 
 
-def colores(cas):
+def colores(cas, ncol=COLORES):
     """Un color por Nombre: compartir casilla pesa 1000 (no debe repetir color); cada contacto de vecindad, 1. Búsqueda
     local desde 40 semillas: cada Nombre toma el color que menos choca con sus vecinos, hasta que nadie cambia."""
     peso = {}
@@ -44,12 +44,12 @@ def colores(cas):
 
     def colorear(semilla):
         rnd = random.Random(semilla)
-        col = {n: rnd.randrange(COLORES) for n in cas}
+        col = {n: rnd.randrange(ncol) for n in cas}
         cambio = True
         while cambio:
             cambio = False
             for n in rnd.sample(list(cas), len(cas)):
-                coste = [sum(w for m, w in vecinos[n] if col[m] == c) for c in range(COLORES)]
+                coste = [sum(w for m, w in vecinos[n] if col[m] == c) for c in range(ncol)]
                 if coste[col[n]] > min(coste):
                     col[n], cambio = coste.index(min(coste)), True
         return sum(w for (a, b), w in peso.items() if col[a] == col[b]), col
@@ -335,10 +335,10 @@ de_lista = {llano(x['tr']): x for x in leer() + resto()}   # su árabe
 NUM = {llano(t): n for t, n in numero().items()}           # su número en el cuaderno
 
 
-def caminos_de(ns, grid, col=None, eco=None):
+def caminos_de(ns, grid, col=None, eco=None, ncol=COLORES):
     """Lo que la ficha y el trazado necesitan de cada Nombre de una tablilla: color, sello, cruces, ecos y contrario."""
     cas = {x['n']: {tuple(p) for p in x['camino']} for x in ns}
-    col = col or colores(cas)[0]
+    col = col or colores(cas, ncol)[0]
     A, grupo = semejantes(ns)
     n_de_tr = {x['tr']: x['n'] for x in ns}
     out = [{k: x[k] for k in ('n', 'ar', 'tr', 'camino', 'valor')} |
@@ -582,8 +582,41 @@ assert sorted(x['tr'] for x in TABLILLAS['veinte']['nombres']) == sorted(x['tr']
 assert sorted(x['tr'] for x in TABLILLAS['solos']['nombres']) == sorted(x['tr'] for x in RV['fuera'])
 assert [(RV[k]['lado'], len(RV[k]['vacias'])) for k in ('veinte', 'solos')] == [(9, 2), (13, 44)]    # capítulos 13 y 16
 
+# ---- en examen, no está en la obra: la tablilla plena, los 156 en las 361 casillas sin que sobre ninguna, con las reglas
+# 2 a 4 y otro orden de trazado, el que dio una búsqueda (investigacion/mejor_cuadrado/, plena.py escribe plena.json)
+PLENA = os.path.join(AQUI, '..', 'investigacion', 'mejor_cuadrado', 'plena.json')
+if os.path.exists(PLENA):
+    P = json.load(open(PLENA, encoding='utf-8'))
+    pmax = max(len(c['nombres']) for c in P['cruces'])
+    # tantos colores como Nombres juntos en una casilla (al menos los cinco de siempre; tabla.js y estilo.css tienen siete)
+    pns, pgrupos = caminos_de(P['nombres'], P['tablilla'], ncol=max(COLORES, pmax))
+    pcas = {tuple(p) for x in pns for p in x['camino']}
+    assert len(pns) == 156 and len(pcas) == P['lado'] ** 2 and not P['fuera'] and not P['alfabeto']
+    TABLILLAS['plena'] = {
+        'lado': P['lado'], 'basmala': P['basmala'], 'tablilla': P['tablilla'], 'alfabeto': [],
+        'nombres': pns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': pgrupos, 'clave': None,
+        'corto': 'Plena · 156', 'titulo': 'La tablilla plena (en examen)',
+        'sub': f"Los {len(pns)} Nombres en las {P['lado'] ** 2} casillas, sin que sobre ninguna: "
+               f"{P['total_letras']} letras, {len(P['cruces'])} casillas compartidas",
+        'vacia': 'Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.',
+        'intro': f"<p><b>En examen; todavía no está en el cuaderno.</b> La misma tablilla de 19 × 19, con la basmala "
+                 f"alrededor y las mismas reglas 2 a 4 que la principal: cada Nombre parte de la casilla de su valor (o salta "
+                 f"a la siguiente), va de vecina en vecina y cruza a otro donde la letra coincide. Solo cambia el orden en que "
+                 f"se trazan, y la ortografía es la coherente: sin el artículo inicial, también en los compuestos (<i>Ilāh "
+                 f"al-Wāḥid</i>, <i>Šadīd al-ʿAḏāb</i>…). Con este orden caben los {len(pns)}, sus {P['total_letras']} letras ocupan las "
+                 f"{P['lado'] ** 2} casillas y no queda ninguna para la regla 5: no hace falta el alfabeto ni la <i>alif</i> "
+                 f"sola.</p><p>{len(P['cruces'])} casillas son de dos Nombres o más (hasta {pmax}); {P['en_su_casilla']} "
+                 f"Nombres parten de la casilla exacta de su valor (en el lado A, 46 de 136).</p><p>Hay miles de plenas "
+                 f"posibles, y ningún orden que se diga en una frase (la lista, el alfabético, por largo, por valor…, con "
+                 f"pasadas como las de la regla 1, ni cambiando el giro o el abjad) llega a ella: el orden lo da una búsqueda. "
+                 f"Entre las plenas halladas, esta es la más fiel a la regla 2, la que más Nombres deja en la casilla que "
+                 f"señala su valor y, luego, la que menos casillas les hace saltar ({P['saltos']} en total).</p>",
+        'pie': CAMINO_PIE + 'son los otros sitios donde se lee. Dos Nombres que comparten casilla nunca llevan el mismo color. '
+               'Reglas 2 a 4 de la principal, con otro orden de trazado; sin regla 5, porque no sobra ninguna casilla. '
+               'En examen: no está en el cuaderno. ' + LETRAS_PIE}
+
 # en la navegación, los dos lados de la principal juntos, con los que no caben en cada uno; luego las demás
-PRIMERAS = ['principal', 'lado-b', 'veinte', 'solos']
+PRIMERAS = ['principal', 'lado-b', 'veinte', 'solos'] + (['plena'] if 'plena' in TABLILLAS else [])
 TABLILLAS = {k: TABLILLAS[k] for k in PRIMERAS + [k for k in TABLILLAS if k not in PRIMERAS]}
 for ident, T in TABLILLAS.items():
     for x in T['nombres']:

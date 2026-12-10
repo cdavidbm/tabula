@@ -27,6 +27,8 @@
   --c2: #009e73;
   --c3: #cc79a7;
   --c4: #e69f00;
+  --c5: #5f5f5f;  /* el sexto y el séptimo (gris y violeta): solo la tablilla plena los necesita */
+  --c6: #7b52ae;
   --latin: "EB Garamond", Georgia, serif;
   --arabe: "Noto Naskh Arabic", "Amiri", "Scheherazade New", serif;
   color-scheme: light;
@@ -46,6 +48,8 @@
   --fijo: #322a20;
   --umbra: 0 0 0;
   --c0: #4aa0e0;
+  --c5: #bdbdbd;
+  --c6: #b39ddb;
   --sombra: 0 1px 2px rgb(var(--umbra) / .4), 0 14px 40px -14px rgb(var(--umbra) / .8);
   --fondo: radial-gradient(ellipse at 50% 0%, #241f19 0%, var(--papel) 55%, #0b0907 100%);
   --mezcla: screen;
