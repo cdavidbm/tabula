@@ -8,7 +8,7 @@
 # cuaderno (nombres.numero, el orden alfabético); las parejas de Physicians se dicen por su número en la lista (`lista`).
 # Uso: python3 generar.py (tras build/compile.sh, si la tablilla cambia).
 import itertools, json, os, random, re, sys, unicodedata
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, '..', 'scripts'))
@@ -615,8 +615,43 @@ if os.path.exists(PLENA):
                'Reglas 2 a 4 de la principal, con otro orden de trazado; sin regla 5, porque no sobra ninguna casilla. '
                'En examen: no está en el cuaderno. ' + LETRAS_PIE}
 
+# ---- en examen, no está en la obra: las siete planetarias plenas, cada una en su lado mínimo y sin casillas vacías, con el
+# orden de trazado de una búsqueda y el reparto revisado (investigacion/mejor_cuadrado/planetas_plenas.py)
+PPLENAS = os.path.join(AQUI, '..', 'investigacion', 'mejor_cuadrado', 'planetas_plenas.json')
+PLENAS_P = []
+if os.path.exists(PPLENAS):
+    for t in json.load(open(PPLENAS, encoding='utf-8'))['tablillas']:
+        L = t['lado']
+        pmax = max(Counter(tuple(p) for x in t['nombres'] for p in x['camino']).values())
+        ns, grupos = caminos_de(t['nombres'], t['tablilla'], ncol=max(COLORES, pmax))
+        assert len({tuple(p) for x in ns for p in x['camino']}) == L * L and not t['vacias']
+        ident = 'plena-' + t['id']
+        PLENAS_P.append(ident)
+        a = t['antes']
+        de_, a_ = {'Sol': ('del Sol', 'al Sol'), 'Luna': ('de la Luna', 'a la Luna')}.get(t['nombre'], (f"de {t['nombre']}", f"a {t['nombre']}"))
+        TABLILLAS[ident] = {
+            'lado': L, 'basmala': [], 'tablilla': t['tablilla'], 'alfabeto': [], 'sombra': [],
+            'nombres': ns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': grupos, 'clave': None,
+            'corto': f"{t['simbolo']} Plena", 'titulo': f"La tablilla plena {de_} (en examen)",
+            'sub': f"{len(ns)} Nombres en las {L * L} casillas de {L} × {L}, sin que sobre ninguna: {t['letras']} letras, "
+                   f"{t['cruces']} casillas compartidas",
+            'vacia': 'Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.',
+            'intro': f"<p><b>En examen; todavía no está en el cuaderno.</b> Los {len(ns)} Nombres que <i>Nomina Dei</i> da "
+                     f"{a_} en sus cuadros de síntesis"
+                     + (", con <i>al-Qadīr</i>, que el Apéndice B trata en una sola entrada con <i>al-Qādir</i>"
+                        if t['id'] == 'marte' else '') +
+                     f", trazados con las reglas 2 a 4 de la principal y la ortografía coherente, en la tablilla más "
+                     f"pequeña en que caben todos sin que quede ninguna casilla vacía: {L} × {L}. La de antes era de "
+                     f"{a['lado']} × {a['lado']} y dejaba {a['vacias']} vacías.</p><p>Solo cambia el orden en que se "
+                     f"trazan, que lo da una búsqueda: entre las plenas halladas, la que más Nombres deja en la casilla "
+                     f"que señala su valor ({t['en_su_casilla']} de {len(ns)}) y, luego, la que menos casillas les hace "
+                     f"saltar ({t['saltos']}).</p>",
+            'pie': CAMINO_PIE + 'son los otros sitios donde se lee. Dos Nombres que comparten casilla nunca llevan el mismo '
+                   'color. Reglas 2 a 4 de la principal, con otro orden de trazado; no sobra ninguna casilla. En examen: no '
+                   'está en el cuaderno. ' + LETRAS_PIE}
+
 # en la navegación, los dos lados de la principal juntos, con los que no caben en cada uno; luego las demás
-PRIMERAS = ['principal', 'lado-b', 'veinte', 'solos'] + (['plena'] if 'plena' in TABLILLAS else [])
+PRIMERAS = ['principal', 'lado-b', 'veinte', 'solos'] + (['plena'] if 'plena' in TABLILLAS else []) + PLENAS_P
 TABLILLAS = {k: TABLILLAS[k] for k in PRIMERAS + [k for k in TABLILLAS if k not in PRIMERAS]}
 for ident, T in TABLILLAS.items():
     for x in T['nombres']:
