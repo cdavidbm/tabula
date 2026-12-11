@@ -40,7 +40,9 @@ def main():
                 letras = len(re.findall(r'<text[^>]*>[^<]</text>', dom.split('class="letras"', 1)[1].split('</g>', 1)[0]))
                 lista_r = dom.split('id="listas-raices"', 1)[1] if 'id="listas-raices"' in dom else ''
                 grupos = len(re.findall(r'<details name="raices"', lista_r))   # en acordeón, como las «Lecturas»
-                bien = not errores and letras == L * L and grupos == 3 + len(iniciales)
+                # 5 grupos fijos (los de los Nombres, Sinai, las cien más frecuentes, como se escriben, como palabra) y uno por inicial
+                bien = (not errores and letras == L * L and grupos == 5 + len(iniciales)
+                        and 'id="solo-rectas"' in dom and 'Los términos clave de Sinai' in dom and 'Las cien más frecuentes' in dom)
                 detalle = f'{letras} letras, {grupos} grupos'
                 if que and que[0] == 'raiz':
                     x = porR[que[1]]

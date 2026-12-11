@@ -51,7 +51,7 @@ for x in R:
     if lec:
         raices.append({'r': x['raiz'], 'l': x['letras'], 'v': x['veces'], 'suras': x['suras'], 's': x['sentido'],
                        'e': x['explicacion'], 'lemas': [[m['ar'], m['glosa'], m['veces']] for m in x['lemas'][:3]],
-                       'lec': lec})
+                       'k': int(bool(x['sinai'])), 'lec': lec})   # k: tiene términos clave de Sinai
 
 
 
@@ -133,7 +133,7 @@ for x in R:
         if cams:
             mas.append({'r': x['raiz'], 'l': x['letras'], 'v': x['veces'], 'suras': x['suras'], 's': x['sentido'],
                         'e': x['explicacion'], 'lemas': [[m_['ar'], m_['glosa'], m_['veces']] for m_ in x['lemas'][:3]],
-                        'm': m, 'lec': [lectura(*c) for c in cams]})
+                        'm': m, 'k': int(bool(x['sinai'])), 'lec': [lectura(*c) for c in cams]})
             break
 
 
@@ -212,7 +212,8 @@ assert [(t['media'], t['max'], t['mayores']) for t in testigo_maneras] == [(835.
 with open(os.path.join(AQUI, 'raices.js'), 'w', encoding='utf-8') as f:
     f.write('const RAICES = ' + json.dumps({'lado': L, 'tablilla': G, 'raices': raices, 'mas': mas, 'total': len(R),
                                             'testigo': testigo, 'testigo_maneras': testigo_maneras,
-                                            'veces_total': sum(x['veces'] for x in R)},
+                                            'veces_total': sum(x['veces'] for x in R),
+                                            'cien': [x['raiz'] for x in sorted(R, key=lambda x: -x['veces'])[:100]]},   # las cien más frecuentes
                                            ensure_ascii=False, separators=(',', ':')) + ';\n')
 print('por manera (acumulado), real · barajadas:', testigo_maneras)
 print(f'{len(raices)} raíces se leen letra a letra, {sum(x["m"] == 1 for x in mas)} más como se escriben y '

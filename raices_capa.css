@@ -48,3 +48,8 @@
   .ficha-raiz h2 { padding-right: 0; }
   .capa-raices .ficha { max-height: 46vh; }   /* que quede sitio para la lista */
 }
+/* el modo «solo en línea recta» */
+.panel-raices .conmuta { font: inherit; font-size: .9rem; margin: .4rem 0; padding: .25rem .75rem; border: 1px solid var(--regla);
+  border-radius: 999px; background: var(--hoja); color: var(--tinta); cursor: pointer; }
+.panel-raices .conmuta[aria-pressed=true] { background: var(--rojo); border-color: var(--rojo); color: var(--hoja); }
+.panel-raices .conmuta:focus-visible { outline: 2px solid var(--rojo); outline-offset: 2px; }

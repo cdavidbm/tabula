@@ -21,6 +21,8 @@
     ...RAICES.raices.map(x => ({...x, m: 0, lec: x.lec.map(([a, b, c, t, re, ns]) => ({c: [a, b, c], t, re, ns, v: []}))})),
     ...RAICES.mas.map(x => ({...x, lec: x.lec.map(([c, t, re, ns, v]) => ({c, t, re, ns, v}))}))];
   const MANERA = ['letra a letra', 'como se escribe', 'como palabra'];
+  let soloRectas = false;   // el modo «solo en línea recta»: listas, búsqueda y trazos, solo con lecturas rectas
+  const conRecta = x => x.lec.some(l => l.re), ver = rs => soloRectas ? rs.filter(conRecta) : rs;
   const porRaiz = Object.fromEntries(TODAS.flatMap(x => [[x.r, x], [x.l, x]]));
   const pasanR = {};   // casilla → los Nombres que pasan por ella
   for (const x of P.nombres) for (const [r, c] of x.camino) (pasanR[r * LR + c] ??= []).push(x.n);
@@ -41,6 +43,8 @@
   panel.innerHTML = `<p class="leyenda-raiz" id="leyenda-raiz">Toca una casilla, o busca una raíz.</p>
     <input id="busca-raiz" class="busca" type="search" placeholder="Buscar una raíz: رحم, misericordia, saber…"
       aria-label="Buscar una raíz, por sus letras o por su sentido" autocomplete="off" spellcheck="false" lang="es">
+    <button type="button" id="solo-rectas" class="conmuta" aria-pressed="false"
+      title="Leer como en una sopa de letras: solo las raíces y las lecturas en línea recta">Solo en línea recta</button>
     <ol id="resultados" class="lista" aria-label="Raíces halladas" hidden></ol>
     <ol id="listas-raices" class="lista" aria-label="Las raíces que se leen en la tablilla"></ol>`;
   document.querySelector('.indice').append(panel);
@@ -97,6 +101,7 @@
     marcar(null);
     trazos.innerHTML = '';
     for (const l of x.lec) {
+      if (soloRectas && !l.re) continue;
       const pts = l.c.map(centroI);
       el('polyline', {class: `trazo-raiz ${l.t === 'e' ? 'entre' : 'dentro'}`, points: pts.map(p => p.join(',')).join(' ')}, trazos);
       el('circle', {class: 'inicio-raiz', cx: pts[0][0], cy: pts[0][1], r: 6}, trazos);
@@ -147,19 +152,27 @@
     senalar(null);
   }
 
-  // las listas: las raíces de los Nombres, y todas por su primera letra, en acordeón
-  const deNombres = TODAS.filter(x => x.lec.some(l => l.t === 'd'));
+  // las listas, en acordeón: las raíces de los Nombres; dos recorridos (los términos clave de Sinai, las cien raíces más
+  // frecuentes del Corán); las que se leen como se escriben y como palabra; y todas por su primera letra
   const nM = k => TODAS.filter(x => x.m <= k).length;
   const grupo = (titulo, rs) => `<li><details name="raices"><summary class="cabeza">${titulo} <small>${rs.length}</small></summary>` +
     `<ol>${filas(rs)}</ol></details></li>`;
-  panel.querySelector('#listas-raices').innerHTML =
-    `<li class="aviso">De las ${RAICES.total} raíces de tres letras del Corán, se leen ${nM(0)} letra a letra; ${nM(1)} ` +
-    `contando las que se leen como se escriben; y ${nM(2)} contando las que se leen como palabra.</li>` +
-    grupo('Las raíces de los Nombres', deNombres) +
-    grupo('Se leen como se escriben', TODAS.filter(x => x.m === 1)) +
-    grupo('Se leen como palabra', TODAS.filter(x => x.m === 2)) +
-    [...ABJAD].map(a => [a, TODAS.filter(x => x.l[0] === a)]).filter(([, rs]) => rs.length)
-      .map(([a, rs]) => grupo(`Empiezan por <bdi lang="ar">${a}</bdi>`, rs)).join('');   // bdi: el número no salta delante
+  function pintarListas() {
+    const cien = RAICES.cien.map(r => porRaiz[r]).filter(Boolean);
+    panel.querySelector('#listas-raices').innerHTML = (soloRectas
+      ? `<li class="aviso">En línea recta, como en una sopa de letras, se leen ${TODAS.filter(conRecta).length} raíces.</li>`
+      : `<li class="aviso">De las ${RAICES.total} raíces de tres letras del Corán, se leen ${nM(0)} letra a letra; ${nM(1)} ` +
+        `contando las que se leen como se escriben; y ${nM(2)} contando las que se leen como palabra.</li>`) +
+      grupo('Las raíces de los Nombres', ver(TODAS.filter(x => x.lec.some(l => l.t === 'd')))) +
+      grupo('Los términos clave de Sinai', ver(TODAS.filter(x => x.k))) +
+      grupo(`Las cien más frecuentes del Corán (se leen ${cien.length})`, ver(cien)) +
+      grupo('Se leen como se escriben', ver(TODAS.filter(x => x.m === 1))) +
+      grupo('Se leen como palabra', ver(TODAS.filter(x => x.m === 2))) +
+      [...ABJAD].map(a => [a, ver(TODAS.filter(x => x.l[0] === a))]).filter(([, rs]) => rs.length)
+        .map(([a, rs]) => grupo(`Empiezan por <bdi lang="ar">${a}</bdi>`, rs)).join('');   // bdi: el número no salta delante
+    senalar(new URL(location.href).searchParams.get('r'));
+  }
+  pintarListas();
 
   // buscar: por las letras (la hamza por su soporte, como en la tablilla) o por el sentido y las glosas
   const SEDES = {'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ؤ': 'و', 'ئ': 'ي', 'ى': 'ي', 'ة': 'ه'};
@@ -172,9 +185,9 @@
     listas.hidden = !!q;   // mientras se busca, solo lo hallado
     if (!q) { resultados.innerHTML = ''; return; }
     const ar = [...q.replace(/[ً-ْ\s]/g, '')].map(c => SEDES[c] || c).join('');
-    const hallados = /[؀-ۿ]/.test(q)
+    const hallados = ver(/[؀-ۿ]/.test(q)
       ? TODAS.filter(x => x.l.startsWith(ar) || x.r.startsWith(q))
-      : TODAS.filter(x => plano(x.s + ' ' + x.lemas.map(l => l[1]).join(' ')).includes(plano(q)));
+      : TODAS.filter(x => plano(x.s + ' ' + x.lemas.map(l => l[1]).join(' ')).includes(plano(q))));
     resultados.innerHTML = hallados.length
       ? `<li class="aviso">${hallados.length === 1 ? 'Una raíz' : `${hallados.length} raíces`}${hallados.length > 60 ? '; las 60 más frecuentes:' : ''}</li>` +
         filas([...hallados].sort((a, b) => b.v - a.v).slice(0, 60))
@@ -183,6 +196,14 @@
   });
   busca.addEventListener('keydown', e => { if (e.key === 'Escape' && busca.value) { e.stopPropagation(); busca.value = ''; busca.dispatchEvent(new Event('input')); } });
 
+  panel.querySelector('#solo-rectas').addEventListener('click', e => {
+    soloRectas = !soloRectas;
+    e.currentTarget.setAttribute('aria-pressed', soloRectas);
+    pintarListas();
+    busca.dispatchEvent(new Event('input'));
+    const r = new URL(location.href).searchParams.get('r');
+    if (r && porRaiz[r]) abrirRaiz(porRaiz[r]);   // la raíz abierta, redibujada con solo sus rectas (o con todas)
+  });
   panel.addEventListener('click', e => {
     const b = e.target.closest('button[data-r]');
     if (b) { abrirRaiz(porRaiz[b.dataset.r]); abrirCaja(); }
