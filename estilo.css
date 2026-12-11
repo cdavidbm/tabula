@@ -78,10 +78,16 @@ button, .casillas rect { touch-action: manipulation; -webkit-tap-highlight-color
 h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2.7rem); line-height: 1.15; }
 .sub { margin: 0; color: var(--tinta-2); font-style: italic; font-size: .95rem; }
 /* las tablillas: la de 19 × 19, las planetarias, la de los Nombres sin esfera y las de los elementos */
-.tablillas { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem .35rem; max-width: 48rem; margin: .7rem auto 0; }
+.tablillas { max-width: 48rem; margin: .7rem auto 0; text-align: center; }
+.tablillas .familias, .tablillas .hermanas { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem .35rem; }
 .tablillas a { padding: .05rem .65rem .12rem; border: 1px solid var(--regla); border-radius: 999px; background: var(--hoja);
   color: var(--tinta-2); font-size: .88rem; text-decoration: none; white-space: nowrap; }
-.tablillas a[aria-current] { background: var(--tinta); border-color: var(--tinta); color: var(--hoja); }
+.tablillas .familias a { font-size: .95rem; }
+.tablillas .familias a[aria-current] { background: var(--tinta); border-color: var(--tinta); color: var(--hoja); }
+/* las de la familia abierta: más pequeñas, sin caja, subrayada la que se ve */
+.tablillas .hermanas { margin-top: .4rem; gap: .15rem .2rem; }
+.tablillas .hermanas a { border-color: transparent; background: none; padding: .02rem .5rem .08rem; }
+.tablillas .hermanas a[aria-current] { color: var(--tinta); border-bottom: 2px solid var(--tinta); border-radius: 0; }
 .tablillas a:focus-visible { outline: 2px solid var(--rojo); outline-offset: 1px; }
 
 /* ---- la lámina: en el móvil, fija arriba mientras la lista corre por debajo */
@@ -305,6 +311,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
   .casillas rect:hover { fill: color-mix(in srgb, var(--rojo) 7%, transparent); stroke: var(--rojo); stroke-width: 1; }
   button.fila:hover, .titulo:hover, summary.cabeza:hover, .cruce:hover, #play:hover, #solo[aria-pressed=false]:hover, #vuelta:hover, .tema:hover,
   .tablillas a:not([aria-current]):hover { background: var(--realce); }
+  .tablillas .hermanas a:not([aria-current]):hover { border-radius: 999px; }
 }
 
 /* el móvil apaisado: la tablilla a la izquierda, a toda la altura, y el índice a la derecha */

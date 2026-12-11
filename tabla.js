@@ -352,10 +352,25 @@ if (ID !== 'principal') {
   document.getElementById('tabla-titulo').textContent = `${TABULA.titulo}, con el camino de cada Nombre`;
 }
 document.querySelector('[data-modo=lecturas]').hidden = !TABULA.lecturas;
-// todas las tablillas, para pasar de una a otra
-document.getElementById('tablillas').innerHTML = Object.entries(TABLILLAS).map(([k, t]) =>
-  `<a href="?${k === 'principal' ? '' : `t=${k}`}"${k === ID && !CAPA_RAICES ? ' aria-current="page"' : ''}>${t.corto}</a>`).join('') +
-  `<a href="?t=raices"${CAPA_RAICES ? ' aria-current="page"' : ''}>Raíces</a>`;
+// todas las tablillas, para pasar de una a otra, en dos niveles: arriba las familias; debajo, las de la familia abierta
+{
+  const FAMILIAS = [
+    ['Principal', [['principal', 'Los Nombres'], ['raices', 'Las raíces del Corán']]],
+    ['Los 99', [['noventa']]],
+    ['El cielo', ['saturno', 'jupiter', 'marte', 'sol', 'venus', 'mercurio', 'luna'].map(k => [k])],
+    ['Los elementos', [['fuego'], ['aire'], ['agua'], ['tierra'], ['elemental']]],
+  ];
+  const actual = CAPA_RAICES ? 'raices' : ID;
+  const url = k => k === 'principal' ? '?' : `?t=${k}`;
+  const corto = (k, r) => r || TABLILLAS[k].corto;
+  const abierta = FAMILIAS.find(([, ks]) => ks.some(([k]) => k === actual)) || FAMILIAS[0];
+  const nav = document.getElementById('tablillas');
+  nav.innerHTML = '<div class="familias">' + FAMILIAS.map(f => {
+    const [nombre, ks] = f, aqui = f === abierta;
+    return `<a href="${url(aqui ? actual : ks[0][0])}"${aqui ? ' aria-current="true"' : ''}>${nombre}</a>`;
+  }).join('') + '</div>' + (abierta[1].length > 1 ? '<div class="hermanas">' + abierta[1].map(([k, r]) =>
+    `<a href="${url(k)}"${k === actual ? ' aria-current="page"' : ''}>${corto(k, r)}</a>`).join('') + '</div>' : '');
+}
 // la capa de las raíces: sus títulos, y sus datos (raices.js, 430 kB) y su código, solo cuando se piden
 if (CAPA_RAICES) {
   document.body.classList.add('capa-raices');
