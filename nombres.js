@@ -156,9 +156,9 @@ function curiosidades() {
 }
 
 // lo que ya se lee en la tablilla (index.html, «Lecturas», con sus Nombres resaltados) no se repite aquí como vista: el
-// valor, el número de letras, los semejantes y las familias (que la tablilla toma de lista.js), y el planeta y la carta
+// valor, el número de letras, los semejantes, las familias y el elemento (que la tablilla toma de lista.js), y el planeta y la carta
 // (los mismos grupos que «El cielo» y «Los arcanos»); cada entrada sigue diciendo los suyos
-const EN_LECTURAS = ['valor', 'letras_n', 'semejantes', 'familias', 'planeta', 'carta'];
+const EN_LECTURAS = ['valor', 'letras_n', 'semejantes', 'familias', 'planeta', 'carta', 'elemento'];
 const VISTAS = [...LISTA.sistemas.filter(s => !EN_LECTURAS.includes(s.id)).map(s => [s.id, s.titulo, () => grupos(s)]),
   ['letras', 'Las letras', letras], ['curiosidades', 'Curiosidades', curiosidades]];
 const nav = document.getElementById('vistas'), lista = document.getElementById('listado');

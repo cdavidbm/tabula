@@ -5,19 +5,23 @@ const Q = new URLSearchParams(location.search);
 const ID = Q.get('t') in TABLILLAS ? Q.get('t') : 'principal';
 const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
 for (const x of [...TABULA.nombres, ...TABULA.fuera]) Object.assign(x, TEXTOS[x.tr]);
-// en la principal, las lecturas acaban con cuatro agrupaciones de los Nombres que hace lista.py (lista.js); se leen solo aquí,
+const DEL = {fuego: 'del fuego', aire: 'del aire', agua: 'del agua', tierra: 'de la tierra'};
+// en la principal, las lecturas acaban con cinco agrupaciones de los Nombres que hace lista.py (lista.js); se leen solo aquí,
 // no en nombres.html:
 // por el valor, por el número de letras, los semejantes y las familias de Physicians, cada grupo con sus Nombres
 if (ID === 'principal' && typeof LISTA !== 'undefined') {
   const titulos = {valor: 'Por el valor', letras_n: 'Por el número de letras', semejantes: 'Los semejantes',
-                   familias: 'Las familias de <i>Physicians</i>'};
+                   familias: 'Las familias de <i>Physicians</i>', elemento: 'Por el elemento'};
   for (const id of Object.keys(titulos)) {
     const sis = LISTA.sistemas.find(s => s.id === id);
     if (!sis) continue;
     TABULA.lecturas.push({titulo: titulos[id],
       texto: sis.nota,
       items: sis.grupos.map(g => ({titulo: g.titulo, ns: g.nombres.map(m => m.n),
-        nota: `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`, largo: g.texto || '',
+        nota: `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`,
+        // los del elemento, con el enlace a su tablilla, donde están trazados juntos
+        largo: g.texto || (id === 'elemento' && TABLILLAS[g.titulo.toLowerCase()] ? `<p><a class="enlace" href="?t=` +
+          `${g.titulo.toLowerCase()}">La tablilla ${DEL[g.titulo.toLowerCase()]}</a>: sus ${g.nombres.length} Nombres trazados juntos.</p>` : ''),
         papel: Object.fromEntries(g.nombres.filter(m => m.propuesta || m.nota)
           .map(m => [m.n, (m.propuesta ? 'lo añade este cuaderno' : '') + (m.propuesta && m.nota ? ': ' : '') + (m.nota || '')]))}))});
   }
@@ -33,7 +37,6 @@ const pieza = ([r, c]) => PIEZAS.find(p => r >= p.r && r < p.r + p.lado && c >= 
 const SEP = 5.5;  // separación entre los caminos que recorren el mismo tramo
 const COLORES = ['azul', 'bermellón', 'verde', 'rosa', 'ocre', 'gris', 'violeta'];  // gris y violeta, donde una casilla junta a más de cinco
 const etiqueta = i => TABULA.etiquetas?.[i] ?? COLORES[i];  // en las de los elementos, el color es el elemento
-const DEL = {fuego: 'del fuego', aire: 'del aire', agua: 'del agua', tierra: 'de la tierra'};
 const NS = 'http://www.w3.org/2000/svg';
 
 // el tema claro u oscuro: se recuerda el elegido (index.html lo pone antes de pintar)
