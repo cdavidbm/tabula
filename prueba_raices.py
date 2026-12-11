@@ -1,4 +1,4 @@
-# Prueba de arte/raices.html en Chrome sin cabeza: carga sin errores, dibuja las 361 letras, abre una raíz con ?r= y una
+# Prueba de la capa de las raíces (arte/index.html?t=raices, raices_capa.js) en Chrome sin cabeza: carga sin errores, dibuja las 361 letras, abre una raíz con ?r= y una
 # casilla con ?c=, y lista las raíces en grupos plegables. Lo esperado sale de arte/raices.js.
 #   python3 arte/prueba_raices.py
 import json, os, re, sys, tempfile, subprocess, time
@@ -30,14 +30,14 @@ def main():
         time.sleep(1)
         with tempfile.TemporaryDirectory() as perfil:
             for q, que in casos:
-                dom, errores = abrir(f'http://127.0.0.1:{puerto}/raices.html{q}', perfil)
-                letras = len(re.findall(r'class="letra-casilla"', dom))
+                dom, errores = abrir(f'http://127.0.0.1:{puerto}/index.html?t=raices{q.replace("?", "&")}', perfil)
+                letras = len(re.findall(r'<text[^>]*>[^<]</text>', dom.split('class="letras"', 1)[1].split('</g>', 1)[0]))
                 grupos = len(re.findall(r'<details class="grupo[ "]', dom))
                 bien = not errores and letras == L * L and grupos == 1 + len(iniciales)
                 detalle = f'{letras} letras, {grupos} grupos'
                 if que and que[0] == 'raiz':
                     x = porR[que[1]]
-                    lecturas = len(re.findall(r'class="lectura[ "]', dom))
+                    lecturas = len(re.findall(r'class="trazo-raiz[ "]', dom))
                     bien = bien and lecturas == len(x['lec']) and x['s'] in dom and 'id="ficha-raiz"' in dom
                     detalle += f', {lecturas} lecturas resaltadas (esperadas {len(x["lec"])})'
                 if que and que[0] == 'celda':
@@ -47,7 +47,7 @@ def main():
                 if q == '?r=xyz':   # una raíz que no se lee: lo dice
                     bien = bien and 'id="ficha-vacia"' in dom
                     detalle += ', avisa que no se lee' if 'id="ficha-vacia"' in dom else ', NO avisa'
-                print(f"{'ok ' if bien else 'MAL'} raices.html{q}: {detalle}, errores {errores[:2]}")
+                print(f"{'ok ' if bien else 'MAL'} index.html?t=raices{q}: {detalle}, errores {errores[:2]}")
                 if not bien:
                     fallos.append(q)
     finally:

@@ -57,7 +57,7 @@ function entrada(x, idx, nota, propuesta) {
     : `${esc(t.elemento)}, por ${t.escalon === 'cualidades' ? 'las cualidades de sus letras' : 'su sentido'}`;
   const cartas = (t.cartas || []).map(([num, c, papel]) => `${num} · ${esc(c)} (${esc(papel)})`).join('; ') || 'sin carta';
   const ecos = x.ecos.length ? `${x.ecos.length} (${x.ecos.map(e => coord(e[0])).join(', ')})` : 'ninguno';
-  const raiz = LISTA.raiz[x.n] ? `<a href="raices.html?r=${encodeURIComponent(LISTA.raiz[x.n].replace(/ /g, ''))}" ` +
+  const raiz = LISTA.raiz[x.n] ? `<a href="index.html?t=raices&r=${encodeURIComponent(LISTA.raiz[x.n].replace(/ /g, ''))}" ` +
     `lang="ar" dir="rtl">${esc(LISTA.raiz[x.n])}</a>` : 'pendiente';   // lleva a la capa de raíces
   const semejantesSello = deSello[x.n] ? `, como ${enlaces(deSello[x.n])}` : '';
   const otros = ['familias', 'semejantes'].filter(k => deSistema[k]?.[x.n])

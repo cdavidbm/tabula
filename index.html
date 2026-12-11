@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tabula Nominum · la tablilla de los Nombres</title>
 <link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="raices_capa.css">
 <script>/* el tema, antes de pintar: el elegido o, si no, el del sistema */
 try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); } catch (e) {}</script>
 </head>
@@ -14,7 +15,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
   <p class="rubrica">Tabula Nominum</p>
   <h1>La tabla de los Nombres de Dios</h1>
   <p class="sub" id="sub"></p>
-  <p class="sub"><a href="nombres.html" style="color: var(--rojo)">La lista de los Nombres, por categorías</a> · <a href="raices.html" style="color: var(--rojo)">Las raíces del Corán</a></p>
+  <p class="sub"><a href="nombres.html" style="color: var(--rojo)">La lista de los Nombres, por categorías</a></p>
   <nav class="tablillas" id="tablillas" aria-label="Las tablillas"></nav>
 </header>
 <main class="obra">

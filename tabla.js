@@ -3,6 +3,10 @@
 // ?n= y ?l= dejan fijo, al abrir, un Nombre o una lectura de la principal.
 const Q = new URLSearchParams(location.search);
 const ID = Q.get('t') in TABLILLAS ? Q.get('t') : 'principal';
+// ?t=raices: la capa de las raíces del Corán (raices_capa.js) sobre la principal: la misma matriz, sin los caminos, y en el
+// índice, en lugar de los Nombres, lo de las raíces
+const CAPA_RAICES = Q.get('t') === 'raices';
+let alTocarCasilla = null;  // en la capa de las raíces, lo que hace un toque en una casilla (lo pone raices_capa.js)
 const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
 for (const x of [...TABULA.nombres, ...TABULA.fuera]) Object.assign(x, TEXTOS[x.tr]);
 const DEL = {fuego: 'del fuego', aire: 'del aire', agua: 'del agua', tierra: 'de la tierra'};
@@ -26,7 +30,7 @@ if (ID === 'principal' && typeof LISTA !== 'undefined') {
           .map(m => [m.n, (m.propuesta ? 'lo añade este cuaderno' : '') + (m.propuesta && m.nota ? ': ' : '') + (m.nota || '')]))}))});
   }
 }
-const {lado: N, nombres} = TABULA;
+const N = TABULA.lado, nombres = CAPA_RAICES ? [] : TABULA.nombres;
 const B = TABULA.basmala.length || TABULA.cuadrantes ? 44 : 14;  // la franja de la basmala o de los nombres de los elementos
 const NF = TABULA.tablilla.length, NC = TABULA.tablilla[0].length;  // filas y columnas: la Gran Tabla no es cuadrada
 // de fuera adentro: la franja de los números de fila y columna (NB), la orla, la franja de la basmala (B) y un respiro (G)
@@ -175,6 +179,7 @@ const marca = el('rect', {class: 'marca', width: T, height: T, visibility: 'hidd
 const casillas = el('g', {class: 'casillas'}, svg);
 for (const p of PIEZAS) for (let r = p.r; r < p.r + p.lado; r++) for (let c = p.c; c < p.c + p.lado; c++) {
   const h = el('rect', {x: X0 + c * T, y: X0 + r * T, width: T, height: T}, casillas);
+  if (CAPA_RAICES) { h.addEventListener('click', () => alTocarCasilla?.(r, c)); continue; }
   h.addEventListener('pointerenter', e => {
     if (e.pointerType === 'mouse') { estado.casilla = [r, c]; estado.rect = h; pintar(); }
   });
@@ -349,7 +354,21 @@ if (ID !== 'principal') {
 document.querySelector('[data-modo=lecturas]').hidden = !TABULA.lecturas;
 // todas las tablillas, para pasar de una a otra
 document.getElementById('tablillas').innerHTML = Object.entries(TABLILLAS).map(([k, t]) =>
-  `<a href="?${k === 'principal' ? '' : `t=${k}`}"${k === ID ? ' aria-current="page"' : ''}>${t.corto}</a>`).join('');
+  `<a href="?${k === 'principal' ? '' : `t=${k}`}"${k === ID && !CAPA_RAICES ? ' aria-current="page"' : ''}>${t.corto}</a>`).join('') +
+  `<a href="?t=raices"${CAPA_RAICES ? ' aria-current="page"' : ''}>Raíces</a>`;
+// la capa de las raíces: sus títulos, y sus datos (raices.js, 430 kB) y su código, solo cuando se piden
+if (CAPA_RAICES) {
+  document.body.classList.add('capa-raices');
+  document.title = 'Tabula Nominum · las raíces del Corán en la tablilla';
+  document.querySelector('h1').textContent = 'Las raíces del Corán en la tablilla';
+  document.getElementById('sub').textContent = 'Otra capa de la principal: las raíces de tres letras del Corán que se leen ' +
+    'en ella, de casilla en casilla, como en una sopa de letras.';
+  document.getElementById('pie').textContent = 'Una raíz se lee en tres casillas vecinas, también en diagonal: trazo entero ' +
+    'si las tres son de un mismo Nombre; a trazos, si pasa de un Nombre a otro.';
+  document.getElementById('tabla-titulo').textContent = 'La tablilla principal, con sus 361 letras; toca una casilla para ver qué raíces pasan por ella';
+  const cargar = src => new Promise((ok, mal) => document.body.append(Object.assign(document.createElement('script'), {src, onload: ok, onerror: mal})));
+  cargar('raices.js').then(() => cargar('raices_capa.js'));
+}
 
 // ---- lo que se resalta: lo que está bajo el cursor; si no hay nada, lo fijado con un clic
 function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de semejantes o los únicos de una familia

@@ -62,8 +62,8 @@ def main(pedidas):
                     bien = bien and n == 156
                 if v == 'alfabetico':   # cada raíz conocida lleva a la capa de raíces
                     con_raiz = sum(1 for r in lista()['raiz'].values() if r)
-                    enl = len(re.findall(r'href="raices\.html\?r=', dom))
-                    bien = bien and enl == con_raiz and 'href="raices.html"' in dom
+                    enl = len(re.findall(r'href="index\.html\?t=raices&amp;r=', dom))
+                    bien = bien and enl == con_raiz and 'href="index.html?t=raices"' in dom
                     print(f'    raíces enlazadas: {enl} de {con_raiz}')
                 if v == 'letras':   # una cifra en cada barra (28 por gráfico) y la tabla por elementos, con su subtotal
                     cifras, sub = len(re.findall(r'class="cifra"', dom)), len(re.findall(r'class="subtotal"', dom))

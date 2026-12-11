@@ -1,0 +1,52 @@
+/* La capa de las raíces (index.html?t=raices, raices_capa.js): lo que cambia sobre estilo.css. Móvil primero. */
+/* sin los caminos ni lo que es de los Nombres: el trazado, los modos, los filtros, la ficha y la lista */
+.capa-raices .trazado, .capa-raices #modos, .capa-raices #filtros, .capa-raices #ficha-caja, .capa-raices #lista,
+.capa-raices .ayuda-tactil, .capa-raices .caminos, .capa-raices .ecos, .capa-raices .globo { display: none !important; }
+.capa-raices .casillas rect { cursor: pointer; }
+.capa-raices .casillas rect:hover { fill: var(--realce); fill-opacity: .5; }
+
+/* en la tablilla: la casilla elegida y los trazos de la raíz, bajo las letras */
+.elegida-raiz { fill: var(--fijo); stroke: var(--rojo); stroke-width: 3; }
+.trazo-raiz { fill: none; stroke: var(--rojo); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; opacity: .75; }
+.trazo-raiz.entre { stroke-dasharray: 10 8; }
+.inicio-raiz { fill: var(--rojo); }
+
+/* el panel, en el índice */
+.panel-raices { display: flex; flex-direction: column; gap: .2rem; }
+.leyenda-raiz { color: var(--tinta-2); font-style: italic; font-size: .92rem; margin: 0; }
+.panel-raices .buscar { margin: .3rem 0; }
+.panel-raices .buscar label { display: block; color: var(--tinta-2); font-size: .95rem; margin-bottom: .3rem; }
+.panel-raices .buscar input { width: 100%; box-sizing: border-box; font: inherit; font-size: 1.05rem; padding: .45rem .7rem;
+  border: 1px solid var(--regla); border-radius: 6px; background: var(--hoja); color: var(--tinta); }
+.panel-raices .buscar input:focus-visible { outline: 2px solid var(--rojo); outline-offset: 1px; }
+.botones-raiz { display: flex; flex-wrap: wrap; gap: .35rem; margin: .5rem 0; }
+.botones-raiz button { font: inherit; font-size: .92rem; padding: .25rem .6rem; border: 1px solid var(--regla);
+  border-radius: 999px; background: var(--hoja); color: var(--tinta); cursor: pointer; text-align: left; }
+.botones-raiz button:hover { border-color: var(--rojo); }
+.botones-raiz button:focus-visible { outline: 2px solid var(--rojo); outline-offset: 2px; }
+.botones-raiz [lang=ar] { font-family: var(--arabe); font-size: 1.1em; }
+.botones-raiz .cuantos, .panel-raices .cuantos { color: var(--tinta-3); font-size: .85em; }
+.ficha-raiz { background: var(--hoja); border: 1px solid var(--regla); border-radius: 6px; box-shadow: var(--sombra);
+  padding: .6rem 1rem .8rem; margin: .5rem 0; scroll-margin: .5rem; }
+.ficha-raiz h2 { font-weight: 400; font-size: 1.3rem; margin: .2rem 0 .4rem; }
+.ficha-raiz .raiz-ar { font-family: var(--arabe); font-size: 1.6rem; color: var(--rojo); white-space: nowrap; }
+.ficha-raiz .datos, .ficha-raiz .lemas { color: var(--tinta-2); font-size: .92rem; }
+.ficha-raiz bdi[lang=ar] { font-family: var(--arabe); font-size: 1.1em; color: var(--tinta); }
+.ficha-raiz a { color: var(--rojo); }
+.lecturas-lista { font-size: .9rem; color: var(--tinta-2); padding-left: 1.2rem; }
+.panel-raices .nota-sistema { color: var(--tinta-2); font-style: italic; text-align: center; }
+.panel-raices details.grupo { border-bottom: 1px solid var(--regla); }
+.panel-raices details.grupo > summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: .5rem; padding: .5rem .2rem; }
+.panel-raices details.grupo > summary::-webkit-details-marker { display: none; }
+.panel-raices details.grupo > summary::before { content: '▸'; color: var(--rojo); transition: transform .15s; flex: none; }
+.panel-raices details.grupo[open] > summary::before { transform: rotate(90deg); }
+.panel-raices details.grupo > summary:hover h2 { color: var(--rojo); }
+.panel-raices details.grupo > summary:focus-visible { outline: 2px solid var(--rojo); outline-offset: 2px; }
+.panel-raices details.grupo[open] { padding-bottom: .8rem; }
+.panel-raices .grupo h2 { font-weight: 400; font-size: 1.15rem; margin: 0; }
+.panel-raices .grupo h2 bdi[lang=ar] { font-family: var(--arabe); }
+
+@media (min-width: 1000px) {
+  /* el índice es fijo y tan alto como la ventana: el panel se desplaza por dentro */
+  .panel-raices { overflow-y: auto; flex: 1; min-height: 8rem; padding-right: .3rem; }
+}
