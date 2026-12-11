@@ -361,8 +361,7 @@ document.querySelector('h1').textContent = TABULA.titulo;
 if (TABULA.aleya) {   // la principal: en lugar del subtítulo, la aleya 2:115
   const sub = document.getElementById('sub');
   sub.classList.add('aleya');
-  sub.innerHTML = `<span class="aleya-ar" lang="ar" dir="rtl">${TABULA.aleya.ar}</span>` +
-    `<span class="aleya-es">«${TABULA.aleya.es}» (${TABULA.aleya.ref})</span>`;
+  sub.textContent = `«${TABULA.aleya.es}» (${TABULA.aleya.ref})`;
 } else document.getElementById('sub').textContent = TABULA.sub;
 document.getElementById('pie').textContent = TABULA.pie;
 if (ID !== 'principal') {

@@ -77,8 +77,7 @@ button, .casillas rect { touch-action: manipulation; -webkit-tap-highlight-color
 .rubrica { margin: 0; color: var(--rojo); font-variant: small-caps; letter-spacing: .3em; font-size: 1rem; }
 h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2.7rem); line-height: 1.15; }
 .sub { margin: 0; color: var(--tinta-2); font-style: italic; font-size: .95rem; }
-.sub.aleya { display: flex; flex-direction: column; gap: .15rem; }
-.sub.aleya .aleya-ar { font-style: normal; font-size: 1.3rem; line-height: 1.6; color: var(--tinta); }
+.sub.aleya { max-width: 46rem; margin: 0 auto; }
 /* las tablillas: la de 19 × 19, las planetarias, la de los Nombres sin esfera y las de los elementos */
 .tablillas { max-width: 48rem; margin: .7rem auto 0; text-align: center; }
 .tablillas .familias, .tablillas .hermanas { display: flex; flex-wrap: wrap; justify-content: center; gap: .3rem .35rem; }
