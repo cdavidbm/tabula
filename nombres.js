@@ -155,7 +155,10 @@ function curiosidades() {
     `${c.texto}</details>`).join('');
 }
 
-const VISTAS = [...LISTA.sistemas.map(s => [s.id, s.titulo, () => grupos(s)]),
+// el valor, el número de letras, los semejantes y las familias se leen en la tablilla (index.html, «Lecturas»), con sus
+// Nombres resaltados; aquí no se repiten como vistas, aunque cada entrada sigue diciendo su familia y sus semejantes
+const EN_LECTURAS = ['valor', 'letras_n', 'semejantes', 'familias'];
+const VISTAS = [...LISTA.sistemas.filter(s => !EN_LECTURAS.includes(s.id)).map(s => [s.id, s.titulo, () => grupos(s)]),
   ['letras', 'Las letras', letras], ['curiosidades', 'Curiosidades', curiosidades]];
 const nav = document.getElementById('vistas'), lista = document.getElementById('listado');
 nav.innerHTML = VISTAS.map(([id, t]) => `<button type="button" data-vista="${id}" aria-pressed="false">${esc(t)}</button>`).join('');

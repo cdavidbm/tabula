@@ -23,7 +23,11 @@ def lista():
 
 
 def vistas():
-    return [x['id'] for x in lista()['sistemas']] + ['letras', 'curiosidades']
+    # las cuatro que se leen en la tablilla («Lecturas» de index.html) ya no son vistas de la lista
+    return [x['id'] for x in lista()['sistemas'] if x['id'] not in EN_LECTURAS] + ['letras', 'curiosidades']
+
+
+EN_LECTURAS = ('valor', 'letras_n', 'semejantes', 'familias')
 
 
 def plegables(v):
@@ -54,7 +58,7 @@ def main(pedidas):
                 abiertos = len(re.findall(r'<details class="grupo[ "][^>]*\sopen', dom))
                 bien = (not errores and not ids and n >= minimo and activo == esperado
                         and pl == plegables(esperado) and abiertos == 0)
-                if v in ('alfabetico', 'xyz', 'valor', 'letras_n'):
+                if v in ('alfabetico', 'xyz'):
                     bien = bien and n == 156
                 if v == 'alfabetico':   # cada raíz conocida lleva a la capa de raíces
                     con_raiz = sum(1 for r in lista()['raiz'].values() if r)

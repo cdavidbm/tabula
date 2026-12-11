@@ -5,7 +5,8 @@ const Q = new URLSearchParams(location.search);
 const ID = Q.get('t') in TABLILLAS ? Q.get('t') : 'principal';
 const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
 for (const x of [...TABULA.nombres, ...TABULA.fuera]) Object.assign(x, TEXTOS[x.tr]);
-// en la principal, las lecturas acaban con cuatro agrupaciones de la lista de los Nombres (lista.js, la de nombres.html):
+// en la principal, las lecturas acaban con cuatro agrupaciones de los Nombres que hace lista.py (lista.js); se leen solo aquí,
+// no en nombres.html:
 // por el valor, por el número de letras, los semejantes y las familias de Physicians, cada grupo con sus Nombres
 if (ID === 'principal' && typeof LISTA !== 'undefined') {
   const titulos = {valor: 'Por el valor', letras_n: 'Por el número de letras', semejantes: 'Los semejantes',
@@ -14,7 +15,7 @@ if (ID === 'principal' && typeof LISTA !== 'undefined') {
     const sis = LISTA.sistemas.find(s => s.id === id);
     if (!sis) continue;
     TABULA.lecturas.push({titulo: titulos[id],
-      texto: `${sis.nota} <a class="enlace" href="nombres.html?s=${id}">En la lista de los Nombres</a>.`,
+      texto: sis.nota,
       items: sis.grupos.map(g => ({titulo: g.titulo, ns: g.nombres.map(m => m.n),
         nota: `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`, largo: g.texto || '',
         papel: Object.fromEntries(g.nombres.filter(m => m.propuesta || m.nota)
