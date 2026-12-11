@@ -380,6 +380,36 @@ for e, t in E['tablillas'].items():
         'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + REGLAS_PIE + LETRAS_PIE}
 assert sum(len(t['nombres']) for t in E['tablillas'].values()) == 156                     # cada Nombre, en una
 
+# la tablilla elemental: una propuesta aparte de las cuatro (no las reemplaza): los 156 en un 19 × 19 partido en cuatro
+# piezas de forma libre, una por elemento (scripts/esferas.py)
+S = json.load(open(os.path.join(BUILD, 'esferas.json'), encoding='utf-8'))
+L = S['lado']
+ns, grupos = caminos_de(S['nombres'], S['tablilla'])
+el_de = {x['n']: x['elemento'] for x in S['nombres']}
+for x in ns:
+    x['elemento'] = el_de[x['n']]
+assert len({tuple(p) for x in ns for p in x['camino']}) == L * L
+pe = S['por_elemento']
+TABLILLAS['elemental'] = {
+    'lado': L, 'basmala': datos['basmala'], 'tablilla': S['tablilla'], 'alfabeto': [], 'sombra': [],
+    'regiones': S['piezas'], 'nombres': ns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': grupos,
+    'clave': None, 'corto': 'Elemental', 'titulo': 'La tablilla elemental',
+    'sub': f"Propuesta: los {len(ns)} Nombres en las {L * L} casillas de {L} × {L}, en cuatro piezas, una por elemento, "
+           f"sin que sobre ninguna: {S['letras']} letras, {S['cruces']} casillas compartidas",
+    'vacia': 'Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.',
+    'intro': "<p>Una propuesta, aparte de las cuatro tablillas de los elementos, que siguen como están: los 156 en un solo "
+             f"cuadrado de {L} × {L}, como la principal y con la basmala alrededor, partido en cuatro piezas de forma libre, "
+             "una por elemento, cada una con los Nombres de su elemento. Las piezas siguen los lugares naturales de los "
+             f"elementos: la tierra en el centro ({pe['tierra']['nombres']} Nombres en {pe['tierra']['casillas']} casillas), "
+             f"el agua sobre ella ({pe['agua']['nombres']} en {pe['agua']['casillas']}), el aire alrededor "
+             f"({pe['aire']['nombres']} en {pe['aire']['casillas']}) y el fuego por fuera "
+             f"({pe['fuego']['nombres']} en {pe['fuego']['casillas']}), junto a la basmala.</p>"
+             "<p>Cada pieza se traza como una tablilla aparte, con las reglas de la principal: la regla 2 cuenta solo sus "
+             "casillas, en el orden de siempre, y ningún camino sale de su pieza. Las cuatro quedan llenas, sin una casilla "
+             f"vacía; {S['en_su_casilla']} Nombres parten de la casilla exacta de su valor. La forma de las piezas y el orden "
+             "de trazado los dio una búsqueda.</p>",
+    'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + REGLAS_PIE + LETRAS_PIE}
+
 for ident, T in TABLILLAS.items():
     for x in T['nombres']:
         TEXTOS[x['tr']].setdefault('en', []).append([ident, 'n', x['n']])
@@ -389,7 +419,7 @@ assert all(sum(e[0] in PLANETARIAS for e in v['en']) == bool(v['planeta']) for v
 assert all(sum(e[0] in CUATRO for e in v['en']) == 1 for v in TEXTOS.values())                       # y su elemento
 
 with open(os.path.join(AQUI, 'datos.js'), 'w', encoding='utf-8') as f:
-    f.write('// Generado por generar.py a partir de ../build/tabula.json, noventa.json, septenario.json y elementos.json: '
+    f.write('// Generado por generar.py a partir de ../build/tabula.json, noventa.json, septenario.json, elementos.json y esferas.json: '
             'no se edita a mano.\n')
     f.write('const TABLILLAS = ' + json.dumps(TABLILLAS, ensure_ascii=False) + ';\n')
     f.write('const TEXTOS = ' + json.dumps(TEXTOS, ensure_ascii=False) + ';\n')

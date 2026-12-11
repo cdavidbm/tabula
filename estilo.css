@@ -108,6 +108,8 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 .reticula line { stroke: var(--tinta, currentColor); stroke-width: 2; opacity: .45; }
 .borde { fill: none; stroke: var(--tinta); stroke-width: 1.4; }
 .sombra { fill: var(--vacia); }
+.region { fill: var(--c); opacity: .13; }
+.fronteras line { stroke: var(--tinta); stroke-width: 3; stroke-linecap: square; }
 .cuadrantes line { stroke: var(--tinta); stroke-width: 2.6; }
 .piezas text { font-family: var(--latin); font-size: 22px; fill: var(--tinta-2); text-anchor: middle; dominant-baseline: central; }
 .piezas a:hover text, .piezas a:focus-visible text { fill: var(--rojo); text-decoration: underline; }

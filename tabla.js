@@ -76,6 +76,13 @@ const marco = (p, clase, padre = svg) =>
 for (const p of PIEZAS) marco(p, 'campo');
 // sombreadas: las que llenan las letras del elemento en las de los elementos
 for (const [r, c] of TABULA.sombra || []) el('rect', {x: X0 + c * T, y: X0 + r * T, width: T, height: T, class: 'sombra'}, svg);
+// en la elemental, cada pieza teñida del color de su elemento
+const COLOR_EL = {fuego: 1, aire: 4, agua: 0, tierra: 2};
+const regionDe = {};
+for (const [e, cs] of Object.entries(TABULA.regiones || {})) for (const p of cs) {
+  regionDe[p] = e;
+  el('rect', {x: X0 + p[1] * T, y: X0 + p[0] * T, width: T, height: T, class: 'region', style: `--c: var(--c${COLOR_EL[e]})`}, svg);
+}
 const rejilla = el('g', {class: 'rejilla'}, svg);
 for (const p of PIEZAS) for (let i = 1; i < p.lado; i++) {
   const x0 = X0 + p.c * T, y0 = X0 + p.r * T, fin = p.lado * T;
@@ -92,6 +99,16 @@ if (TABULA.reticula > 1) {
   }
 }
 for (const p of PIEZAS) marco(p, 'borde');
+// y una línea fuerte donde una pieza linda con otra
+if (TABULA.regiones) {
+  const g = el('g', {class: 'fronteras'}, svg);
+  for (let r = 0; r < NF; r++) for (let c = 0; c < NC; c++) {
+    if (c + 1 < NC && regionDe[[r, c]] !== regionDe[[r, c + 1]])
+      el('line', {x1: X0 + (c + 1) * T, y1: X0 + r * T, x2: X0 + (c + 1) * T, y2: X0 + (r + 1) * T}, g);
+    if (r + 1 < NF && regionDe[[r, c]] !== regionDe[[r + 1, c]])
+      el('line', {x1: X0 + c * T, y1: X0 + (r + 1) * T, x2: X0 + (c + 1) * T, y2: X0 + (r + 1) * T}, g);
+  }
+}
 // en la Gran Tabla, el nombre de cada tablilla encima, con el enlace a ella sola
 if (TABULA.piezas) {
   const g = el('g', {class: 'piezas'}, svg);
@@ -415,7 +432,7 @@ function rellenar(v) {
         it.otros.map(([t, r]) => `<i>${t}</i> (${r})`).join(', ') + '.</p>' : '');
   } else if (casilla) {
     const [r, c] = casilla;
-    ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}</h2>` +
+    ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}${regionDe[casilla] ? ` · ${regionDe[casilla]}` : ''}</h2>` +
       `<span class="grande" lang="ar">${TABULA.tablilla[r][c]}</span></div>` + (ns.length
         ? `<p class="datos">${ns.length === 1 ? 'La escribe un Nombre' : `La comparten ${ns.length} Nombres`}:</p>` +
           ns.map(n => fila(porN[n])).join('')
