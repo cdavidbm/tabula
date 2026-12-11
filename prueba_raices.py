@@ -32,7 +32,8 @@ def main():
             for q, que in casos:
                 dom, errores = abrir(f'http://127.0.0.1:{puerto}/index.html?t=raices{q.replace("?", "&")}', perfil)
                 letras = len(re.findall(r'<text[^>]*>[^<]</text>', dom.split('class="letras"', 1)[1].split('</g>', 1)[0]))
-                grupos = len(re.findall(r'<details class="grupo[ "]', dom))
+                lista_r = dom.split('id="listas-raices"', 1)[1] if 'id="listas-raices"' in dom else ''
+                grupos = len(re.findall(r'<details name="raices"', lista_r))   # en acordeón, como las «Lecturas»
                 bien = not errores and letras == L * L and grupos == 1 + len(iniciales)
                 detalle = f'{letras} letras, {grupos} grupos'
                 if que and que[0] == 'raiz':
@@ -41,7 +42,8 @@ def main():
                     bien = bien and lecturas == len(x['lec']) and x['s'] in dom and 'id="ficha-raiz"' in dom
                     detalle += f', {lecturas} lecturas resaltadas (esperadas {len(x["lec"])})'
                 if que and que[0] == 'celda':
-                    n = len(re.findall(r'class="raiz-casilla"', dom))
+                    ficha_c = dom.split('class="ficha-raiz"', 1)[1].split('</article>', 1)[0] if 'class="ficha-raiz"' in dom else ''
+                    n = len(re.findall(r'class="fila-raiz[ "]', ficha_c))   # las raíces de la casilla, una por fila, en su ficha
                     bien = bien and n == len(por_celda.get(que[1], ()))
                     detalle += f', {n} raíces en la casilla (esperadas {len(por_celda.get(que[1], ()))})'
                 if q == '?r=xyz':   # una raíz que no se lee: lo dice
