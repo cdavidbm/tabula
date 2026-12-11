@@ -5,10 +5,27 @@ const Q = new URLSearchParams(location.search);
 const ID = Q.get('t') in TABLILLAS ? Q.get('t') : 'principal';
 const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
 for (const x of [...TABULA.nombres, ...TABULA.fuera]) Object.assign(x, TEXTOS[x.tr]);
+// en la principal, las lecturas acaban con cuatro agrupaciones de la lista de los Nombres (lista.js, la de nombres.html):
+// por el valor, por el número de letras, los semejantes y las familias de Physicians, cada grupo con sus Nombres
+if (ID === 'principal' && typeof LISTA !== 'undefined') {
+  const titulos = {valor: 'Por el valor', letras_n: 'Por el número de letras', semejantes: 'Los semejantes',
+                   familias: 'Las familias de <i>Physicians</i>'};
+  for (const id of Object.keys(titulos)) {
+    const sis = LISTA.sistemas.find(s => s.id === id);
+    if (!sis) continue;
+    TABULA.lecturas.push({titulo: titulos[id],
+      texto: `${sis.nota} <a class="enlace" href="nombres.html?s=${id}">En la lista de los Nombres</a>.`,
+      items: sis.grupos.map(g => ({titulo: g.titulo, ns: g.nombres.map(m => m.n),
+        nota: `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`, largo: g.texto || '',
+        papel: Object.fromEntries(g.nombres.filter(m => m.propuesta || m.nota)
+          .map(m => [m.n, (m.propuesta ? 'lo añade este cuaderno' : '') + (m.propuesta && m.nota ? ': ' : '') + (m.nota || '')]))}))});
+  }
+}
 const {lado: N, nombres} = TABULA;
 const B = TABULA.basmala.length || TABULA.cuadrantes ? 44 : 14;  // la franja de la basmala o de los nombres de los elementos
 const NF = TABULA.tablilla.length, NC = TABULA.tablilla[0].length;  // filas y columnas: la Gran Tabla no es cuadrada
-const T = 44, M = 24, X0 = B + M, FIN = X0 + NC * T, ANCHO = FIN + X0, ALTO = X0 + NF * T + X0;  // casilla, franja, números
+// de fuera adentro: la franja de los números de fila y columna (NB), la orla, la franja de la basmala (B) y un respiro (G)
+const T = 44, NB = 28, G = 12, X0 = NB + B + G, FIN = X0 + NC * T, ANCHO = FIN + X0, ALTO = X0 + NF * T + X0;
 // las tablillas que forman la figura: una o, en la Gran Tabla, las ocho en sus sitios
 const PIEZAS = TABULA.piezas || [{r: 0, c: 0, lado: N}];
 const pieza = ([r, c]) => PIEZAS.find(p => r >= p.r && r < p.r + p.lado && c >= p.c && c < p.c + p.lado);
@@ -48,8 +65,8 @@ for (const x of nombres) for (const p of x.camino) (pasan[p] ||= []).push(x.n);
 // ---- la tablilla
 const svg = document.getElementById('tabla');
 svg.setAttribute('viewBox', `0 0 ${ANCHO} ${ALTO}`);
-el('rect', {x: 6, y: 6, width: ANCHO - 12, height: ALTO - 12, class: 'orla'}, svg);
-el('rect', {x: 12, y: 12, width: ANCHO - 24, height: ALTO - 24, class: 'orla fina'}, svg);
+el('rect', {x: NB + 6, y: NB + 6, width: ANCHO - 2 * NB - 12, height: ALTO - 2 * NB - 12, class: 'orla'}, svg);
+el('rect', {x: NB + 12, y: NB + 12, width: ANCHO - 2 * NB - 24, height: ALTO - 2 * NB - 24, class: 'orla fina'}, svg);
 const marco = (p, clase, padre = svg) =>
   el('rect', {x: X0 + p.c * T, y: X0 + p.r * T, width: p.lado * T, height: p.lado * T, class: clase}, padre);
 for (const p of PIEZAS) marco(p, 'campo');
@@ -80,7 +97,7 @@ if (TABULA.piezas) {
 
 // la basmala, una vez en cada lado y en una sola vuelta: arriba de derecha a izquierda, baja por la izquierda,
 // abajo de izquierda a derecha y sube por la derecha
-const basmala = el('g', {class: 'basmala'}, svg), ext = B / 2 + 8;
+const basmala = el('g', {class: 'basmala'}, svg), ext = NB + B / 2 + 8;
 TABULA.basmala.forEach((l, i, todas) => {  // en la de 19 × 19, una letra por columna; en la Gran Tabla, repartidas
   const k = (i + .5) / todas.length, a = X0 + (1 - k) * NC * T, b = X0 + k * NF * T;
   const c = X0 + k * NC * T, d = X0 + (1 - k) * NF * T;
@@ -92,12 +109,13 @@ if (TABULA.cuadrantes) {
   el('line', {x1: X0 + L * T, y1: X0, x2: X0 + L * T, y2: FIN}, g);
   el('line', {x1: X0, y1: X0 + L * T, x2: FIN, y2: X0 + L * T}, g);
   TABULA.cuadrantes.forEach((fila, i) => fila.forEach((e, j) => el('text', {x: X0 + (j + .5) * L * T,
-    y: i ? ANCHO - B / 2 - 4 : B / 2 + 4, style: `--c: var(--c${TABULA.colores_el[e]})`}, g, e)));
+    y: i ? ANCHO - NB - B / 2 - 4 : NB + B / 2 + 4, style: `--c: var(--c${TABULA.colores_el[e]})`}, g, e)));
 }
 const numeros = el('g', {class: 'numeros'}, svg);
 if (!TABULA.piezas) for (let i = 0; i < N; i++) {
-  el('text', {x: X0 - 9, y: X0 + i * T + T / 2, class: 'nfila'}, numeros, i + 1);
-  el('text', {x: X0 + (N - 1 - i) * T + T / 2, y: X0 - 12}, numeros, i + 1);
+  // fuera de la orla y de la basmala, en el margen, como las coordenadas de un mapa
+  el('text', {x: NB / 2 + 2, y: X0 + i * T + T / 2, class: 'nfila'}, numeros, i + 1);
+  el('text', {x: X0 + (N - 1 - i) * T + T / 2, y: NB / 2 + 2}, numeros, i + 1);
 }
 
 // los caminos: los que recorren un mismo tramo se apartan un poco para que se vean todos
