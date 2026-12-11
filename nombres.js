@@ -171,11 +171,34 @@ function mostrar(id) {
   const u = new URL(location.href);
   u.searchParams.set('s', id);
   history.replaceState(null, '', u);
+  busca.hidden = !['alfabetico', 'raiz'].includes(id);  // en las letras y las curiosidades no hay Nombres que filtrar
+  filtrar();
 }
 nav.addEventListener('click', e => {
   const b = e.target.closest('button[data-vista]');
   if (b) { mostrar(b.dataset.vista); window.scrollTo(0, 0); }
 });
+// el buscador: por el nombre (sin tildes ni artículo), el sentido, las letras árabes, o por el número o el valor exactos
+const llano = t => t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652ʿʾ'’\-\s]/g, '').toLowerCase();
+const pajar = Object.fromEntries(P.nombres.map(x => [x.n, llano(`${x.tr} ${TEXTOS[x.tr]?.glosa || ''} ${x.ar}`)]));
+const busca = document.getElementById('busca'), buscaN = document.getElementById('busca-n');
+function filtrar() {
+  const q = llano(busca.value.trim());
+  const casa = n => !q || (/^\d+$/.test(q) ? porN[n].n === +q || porN[n].valor === +q : pajar[n].includes(q));
+  let vistos = 0;
+  for (const a of lista.querySelectorAll('article.entrada')) {
+    const n = +a.id.slice(1).split('-')[0];
+    a.hidden = !casa(n);
+    if (!a.hidden) vistos++;
+  }
+  for (const d of lista.querySelectorAll('details.grupo')) {  // los grupos sin ninguno se ocultan; con lo buscado, se abren
+    const hay = d.querySelector('article.entrada:not([hidden])');
+    d.hidden = q && !hay;
+    if (q && hay && !d.open && busca.matches(':focus')) d.open = true;
+  }
+  buscaN.textContent = q && !busca.hidden ? (vistos ? `${vistos} entrada${vistos === 1 ? '' : 's'}` : 'Ningún Nombre casa con lo buscado.') : '';
+}
+busca.addEventListener('input', filtrar);
 mostrar(new URLSearchParams(location.search).get('s'));
 // ir a un Nombre (#n<n>): si está dentro de un grupo plegado, se abre antes
 let destino = null;   // el Nombre al que se va cuando hay que abrir antes su grupo: el aviso «toggle» llega después

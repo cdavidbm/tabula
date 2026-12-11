@@ -264,17 +264,28 @@ ampliar.addEventListener('click', () => {
   ampliar.setAttribute('aria-expanded', caja.classList.toggle('amplia'));
 });
 const filtros = document.getElementById('filtros');
-const estado = {modo: 'colores', apagados: new Set(), casilla: null, rect: null, sobre: null, fijo: null};
+const busca = document.getElementById('busca'), buscaN = document.getElementById('busca-n');
+busca.addEventListener('input', () => { estado.busca = llano(busca.value.trim()); aplicarFiltros(); });
+busca.addEventListener('keydown', e => { if (e.key === 'Escape' && busca.value) { e.stopPropagation(); busca.value = ''; busca.dispatchEvent(new Event('input')); } });
+const estado = {modo: 'colores', apagados: new Set(), casilla: null, rect: null, sobre: null, fijo: null, busca: ''};
 const unicos = f => nombres.filter(x => x.familia === f && !x.grupo).map(x => x.n);
 
 // los filtros: cada Nombre se ve si ninguna de sus claves está apagada; al cambiar de modo se encienden todas
 const claves = x => [`c${x.color}`, `f:${x.familia}`, x.grupo ? 't:semejantes' : 't:unicos'];
-const seVe = n => !claves(porN[n]).some(k => estado.apagados.has(k));
+const llano = t => t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652ʿʾ'’\-\s]/g, '').toLowerCase();
+const pajar = Object.fromEntries(nombres.map(x => [x.n, llano(`${x.tr} ${x.glosa || ''} ${x.ar}`) + '|' + llano(x.tr.replace(/^al-/, ''))]));
+function casa(n) {  // el Nombre casa con lo buscado: un número busca el número o el valor exactos; si no, el texto
+  const q = estado.busca;
+  if (!q || estado.modo === 'lecturas') return true;
+  return /^\d+$/.test(q) ? porN[n].n === +q || porN[n].valor === +q : pajar[n].includes(q);
+}
+const seVe = n => !claves(porN[n]).some(k => estado.apagados.has(k)) && casa(n);
 const cuantos = f => nombres.filter(f).length;
 const chip = (k, texto, cuenta, marca) =>
   `<button type="button" class="chip" aria-pressed="true" data-filtro="${k}">${marca}${texto} <small>${cuenta}</small></button>`;
 function ponerFiltros() {
   filtros.hidden = estado.modo === 'lecturas';
+  busca.hidden = estado.modo === 'lecturas';
   filtros.innerHTML = estado.modo === 'lecturas' ? '' : estado.modo === 'colores'
     ? COLORES.map((t, i) => cuantos(x => x.color === i) ? chip(`c${i}`, etiqueta(i), cuantos(x => x.color === i), punto(i)) : '').join('')
     : TABULA.familias.map(f => cuantos(x => x.familia === f) ? chip(`f:${f}`, f, cuantos(x => x.familia === f), figura(f)) : '').join('') +
@@ -285,6 +296,8 @@ function aplicarFiltros() {
   for (const x of nombres) trazo[x.n].classList.toggle('apagado', !seVe(x.n));
   for (const li of lista.querySelectorAll('li[data-n]')) li.hidden = !seVe(li.dataset.n);
   for (const li of lista.querySelectorAll('li[data-miembros]')) li.hidden = !li.dataset.miembros.split(',').some(seVe);
+  const n = estado.busca && estado.modo !== 'lecturas' ? nombres.filter(x => casa(x.n)).length : null;
+  buscaN.textContent = n === null ? '' : n ? `${n} Nombre${n === 1 ? '' : 's'}` : 'Ningún Nombre casa con lo buscado.';
 }
 
 // la lista: en orden, o (por sello) por familias, cada grupo de semejantes con su número y al final los únicos,
@@ -393,7 +406,7 @@ function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de seme
   if (b.dataset.grupo) return {ns: TABULA.grupos[b.dataset.grupo - 1].nombres, grupo: +b.dataset.grupo};
   if (b.dataset.unicos) return {ns: unicos(b.dataset.unicos), unicos: b.dataset.unicos};
   const it = lectura(b.dataset.lectura)[1];
-  return {ns: it.ns, lectura: b.dataset.lectura, ...(it.casilla && {casilla: it.casilla})};
+  return {ns: it.ns, lectura: b.dataset.lectura, ...(it.casilla && {casilla: it.casilla}), ...(it.traza?.length && {traza: it.traza})};
 }
 const lectura = k => { const [i, j] = k.split('.'), s = (TABULA.lecturas || PRINCIPAL.lecturas)[i]; return [s, s.items[j]]; };
 const SELECCIONABLE = 'button[data-n], button[data-fuera], button[data-grupo], button[data-unicos], button[data-lectura], button[data-intro]';
@@ -426,6 +439,11 @@ function pintar() {
     for (const p of e) letra[p].classList.add('eco');
   }
   for (const n of ns) for (const p of porN[n].camino) letra[p].classList.add('lit');
+  caminos.querySelector('.traza')?.remove();
+  if (v.traza) {  // una palabra leída en la tablilla (bism, lawḥ, qalam): una banda, encima de los caminos y bajo las letras
+    el('polyline', {points: v.traza.map(centro).join(' '), class: 'traza'}, caminos);
+    for (const p of v.traza) letra[p].classList.add('lit');
+  }
   marca.setAttribute('visibility', v.casilla ? 'visible' : 'hidden');
   if (v.casilla) { marca.setAttribute('x', X0 + v.casilla[1] * T); marca.setAttribute('y', X0 + v.casilla[0] * T); }
   const fijos = estado.fijo?.ns || [];
@@ -442,6 +460,20 @@ function pintar() {
     ampliar.setAttribute('aria-expanded', caja.classList.toggle('amplia', false));
   }
   document.body.classList.toggle('con-ficha', !!estado.fijo);
+}
+
+// el número de una casilla en la cuenta de la regla 2 (por columnas de derecha a izquierda, cada una de abajo arriba,
+// desde la esquina de abajo a la derecha) y los Nombres cuyo valor la señala: empiezan en ella o, si no pudieron, saltaron
+const cuentaDe = ([r, c]) => (TABULA.lado - 1 - c) * TABULA.lado + (TABULA.lado - 1 - r);
+function notaCasilla(p) {
+  const nota = TABULA.notas?.[coord(p)] ? `<p class="nota-casilla">${TABULA.notas[coord(p)]}</p>` : '';
+  if (TABULA.regiones || TABULA.cuadrantes) return nota;  // en la elemental, cada pieza cuenta solo sus casillas
+  const k = cuentaDe(p), L2 = TABULA.lado * TABULA.lado, senalan = nombres.filter(x => x.valor % L2 === k);
+  const quien = x => `<i>${x.tr}</i> (${x.valor}${x.valor >= L2 ? `, que da ${k} tras ${Math.floor(x.valor / L2)} vuelta` +
+    `${x.valor >= 2 * L2 ? 's' : ''}` : ''}${x.camino[0][0] === p[0] && x.camino[0][1] === p[1] ? ', empieza aquí'
+    : `, saltó a la ${coord(x.camino[0])}`})`;
+  return nota + `<p class="datos">Casilla ${k} de la cuenta${senalan.length ? `; la señala el valor de ${senalan.map(quien).join(', ')}`
+    : '; ningún valor la señala'}.</p>`;
 }
 
 function rellenar(v) {
@@ -467,7 +499,7 @@ function rellenar(v) {
   } else if (casilla) {
     const [r, c] = casilla;
     ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}${regionDe[casilla] ? ` · ${regionDe[casilla]}` : ''}</h2>` +
-      `<span class="grande" lang="ar">${TABULA.tablilla[r][c]}</span></div>` + (ns.length
+      `<span class="grande" lang="ar">${TABULA.tablilla[r][c]}</span></div>` + notaCasilla(casilla) + (ns.length
         ? `<p class="datos">${ns.length === 1 ? 'La escribe un Nombre' : `La comparten ${ns.length} Nombres`}:</p>` +
           ns.map(n => fila(porN[n])).join('')
         : `<p class="datos">${TABULA.vacia}</p>`) + (TABULA.cuadrantes ? sumas(casilla) : '');
@@ -551,6 +583,13 @@ document.addEventListener('click', e => {
   if (b) fijar(seleccion(b));
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && estado.fijo) fijar(estado.fijo); });
+// la orla de la basmala, en la principal, abre su lectura: lo que da su número, 786
+const basmalaLectura = (TABULA.lecturas || []).findIndex(x => x.titulo === TABULA.basmala_lectura);
+if (basmalaLectura >= 0 && !CAPA_RAICES) {
+  basmala.classList.add('clicable');
+  el('title', {}, basmala, 'La basmala: lo que da su número, 786');
+  basmala.addEventListener('click', () => fijar(seleccion({dataset: {lectura: `${basmalaLectura}.0`}})));
+}
 ponerFiltros();
 ponerLista();
 

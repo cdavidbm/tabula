@@ -374,3 +374,19 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; }
 }
+
+/* el buscador del índice */
+.busca { width: 100%; box-sizing: border-box; font: inherit; font-size: .95rem; color: var(--tinta); background: var(--hoja);
+  border: 1px solid var(--regla); border-radius: 999px; padding: .45rem .9rem; box-shadow: var(--sombra); }
+.busca::placeholder { color: var(--tinta-3); font-style: italic; }
+.busca:focus-visible { outline: 2px solid var(--rojo); outline-offset: 1px; }
+.busca[hidden] { display: none; }
+/* una palabra leída en la tablilla (bism, lawḥ, qalam), encima de los caminos */
+.caminos polyline.traza { fill: none; stroke: var(--rojo); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; opacity: .38; }
+/* la nota de una casilla señalada (esquinas, centro, el 786) */
+.nota-casilla { margin: .3rem 0 .6rem; padding: .5rem .7rem; border-left: 3px solid var(--rojo); background: color-mix(in srgb, var(--rojo) 6%, transparent); }
+/* la orla de la basmala abre su lectura */
+.basmala.clicable { cursor: pointer; }
+.basmala.clicable:hover text { fill: var(--tinta); }
+.indice .busca-n { margin: -.35rem 0 0 .9rem; font-size: .82rem; font-style: italic; color: var(--tinta-2); }
+.indice .busca-n:empty { display: none; }

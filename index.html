@@ -4,6 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tabula Nominum · la tablilla de los Nombres</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='14' height='14' rx='1' fill='%23f6efe1' stroke='%238b1e1e' stroke-width='1.4'/%3E%3Cpath d='M4 11.5 7 6.5 9.5 9.5 12 4.5' fill='none' stroke='%238b1e1e' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="stylesheet" href="estilo.css">
 <link rel="stylesheet" href="raices_capa.css">
 <script>/* el tema, antes de pintar: el elegido o, si no, el del sistema */
@@ -37,6 +38,8 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
       <button type="button" data-modo="lecturas" aria-pressed="false">Lecturas</button>
     </div>
     <div class="filtros" id="filtros" role="group" aria-label="Mostrar u ocultar caminos"></div>
+    <input type="search" class="busca" id="busca" placeholder="Buscar: nombre, sentido, letras o número" aria-label="Buscar un Nombre" autocomplete="off" spellcheck="false">
+    <p class="busca-n" id="busca-n" aria-live="polite"></p>
     <section class="ficha" id="ficha-caja">
       <div class="asa">
         <button type="button" class="ampliar" aria-label="Ampliar o reducir la ficha" aria-expanded="false"></button>
