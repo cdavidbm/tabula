@@ -59,7 +59,8 @@ function entrada(x, idx, nota, propuesta) {
   const cartas = (t.cartas || []).map(([num, c, papel]) => `${num} · ${esc(c)} (${esc(papel)})`).join('; ') || 'sin carta';
   const ecos = x.ecos.length ? `${x.ecos.length} (${x.ecos.map(e => coord(e[0])).join(', ')})` : 'ninguno';
   const raiz = LISTA.raiz[x.n] ? `<a href="index.html?t=raices&r=${encodeURIComponent(LISTA.raiz[x.n].replace(/ /g, ''))}" ` +
-    `lang="ar" dir="rtl">${esc(LISTA.raiz[x.n])}</a>` : 'pendiente';   // lleva a la capa de raíces
+    `lang="ar" dir="rtl">${esc(LISTA.raiz[x.n])}</a>${(LISTA.raiz_sitio || []).includes(x.n) ? ' (del sitio de estudio del Corán)' : ''}` :
+    'pendiente';   // lleva a la capa de raíces; las que el Apéndice G no da, del sitio
   const semejantesSello = deSello[x.n] ? `, como ${enlaces(deSello[x.n])}` : '';
   const otros = ['familias', 'semejantes'].filter(k => deSistema[k]?.[x.n])
     .map(k => `<span class="dato">${k === 'familias' ? 'familia' : 'semejantes'}: ${deSistema[k][x.n].map(esc).join('; ')}</span>`).join(' ');
@@ -159,7 +160,7 @@ function curiosidades() {
 // lo que ya se lee en la tablilla (index.html, «Lecturas», con sus Nombres resaltados) no se repite aquí como vista: el
 // valor, el número de letras, los semejantes, las familias y el elemento (que la tablilla toma de lista.js), y el planeta y la carta
 // (los mismos grupos que «El cielo» y «Los arcanos»); cada entrada sigue diciendo los suyos
-const EN_LECTURAS = ['valor', 'letras_n', 'semejantes', 'familias', 'planeta', 'carta', 'elemento'];
+const EN_LECTURAS = ['valor', 'letras_n', 'semejantes', 'familias', 'planeta', 'carta', 'elemento', 'raiz'];
 const VISTAS = [...LISTA.sistemas.filter(s => !EN_LECTURAS.includes(s.id)).map(s => [s.id, s.titulo, () => grupos(s)]),
   ['letras', 'Las letras', letras], ['curiosidades', 'Curiosidades', curiosidades]];
 const nav = document.getElementById('vistas'), lista = document.getElementById('listado');

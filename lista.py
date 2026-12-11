@@ -43,6 +43,13 @@ def raices(P):
     return {x['n']: filas.get(clave(x['tr'])) for x in P['nombres']}
 
 
+def raices_del_sitio(P):
+    """{n: 'ق ب ض'}: la raíz que el sitio de estudio del Corán da a cada Nombre (datos/raices_nombres.json, de
+    investigacion/raices_nombres/exportar.py). Completa las que el Apéndice G deja en blanco."""
+    s = json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_nombres.json'), encoding='utf-8'))['raices']
+    return {x['n']: ' '.join(s[x['tr']]) for x in P['nombres'] if x['tr'] in s}
+
+
 def grupo(titulo, ns, texto='', nota=None):
     return {'titulo': titulo, 'texto': texto, 'aparte': [],
             'nombres': [{'n': n, 'propuesta': False, 'nota': (nota or {}).get(n, '')} for n in sorted(ns)]}
@@ -125,13 +132,20 @@ def curiosidades():
 
 def construir(P, T):
     N = sorted(P['nombres'], key=lambda x: x['n'])
-    R = raices(P)
+    AG, SI = raices(P), raices_del_sitio(P)
+    R = {n: AG[n] or SI.get(n) for n in AG}   # el Apéndice G manda; lo que deja en blanco, del sitio
+    del_sitio = sorted(n for n in R if not AG[n] and SI.get(n))
     por = lambda f: {k: [x['n'] for x in N if f(x) == k] for k in dict.fromkeys(f(x) for x in N)}
     rz = por(lambda x: R[x['n']])
     solos = [v[0] for k, v in rz.items() if k and len(v) == 1]
     raiz = [grupo(k, v) for k, v in sorted(rz.items(), key=lambda kv: kv[0] or '') if k and len(v) > 1]
-    raiz += [grupo('Raíces de un solo Nombre', solos, nota={n: R[n] for n in solos}),
-             grupo('Raíz pendiente', rz.get(None, []), 'El Apéndice G de <i>Nomina Dei</i> no da su raíz; queda pendiente.')]
+    marca = lambda n: ' (del sitio)' if n in del_sitio else ''
+    for g in raiz:
+        for m in g['nombres']:
+            m['nota'] = 'raíz del sitio de estudio del Corán' if m['n'] in del_sitio else ''
+    raiz += [grupo('Raíces de un solo Nombre', solos, nota={n: R[n] + marca(n) for n in solos}),
+             grupo('Raíz pendiente', rz.get(None, []), 'Compuestos a los que ni el Apéndice G de <i>Nomina Dei</i> ni el '
+                   'sitio de estudio del Corán dan raíz.')]
     pl = por(lambda x: (T[x['tr']]['planeta'] or [None])[0])
     el = por(lambda x: T[x['tr']]['elemento'])
     cartas = {}
@@ -146,7 +160,9 @@ def construir(P, T):
             {'id': 'alfabetico', 'titulo': 'Alfabético', 'nota': '', 'grupos': [grupo('', [x['n'] for x in N])]},
             familias(P),
             semejantes(P),
-            {'id': 'raiz', 'titulo': 'Raíz', 'nota': 'Las raíces del Apéndice G de <i>Nomina Dei</i>.', 'grupos': raiz},
+            {'id': 'raiz', 'titulo': 'Raíz', 'nota': 'Las raíces del Apéndice G de <i>Nomina Dei</i>; las que deja en blanco, '
+             'del sitio de estudio del Corán (Corpus Árabe Coránico), marcadas. En <i>al-Muhaymin</i> el apéndice dice '
+             '<span lang="ar">أ م ن</span> y el sitio, <span lang="ar">ه م ن</span>: se sigue al apéndice.', 'grupos': raiz},
             {'id': 'planeta', 'titulo': 'Planeta', 'nota': 'El reparto de <i>Nomina Dei</i> (capítulo 4, §1, del libro).',
              'grupos': [grupo(p, pl[p]) for p in PLANETAS] + [grupo('Sin planeta', pl.get(None, []))]},
             {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento de cada Nombre (capítulo 4, §2, del libro): el que '
@@ -162,7 +178,7 @@ def construir(P, T):
             {'id': 'letras_n', 'titulo': 'Número de letras', 'nota': 'Con la ortografía de la regla 1.',
              'grupos': [grupo(f'{k} letras', nl[k]) for k in sorted(nl)]},
         ],
-        'raiz': {str(n): r for n, r in R.items()},
+        'raiz': {str(n): r for n, r in R.items()}, 'raiz_sitio': del_sitio,
         'letras': cuentas(P, T), 'curiosidades': curiosidades()[1], 'entrada_curiosidades': curiosidades()[0],
     }
 
@@ -268,6 +284,7 @@ def comprobar(L, P):
     assert set(L['raiz']) == {str(n) for n in ns}
     tit = [g['titulo'] for g in S['raiz']['grupos']]
     assert tit[-2:] == ['Raíces de un solo Nombre', 'Raíz pendiente'], tit[-2:]
+    assert len(L['raiz_sitio']) == 25 and len(S['raiz']['grupos'][-1]['nombres']) == 3   # el sitio completa 25; quedan 3 compuestos
     assert len({t for v in familias_ph.familias().values() for t in v}) == 90
     F = S['familias']   # las familias de Physicians (familias.md)
     assert len(F['grupos']) == 18, len(F['grupos'])
