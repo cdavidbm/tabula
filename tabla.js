@@ -203,8 +203,9 @@ function sello(x, t = 34) {
 }
 // `nota`: cómo se obtiene el sello del primero de su grupo
 const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" style="--c: var(--c${x.color})">${sello(x)}` +
-  `<span class="num">${x.n}</span><span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span>` +
-  `<span class="glosa">${x.glosa}${nota ? ` <span class="nota">· ${nota}</span>` : ''}</span></button>`;
+  `<span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span>` +
+  `<span class="glosa">${x.glosa}${nota ? ` <span class="nota">· ${nota}</span>` : ''}</span>` +
+  `<span class="valor" title="valor abjad">${x.valor}</span></button>`;
 // los que no caben: sin camino, ni sello, ni número; no se fijan
 const filaFuera = (i, nota, x = TABULA.fuera[i]) => `<button type="button" class="fila fuera" data-fuera="${i}">` +
   `<span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
@@ -521,7 +522,7 @@ function rellenar(v) {
       ns.map(n => fila(porN[n])).join('');
   } else if (ns.length === 1) {
     const x = porN[ns[0]];
-    ficha.innerHTML = `<div class="cab">${sello(x, 56)}<span class="num">${x.n}</span><h2>${x.tr}</h2>` +
+    ficha.innerHTML = `<div class="cab">${sello(x, 56)}<h2>${x.tr}</h2>` +
       `<span class="grande" lang="ar" dir="rtl">${x.ar}</span></div><p>${x.glosa}</p>` + sentido(x) +
       `<h3>En la tablilla${x.elemento ? ` ${DEL[x.elemento]}` : ''}</h3><p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
       `${coord(x.camino.at(-1))}</p>` +

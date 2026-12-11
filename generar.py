@@ -507,6 +507,8 @@ TABLILLAS = {'principal': datos}
 NOV = json.load(open(os.path.join(BUILD, 'noventa.json'), encoding='utf-8'))
 L = NOV['lado']
 ns, grupos = caminos_de(NOV['nombres'], NOV['tablilla'])
+trad = {x['n']: x['tradicion'] for x in NOV['nombres']}
+ns.sort(key=lambda x: trad[x['n']])   # en la lista, en el orden de la tradición
 assert len(ns) == 99 and len({tuple(p) for x in ns for p in x['camino']}) == L * L
 TABLILLAS['noventa'] = {
     'lado': L, 'basmala': [], 'tablilla': NOV['tablilla'], 'alfabeto': [], 'sombra': [],
@@ -516,7 +518,7 @@ TABLILLAS['noventa'] = {
            f"{NOV['letras']} letras, {NOV['cruces']} casillas compartidas",
     'vacia': 'Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.',
     'intro': "<p>Los noventa y nueve Nombres de la lista más difundida, la de al-Tirmiḏī completada con <i>al-Aḥad</i> "
-             "(la de <i>Physicians of the Heart</i> con <i>al-Māŷid</i> en lugar de <i>al-Muʿṭī</i>), trazados con las "
+             "(la de <i>Physicians of the Heart</i> con <i>al-Māŷid</i> en lugar de <i>al-Muʿṭī</i>), en su orden en la lista, trazados con las "
              f"reglas de la principal en la tablilla más pequeña en que caben todos sin que sobre ninguna casilla: {L} × {L}. "
              f"{NOV['en_su_casilla']} parten de la casilla exacta de su valor.</p>",
     'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + REGLAS_PIE + LETRAS_PIE}

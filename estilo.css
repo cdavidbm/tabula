@@ -232,7 +232,6 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 .ficha .cab { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .7rem; padding-right: 2rem; }
 .ficha .cab .sello { width: 56px; height: 56px; flex: none; }
 .ficha h2 { margin: 0; font-weight: 400; font-style: italic; font-size: 1.25rem; line-height: 1.2; }
-.ficha .cab .num { color: var(--rojo); font-size: 1.25rem; }
 .ficha .grande { font-family: var(--arabe); font-size: 2.1rem; line-height: 1.3; margin-left: auto; }
 .ficha .datos { color: var(--tinta-2); font-size: .92rem; }
 .ficha h2.recto { font-style: normal; }
@@ -281,13 +280,13 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 .enlace { font: inherit; color: var(--rojo); background: none; border: 0; padding: .15rem 0; cursor: pointer;
   text-decoration: underline dotted; text-underline-offset: 3px; }
 .fila {
-  display: grid; grid-template-columns: 34px 2rem minmax(0, 1fr) auto; grid-template-areas: "s n t a" "s n g g";
+  display: grid; grid-template-columns: 34px minmax(0, 1fr) auto; grid-template-areas: "s t a" "s g v";
   column-gap: .6rem; align-items: center; width: 100%; text-align: left;
   font: inherit; color: var(--tinta); background: none; border: 0; border-bottom: 1px solid var(--linea);
   padding: .5rem .9rem; cursor: pointer;
 }
 .fila .sello { grid-area: s; width: 34px; height: 34px; }
-.fila .num { grid-area: n; color: var(--rojo); text-align: right; }
+.fila .valor { grid-area: v; align-self: start; text-align: right; font-size: .88rem; color: var(--tinta-3); font-variant-numeric: lining-nums; }
 .fila .tr { grid-area: t; font-style: italic; }
 .fila .ar { grid-area: a; font-family: var(--arabe); font-size: 1.15rem; line-height: 1.2; }
 .fila .glosa { grid-area: g; font-size: .88rem; color: var(--tinta-2); line-height: 1.25; }

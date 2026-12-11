@@ -33,7 +33,6 @@ details.grupo[open] { padding-bottom: .8rem; }
 .entrada:target { outline: 2px solid var(--rojo); }
 .entrada.propuesta { border-style: dashed; }
 .cabeza-nombre { display: flex; flex-wrap: wrap; align-items: center; gap: .2rem .6rem; }
-.cabeza-nombre .num { color: var(--rojo); font-variant-numeric: lining-nums; min-width: 2ch; }
 .cabeza-nombre .ar { font-family: var(--arabe); font-size: 1.5rem; line-height: 1.4; }
 .cabeza-nombre .tr { flex: 1 1 12rem; }
 .sigilo { flex: none; margin-left: auto; max-width: 9rem; height: auto; }

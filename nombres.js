@@ -66,7 +66,6 @@ function entrada(x, idx, nota, propuesta) {
   const rel = Object.entries(t.rel || {}).map(([k, v]) => `<li><b>${esc(k)}</b>: ${esc(v)}</li>`).join('');
   return `<article class="entrada${propuesta ? ' propuesta' : ''}" id="n${x.n}${idx > 1 ? '-' + idx : ''}">
   <div class="cabeza-nombre">
-    <span class="num">${x.n}</span>
     <span class="ar" lang="ar" dir="rtl">${esc(x.ar)}</span>
     <span class="tr"><i>${esc(x.tr)}</i>, ${esc(t.glosa || '')}</span>
     ${sello(x)}
