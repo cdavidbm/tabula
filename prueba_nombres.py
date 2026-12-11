@@ -27,7 +27,7 @@ def vistas():
     return [x['id'] for x in lista()['sistemas'] if x['id'] not in EN_LECTURAS] + ['letras', 'curiosidades']
 
 
-EN_LECTURAS = ('valor', 'letras_n', 'semejantes', 'familias')
+EN_LECTURAS = ('valor', 'letras_n', 'semejantes', 'familias', 'planeta', 'carta')
 
 
 def plegables(v):

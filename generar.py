@@ -234,6 +234,7 @@ def arcano(num, carta, papel):
 
 mas_ecos = sorted((x for x in datos['nombres'] if len(x['ecos']) >= 7), key=lambda x: -len(x['ecos']))
 sin_ecos = [x['n'] for x in datos['nombres'] if not x['ecos']]
+sin_planeta = [x['n'] for x in datos['nombres'] if not x['planeta']]
 trono = [de_l[k] for k in (72, 73, 74, 75)]
 datos['lecturas'] = [
     {'titulo': 'Los encuentros',
@@ -263,9 +264,10 @@ datos['lecturas'] = [
      'items': [item(f"<i>{x['tr']}</i>", [x['n']], f"{len(x['ecos'])} ecos") for x in mas_ecos] +
               ([item('Sin ecos', sin_ecos, 'solo se leen en su propio camino')] if sin_ecos else [])},
     {'titulo': 'El cielo',
-     'texto': 'Los Nombres a los que <i>Nomina Dei</i> da un planeta, cada planeta con los suyos.',
+     'texto': 'Los Nombres a los que <i>Nomina Dei</i> da un planeta, cada planeta con los suyos, y al final los que no tienen ninguno.',
      'items': [item(f'{s} {p}', d, f'{len(d)} Nombres') | {'clave': p, 'largo': largo.get(p, '')}
-               for p, s, _ in PLANETAS for d in [[x['n'] for x in datos['nombres'] if x['planeta'] and x['planeta'][0] == p]]]},
+               for p, s, _ in PLANETAS for d in [[x['n'] for x in datos['nombres'] if x['planeta'] and x['planeta'][0] == p]]] +
+              [item('Sin planeta', sin_planeta, f'{len(sin_planeta)} Nombres: <i>Nomina Dei</i> no les da ninguna esfera')]},
     {'titulo': 'Los arcanos',
      'texto': 'Las veintidós cartas de <i>De Nominibus</i> con sus Nombres (su Apéndice A): el regente, la polaridad y su '
               'trascendente, la corte y el temple. Al final de cada una, los que no están en la lista.',
