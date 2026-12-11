@@ -205,7 +205,7 @@ for x in datos['nombres']:
     # las letras como se trazan, con su elemento; el texto que las lee solo cita letras del Nombre y nombra el que predomina
     x['elementos'] = [[l, DE[l]] for l in letras(x['ar'])]
     x['predomina'] = predomina(x)                  # el de sus letras (escalón 1), o None si empatan
-    x['elemento'], x['escalon'] = elemento_y_escalon(x)   # el que le da la regla de los tres escalones (capítulo 13)
+    x['elemento'], x['escalon'] = elemento_y_escalon(x)   # el que le da la regla de los tres escalones (capítulo 14)
     x['razon_elemento'] = SENTIDO[x['tr']]['razon'] if x['escalon'] == 'sentido' else ''
     assert let.strip(), f"nombres.md, {x['tr']}: falta «### Las letras»"
     x['letras_txt'] = html(let)
