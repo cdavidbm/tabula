@@ -11,6 +11,10 @@
 .trazo-raiz { fill: none; stroke: var(--rojo); stroke-width: 5; stroke-linecap: round; stroke-linejoin: round; opacity: .75; }
 .trazo-raiz.entre { stroke-dasharray: 10 8; }
 .inicio-raiz { fill: var(--rojo); }
+.vocal-raiz { fill: none; stroke: var(--rojo); stroke-width: 2.5; opacity: .9; }
+.ficha-raiz .manera { font-size: .92em; }
+.ficha-raiz .vocal { opacity: .55; }
+.ficha-raiz .ar-lectura { font-size: 1.15em; }
 
 /* el panel, en el índice: como las «Lecturas» de los Nombres (estilo.css: .lista, .cabeza, .aviso, .busca) */
 .panel-raices { display: flex; flex-direction: column; gap: .6rem; }

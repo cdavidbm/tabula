@@ -1,5 +1,6 @@
 // La capa de las raíces del Corán (index.html?t=raices): sobre la tablilla principal que dibuja tabla.js (sin los caminos),
-// las raíces de tres letras que se leen en ella; en el índice, el buscador, la ficha de una raíz o de una casilla y las
+// las raíces de tres letras que se leen en ella, de tres maneras (raices.py): letra a letra, como se escriben y como
+// palabra; en el índice, el buscador, la ficha de una raíz o de una casilla y las
 // listas. Lee RAICES (raices.js, de raices.py), que tabla.js carga antes que este. ?r=<raíz> abre una raíz; ?c=<f·c>,
 // una casilla. Usa de tabla.js: svg, el, centro, coord, T, X0, alTocarCasilla. Va en un bloque: sus nombres no chocan.
 'use strict';
@@ -14,11 +15,17 @@
   const centroI = i => centro(rc(i));
   const nombre = n => `<a href="?n=${n}"><i>${esc(trNom[n])}</i></a>`;   // a la principal, con el Nombre fijo
   const separadas = r => [...r].join(' ');
-  const porRaiz = Object.fromEntries(RAICES.raices.flatMap(x => [[x.r, x], [x.l, x]]));
+  // todas las raíces leídas, con sus lecturas en una forma: casillas (c), 'd' o 'e' (t), recta (re), Nombres de cada
+  // casilla (ns) y las posiciones de las vocales largas (v); m, la manera: 0 letra a letra, 1 como se escribe, 2 como palabra
+  const TODAS = [
+    ...RAICES.raices.map(x => ({...x, m: 0, lec: x.lec.map(([a, b, c, t, re, ns]) => ({c: [a, b, c], t, re, ns, v: []}))})),
+    ...RAICES.mas.map(x => ({...x, lec: x.lec.map(([c, t, re, ns, v]) => ({c, t, re, ns, v}))}))];
+  const MANERA = ['letra a letra', 'como se escribe', 'como palabra'];
+  const porRaiz = Object.fromEntries(TODAS.flatMap(x => [[x.r, x], [x.l, x]]));
   const pasanR = {};   // casilla → los Nombres que pasan por ella
   for (const x of P.nombres) for (const [r, c] of x.camino) (pasanR[r * LR + c] ??= []).push(x.n);
   const enCasilla = {};   // casilla → las raíces que se leen pasando por ella
-  for (const x of RAICES.raices) for (const l of x.lec) for (const i of l.slice(0, 3)) (enCasilla[i] ??= new Set()).add(x.r);
+  for (const x of TODAS) for (const l of x.lec) for (const i of l.c) (enCasilla[i] ??= new Set()).add(x.r);
 
   // en la tablilla, bajo las letras: la casilla elegida y los trazos de la raíz abierta
   const letrasG = svg.querySelector('.letras');
@@ -73,7 +80,8 @@
   // una raíz, una fila: su sentido, cuántas veces está en el Corán y se lee en la tablilla, y sus letras
   const fila = x => `<li><button type="button" class="fila-raiz" data-r="${x.r}"><span class="sentido">${esc(x.s)}</span>` +
     `<span class="ar" lang="ar">${separadas(x.r)}</span><small>${x.v} veces en el Corán · se lee ` +
-    `${x.lec.length === 1 ? 'una vez' : `${x.lec.length} veces`}${x.lec.some(l => l[3] === 'd') ? ', dentro de un Nombre' : ''}</small></button></li>`;
+    `${x.lec.length === 1 ? 'una vez' : `${x.lec.length} veces`}${x.m ? `, ${MANERA[x.m]}` : ''}` +
+    `${x.lec.some(l => l.t === 'd') ? ', dentro de un Nombre' : ''}</small></button></li>`;
   const filas = rs => rs.map(fila).join('');
   function senalar(raiz) {   // la fila de la raíz abierta, marcada en las listas
     for (const b of panel.querySelectorAll('.fila-raiz')) b.classList.toggle('fijo', b.dataset.r === raiz);
@@ -88,26 +96,38 @@
   function abrirRaiz(x) {
     marcar(null);
     trazos.innerHTML = '';
-    for (const [a, b, c, tipo] of x.lec) {
-      const pts = [a, b, c].map(centroI);
-      el('polyline', {class: `trazo-raiz ${tipo === 'e' ? 'entre' : 'dentro'}`, points: pts.map(p => p.join(',')).join(' ')}, trazos);
+    for (const l of x.lec) {
+      const pts = l.c.map(centroI);
+      el('polyline', {class: `trazo-raiz ${l.t === 'e' ? 'entre' : 'dentro'}`, points: pts.map(p => p.join(',')).join(' ')}, trazos);
       el('circle', {class: 'inicio-raiz', cx: pts[0][0], cy: pts[0][1], r: 6}, trazos);
+      for (const k of l.v) el('circle', {class: 'vocal-raiz', cx: pts[k][0], cy: pts[k][1], r: 9}, trazos);   // la vocal larga
     }
-    const d = x.lec.filter(l => l[3] === 'd').length, rectas = x.lec.filter(l => l[4]).length;
-    const lecturas = x.lec.map(([a, b, c, tipo, recta, ns]) => {
-      const quien = tipo === 'd'
-        ? 'dentro de ' + ns[0].filter(n => ns[1].includes(n) && ns[2].includes(n)).map(nombre).join(', ')
-        : 'entre ' + [...new Set(ns.flat())].map(nombre).join(', ');
-      return `<li>${[a, b, c].map(coordI).join(' → ')} · ${quien}${recta ? ' · en línea recta' : ''}</li>`;
+    const d = x.lec.filter(l => l.t === 'd').length, rectas = x.lec.filter(l => l.re).length;
+    const letrasDe = l => l.c.map((i, k) => { const [r, c] = rc(i); return l.v.includes(k) ? `<span class="vocal">${G[r][c]}</span>` : G[r][c]; }).join(' ');
+    const lecturas = x.lec.map(l => {
+      const quien = l.t === 'd'
+        ? 'dentro de ' + l.ns[0].filter(n => l.ns.every(c => c.includes(n))).map(nombre).join(', ')
+        : 'entre ' + [...new Set(l.ns.flat())].map(nombre).join(', ');
+      return `<li>${x.m ? `<bdi lang="ar" class="ar-lectura">${letrasDe(l)}</bdi> · ` : ''}${l.c.map(coordI).join(' → ')} · ${quien}` +
+        `${l.re ? ' · en línea recta' : ''}</li>`;
     }).join('');
+    const como = [
+      '',
+      `<p class="manera">No se lee letra a letra: se lee <b>como se escribe</b>, como escriben sus palabras los Nombres: la letra ` +
+        `doble, con una sola (<bdi lang="ar">ر ب ب</bdi> en <i>al-Rabb</i>, <bdi lang="ar">ر ب</bdi>); la hamza, en su soporte; la ` +
+        `débil, <bdi lang="ar">و</bdi> o <bdi lang="ar">ي</bdi>, como <bdi lang="ar">ا</bdi>, <bdi lang="ar">و</bdi> o <bdi lang="ar">ي</bdi>.</p>`,
+      `<p class="manera">No se lee letra a letra: se lee <b>como palabra</b>, con una vocal larga (<bdi lang="ar">ا و ي</bdi>) ` +
+        `entre sus radicales, como en <bdi lang="ar">رحيم</bdi> o <bdi lang="ar">غفور</bdi>. La vocal va en un círculo.</p>`][x.m];
     fichaR.innerHTML = `<article id="ficha-raiz" class="ficha-raiz">
       <h2><span class="raiz-ar" lang="ar">${separadas(x.r)}</span> <span class="sentido">${esc(x.s)}</span></h2>
       <p class="datos">${x.v} veces en el Corán, en ${x.suras} suras. En la tablilla se lee ${x.lec.length === 1 ? 'una vez' : x.lec.length + ' veces'}:
         ${d} dentro de un Nombre, ${x.lec.length - d} entre Nombres${rectas ? `; ${rectas} en línea recta` : ''}.</p>
+      ${como}
       <div class="explicacion"><p>${md(x.e)}</p></div>
       <p class="lemas">Sus palabras más frecuentes: ${x.lemas.map(([ar, g, v]) => `<bdi lang="ar">${ar}</bdi> ${esc(g)} (${v})`).join(' · ')}</p>
       <ol class="lecturas-lista">${lecturas}</ol></article>`;
-    leyenda.textContent = 'Trazo entero: la raíz se lee dentro de un Nombre; a trazos: entre Nombres. El punto marca su primera letra.';
+    leyenda.textContent = 'Trazo entero: la raíz se lee dentro de un Nombre; a trazos: entre Nombres. El punto marca su primera letra' +
+      (x.m === 2 ? '; el círculo, la vocal larga.' : '.');
     ponerURL('r', x.r);
     senalar(x.r);
   }
@@ -128,13 +148,17 @@
   }
 
   // las listas: las raíces de los Nombres, y todas por su primera letra, en acordeón
-  const deNombres = RAICES.raices.filter(x => x.lec.some(l => l[3] === 'd'));
+  const deNombres = TODAS.filter(x => x.lec.some(l => l.t === 'd'));
+  const nM = k => TODAS.filter(x => x.m <= k).length;
   const grupo = (titulo, rs) => `<li><details name="raices"><summary class="cabeza">${titulo} <small>${rs.length}</small></summary>` +
     `<ol>${filas(rs)}</ol></details></li>`;
   panel.querySelector('#listas-raices').innerHTML =
-    `<li class="aviso">Se leen ${RAICES.raices.length} de las ${RAICES.total} raíces de tres letras del Corán.</li>` +
+    `<li class="aviso">De las ${RAICES.total} raíces de tres letras del Corán, se leen ${nM(0)} letra a letra; ${nM(1)} ` +
+    `contando las que se leen como se escriben; y ${nM(2)} contando las que se leen como palabra.</li>` +
     grupo('Las raíces de los Nombres', deNombres) +
-    [...ABJAD].map(a => [a, RAICES.raices.filter(x => x.l[0] === a)]).filter(([, rs]) => rs.length)
+    grupo('Se leen como se escriben', TODAS.filter(x => x.m === 1)) +
+    grupo('Se leen como palabra', TODAS.filter(x => x.m === 2)) +
+    [...ABJAD].map(a => [a, TODAS.filter(x => x.l[0] === a)]).filter(([, rs]) => rs.length)
       .map(([a, rs]) => grupo(`Empiezan por <bdi lang="ar">${a}</bdi>`, rs)).join('');   // bdi: el número no salta delante
 
   // buscar: por las letras (la hamza por su soporte, como en la tablilla) o por el sentido y las glosas
@@ -149,8 +173,8 @@
     if (!q) { resultados.innerHTML = ''; return; }
     const ar = [...q.replace(/[ً-ْ\s]/g, '')].map(c => SEDES[c] || c).join('');
     const hallados = /[؀-ۿ]/.test(q)
-      ? RAICES.raices.filter(x => x.l.startsWith(ar) || x.r.startsWith(q))
-      : RAICES.raices.filter(x => plano(x.s + ' ' + x.lemas.map(l => l[1]).join(' ')).includes(plano(q)));
+      ? TODAS.filter(x => x.l.startsWith(ar) || x.r.startsWith(q))
+      : TODAS.filter(x => plano(x.s + ' ' + x.lemas.map(l => l[1]).join(' ')).includes(plano(q)));
     resultados.innerHTML = hallados.length
       ? `<li class="aviso">${hallados.length === 1 ? 'Una raíz' : `${hallados.length} raíces`}${hallados.length > 60 ? '; las 60 más frecuentes:' : ''}</li>` +
         filas([...hallados].sort((a, b) => b.v - a.v).slice(0, 60))
@@ -172,9 +196,9 @@
   const pedida = (Q.get('r') || '').replace(/[\sً-ْ]/g, '');   // «ر ح م» o «رحم»; sin vocales
   if (pedida && porRaiz[pedida]) { abrirRaiz(porRaiz[pedida]); abrirCaja(); }
   else if (pedida) (abrirCaja(), fichaR).innerHTML = `<article id="ficha-vacia" class="ficha-raiz"><p class="datos">` +
-    `La raíz <bdi lang="ar">${esc(pedida)}</bdi> no se lee en la tablilla: ningún camino de tres casillas vecinas la deletrea. ` +
-    `Pasa con varias raíces de los Nombres: las de letra doble se escriben con una sola (<bdi lang="ar">ر ب ب</bdi> en <i>al-Rabb</i>), ` +
-    `y las de letra débil, con otra (<bdi lang="ar">ج و ب</bdi> en <i>al-Muŷīb</i>, que lleva <bdi lang="ar">ي</bdi>).</p></article>`;
+    `La raíz <bdi lang="ar">${esc(pedida)}</bdi> no se lee en la tablilla de ninguna de las tres maneras: ni letra a letra, ` +
+    `ni como se escribe, ni como palabra. Les pasa a ${RAICES.total - TODAS.length} de las ${RAICES.total}; más de la mitad ` +
+    `llevan alguna de las letras que la tablilla apenas tiene (<bdi lang="ar">ث ظ ز خ غ ض</bdi>).</p></article>`;
   else if (Q.get('c')) {
     const [f, k] = Q.get('c').split('·').map(Number);
     if (f >= 1 && f <= LR && k >= 1 && k <= LR) { abrirCasilla((f - 1) * LR + (LR - k)); abrirCaja(); }

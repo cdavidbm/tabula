@@ -107,6 +107,11 @@ datos = {
     'fuera': [], 'secciones': {},
     'corto': 'Principal', 'titulo': 'La tabla de los Nombres de Dios',
     'sub': f"Los {len(nom)} Nombres en las {D['lado'] ** 2} casillas, sin que sobre ninguna, con la basmala alrededor",
+    # en la cabecera, en lugar del subtítulo: la aleya 2:115 (texto de Tanzil, quran-simple; la traducción, propia)
+    'aleya': {'ar': 'وَلِلَّهِ الْمَشْرِقُ وَالْمَغْرِبُ ۚ فَأَيْنَمَا تُوَلُّوا فَثَمَّ وَجْهُ اللَّهِ ۚ إِنَّ اللَّهَ وَاسِعٌ عَلِيمٌ',
+              'es': 'De Dios son el oriente y el occidente: adondequiera que os volváis, allí está el rostro de Dios. '
+                    'Dios es inmenso y lo sabe todo.',
+              'ref': 'Corán 2:115'},
     'vacia': 'Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.',
     'familias': FAMILIAS,
     'grupos': [{'familia': g['familia'], 'nombres': g['nombres']} for g in A['grupos']],

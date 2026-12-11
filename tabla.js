@@ -358,7 +358,12 @@ document.getElementById('modos').addEventListener('click', e => {
 });
 
 document.querySelector('h1').textContent = TABULA.titulo;
-document.getElementById('sub').textContent = TABULA.sub;
+if (TABULA.aleya) {   // la principal: en lugar del subtítulo, la aleya 2:115
+  const sub = document.getElementById('sub');
+  sub.classList.add('aleya');
+  sub.innerHTML = `<span class="aleya-ar" lang="ar" dir="rtl">${TABULA.aleya.ar}</span>` +
+    `<span class="aleya-es">«${TABULA.aleya.es}» (${TABULA.aleya.ref})</span>`;
+} else document.getElementById('sub').textContent = TABULA.sub;
 document.getElementById('pie').textContent = TABULA.pie;
 if (ID !== 'principal') {
   document.title = `Tabula Nominum · ${TABULA.titulo[0].toLowerCase()}${TABULA.titulo.slice(1)}`;
@@ -384,15 +389,18 @@ document.querySelector('[data-modo=lecturas]').hidden = !TABULA.lecturas;
   }).join('') + '</div>' + (abierta[1].length > 1 ? '<div class="hermanas">' + abierta[1].map(([k, r]) =>
     `<a href="${url(k)}"${k === actual ? ' aria-current="page"' : ''}>${corto(k, r)}</a>`).join('') + '</div>' : '');
 }
-// la capa de las raíces: sus títulos, y sus datos (raices.js, 430 kB) y su código, solo cuando se piden
+// la capa de las raíces: sus títulos, y sus datos (raices.js, 730 kB) y su código, solo cuando se piden
 if (CAPA_RAICES) {
   document.body.classList.add('capa-raices');
   document.title = 'Tabula Nominum · las raíces del Corán en la tablilla';
   document.querySelector('h1').textContent = 'Las raíces del Corán en la tablilla';
+  document.getElementById('sub').classList.remove('aleya');
   document.getElementById('sub').textContent = 'Otra capa de la principal: las raíces de tres letras del Corán que se leen ' +
     'en ella, de casilla en casilla, como en una sopa de letras.';
-  document.getElementById('pie').textContent = 'Una raíz se lee en tres casillas vecinas, también en diagonal: trazo entero ' +
-    'si las tres son de un mismo Nombre; a trazos, si pasa de un Nombre a otro.';
+  document.getElementById('pie').textContent = 'Una raíz se lee letra a letra en tres casillas vecinas, también en diagonal; ' +
+    'como se escribe, con la letra doble en una sola y la hamza y la débil en su soporte; como palabra, con una vocal larga ' +
+    'entre sus radicales. Trazo entero si todas sus casillas son de un mismo Nombre; a trazos, si pasa de un Nombre a otro. ' +
+    'Solo cuentan las letras de dentro: la basmala de la orla es adorno.';
   document.getElementById('tabla-titulo').textContent = 'La tablilla principal, con sus 361 letras; toca una casilla para ver qué raíces pasan por ella';
   const cargar = src => new Promise((ok, mal) => document.body.append(Object.assign(document.createElement('script'), {src, onload: ok, onerror: mal})));
   cargar('raices.js').then(() => cargar('raices_capa.js'));
