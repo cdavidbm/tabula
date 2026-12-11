@@ -426,13 +426,36 @@ fl = {x['tr']: pasos(x) for x in nom}
 assert [por[n]['tr'] for n in cruzados] == sorted(['al-Ilāh al-Wāḥid', 'al-Jabīr', 'al-Muqtadir', 'al-Ṭāhir', 'al-Wāsiʿ'])
 assert len(set(fl['al-Nūr'])) == 1 and all(len(set(fl[t])) == 1 and fl[t][0] == (-fl['al-Nūr'][0][0], 0) for t in ('al-Rabb', 'al-ʿAfuww', 'al-Wāŷid'))
 assert fl['al-Bāʿiṯ'] == fl['al-Ŷabbār'] and fl['al-Ḥāfiẓ'] == fl['al-Wāḥid']
+# las X del Dios Único y de al-Muqtadir (cap. 14, §4): sus cuatro casillas son las letras de Allāh y de al-Muqaddir
+def cuadro_x(x):
+    c = [tuple(p) for p in x['camino']]
+    for i in range(len(c) - 1):
+        for j in range(i + 2, len(c) - 1):
+            a_, b_ = c[i], c[i + 1]
+            if abs(a_[0] - b_[0]) == abs(a_[1] - b_[1]) == 1 and {c[j], c[j + 1]} == {(a_[0], b_[1]), (b_[0], a_[1])}:
+                return {a_, b_, c[j], c[j + 1]}
+xw, xm = cuadro_x(por[ntr['al-Ilāh al-Wāḥid']]), cuadro_x(por[ntr['al-Muqtadir']])
+cam_allah = [tuple(p) for p in por[ntr['Allāh']]['camino']]
+allah_x = [l_ for l_ in leer_en('الله') if set(map(tuple, l_)) == xw and [tuple(p) for p in l_] != cam_allah and l_[0][0] > l_[1][0] and l_[0][1] != l_[1][1]]
+muqaddir_x = [l_ for l_ in leer_en(''.join(por[ntr['al-Muqaddir']]['letras'])) if set(map(tuple, l_)) == xm]
+assert sorted(G[r][c] for r, c in xw) == sorted('الله') and len(xw & set(cam_allah)) == 3 and len(allah_x) == 1 and len(muqaddir_x) == 1
+assert sorted(por[n]['tr'] for n in por[ntr['al-Rabb']]['toca']) == ['al-Bāʿiṯ', 'al-Gāfir'] and not por[ntr['al-Rafīʿ']]['toca']
 sellos_lect = {'titulo': 'Figuras de los sellos', 'cap': 14,
-               'texto': 'El sello es el camino visto solo, como un trazo. Algunos dibujan figuras, y algunos se repiten.',
+               'texto': 'El sello es el camino visto solo: el lugar del Nombre, hecho figura. Algunos dibujan figuras, y algunos se repiten.',
                'items': [it_libro('La Luz sube', [ntr['al-Nūr']], 'la única recta vertical que sube'),
                          it_libro('Los que bajan', [ntr[t] for t in ('al-Rabb', 'al-ʿAfuww', 'al-Wāŷid')], 'el Señor, el que Borra '
                                   'y el que Encuentra: rectas que descienden'),
-                         it_libro('Los que se cruzan a sí mismos', cruzados, 'cinco sellos que se atan en un nudo, entre ellos el '
+                         it_libro('El señorío', [ntr['al-Rabb'], ntr['al-Rafīʿ']], f"{i_('al-Rafīʿ')}, el Sublime, empieza en la "
+                                  f"casilla 360, la más alta, sin tocar a ningún Nombre; {i_('al-Rabb')}, el Señor, baja un paso, y en "
+                                  f"ese paso lo tocan dos, el que Perdona y el que Resucita"),
+                         it_libro('Los que se cruzan a sí mismos', cruzados, 'cinco sellos cuyo trazo forma una X, entre ellos el '
                                   'del Dios Único'),
+                         it_libro('El Dios Único y Allāh', [ntr['al-Ilāh al-Wāḥid'], ntr['Allāh']], f"las cuatro casillas de la X "
+                                  f"del Dios Único son las letras de {i_('Allāh')}, que se lee recorriéndola: sube por un trazo, cruza "
+                                  f"por arriba y baja por el otro", traza=allah_x[0]),
+                         it_libro('El designio y la medida', [ntr['al-Muqtadir'], ntr['al-Muqaddir']], f"la X de "
+                                  f"{i_('al-Muqtadir')}, el que Cumple su designio, está hecha con las letras de {i_('al-Muqaddir')}, "
+                                  f"el Determinador, que se lee en ella", traza=muqaddir_x[0]),
                          it_libro('La escuadra', [ntr['al-ʿAdl']], 'el Justo, con la forma del instrumento que mide el ángulo recto'),
                          it_libro('El que Resucita y el que Recompone', [ntr['al-Bāʿiṯ'], ntr['al-Ŷabbār']], 'el mismo sello: '
                                   'el que levanta a los muertos y el que recompone los huesos rotos'),
