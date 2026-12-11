@@ -13,7 +13,7 @@ from tabula import letras, ABJAD, ALFABETO   # la ortografía de la regla 1, los
 APENDICE_G = os.path.join(AQUI, '..', '..', '05. Nomina Dei - Los Nombres divinos y los siete planetas', '02_libro',
                           '17_Apendice_G_Raices.md')
 PLANETAS = ['Saturno', 'Júpiter', 'Marte', 'Sol', 'Venus', 'Mercurio', 'Luna']       # el orden caldeo
-ELEMENTOS = ['fuego', 'aire', 'agua', 'tierra']                                     # el del capítulo 14
+ELEMENTOS = ['fuego', 'aire', 'agua', 'tierra']                                     # el del capítulo 4, §2
 ROMANOS = {r: i for i, r in enumerate('I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII'.split(), 1)}
 
 
@@ -149,7 +149,7 @@ def construir(P, T):
             {'id': 'raiz', 'titulo': 'Raíz', 'nota': 'Las raíces del Apéndice G de <i>Nomina Dei</i>.', 'grupos': raiz},
             {'id': 'planeta', 'titulo': 'Planeta', 'nota': 'El reparto de <i>Nomina Dei</i> (capítulo 12 del libro).',
              'grupos': [grupo(p, pl[p]) for p in PLANETAS] + [grupo('Sin planeta', pl.get(None, []))]},
-            {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento de cada Nombre (capítulo 14 del libro): el que '
+            {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento de cada Nombre (capítulo 4, §2, del libro): el que '
              'predomina en sus letras, según el reparto de al-Būnī; si empatan, el de sus cualidades; y si también empatan, '
              'el de su sentido.',
              'grupos': [grupo(e.capitalize(), el[e]) for e in ELEMENTOS]},
