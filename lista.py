@@ -133,7 +133,7 @@ def construir(P, T):
     raiz += [grupo('Raíces de un solo Nombre', solos, nota={n: R[n] for n in solos}),
              grupo('Raíz pendiente', rz.get(None, []), 'El Apéndice G de <i>Nomina Dei</i> no da su raíz; queda pendiente.')]
     pl = por(lambda x: (T[x['tr']]['planeta'] or [None])[0])
-    el = por(lambda x: T[x['tr']]['predomina'])
+    el = por(lambda x: T[x['tr']]['elemento'])
     cartas = {}
     for x in N:
         for num, carta, papel in T[x['tr']]['cartas'] or []:
@@ -149,8 +149,10 @@ def construir(P, T):
             {'id': 'raiz', 'titulo': 'Raíz', 'nota': 'Las raíces del Apéndice G de <i>Nomina Dei</i>.', 'grupos': raiz},
             {'id': 'planeta', 'titulo': 'Planeta', 'nota': 'El reparto de <i>Nomina Dei</i> (capítulo 11 del libro).',
              'grupos': [grupo(p, pl[p]) for p in PLANETAS] + [grupo('Sin planeta', pl.get(None, []))]},
-            {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento que predomina en sus letras, según el reparto de al-Būnī.',
-             'grupos': [grupo(e.capitalize(), el[e]) for e in ELEMENTOS] + [grupo('Empate', el.get(None, []))]},
+            {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento de cada Nombre (capítulo 13 del libro): el que '
+             'predomina en sus letras, según el reparto de al-Būnī; si empatan, el de sus cualidades; y si también empatan, '
+             'el de su sentido.',
+             'grupos': [grupo(e.capitalize(), el[e]) for e in ELEMENTOS]},
             {'id': 'carta', 'titulo': 'Carta', 'nota': 'Las cartas de <i>De Nominibus</i>, con el papel de cada Nombre.',
              'grupos': [grupo(t, v, nota=v) for (_, t), v in sorted(cartas.items())] + [grupo('Sin carta', sin_carta)]},
             {'id': 'valor', 'titulo': 'Valor', 'nota': 'De menor a mayor valor en el <i>abŷad</i>.',

@@ -61,6 +61,15 @@ for (const p of PIEZAS) for (let i = 1; i < p.lado; i++) {
   el('line', {x1: x0 + i * T, y1: y0, x2: x0 + i * T, y2: y0 + fin}, rejilla);
   el('line', {x1: x0, y1: y0 + i * T, x2: x0 + fin, y2: y0 + i * T}, rejilla);
 }
+// la retícula tradicional: cuando el lado es un múltiplo del número del planeta (o del cuatro de los elementos), cada
+// `reticula` casillas una línea más fuerte, que dibuja el cuadrado de al-Būnī
+if (TABULA.reticula > 1) {
+  const g = el('g', {class: 'reticula'}, svg), fin = NC * T;
+  for (let i = TABULA.reticula; i < NC; i += TABULA.reticula) {
+    el('line', {x1: X0 + i * T, y1: X0, x2: X0 + i * T, y2: X0 + fin}, g);
+    el('line', {x1: X0, y1: X0 + i * T, x2: X0 + fin, y2: X0 + i * T}, g);
+  }
+}
 for (const p of PIEZAS) marco(p, 'borde');
 // en la Gran Tabla, el nombre de cada tablilla encima, con el enlace a ella sola
 if (TABULA.piezas) {
@@ -171,8 +180,7 @@ function enTablillas(x) {
   const otras = (x.en || []).filter(([k]) => k !== ID);
   return `<h3>En las otras tablillas</h3><div class="cruces">` + otras.map(([k, t, i]) =>
     `<a class="cruce" href="?${k === 'principal' ? '' : `t=${k}&`}${t}=${i}">${TABLILLAS[k].corto}` +
-    `<span class="nota">${t === 'n' ? ` · n.º ${i}` : ' · no cabe'}</span></a>`).join('') + '</div>' +
-    (x.predomina || TABULA.cuadrantes ? '' : '<p class="datos">En ninguna de las de los elementos: sus letras empatan.</p>');
+    `<span class="nota">${t === 'n' ? ` · n.º ${i}` : ' · no cabe'}</span></a>`).join('') + '</div>';
 }
 // las letras del Nombre con su elemento (al-Būnī, capítulo 8) y lo que sus cualidades dicen del Nombre
 const CUALIDADES = {fuego: 'cálido y seco', aire: 'cálido y húmedo', agua: 'frío y húmedo', tierra: 'frío y seco'};
@@ -183,7 +191,9 @@ function lasLetras(x) {
   const cuenta = Object.keys(CUALIDADES).filter(e => c[e]).map(e => `${e} ${c[e]}`).join(' · ');
   return `<h3>Las letras</h3><p class="elems" lang="ar" dir="rtl">` +
     x.elementos.map(([l, e]) => `<span class="elem"><b>${l}</b><small lang="es" dir="ltr">${e}</small></span>`).join('') + '</p>' +
-    `<p class="datos">${cuenta}: ${x.predomina ? `predomina el ${x.predomina}, ${CUALIDADES[x.predomina]}` : 'ninguno predomina'}</p>` +
+    `<p class="datos">${cuenta}: ${x.predomina ? `predomina el ${x.predomina}, ${CUALIDADES[x.predomina]}` :
+      `ninguno predomina; ${x.escalon === 'cualidades' ? 'por las cualidades de sus letras' : 'por su sentido'}, es del ` +
+      `${x.elemento}, ${CUALIDADES[x.elemento]}${x.razon_elemento ? `: ${x.razon_elemento}` : ''}`}</p>` +
     `<div class="significado">${x.letras_txt}</div>`;
 }
 const sentido = x => (x.significado ? `<div class="significado">${x.significado}</div>` : '') + lasLetras(x) +

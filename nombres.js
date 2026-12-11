@@ -53,7 +53,8 @@ function enlaces(ns) {
 function entrada(x, idx, nota, propuesta) {
   const t = TEXTOS[x.tr] || {};
   const pl = t.planeta ? `${t.planeta[1]} ${esc(t.planeta[0])}` : 'sin planeta';
-  const el = t.predomina ? `predomina el ${esc(t.predomina)}` : 'sus elementos empatan';
+  const el = !t.elemento ? '' : t.escalon === 'letras' ? `${esc(t.elemento)}, que predomina en sus letras`
+    : `${esc(t.elemento)}, por ${t.escalon === 'cualidades' ? 'las cualidades de sus letras' : 'su sentido'}`;
   const cartas = (t.cartas || []).map(([num, c, papel]) => `${num} · ${esc(c)} (${esc(papel)})`).join('; ') || 'sin carta';
   const ecos = x.ecos.length ? `${x.ecos.length} (${x.ecos.map(e => coord(e[0])).join(', ')})` : 'ninguno';
   const raiz = LISTA.raiz[x.n] ? `<a href="raices.html?r=${encodeURIComponent(LISTA.raiz[x.n].replace(/ /g, ''))}" ` +
