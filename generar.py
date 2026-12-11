@@ -607,11 +607,21 @@ for ident, txt in (('jupiter', f"Aquí empieza {i_('al-Ḥayy')}, el Viviente, q
     T_.setdefault('notas', {})[coord(p_, T_['lado'])] = (f"<b>La casilla del 786.</b> La basmala vale 786; en esta tablilla, de "
                                                          f"{T_['lado']} de lado, señala esta casilla. " + txt)
 
+# dónde dice el Corán cada Nombre, del sitio de estudio del Corán (../datos/coran_nombres.json, de scripts/coran_nombres.py):
+# por transliteración, su número en el sitio (para enlazar su cuadrado mágico y su cúfico), las aleyas que lo escriben tal
+# cual y lo dicen de Dios, las de su raíz (o que cita al-Tilimsānī), las que cita al-Tilimsānī y su raíz en el sitio
+CN = json.load(open(os.path.join(AQUI, '..', 'datos', 'coran_nombres.json'), encoding='utf-8'))
+CORAN = {'sitio': CN['sitio'], 'nombres': {t: {'n': d['n'], 'tal': ' '.join(d['tal']), 'raiz': ' '.join(d['raiz']),
+                                                'libro': d['libro'], 'url_raiz': d['url_raiz']} for t, d in CN['nombres'].items()}}
+assert set(CORAN['nombres']) == {x['tr'] for x in nom}, 'coran_nombres.json no da los 156 de la principal'
+assert len(CN['nombres']['Allāh']['tal']) > 1800 and CN['nombres']['al-Baṣīr']['tal'][:2] == ['2:96', '2:110']
+
 with open(os.path.join(AQUI, 'datos.js'), 'w', encoding='utf-8') as f:
     f.write('// Generado por generar.py a partir de ../build/tabula.json, noventa.json, septenario.json, elementos.json y esferas.json: '
             'no se edita a mano.\n')
     f.write('const TABLILLAS = ' + json.dumps(TABLILLAS, ensure_ascii=False) + ';\n')
     f.write('const TEXTOS = ' + json.dumps(TEXTOS, ensure_ascii=False) + ';\n')
+    f.write('const CORAN = ' + json.dumps(CORAN, ensure_ascii=False) + ';\n')
 print(f'{len(nom)} Nombres en la principal, en {ncolores(nom)} colores; contactos de vecindad del mismo color: {choques} de '
       f'{sum(w for w in peso.values() if w < 1000)}; {sum(len(s["items"]) for s in datos["lecturas"])} lecturas; '
       f'{len(TABLILLAS)} tablillas')

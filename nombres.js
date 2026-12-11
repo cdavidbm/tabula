@@ -1,4 +1,5 @@
-// La lista de los Nombres (nombres.html): lee TABLILLAS.principal y TEXTOS (datos.js) y LISTA (lista.js, de lista.py).
+// La lista de los Nombres (nombres.html): lee TABLILLAS.principal y TEXTOS (datos.js) y LISTA (lista.js, de lista.py);
+// el bloque «En el Corán», de coran.js.
 // ?s=<vista> elige cómo se agrupan; #n<n> lleva a un Nombre. Un Nombre que está en varios grupos se repite: su primera
 // aparición lleva el id n<n>, las demás n<n>-2, n<n>-3…
 'use strict';
@@ -93,6 +94,7 @@ function entrada(x, idx, nota, propuesta) {
     ${otros}
   </p>
   <details class="significado"><summary>Significado</summary>${t.significado || ''}${rel ? `<ul>${rel}</ul>` : ''}</details>
+  ${enElCoran(x.tr)}
   <p class="ver"><a href="index.html?n=${x.n}">Ver en la tablilla →</a></p>
 </article>`;
 }

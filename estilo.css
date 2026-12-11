@@ -391,3 +391,9 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 .basmala.clicable:hover text { fill: var(--tinta); }
 .indice .busca-n { margin: -.35rem 0 0 .9rem; font-size: .82rem; font-style: italic; color: var(--tinta-2); }
 .indice .busca-n:empty { display: none; }
+
+/* «En el Corán», en la tarjeta de un Nombre (coran.js), en la tablilla y en la lista */
+.en-el-coran .datos { margin: .3rem 0; }
+.aleyas-coran summary { cursor: pointer; color: var(--rojo); font-size: .9rem; }
+.aleyas-coran p { font-size: .85rem; line-height: 1.7; max-height: 14rem; overflow-y: auto; margin: .3rem 0 .5rem; }
+.aleyas-coran a, .en-el-coran a { color: var(--rojo); }

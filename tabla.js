@@ -533,7 +533,7 @@ function rellenar(v) {
         `camino: sus ecos, a trazos.` : 'No se lee fuera de su camino.'}</p>` +
       relacionados('Se cruza con', x.toca) + relacionados('Vale lo mismo', parientes(x)) +
       relacionados('Su contrario', x.contrario ? [x.contrario] : []) +
-      (x.toca.length ? '' : `<p class="datos">No comparte casilla con ningún otro.</p>`) + enTablillas(x);
+      (x.toca.length ? '' : `<p class="datos">No comparte casilla con ningún otro.</p>`) + enTablillas(x) + enElCoran(x.tr);
   } else {
     ficha.innerHTML = (ID === 'principal' ? '' : intro()) + `<p class="ayuda">Pasa el cursor por una casilla para ver ` +
       `qué Nombres la escriben, o por un Nombre de la lista para seguir su camino y sus ecos. Un clic lo deja fijo; otro ` +
