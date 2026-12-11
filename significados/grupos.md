@@ -59,7 +59,7 @@ La lámina muestra a un joven con sombrero en forma de lemniscata, de pie tras u
 
 Una mujer sentada, con tiara de tres coronas y un libro abierto en las rodillas, ante un velo que cubre los planos intermedios. Es la guardiana del libro de la revelación: la carta enseña cómo el fuego y el viento del primer arcano se vuelven ciencia y libro, cómo la sabiduría edifica su casa. La conciencia necesita un agua que refleje el soplo, y la gnosis es la mística que se hace consciente de sí; su sentido es el oído espiritual, la espera silenciosa. Sobre todos los atributos de Dios la carta pone el amor, por encima del poder, la sabiduría y el ser (*De Nominibus*, cap. 8).
 
-*Al-Samīʿ*, el que Oye, rige la carta: la gnosis como escucha. *Al-Muhaymin*, el Custodio, es la guardiana del libro; *al-Ḥafīẓ*, el Preservador, la memoria que sube y baja; *al-Bāṭin*, el Oculto, el velo de los planos intermedios, y *al-Mubīn*, el que Aclara, la revelación que llega a escribirse. *Al-Wadūd*, *al-Raḥmān* y *al-Ḥakīm* dicen el amor que está sobre el ser y la Sabiduría que ayudaba a crear. En el temple, *al-Ŷāmiʿ*, el que Reúne, guarda la tradición como un organismo completo.
+*Al-Samīʿ*, el que Oye, rige la carta: la gnosis como escucha. *Al-Muhaymin*, el Custodio, es la guardiana del libro; *al-Ḥafīẓ*, el Guardián, la memoria que sube y baja; *al-Bāṭin*, el Oculto, el velo de los planos intermedios, y *al-Mubīn*, el que Aclara, la revelación que llega a escribirse. *Al-Wadūd*, *al-Raḥmān* y *al-Ḥakīm* dicen el amor que está sobre el ser y la Sabiduría que ayudaba a crear. En el temple, *al-Ŷāmiʿ*, el que Reúne, guarda la tradición como un organismo completo.
 
 ## III · La Emperatriz
 

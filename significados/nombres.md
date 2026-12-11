@@ -575,7 +575,7 @@ La ب dice que todas las cosas vienen por Él (*bihi*) y por Él perecen: la gra
 
 ## al-Ḥafīẓ
 
-*Al-Ḥafīẓ*, el Preservador, guarda a sus siervos y vela sobre ellos, y contiene el sentido de *al-Raqīb*, porque preservar es vigilar con vistas al bien. Lo hace por medio de los ángeles custodios, ramas de este Nombre (al-Tilimsānī). «Mi Señor es guardián de todas las cosas».
+*Al-Ḥafīẓ*, el Guardián, guarda a sus siervos y vela sobre ellos, y contiene el sentido de *al-Raqīb*, porque preservar es vigilar con vistas al bien. Lo hace por medio de los ángeles custodios, ramas de este Nombre (al-Tilimsānī). «Mi Señor es guardián de todas las cosas».
 
 *Physicians* subraya que preservar es también recordar: «Acordaos de mí y Yo me acordaré de vosotros». Por este Nombre se guardan el orden y el ritmo del universo, y es la matriz de todos los Nombres de protección. Se invoca contra el miedo y el desánimo (*Physicians*, n.º 38; al-Tilimsānī, §72).
 
@@ -1278,7 +1278,7 @@ La م, que abre el Nombre y cierra cada una de sus palabras, es en Sulamī la de
 
 ## Ḏū l-Ŷalāl wa-l-Ikrām
 
-*Ḏū l-Ŷalāl wa-l-Ikrām*, el Dueño de la Majestad y la Honra, une en un solo Nombre los dos rostros de Dios. *Ŷalāl* es la majestad, el poder que fluye hacia todo; *ikrām* es una forma intensiva de *al-Karīm*, la generosidad sin condiciones. *Physicians* relaciona su primera palabra con la esencia (*ḏāt*), fuente trascendente de todas las manifestaciones.
+*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, une en un solo Nombre los dos rostros de Dios. *Ŷalāl* es la majestad, el poder que fluye hacia todo; *ikrām* es una forma intensiva de *al-Karīm*, la generosidad sin condiciones. *Physicians* relaciona su primera palabra con la esencia (*ḏāt*), fuente trascendente de todas las manifestaciones.
 
 Juntos, la fuerza y la generosidad se armonizan, y por eso el Nombre equilibra: se recomienda a quien no sabe usar bien la fuerza o no consigue poner límites adecuados (*Physicians*, n.º 84).
 
