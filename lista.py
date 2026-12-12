@@ -167,7 +167,7 @@ def las_cifras(P, T):
     RZ = json.loads(rz[rz.index('=') + 1:rz.rindex(';')])
     N = sorted(P['nombres'], key=lambda x: x['n'])
     nb = {x['tr']: x for x in B['nombres']}
-    nom = lambda x: f'<a href="?s=alfabetico#n{x["n"]}"><i>{x["tr"]}</i></a>'
+    nom = lambda x: f'<a href="index.html?n={x["n"]}"><i>{x["tr"]}</i></a>'   # su ficha en la tablilla
     y = lambda xs: ', '.join(xs[:-1]) + ' y ' + xs[-1] if len(xs) > 1 else ''.join(xs)
     mil = lambda k: f'{k:,}'.replace(',', ' ') if k >= 10000 else str(k)
     dec = lambda f: (str(int(f)) if f == int(f) else f'{f:.1f}'.replace('.', ','))

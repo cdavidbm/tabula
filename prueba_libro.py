@@ -38,6 +38,13 @@ f.addEventListener('load', async () => {
     const abre = sel => { const b = D.querySelector(sel); if (!b) return 'sin'; b.click(); const h = D.getElementById('hoja');
       const ok = !h.hidden && h.textContent.trim().length > 8; h.querySelector('.cerrar').click(); return ok ? 'bien' : 'MAL'; };
     out.push(`nota=${abre('button.nota')} marca=${abre('button.marca')} nombre=${abre('button.nombre')} indice=${abre('button.ind')}`);
+    // la ficha entera de un Nombre (fichas.json): su sello y su significado
+    const bn = D.querySelector('button.nombre');
+    if (bn) {
+      bn.click(); await espera(1500);
+      const h = D.getElementById('hoja'), ok = h.querySelector('.sello svg') && h.querySelector('.ficha-n').textContent.length > 100;
+      out.push(`ficha=${ok ? 'bien' : 'MAL'}`); h.querySelector('.cerrar').click();
+    }
     const t0 = D.documentElement.dataset.tema; D.getElementById('tema').click();
     out.push(`tema=${D.documentElement.dataset.tema !== t0 ? 'bien' : 'MAL'}`); D.getElementById('tema').click();
     // la voz, con una síntesis simulada que «dice» cada frase en 5 ms

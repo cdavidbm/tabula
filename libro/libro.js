@@ -54,7 +54,7 @@ const MARCAS = {E: 'La fuente lo dice.', D: 'Se deriva de los datos o de dos fue
   O: 'Viene de una fuente operativa (al-Būnī) y se usa como base declarada.', X: 'Viene de fuera de las fuentes del libro.'};
 let quienAbrio = null;
 function abrir(html, desde) {
-  cuerpo.innerHTML = html; hoja.hidden = false; quienAbrio = desde || null;
+  cuerpo.innerHTML = html; cuerpo.dataset.tr = ''; hoja.hidden = false; hoja.scrollTop = 0; quienAbrio = desde || null;
   $('.cerrar', hoja).focus({preventScroll: true});
 }
 function cerrar() { if (hoja.hidden) return; hoja.hidden = true; if (quienAbrio) quienAbrio.focus({preventScroll: true}); }
@@ -72,17 +72,38 @@ document.addEventListener('click', e => {
       'E, la fuente lo dice; D, se deriva de los datos o de dos fuentes; P, lo propone este libro; O, fuente operativa; X, de fuera de las fuentes. ' +
       'Toda lectura de la tablilla es P.</p>', b);
   } else if (b.classList.contains('nombre')) {
-    const d = DATOS.nombres[b.dataset.tr];
+    const tr = b.dataset.tr, d = DATOS.nombres[tr];
     if (!d) return;
     const [n, ar, glosa, valor] = d;
-    abrir(`<h3>${esc(b.dataset.tr)}</h3><p class="ar" lang="ar" dir="rtl">${ar}</p><p>${glosa ? esc(glosa[0].toUpperCase() + glosa.slice(1)) + ' · ' : ''}` +
-      `vale ${valor}</p><p><a class="ir" href="../index.html?n=${n}">Verlo en la tablilla →</a> · <a class="ir" href="../nombres.html#n${n}">En la lista</a></p>`, b);
+    // lo corto, enseguida; la ficha entera (la de la tablilla) llega con fichas.json, que se pide una vez
+    abrir(`<h3>${esc(tr)}</h3><div class="cab-n"><span class="sello" aria-hidden="true"></span><p class="ar" lang="ar" dir="rtl">${ar}</p></div>` +
+      `<p>${glosa ? esc(glosa[0].toUpperCase() + glosa.slice(1)) + ' · ' : ''}vale ${valor} · ` +
+      `<a class="ir" href="../index.html?n=${n}">verlo en la tablilla →</a></p><div class="ficha-n"></div>`, b);
+    cuerpo.dataset.tr = tr;
+    pedirFichas().then(F => {
+      const f = F && F[tr];
+      if (!f || hoja.hidden || cuerpo.dataset.tr !== tr) return;
+      $('.sello', cuerpo).innerHTML = sello(f.c, f.k);
+      $('.ficha-n', cuerpo).innerHTML = f.h;
+    });
   } else if (b.classList.contains('ind')) {
     abrir($('#t-indice').innerHTML, b);
   } else if (b.classList.contains('ampliar')) {
     abrirPantalla(b);
   }
 });
+
+let fichas = null;
+const pedirFichas = () => fichas ??= fetch('fichas.json').then(r => r.json()).catch(() => null);
+// el sello: el camino solo, en su color, con un punto donde empieza (como en la tablilla)
+function sello(cam, color) {
+  const T = 14, rs = cam.map(p => p[0]), ks = cam.map(p => p[1]), r0 = Math.min(...rs), k0 = Math.min(...ks);
+  const w = (Math.max(...ks) - k0 + 1) * T, h = (Math.max(...rs) - r0 + 1) * T;
+  const pts = cam.map(([r, k]) => [(k - k0) * T + T / 2, (r - r0) * T + T / 2]);
+  return `<svg viewBox="-2 -2 ${w + 4} ${h + 4}" width="${w + 4}" height="${h + 4}" style="color: var(--c${color})">` +
+    `<polyline points="${pts.map(p => p.join(',')).join(' ')}" fill="none" stroke="currentColor" stroke-width="2.4" ` +
+    `stroke-linecap="round" stroke-linejoin="round"/><circle cx="${pts[0][0]}" cy="${pts[0][1]}" r="3.4" fill="currentColor"/></svg>`;
+}
 
 /* ── Las láminas, a pantalla completa (se amplían con los dedos) ── */
 let pantalla = null;

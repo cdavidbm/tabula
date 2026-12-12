@@ -15,10 +15,11 @@ def leer_datos():
     s = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
     T = json.loads(re.search(r'^const TABLILLAS = (.*);$', s, re.M).group(1))
     C = json.loads(re.search(r'^const CORAN = (.*);$', s, re.M).group(1))
-    return T, C['sitio']
+    X = json.loads(re.search(r'^const TEXTOS = (.*);$', s, re.M).group(1))
+    return T, C['sitio'], X
 
 
-T, SITIO = leer_datos()
+T, SITIO, TEXTOS = leer_datos()
 B = json.load(open(os.path.join(PROY, 'build', 'tabula.json'), encoding='utf-8'))
 GLOSA = {x['tr']: x['glosa'] for x in B['nombres']}
 TRAZA = {'principal': {x['tr']: x['traza'] for x in B['nombres']}}
@@ -349,6 +350,7 @@ def pagina(pag, pags, por):
     h = pandoc(md)
     h = re.sub(r'<!--.*?-->', '', h, flags=re.S)
     h = re.sub(r'<h1[^>]*>.*?</h1>\s*', '', h, count=1, flags=re.S)
+    h = re.sub(r'<div class="solo-pdf">.*?</div>', '', h, flags=re.S)   # ::: solo-pdf: lo que la web ya muestra de otro modo
     h = re.sub(r'<div class="escena"([^>]*)>(.*?)</div>', lambda m: escena(m, i, texto_plano, usadas), h, flags=re.S)
     h = nombres_y_marcas(h, usados)
     h = notas(laminas(tablas(secciones(h)), n_lam))
@@ -359,6 +361,7 @@ def pagina(pag, pags, por):
         if resto in h:
             raise SystemExit(f'libro: {i}: {que} sin convertir; ¿cambió la salida de pandoc?')
     h = por_texto(h, ids)
+    h = re.sub(r'<p>(<span lang="ar" dir="rtl">[^<]*</span>)</p>', r'<p class="ar-sola">\1</p>', h)
     usados |= {x for x in usados_nombres}
     po = por.get(i, {})
     if 'entrada' in po and plano(po['entrada']) not in texto_plano:
@@ -405,11 +408,11 @@ def portada_libro(pags, por):
         filas.append(f'<li><a href="{i}.html"><span class="n">{n_}</span><span class="t">{html.escape(tit)}</span>'
                      + (f'<span class="e">{html.escape(po["entrada"])}</span>' if po.get('entrada') and tipo == 'capitulo' else '') + '</a></li>')
     P = partes()
-    cuerpo, parte = [], None
+    cuerpo, parte = [], 0   # 0: ninguna lista abierta aún (None es «sin parte», el capítulo 1)
     for (pg, fila) in zip(pags, filas):
         p = P.get(pg[2]) if pg[4] == 'capitulo' else ('Apéndices', '')
         if p != parte:
-            if parte is not None or cuerpo:
+            if cuerpo:
                 cuerpo.append('</ol>')
             parte = p
             cuerpo.append(f'<h2>{p[0]}{"<small>" + p[1] + "</small>" if p[1] else ""}</h2><ol class="capitulos">' if p else '<ol class="capitulos">')
@@ -422,8 +425,43 @@ def portada_libro(pags, por):
             f'<main class="texto indice-libro" id="texto">{"".join(cuerpo)}</main>\n' + comun(pags, None, datos) + '</body>\n</html>\n')
 
 
+CUALIDADES = {'fuego': 'cálido y seco', 'aire': 'cálido y húmedo', 'agua': 'frío y húmedo', 'tierra': 'frío y seco'}
+
+
+def fichas():
+    """La ficha de cada Nombre, como la de la tablilla (tabla.js: sentido y lasLetras): su sello (camino y color) y el
+    significado, las letras con su elemento, el cielo y las cartas. Va en libro/fichas.json, que se pide al abrir una."""
+    out = {}
+    for x in T['principal']['nombres']:
+        t = TEXTOS[x['tr']]
+        h = t.get('significado', '')
+        if t.get('letras_txt'):
+            c = {}
+            for _, e in t['elementos']:
+                c[e] = c.get(e, 0) + 1
+            cuenta = ' · '.join(f'{e} {c[e]}' for e in CUALIDADES if e in c)
+            pre = (f'predomina el {t["predomina"]}, {CUALIDADES[t["predomina"]]}' if t.get('predomina') else
+                   f'ninguno predomina; {"por las cualidades de sus letras" if t["escalon"] == "cualidades" else "por su sentido"}, '
+                   f'es del {t["elemento"]}, {CUALIDADES[t["elemento"]]}' + (f': {t["razon_elemento"]}' if t.get('razon_elemento') else ''))
+            h += ('<h4>Las letras</h4><p class="elems" lang="ar" dir="rtl">' +
+                  ''.join(f'<span class="elem"><b>{l}</b><small lang="es" dir="ltr">{e}</small></span>' for l, e in t['elementos']) +
+                  f'</p><p class="datos">{cuenta}: {pre}</p>{t["letras_txt"]}')
+        rel = t.get('rel') or {}
+        if t.get('planeta'):
+            pl, sim = t['planeta']
+            h += f'<h4>En el cielo de <i>Nomina Dei</i></h4><p class="rel"><b>{sim} {pl}</b>' + (f'. {rel[pl]}' if rel.get(pl) else '') + '</p>'
+        if t.get('cartas'):
+            h += '<h4>En las cartas de <i>De Nominibus</i></h4>' + ''.join(
+                f'<p class="rel"><b>{num} · {carta}</b>' + (f' <span class="papel">({papel})</span>' if papel else '') +
+                (f'. {rel[num]}' if rel.get(num) else '') + '</p>' for num, carta, papel in t['cartas'])
+        out[x['tr']] = {'c': x['camino'], 'k': x['color'], 'h': h}
+    assert len(out) == 156 and all(v['h'] for v in out.values())
+    return out
+
+
 def main():
     os.makedirs(SAL, exist_ok=True)
+    json.dump(fichas(), open(os.path.join(SAL, 'fichas.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
     pags, por = paginas(), portadas()
     faltan = [p[0] for p in pags if p[0] not in por]
     if faltan:
