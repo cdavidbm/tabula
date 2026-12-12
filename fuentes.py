@@ -2,7 +2,7 @@
 # (sin ellas, un móvil la mostraría con las suyas). EB Garamond y Noto Naskh Arabic: SIL OFL 1.1 sin nombre reservado, así
 # que se pueden recortar con el mismo nombre. Gentium Plus no se lleva: su nombre es reservado y no se podría recortar.
 # Las toma del sistema (Debian: fonts-ebgaramond-extra, fonts-noto-core). Uso: python3 fuentes.py (si el texto añade letras)
-import os
+import glob, os
 from fontTools import subset
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -15,7 +15,8 @@ FUENTES = {
 }
 LICENCIA = '/usr/share/doc/fonts-ebgaramond-extra/copyright'  # trae el texto de la OFL 1.1
 
-texto = ''.join(open(os.path.join(AQUI, f), encoding='utf-8').read() for f in ('index.html', 'tabla.js', 'datos.js'))
+texto = ''.join(open(os.path.join(AQUI, f), encoding='utf-8').read() for f in
+               ['index.html', 'tabla.js', 'datos.js', 'libro/libro.js'] + sorted(glob.glob('libro/*.html', root_dir=AQUI)))
 usados = {ord(c) for c in texto}
 es_arabe = lambda c: 0x600 <= c < 0x700
 # los alfabetos enteros (latino con sus extensiones y signos; árabe básico), y además cualquier otro carácter del texto

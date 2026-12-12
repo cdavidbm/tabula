@@ -1,0 +1,445 @@
+# El libro en la web (docs/2026-12-12-libro-web-diseno.md): genera arte/libro/ desde libro/*.md, los mismos archivos que
+# el PDF. Cada capítulo y apéndice, una página: su portada (arte/significados/portadas.md), su texto (pandoc), las
+# escenas marcadas en el markdown con «::: {.escena tipo=…}» (el PDF las atraviesa sin cambiar nada) y las láminas en
+# línea. Enlaza los Nombres en cursiva, las aleyas, los capítulos, las marcas y las notas. Falla si una escena, una
+# portada o una cita no casa con los datos o con el texto. Uso: python3 arte/libro.py (después de generar.py).
+import html, json, math, os, re, subprocess, sys
+
+AQUI = os.path.dirname(os.path.abspath(__file__))
+PROY = os.path.normpath(os.path.join(AQUI, '..'))
+LIBRO, SAL = os.path.join(PROY, 'libro'), os.path.join(AQUI, 'libro')
+AR = re.compile(r'[\u0600-\u06FF]+(?:[ \u00A0]+[\u0600-\u06FF]+)*')   # el árabe, como en build/compile.sh
+
+
+def leer_datos():
+    s = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
+    T = json.loads(re.search(r'^const TABLILLAS = (.*);$', s, re.M).group(1))
+    C = json.loads(re.search(r'^const CORAN = (.*);$', s, re.M).group(1))
+    return T, C['sitio']
+
+
+T, SITIO = leer_datos()
+B = json.load(open(os.path.join(PROY, 'build', 'tabula.json'), encoding='utf-8'))
+GLOSA = {x['tr']: x['glosa'] for x in B['nombres']}
+TRAZA = {'principal': {x['tr']: x['traza'] for x in B['nombres']}}
+for f, k in (('noventa', 'noventa'),):
+    try:
+        TRAZA[k] = {x['tr']: x['traza'] for x in json.load(open(os.path.join(PROY, 'build', f + '.json'), encoding='utf-8'))['nombres']}
+    except (OSError, KeyError):
+        pass
+llano = lambda tr: tr[:1].lower() + tr[1:]   # «Al-Muhaymin» a principio de frase es al-Muhaymin (y allāh, Allāh)
+PRINCIPAL = {llano(x['tr']): x for x in T['principal']['nombres']}
+
+
+def nombre_de(tab, tr):
+    """El Nombre tr en la tablilla tab, o un error que dice cuál falta."""
+    for x in T[tab]['nombres']:
+        if llano(x['tr']) == llano(tr.strip()):
+            return x
+    raise SystemExit(f'libro: el Nombre «{tr}» no está en la tablilla «{tab}»')
+
+
+def casilla(tab, fc):
+    """«f·c» (fila de arriba abajo, columna de derecha a izquierda) → [r, k] del dibujo."""
+    m = re.fullmatch(r'\s*(\d+)·(\d+)\s*', fc)
+    L = T[tab]['lado']
+    if not m or not (1 <= int(m[1]) <= L and 1 <= int(m[2]) <= L):
+        raise SystemExit(f'libro: la casilla «{fc}» no está en la tablilla «{tab}» ({L} × {L})')
+    return [int(m[1]) - 1, L - int(m[2])]
+
+
+def partes():
+    """Los capítulos de cada parte, como en build/main.tex: {número de capítulo: (parte, título)}."""
+    out, actual = {}, None
+    for l in open(os.path.join(PROY, 'build', 'main.tex'), encoding='utf-8'):
+        m = re.match(r'\\parte\{(.+?)\}\{(.+?)\}', l)
+        if m:
+            actual = (m[1], m[2])
+        m = re.match(r'\\input\{chapters/(\d\d)_', l)
+        if m and actual and int(m[1]) < 90:
+            out[int(m[1])] = actual
+    return out
+
+
+def paginas():
+    """[(id, archivo, número, título, tipo)]: los capítulos (01…18) y los apéndices (a…f), en orden."""
+    out = []
+    for f in sorted(os.listdir(LIBRO)):
+        if not re.match(r'\d\d_.*\.md$', f):
+            continue
+        k = int(f[:2])
+        tit = next(l[2:].strip() for l in open(os.path.join(LIBRO, f), encoding='utf-8') if l.startswith('# '))
+        if k < 90:
+            out.append((f'{k:02d}', f, k, tit.split(' · ', 1)[1], 'capitulo'))
+        else:
+            m = re.match(r'Apéndice (\w) · (.+)', tit)
+            out.append((m[1].lower(), f, m[1], m[2], 'apendice'))
+    return out
+
+
+def portadas():
+    """arte/significados/portadas.md: «## 03» y, debajo, «gigante: …» y «entrada: …» (una frase del capítulo)."""
+    s = open(os.path.join(AQUI, 'significados', 'portadas.md'), encoding='utf-8').read()
+    out = {}
+    for m in re.finditer(r'^## (\w+)\n(.*?)(?=^## |\Z)', s, re.M | re.S):
+        campos = dict(re.findall(r'^(\w+): (.+)$', m[2], re.M))
+        out[m[1].lower()] = campos
+    return out
+
+
+def plano(md):
+    """El texto del markdown sin marcas de énfasis ni espacios dobles, para buscar en él frases tal cual."""
+    t = re.sub(r'\*\*|\*|`', '', md)
+    return re.sub(r'\s+', ' ', t)
+
+
+def pandoc(md):
+    return subprocess.run(['pandoc', '-f', 'markdown', '-t', 'html5', '--wrap=none'], input=md, capture_output=True,
+                          text=True, check=True).stdout
+
+
+def num(c):
+    return int(c) if re.fullmatch(r'\d+', c) else None
+
+
+# ── El texto: lo que se hace en los trozos de texto (fuera de etiquetas, enlaces, botones y títulos) ──
+def aleyas(t):
+    def a(m):
+        s, v = int(m[1]), int(m[2])
+        if not (1 <= s <= 114 and v >= 1):
+            return m[0]
+        return f'<a class="aleya" href="{SITIO}/sura/{s:03d}/#v{v}" target="_blank" rel="noopener">{m[0]}</a>'
+    return re.sub(r'(?<![\d·:/])(\d{1,3}):(\d{1,3})(?:[–-]\d{1,3})?(?![\d:])', a, t)
+
+
+def capitulos(t, ids):
+    def una(n, sec=''):
+        return f'{n}' if f'{int(n):02d}' not in ids else f'<a class="cap" href="{int(n):02d}.html{sec}">{n}</a>'
+    t = re.sub(r'(capítulo )(\d{1,2})(, §§?(\d+))?',
+               lambda m: m[1] + una(m[2], f'#s{m[4]}' if m[4] else '') + (m[3] or ''), t)
+    return re.sub(r'(capítulos )(\d{1,2})( y | a )(\d{1,2})', lambda m: m[1] + una(m[2]) + m[3] + una(m[4]), t)
+
+
+def arabe(t):
+    return AR.sub(lambda m: f'<span lang="ar" dir="rtl">{m[0]}</span>', t)
+
+
+def por_texto(h, ids):
+    """Aplica aleyas, capítulos y árabe solo a los trozos de texto que no están dentro de un enlace, un botón, un título,
+    un svg o un script."""
+    trozos = re.split(r'(<[^>]+>)', h)
+    dentro = []
+    for i, x in enumerate(trozos):
+        if x.startswith('<'):
+            m = re.match(r'<(/?)([a-zA-Z0-9]+)', x)
+            if m and m[2].lower() in ('a', 'button', 'h1', 'h2', 'h3', 'svg', 'script', 'span'):
+                if m[1]:
+                    if dentro and dentro[-1] == m[2].lower():
+                        dentro.pop()
+                elif not x.endswith('/>'):
+                    dentro.append(m[2].lower())
+            continue
+        if not dentro:
+            trozos[i] = arabe(capitulos(aleyas(x), ids))
+        elif dentro and all(d in ('h2', 'h3') for d in dentro):
+            trozos[i] = arabe(x)
+    return ''.join(trozos)
+
+
+def nombres_y_marcas(h, usados):
+    """Las marcas [E] … [X] en negrita → botón; los Nombres en cursiva → botón con su ficha (fuera de los títulos)."""
+    h = re.sub(r'<strong>\[([EDPOX])\]</strong>', r'<button type="button" class="marca" data-m="\1">\1</button>', h)
+    partes_ = re.split(r'(<h[1-3][^>]*>.*?</h[1-3]>)', h, flags=re.S)
+    for i in range(0, len(partes_), 2):
+        def em(m):
+            x = PRINCIPAL.get(llano(html.unescape(m[1])))
+            if not x:
+                return m[0]
+            usados.add(x['tr'])
+            return f'<button type="button" class="nombre" data-tr="{html.escape(x["tr"])}"><i>{m[1]}</i></button>'
+        partes_[i] = re.sub(r'<em>([^<]+)</em>', em, partes_[i])
+    return ''.join(partes_)
+
+
+def notas(h):
+    """Las llamadas de nota → botón; las notas, al final, con su número (sin la flecha de vuelta)."""
+    h = re.sub(r'<a href="#fn(\d+)" class="footnote-ref" id="fnref\d+" role="doc-noteref"><sup>\d+</sup></a>',
+               r'<button type="button" class="nota" data-nota="\1" aria-label="Nota \1">\1</button>', h)
+    h = re.sub(r'<a href="#fnref\d+" class="footnote-back" role="doc-backlink">↩︎</a>', '', h)
+    return h.replace('<aside id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes">\n<hr />',
+                     '<aside class="notas" id="notas"><h2>Notas</h2>')
+
+
+def laminas(h, n_lam):
+    """Las figuras del libro (../diagramas/X.png) → la lámina en SVG en línea, con sus ids propios."""
+    def fig(m):
+        nombre = m[1]
+        svg = open(os.path.join(PROY, 'diagramas', nombre + '.svg'), encoding='utf-8').read()
+        svg = re.sub(r'<\?xml[^>]*>\s*', '', svg)
+        n_lam[0] += 1
+        pre = f'l{n_lam[0]}-'
+        svg = re.sub(r'id="([^"]+)"', lambda x: f'id="{pre}{x[1]}"', svg)
+        svg = re.sub(r'(url\(#|href="#)([^)"]+)', lambda x: f'{x[1]}{pre}{x[2]}', svg)
+        svg = svg.replace('<svg ', '<svg role="img" aria-label="' + html.escape(re.sub('<[^>]+>', '', m[2])) + '" ', 1)
+        return (f'<figure class="lamina"><button type="button" class="ampliar" aria-label="Ver a pantalla completa">'
+                f'{svg}</button><figcaption>{m[3]}</figcaption></figure>')
+    return re.sub(r'<figure>\s*<img src="\.\./diagramas/([\w]+)\.png" alt="([^"]*)" />\s*<figcaption[^>]*>(.*?)</figcaption>\s*</figure>',
+                  fig, h, flags=re.S)
+
+
+def tablas(h):
+    return re.sub(r'(<table.*?</table>)', r'<div class="tabla">\1</div>', h, flags=re.S)
+
+
+def secciones(h):
+    """Ids s1, s2… en los títulos numerados; un filete con estrella entre secciones; capitular en el primer párrafo."""
+    h = re.sub(r'<h2 id="[^"]*">(\d+)\. ', lambda m: f'<h2 id="s{m[1]}">{m[1]}. ', h)
+    h = re.sub(r'<h2 id="[^"]*">Referencias del capítulo', '<h2 id="referencias">Referencias del capítulo', h)
+    primero = [True]
+
+    def orla(m):
+        if primero[0]:
+            primero[0] = False
+            return m[0]
+        return '<div class="orla" aria-hidden="true">✦</div>\n' + m[0]
+    h = re.sub(r'<h2 ', orla, h)
+    h = re.sub(r'(</h2>\s*)<p>(?=[A-Za-zÁÉÍÓÚÑ¿¡«]|<em>|<button type="button" class="nombre")', r'\1<p class="capitular">', h)
+    return re.sub(r'^\s*<p>(?=[A-Za-zÁÉÍÓÚÑ¿¡«])', '<p class="capitular">', h, count=1)
+
+
+# ── Las escenas ──
+def atributos(s):
+    return {k: html.unescape(v) for k, v in re.findall(r'data-([\w-]+)="([^"]*)"', s)}
+
+
+def grupos_de(txt):
+    return [g.strip() for g in txt.split('|')]
+
+
+def escena(m, pag, texto_plano, usadas):
+    a = atributos(m[1])
+    cuerpo = m[2]
+    tipo = a.get('tipo')
+    ps = re.findall(r'<p[^>]*>.*?</p>', cuerpo, flags=re.S)
+    donde = f'{pag}: escena «{tipo}»'
+    if tipo == 'cita':
+        txt = a.get('texto', '')
+        if not txt or f'«{txt}' not in texto_plano:
+            raise SystemExit(f'libro: {donde}: la cita «{txt[:60]}…» no está tal cual en el capítulo')
+        return (f'<section class="escena cita"><blockquote><p>{html.escape(txt)}</p><footer>{html.escape(a.get("fuente", ""))}'
+                f'</footer></blockquote></section>')
+    if not ps:
+        raise SystemExit(f'libro: {donde}: sin párrafos')
+    tab = a.get('tablilla', 'principal')
+    if tab not in T:
+        raise SystemExit(f'libro: {donde}: no hay tablilla «{tab}»')
+    d = {'tipo': tipo, 'tab': tab}
+    if tipo == 'trazado':
+        x = nombre_de(tab, a.get('nombre', ''))
+        d['n'] = x['n']
+        if llano(x['tr']) in PRINCIPAL:
+            usados_nombres.add(PRINCIPAL[llano(x['tr'])]['tr'])
+    elif tipo == 'aparecen':
+        orden = TRAZA.get(tab)
+        ns = sorted(T[tab]['nombres'], key=lambda y: orden.get(y['tr'], 0)) if orden else T[tab]['nombres']
+        d['orden'] = [y['n'] for y in ns]
+    elif tipo == 'resaltar':
+        gs = grupos_de(a.get('grupos', ''))
+        if len(gs) != len(ps):
+            raise SystemExit(f'libro: {donde}: {len(gs)} grupos para {len(ps)} párrafos')
+        d['grupos'] = []
+        for g in gs:
+            ns, cs = [], []
+            for tok in filter(None, (t.strip() for t in g.split(';'))):
+                if re.fullmatch(r'\d+·\d+', tok):
+                    cs.append(casilla(tab, tok))
+                else:
+                    y = nombre_de(tab, tok)
+                    ns.append(y['n'])
+                    if llano(y['tr']) in PRINCIPAL:
+                        usados_nombres.add(PRINCIPAL[llano(y['tr'])]['tr'])
+            d['grupos'].append({'ns': ns, 'cs': cs})
+    elif tipo == 'tablillas':
+        ids = grupos_de(a.get('ids', ''))
+        if len(ids) != len(ps) or any(i not in T for i in ids):
+            raise SystemExit(f'libro: {donde}: ids «{a.get("ids")}» no casan con {len(ps)} párrafos o no existen')
+        d['ids'] = ids
+        usadas.update(ids)
+    elif tipo == 'cifras':
+        vs, qs = grupos_de(a.get('valores', '')), grupos_de(a.get('quien', ''))
+        if not (len(vs) == len(qs) == len(ps)):
+            raise SystemExit(f'libro: {donde}: {len(vs)} valores, {len(qs)} rótulos y {len(ps)} párrafos')
+        d['valores'] = [[int(v) for v in g.split(',')] for g in vs]
+        d['quien'] = [[q.strip() for q in g.split(';')] for g in qs]
+        if any(len(v) != len(q) for v, q in zip(d['valores'], d['quien'])):
+            raise SystemExit(f'libro: {donde}: cada valor, con su rótulo')
+        del d['tab']
+    else:
+        raise SystemExit(f'libro: {donde}: tipo desconocido')
+    if 'tab' in d:
+        usadas.add(tab)
+    pasos = ''.join(f'<section class="paso" data-i="{i}">{p}</section>' for i, p in enumerate(ps))
+    fig = '<div class="cifra-fija"><div class="grande">0</div><div class="quien"></div><div class="regla"></div></div>' \
+        if tipo == 'cifras' else ''
+    return (f'<div class="escena" data-tipo="{tipo}"><div class="fija">{fig}</div><div class="pasos">{pasos}</div>'
+            f'<script type="application/json" class="datos">{json.dumps(d, ensure_ascii=False)}</script></div>')
+
+
+usados_nombres = set()
+
+
+def datos_tablilla(tab):
+    t = T[tab]
+    return {'titulo': t.get('titulo', ''), 'lado': t['lado'], 'grid': t['tablilla'], 'basmala': t.get('basmala') or [], 'sombra': t.get('sombra') or [],
+            'regiones': t.get('regiones') or {}, 'reticula': t.get('reticula') or 0,
+            'nombres': {str(x['n']): [x['camino'], x['color']] for x in t['nombres']}}
+
+
+# ── Las páginas ──
+def cabeza(titulo):
+    return f'''<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{html.escape(titulo)} · Tabula Nominum</title>
+<link rel="stylesheet" href="libro.css">
+<script>/* el tema, antes de pintar: el elegido (el mismo de la tablilla) o, si no, el del sistema */
+try {{ document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); }} catch (e) {{}}</script>
+</head>
+'''
+
+
+ICO_VOZ = ('<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9zm11.5 3a3.5 3.5 0 0 0-2-3.2v6.4a3.5 3.5 0 0 '
+           '0 2-3.2zM13.5 4.2v2.1a6 6 0 0 1 0 11.4v2.1a8 8 0 0 0 0-15.6z"/></svg>')
+
+
+def barra(donde):
+    return f'''<div class="barra" id="barra">
+  <button type="button" class="redondo ind" id="ind" aria-label="Índice">☰</button>
+  <a class="donde" href="index.html">{donde}</a>
+  <button type="button" class="redondo voz" id="voz" aria-pressed="false" aria-label="Voz: leer en voz alta desde aquí" title="Voz: leer en voz alta desde aquí" hidden>{ICO_VOZ}</button>
+  <button type="button" class="redondo tema" id="tema" aria-label="Tema oscuro" aria-pressed="false"></button>
+</div>
+<div class="avance" aria-hidden="true"><i id="avance"></i></div>
+'''
+
+
+def indice_html(pags, actual=None):
+    P = partes()
+    out, parte = ['<ol class="indice">'], None
+    for (i, f, k, tit, tipo) in pags:
+        p = P.get(k) if tipo == 'capitulo' else ('Apéndices', '')
+        if p != parte:
+            parte = p
+            if p:
+                out.append(f'<li class="parte">{p[0]}{" · " + p[1] if p[1] else ""}</li>')
+        num_ = str(k) if tipo == 'capitulo' else k
+        cl = ' class="actual"' if i == actual else ''
+        out.append(f'<li{cl}><a href="{i}.html"><span>{num_}</span>{html.escape(tit)}</a></li>')
+    return ''.join(out) + '</ol>'
+
+
+def pagina(pag, pags, por):
+    i, f, k, tit, tipo = pag
+    md = open(os.path.join(LIBRO, f), encoding='utf-8').read()
+    texto_plano = plano(md)
+    ids = {p[0] for p in pags}
+    usados, usadas, n_lam = set(), set(), [0]
+    h = pandoc(md)
+    h = re.sub(r'<!--.*?-->', '', h, flags=re.S)
+    h = re.sub(r'<h1[^>]*>.*?</h1>\s*', '', h, count=1, flags=re.S)
+    h = re.sub(r'<div class="escena"([^>]*)>(.*?)</div>', lambda m: escena(m, i, texto_plano, usadas), h, flags=re.S)
+    h = nombres_y_marcas(h, usados)
+    h = notas(laminas(tablas(secciones(h)), n_lam))
+    # lo que copia la salida exacta de pandoc 3.1 (escenas, notas, láminas): si otra versión la cambia, que falle aquí
+    if h.count('<div class="escena"') != h.count('<div class="fija">'):
+        raise SystemExit(f'libro: {i}: una escena sin convertir (¿un bloque con id u otra clase, o un div dentro?)')
+    for resto, que in (('footnote', 'una nota'), ('../diagramas/', 'una lámina')):
+        if resto in h:
+            raise SystemExit(f'libro: {i}: {que} sin convertir; ¿cambió la salida de pandoc?')
+    h = por_texto(h, ids)
+    usados |= {x for x in usados_nombres}
+    po = por.get(i, {})
+    if 'entrada' in po and plano(po['entrada']) not in texto_plano:
+        raise SystemExit(f'libro: {i}: la entrada de la portada no está tal cual en el texto: «{po["entrada"]}»')
+    gig = po.get('gigante', '')
+    if gig and not re.fullmatch(r'[\u0660-\u0669]+', gig) and gig not in md:
+        raise SystemExit(f'libro: {i}: la palabra de la portada, {gig}, no está en el capítulo')
+    numero = f'{k:02d}' if tipo == 'capitulo' else k
+    rubrica = '' if tipo == 'capitulo' else '<p class="rub">Apéndice</p>'
+    sig = pags[pags.index(pag) + 1] if pag != pags[-1] else None
+    ant = pags[pags.index(pag) - 1] if pag != pags[0] else None
+    pie = (f'<nav class="sigue">' +
+           (f'<a class="siguiente" href="{sig[0]}.html"><small>Sigue</small><span>{sig[2] if sig[4] == "capitulo" else "Apéndice " + sig[2]} · '
+            f'{html.escape(sig[3])}</span><b>→</b></a>' if sig else '<a class="siguiente" href="index.html"><small>Fin</small><span>Volver al índice</span><b>↑</b></a>') +
+           (f'<a class="anterior" href="{ant[0]}.html">← {html.escape(ant[3])}</a>' if ant else '') + '</nav>')
+    datos = {'tablillas': {t: datos_tablilla(t) for t in sorted(usadas)},
+             'nombres': {tr: [PRINCIPAL[llano(tr)]['n'], PRINCIPAL[llano(tr)]['ar'], GLOSA.get(tr, ''), PRINCIPAL[llano(tr)]['valor']] for tr in sorted(usados)}}
+    donde = f'{k} · {tit}' if tipo == 'capitulo' else f'Apéndice {k} · {tit}'
+    portada = (f'<header class="portada"><span class="gigante" lang="ar" dir="rtl">{gig}</span>{rubrica}<p class="num">{numero}</p>'
+               f'<h1>{html.escape(tit)}</h1><div class="filete"></div>'
+               + (f'<p class="entr">{html.escape(po["entrada"])}</p>' if po.get('entrada') else '')
+               + '<p class="baja" aria-hidden="true">Desliza</p></header>')
+    return (cabeza(donde) + '<body class="pagina-libro">\n' + barra(html.escape(donde)) + portada +
+            f'<main class="texto" id="texto">\n{h}\n</main>\n{pie}\n' + comun(pags, i, datos) + '</body>\n</html>\n')
+
+
+def comun(pags, actual, datos):
+    return (f'<div class="hoja-baja" id="hoja" role="dialog" aria-label="Ficha" hidden><button type="button" class="cerrar" aria-label="Cerrar">×</button><div class="cuerpo"></div></div>\n'
+            f'<template id="t-indice"><h3>Índice</h3><p class="volver"><a href="index.html">El libro</a> · <a href="../index.html">La tablilla</a></p>'
+            f'{indice_html(pags, actual)}</template>\n'
+            f'<script type="application/json" id="datos-libro">{json.dumps(datos, ensure_ascii=False, separators=(",", ":"))}</script>\n'
+            f'<script>const SITIO = {json.dumps(SITIO)};</script>\n<script src="libro.js"></script>\n')
+
+
+def portada_libro(pags, por):
+    usados_nombres.clear()
+    datos = {'tablillas': {'principal': datos_tablilla('principal')}, 'nombres': {}}
+    escena_ = (f'<div class="escena tapa" data-tipo="aparecen"><div class="fija"></div><div class="pasos"></div>'
+               f'<script type="application/json" class="datos">{json.dumps({"tipo": "aparecen", "tab": "principal", "orden": [y["n"] for y in sorted(T["principal"]["nombres"], key=lambda y: TRAZA["principal"][y["tr"]])]})}</script></div>')
+    filas = []
+    for (i, f, k, tit, tipo) in pags:
+        po = por.get(i, {})
+        n_ = f'{k:02d}' if tipo == 'capitulo' else k
+        filas.append(f'<li><a href="{i}.html"><span class="n">{n_}</span><span class="t">{html.escape(tit)}</span>'
+                     + (f'<span class="e">{html.escape(po["entrada"])}</span>' if po.get('entrada') and tipo == 'capitulo' else '') + '</a></li>')
+    P = partes()
+    cuerpo, parte = [], None
+    for (pg, fila) in zip(pags, filas):
+        p = P.get(pg[2]) if pg[4] == 'capitulo' else ('Apéndices', '')
+        if p != parte:
+            if parte is not None or cuerpo:
+                cuerpo.append('</ol>')
+            parte = p
+            cuerpo.append(f'<h2>{p[0]}{"<small>" + p[1] + "</small>" if p[1] else ""}</h2><ol class="capitulos">' if p else '<ol class="capitulos">')
+        cuerpo.append(fila)
+    cuerpo.append('</ol>')
+    return (cabeza('El libro') + '<body class="pagina-libro portada-libro">\n' + barra('Tabula Nominum') +
+            f'<header class="portada tapa-libro">{escena_}<div class="titulos"><p class="num">Tabula Nominum</p><h1>La tabla de los Nombres de Dios</h1>'
+            f'<div class="filete"></div><p class="entr">Cuaderno de estudio</p><p class="botones"><a class="empezar" href="01.html">Empezar a leer</a>'
+            f'<a class="a-tablilla" href="../index.html">La tablilla</a></p></div></header>'
+            f'<main class="texto indice-libro" id="texto">{"".join(cuerpo)}</main>\n' + comun(pags, None, datos) + '</body>\n</html>\n')
+
+
+def main():
+    os.makedirs(SAL, exist_ok=True)
+    pags, por = paginas(), portadas()
+    faltan = [p[0] for p in pags if p[0] not in por]
+    if faltan:
+        raise SystemExit(f'libro: faltan portadas en arte/significados/portadas.md: {faltan}')
+    hechas = []
+    for p in pags:
+        usados_nombres.clear()
+        open(os.path.join(SAL, p[0] + '.html'), 'w', encoding='utf-8').write(pagina(p, pags, por))
+        hechas.append(p[0])
+    open(os.path.join(SAL, 'index.html'), 'w', encoding='utf-8').write(portada_libro(pags, por))
+    for f in os.listdir(SAL):   # lo que ya no es una página del libro
+        if re.fullmatch(r'(\d\d|[a-z])\.html', f) and f[:-5] not in hechas:
+            os.remove(os.path.join(SAL, f))
+    escenas = sum(open(os.path.join(SAL, p + '.html'), encoding='utf-8').read().count('class="escena') for p in hechas)
+    print(f'libro: {len(hechas)} páginas y el índice, {escenas} escenas')
+
+
+if __name__ == '__main__':
+    main()
