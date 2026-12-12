@@ -111,19 +111,22 @@ function grupos(s) {
   }).join('');
 }
 
-// las letras: dos gráficos de barras (uno por cuenta, cada uno con su escala) y la tabla con todas las cifras
-function barras(titulo, cuenta, total) {
-  const orden = Object.keys(cuenta).sort((a, b) => cuenta[b] - cuenta[a] || LISTA.letras.orden.indexOf(a) - LISTA.letras.orden.indexOf(b));
-  const max = cuenta[orden[0]];
-  const filas = orden.map(l => {
-    const pc = (100 * cuenta[l] / total).toLocaleString('es', {maximumFractionDigits: 1});
-    return `<div class="fila-letra" title="${l} · ${cuenta[l]} de ${total} (${pc} %)">` +
-      `<span class="letra" lang="ar">${l}</span>` +
-      `<span class="pista"><span class="barra" style="width: ${(86 * cuenta[l] / max).toFixed(1)}%"></span>` +
-      `<span class="cifra">${cuenta[l]}</span></span></div>`;
+// un gráfico de barras: las filas [etiqueta, cuenta] en su orden, cada barra con su cifra; la escala, la del gráfico.
+// Con `ar`, las etiquetas son letras árabes (las letras); si no, texto (las cifras)
+function barras(titulo, filas, total, ar = false) {
+  const max = Math.max(...filas.map(f => f[1]));
+  const html = filas.map(([e, k]) => {
+    const pc = (100 * k / total).toLocaleString('es', {maximumFractionDigits: 1});
+    return `<div class="fila-letra" title="${esc(e)} · ${k} de ${total} (${pc} %)">` +
+      (ar ? `<span class="letra" lang="ar">${e}</span>` : `<span class="etiqueta">${esc(e)}</span>`) +
+      `<span class="pista"><span class="barra" style="width: ${(86 * k / max).toFixed(1)}%"></span>` +
+      `<span class="cifra">${k}</span></span></div>`;
   }).join('');
-  return `<figure class="grafico"><figcaption>${titulo}</figcaption>${filas}</figure>`;
+  return `<figure class="grafico${ar ? '' : ' con-etiquetas'}"><figcaption>${titulo}</figcaption>${html}</figure>`;
 }
+// las letras, de la que más sale a la que menos (a igual cuenta, en orden abjad)
+const porCuenta = c => Object.keys(c).sort((a, b) => c[b] - c[a] || LISTA.letras.orden.indexOf(a) - LISTA.letras.orden.indexOf(b))
+  .map(l => [l, c[l]]);
 
 function letras() {
   const Le = LISTA.letras, T = Le.tablilla, N = Le.nombres;
@@ -148,9 +151,16 @@ function letras() {
         ls.map(l => `<tr><td lang="ar">${l}</td><td>${Le.valor[l]}</td><td>${T[l] || 0}</td><td>${N[l] || 0}</td></tr>`).join('') +
         '</tbody>';
     }).join('') + '</table>';
-  return resumen + `<div class="graficos">${barras('En las casillas de la tablilla (361)', T, 361)}` +
-    `${barras('En las letras de los Nombres (673)', N, 673)}</div>` + tabla;
+  return resumen + `<div class="graficos">${barras('En las casillas de la tablilla (361)', porCuenta(T), 361, true)}` +
+    `${barras('En las letras de los Nombres (673)', porCuenta(N), 673, true)}</div>` + tabla;
 }
+// las cifras: un apartado plegable por tema, con su frase (de lista.py) y sus gráficos
+function cifras() {
+  return LISTA.cifras.map(c =>
+    `<details class="grupo curiosidad cifras" name="cifras" id="ci-${c.id}"><summary><h2>${esc(c.titulo)}</h2></summary>` +
+    `${c.texto}<div class="graficos">${c.barras.map(b => barras(b.titulo, b.filas, b.total)).join('')}</div></details>`).join('');
+}
+
 function curiosidades() {
   return `<div class="entrada-curiosidades">${LISTA.entrada_curiosidades}</div>` + LISTA.curiosidades.map(c =>
     `<details class="grupo curiosidad" name="curiosidades" id="c-${c.id}"><summary><h2>${esc(c.titulo)}</h2></summary>` +
@@ -162,7 +172,7 @@ function curiosidades() {
 // (los mismos grupos que «El cielo» y «Los arcanos»); cada entrada sigue diciendo los suyos
 const EN_LECTURAS = ['valor', 'letras_n', 'semejantes', 'familias', 'planeta', 'carta', 'elemento', 'raiz'];
 const VISTAS = [...LISTA.sistemas.filter(s => !EN_LECTURAS.includes(s.id)).map(s => [s.id, s.titulo, () => grupos(s)]),
-  ['letras', 'Las letras', letras], ['curiosidades', 'Curiosidades', curiosidades]];
+  ['letras', 'Las letras', letras], ['cifras', 'Las cifras', cifras], ['curiosidades', 'Curiosidades', curiosidades]];
 const nav = document.getElementById('vistas'), lista = document.getElementById('listado');
 nav.innerHTML = VISTAS.map(([id, t]) => `<button type="button" data-vista="${id}" aria-pressed="false">${esc(t)}</button>`).join('');
 
@@ -173,7 +183,7 @@ function mostrar(id) {
   const u = new URL(location.href);
   u.searchParams.set('s', id);
   history.replaceState(null, '', u);
-  busca.hidden = !['alfabetico', 'raiz'].includes(id);  // en las letras y las curiosidades no hay Nombres que filtrar
+  busca.hidden = !['alfabetico', 'raiz'].includes(id);  // en las letras, las cifras y las curiosidades no hay Nombres que filtrar
   filtrar();
 }
 nav.addEventListener('click', e => {
@@ -185,7 +195,7 @@ const llano = t => t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652ʿʾ'�
 const pajar = Object.fromEntries(P.nombres.map(x => [x.n, llano(`${x.tr} ${TEXTOS[x.tr]?.glosa || ''} ${x.ar}`)]));
 const busca = document.getElementById('busca'), buscaN = document.getElementById('busca-n');
 function filtrar() {
-  const q = llano(busca.value.trim());
+  const q = busca.hidden ? '' : llano(busca.value.trim());   // oculto (letras, cifras, curiosidades): no filtra
   const casa = n => !q || (/^\d+$/.test(q) ? porN[n].n === +q || porN[n].valor === +q : pajar[n].includes(q));
   let vistos = 0;
   for (const a of lista.querySelectorAll('article.entrada')) {

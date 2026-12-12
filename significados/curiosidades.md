@@ -41,6 +41,10 @@ Seis Nombres valen un múltiplo de diecinueve: *al-Wāḥid* (19), *al-Maŷīd* 
 
 *Al-Ŷāmiʿ*, el que Reúne, vale 114, que es 6 por 19. Ciento catorce son las suras del Corán, el libro reunido.
 
+## mismo · Tres que valen lo mismo
+
+Hay 19 valores que comparten dos o más Nombres, y dos de ellos, tres cada uno. El 141 es el valor de *al-ʿĀlim*, el Conocedor, *al-ʿAllām*, el Conocedor Supremo, y *al-Mannān*, el Munífico: los dos primeros tienen las mismas letras, y el tercero llega al mismo número con otras. El 86, el de *al-Badīʿ*, el Originador, *al-Ilāh al-Wāḥid*, el Dios Único, y *al-Mawlā*, el Patrono.
+
 ## anagramas · Las mismas letras
 
 Seis parejas de Nombres se escriben con las mismas letras en otro orden, y por eso valen lo mismo: *al-Barr* y *al-Rabb*, el Bondadoso y el Señor; *al-Gaffār* y *al-Gāfir*, dos maneras de perdonar; *al-Qahhār* y *al-Qāhir*, dos maneras de vencer; *al-Qarīb* y *al-Raqīb*, el Cercano y el Vigilante; *al-Rāziq* y *al-Razzāq*, el que provee y el que provee sin cesar; *al-ʿĀlim* y *al-ʿAllām*, el que sabe y el que siempre sabe.
@@ -77,6 +81,26 @@ En la casilla del centro, la 10·10, hay una <bdi lang="ar">س</bdi>, y solo pas
 
 Por dos casillas pasan seis Nombres. En la 11·9, una <bdi lang="ar">ن</bdi>: *al-Muʾmin*, *al-Muhaymin*, *al-Mannān*, *al-Ḥannān*, *al-Māniʿ* y *al-Matīn*, los que dan seguridad, custodian, dan, se enternecen, defienden y dan firmeza. En la 8·3: *al-Ḥakīm*, *al-Ḥamīd*, *al-Mubdiʾ*, *al-Muḥīṭ*, *al-Wakīl* y *al-Wālī*.
 
+## mitad · La mitad de los pasos
+
+Los 156 Nombres dan 517 pasos de casilla en casilla, y 255 van a una vecina que ya tenía su letra: casi la mitad de los pasos son cruces. Por eso caben 673 letras en 361 casillas. La regla 3 manda buscar primero la letra ya escrita; solo 133 pasos siguen la dirección que da el valor de su letra, y 129 giran.
+
+## escritura · La flecha de la escritura
+
+De los 517 pasos, la flecha más frecuente es ←, 90 veces: la dirección en que se escribe el árabe, de derecha a izquierda. La que menos, ↖, 41.
+
+## solos · Los que no tocan a nadie
+
+Cinco Nombres recorren la tablilla sin compartir una sola casilla con otro: *al-Ganī*, el Rico; *al-Ḥayy*, el Viviente; *al-Karīm*, el Generoso; *al-Mursil*, el que Envía; y *al-Rafīʿ*, el Sublime. El Rico, que no necesita de nadie, va solo.
+
+## majestad · El que más toca
+
+*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, es el Nombre más largo de la lista, con 16 letras, y el que más Nombres toca: comparte casilla con 11. El segundo, *al-Mubdiʾ*, el que Inicia, toca a 10 con solo 4 letras.
+
+## hadiz · Los que vienen del hadiz
+
+De los 156, 53 no salen tal cual en el Corán, y tres ni siquiera con otra palabra de su raíz dicha de Dios: *al-Jāfiḍ*, el que Rebaja; *al-Rašīd*, el que Encamina; y *al-Ṣabūr*, el Paciente. Vienen de la lista del hadiz. En el otro extremo, *al-Rabb*, el Señor, está tal cual en 856 aleyas, y la palabra *Allāh*, en 1821.
+
 ## raices · El Corán en la tablilla
 
-Además de los Nombres, en la tablilla se leen, de casilla en casilla como en una sopa de letras, 912 de las 1608 raíces de tres letras del Corán, y juntas suman el 70 % de las veces que aparece una raíz en el libro. Parecería que el Corán entero cupiera en 361 letras. La combinatoria lo explica casi todo: hay unos veinte mil caminos de tres casillas para poco más de mil seiscientas raíces, y 200 tablillas con las mismas letras barajadas leen 836 de media; solo 2 llegan a tantas. Lo que sobra viene de que la tablilla está hecha de Nombres, que son palabras del Corán. <a href="raices.html">La capa de raíces</a> deja recorrerlas una por una.
+Además de los Nombres, en la tablilla se leen, de casilla en casilla como en una sopa de letras, 912 de las 1608 raíces de tres letras del Corán. Si se leen como escriben sus palabras los Nombres (la letra doble con una sola, la hamza en su soporte), son 1102; y si se admite además una vocal larga entre los radicales, como en *raḥīm*, 1411, casi nueve de cada diez, que juntas suman el 93 % de las veces que aparece una raíz en el libro. Parecería que el Corán entero cupiera en 361 letras. La combinatoria lo explica casi todo: hay unos veinte mil caminos de tres casillas para poco más de mil seiscientas raíces, y 200 tablillas con las mismas letras barajadas leen, letra a letra, 836 de media; solo 2 llegan a 912. Con las tres maneras, la barajada que más lee se queda en 1398. Lo que sobra viene de que la tablilla está hecha de Nombres, que son palabras del Corán. <a href="index.html?t=raices">La capa de raíces</a> deja recorrerlas una por una.
