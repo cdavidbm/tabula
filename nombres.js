@@ -91,6 +91,7 @@ function entrada(x, idx, nota, propuesta) {
   <p class="datos">
     <span class="dato">sello: ${esc(x.familia)}${semejantesSello}</span>
     <span class="dato">raíz: ${raiz}</span>
+    ${LISTA.forma[x.n] ? `<span class="dato">forma: <i>${esc(LISTA.forma[x.n])}</i></span>` : ''}
     ${otros}
   </p>
   <details class="significado"><summary>Significado</summary>${t.significado || ''}${rel ? `<ul>${rel}</ul>` : ''}</details>
@@ -170,7 +171,7 @@ function curiosidades() {
 // lo que ya se lee en la tablilla (index.html, «Lecturas», con sus Nombres resaltados) no se repite aquí como vista: el
 // valor, el número de letras, los semejantes, las familias y el elemento (que la tablilla toma de lista.js), y el planeta y la carta
 // (los mismos grupos que «El cielo» y «Los arcanos»); cada entrada sigue diciendo los suyos
-const EN_LECTURAS = ['valor', 'letras_n', 'semejantes', 'familias', 'planeta', 'carta', 'elemento', 'raiz'];
+const EN_LECTURAS = ['valor', 'letras_n', 'semejantes', 'familias', 'planeta', 'carta', 'elemento', 'raiz', 'forma'];
 const VISTAS = [...LISTA.sistemas.filter(s => !EN_LECTURAS.includes(s.id)).map(s => [s.id, s.titulo, () => grupos(s)]),
   ['letras', 'Las letras', letras], ['cifras', 'Las cifras', cifras], ['curiosidades', 'Curiosidades', curiosidades]];
 const nav = document.getElementById('vistas'), lista = document.getElementById('listado');

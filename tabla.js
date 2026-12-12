@@ -15,7 +15,8 @@ const DEL = {fuego: 'del fuego', aire: 'del aire', agua: 'del agua', tierra: 'de
 // por el valor, por el número de letras, los semejantes y las familias de Physicians, cada grupo con sus Nombres
 if (ID === 'principal' && typeof LISTA !== 'undefined') {
   const titulos = {valor: 'Por el valor', letras_n: 'Por el número de letras', semejantes: 'Los semejantes',
-                   familias: 'Las familias de <i>Physicians</i>', elemento: 'Por el elemento', raiz: 'Por la raíz'};
+                   familias: 'Las familias de <i>Physicians</i>', elemento: 'Por el elemento', raiz: 'Por la raíz',
+                   forma: 'Por la forma'};
   for (const id of Object.keys(titulos)) {
     const sis = LISTA.sistemas.find(s => s.id === id);
     if (!sis) continue;

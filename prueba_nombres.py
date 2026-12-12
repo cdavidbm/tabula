@@ -27,7 +27,7 @@ def vistas():
     return [x['id'] for x in lista()['sistemas'] if x['id'] not in EN_LECTURAS] + ['letras', 'cifras', 'curiosidades']
 
 
-EN_LECTURAS = ('valor', 'letras_n', 'semejantes', 'familias', 'planeta', 'carta', 'elemento', 'raiz')   # como en nombres.js
+EN_LECTURAS = ('valor', 'letras_n', 'semejantes', 'familias', 'planeta', 'carta', 'elemento', 'raiz', 'forma')   # como en nombres.js
 
 
 def plegables(v):
@@ -99,6 +99,10 @@ def main(pedidas):
                     con_raiz = sum(1 for r in lista()['raiz'].values() if r)
                     enl = len(re.findall(r'href="index\.html\?t=raices&amp;r=', dom))
                     bien = bien and enl == con_raiz and 'href="index.html?t=raices"' in dom
+                    con_forma = sum(1 for f in lista()['forma'].values() if f)   # y cada molde, en su entrada
+                    fo = len(re.findall(r'class="dato">forma: <i>', dom))
+                    bien = bien and fo == con_forma
+                    print(f'    formas: {fo} de {con_forma}')
                     print(f'    raíces enlazadas: {enl} de {con_raiz}')
                 if v == 'letras':   # una cifra en cada barra (28 por gráfico) y la tabla por elementos, con su subtotal
                     cifras, sub = len(re.findall(r'class="cifra"', dom)), len(re.findall(r'class="subtotal"', dom))

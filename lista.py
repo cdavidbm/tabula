@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.join(AQUI, '..', 'investigacion', 'lista'))
 import familias_ph
 sys.path.insert(0, os.path.join(AQUI, '..', 'scripts'))
 from tabula import letras, ABJAD, ALFABETO   # la ortografía de la regla 1, los valores y el orden abjad
+import formas   # arte/formas.py: el patrón de cada Nombre
 
 
 APENDICE_G = os.path.join(AQUI, '..', '..', '05. Nomina Dei - Los Nombres divinos y los siete planetas', '02_libro',
@@ -128,6 +129,27 @@ def curiosidades():
     entrada = re.split(r'^## ', texto, maxsplit=1, flags=re.M)[0].split('\n', 1)[1]
     return html(entrada), [{'id': t.split(' · ')[0], 'titulo': t.split(' · ', 1)[1], 'texto': html(c)}
                            for t, c in secciones('curiosidades.md')]
+
+
+def forma(P, R):
+    """El sistema de la forma de la palabra (formas.md) y {n: patrón}: un grupo por cada patrón de dos o más Nombres, con
+    su texto; «otros», los de un solo Nombre (la nota, su patrón); «sin», Allāh y los compuestos sin raíz."""
+    from collections import Counter
+    pat = {x['n']: formas.patron(x['tr'], R[x['n']]) for x in P['nombres']}
+    c = Counter(p for p in pat.values() if p)
+    grupos = []
+    for titulo, cuerpo in secciones('formas.md'):
+        k, t = titulo.split(' · ', 1)
+        ns = ([n for n, p in pat.items() if p and c[p] == 1] if k == 'otros' else
+              [n for n, p in pat.items() if not p] if k == 'sin' else [n for n, p in pat.items() if p == k])
+        grupos.append(grupo(f'{k} · {t}' if k not in ('otros', 'sin') else t, ns, html(cuerpo),
+                            nota={n: pat[n] for n in ns} if k == 'otros' else None))
+    hechos = {t.split(' · ')[0] for t, _ in secciones('formas.md')}
+    assert hechos - {'otros', 'sin'} == {p for p in c if c[p] > 1}, ('formas.md', hechos ^ {p for p in c if c[p] > 1})
+    return ({'id': 'forma', 'titulo': 'Forma', 'nota': 'El molde de cada Nombre (su patrón, <i>wazn</i>): las letras de su '
+             'raíz puestas <i>f ʿ l</i> sobre su palabra, por las reglas de la gramática clásica para las raíces débiles '
+             'y dobles; cotejado con el Corpus Árabe Coránico donde el Nombre es lema del Corán.', 'grupos': grupos},
+            {str(n): p for n, p in pat.items()})
 
 
 def las_cifras(P, T):
@@ -336,6 +358,7 @@ def construir(P, T):
             {'id': 'raiz', 'titulo': 'Raíz', 'nota': 'Las raíces del Apéndice G de <i>Nomina Dei</i>; las que deja en blanco, '
              'del sitio de estudio del Corán (Corpus Árabe Coránico), marcadas. En <i>al-Muhaymin</i> el apéndice dice '
              '<span lang="ar">أ م ن</span> y el sitio, <span lang="ar">ه م ن</span>: se sigue al apéndice.', 'grupos': raiz},
+            forma(P, R)[0],
             {'id': 'planeta', 'titulo': 'Planeta', 'nota': 'El reparto de <i>Nomina Dei</i> (capítulo 4, §1, del libro).',
              'grupos': [grupo(p, pl[p]) for p in PLANETAS] + [grupo('Sin planeta', pl.get(None, []))]},
             {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento de cada Nombre (capítulo 4, §2, del libro): el que '
@@ -351,7 +374,7 @@ def construir(P, T):
             {'id': 'letras_n', 'titulo': 'Número de letras', 'nota': 'Con la ortografía de la regla 1.',
              'grupos': [grupo(f'{k} letras', nl[k]) for k in sorted(nl)]},
         ],
-        'raiz': {str(n): r for n, r in R.items()}, 'raiz_sitio': del_sitio,
+        'raiz': {str(n): r for n, r in R.items()}, 'raiz_sitio': del_sitio, 'forma': forma(P, R)[1],
         'letras': cuentas(P, T), 'cifras': las_cifras(P, T), 'curiosidades': curiosidades()[1], 'entrada_curiosidades': curiosidades()[0],
     }
 
@@ -507,6 +530,19 @@ def comprobar(L, P):
     assert len(Le['orden']) == 28 and set(Le['tablilla']) <= set(Le['orden']) and set(Le['nombres']) <= set(Le['orden'])
     assert sum(Le['tablilla'].values()) == 361 and sum(Le['nombres'].values()) == 673
     assert all(Le['valor'][l] and Le['elemento'][l] for l in Le['orden'])
+    Fo = S['forma']   # la forma de la palabra: cada Nombre en un grupo; cada molde con su texto y su fuente; y el Corpus de acuerdo
+    vistos = [m['n'] for g in Fo['grupos'] for m in g['nombres']]
+    assert sorted(vistos) == sorted(ns), 'forma: cada Nombre, una vez'
+    assert all(re.search(r'Nomina Dei|sitio de estudio|Corpus', g['texto']) for g in Fo['grupos']), 'forma: un texto sin fuente'
+    otros = next(g for g in Fo['grupos'] if g['titulo'].startswith('Moldes de un solo'))
+    assert all(f"<i>{L['forma'][str(m['n'])]}</i>".lower() in otros['texto'].lower() for m in otros['nombres']), 'forma: molde sin nombrar'
+    assert len(otros['nombres']) == 12 and len(Fo['grupos'][-1]['nombres']) == 4   # formas.md dice «Doce moldes» y «los tres compuestos» (más Allāh)
+    PART = {'mufʿil': '4', 'mufaʿʿil': '2', 'muftaʿil': '8', 'mutafaʿʿil': '5', 'mutafāʿil': '6'}
+    LE = json.load(open(os.path.join(AQUI, '..', 'datos', 'lemas_nombres.json'), encoding='utf-8'))['lemas']
+    for n, f in L['forma'].items():
+        le = LE.get(porN[int(n)])
+        assert not le or not (f in PART or le['forma'] not in ('', '1')) or PART.get(f, '4' if f == 'ifʿāl' else None) == le['forma'], \
+            ('forma y Corpus', porN[int(n)], f, le)
     Ci = L['cifras']   # las cifras: once apartados, y cada gráfico suma su total (las cartas no: un Nombre en varias)
     assert [c['id'] for c in Ci] == ['valores', 'longitud', 'coran', 'casillas', 'salto', 'pasos', 'cruces', 'ecos',
                                      'sellos', 'grupos', 'raices'], [c['id'] for c in Ci]
