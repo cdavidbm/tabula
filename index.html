@@ -40,6 +40,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
     <div class="filtros" id="filtros" role="group" aria-label="Mostrar u ocultar caminos"></div>
     <input type="search" class="busca" id="busca" placeholder="Buscar: nombre, sentido, letras o número" aria-label="Buscar un Nombre" autocomplete="off" spellcheck="false">
     <p class="busca-n" id="busca-n" aria-live="polite"></p>
+    <ol class="lista" id="lista" aria-label="Los Nombres trazados"></ol>
     <section class="ficha" id="ficha-caja">
       <div class="asa">
         <button type="button" class="ampliar" aria-label="Ampliar o reducir la ficha" aria-expanded="false"></button>
@@ -47,7 +48,6 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
       </div>
       <div id="ficha" aria-live="polite"></div>
     </section>
-    <ol class="lista" id="lista" aria-label="Los Nombres trazados"></ol>
   </aside>
 </main>
 <footer class="pie" id="pie"></footer>

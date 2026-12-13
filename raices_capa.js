@@ -47,7 +47,7 @@
       title="Leer como en una sopa de letras: solo las raíces y las lecturas en línea recta">Solo en línea recta</button>
     <ol id="resultados" class="lista" aria-label="Raíces halladas" hidden></ol>
     <ol id="listas-raices" class="lista" aria-label="Las raíces que se leen en la tablilla"></ol>`;
-  document.querySelector('.indice').append(panel);
+  document.getElementById('ficha-caja').before(panel);   // como la lista de los Nombres: encima de la ficha
   const leyenda = panel.querySelector('#leyenda-raiz');
   // la ficha de una raíz o de una casilla va en la misma caja que la de los Nombres: en el móvil, un panel que sube desde
   // abajo (con su asa para cambiarle el alto y su ×); en la pantalla grande, el recuadro fijo del índice
