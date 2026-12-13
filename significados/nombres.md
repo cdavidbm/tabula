@@ -252,6 +252,8 @@ Aire y fuego a partes iguales, con el aire en los extremos: la و abre y la ب c
 
 Abre con la و, la letra de lo que llega: la llegada (*wurūd*) de iluminaciones y alegría al interior de los místicos, y la revelación (*waḥy*), que Sulamī enumera en sus grados, del habla directa con Moisés a la inspiración de la abeja. Todo eso es don. La ب del final es la de la bondad (*birr*) de Dios con los profetas, el don más alto. (Sulamī, en Böwering, pp. 357 y 364)
 
+La و y la ه escriben *huwa*, «Él», y para Ibn ʿArabī «La hā’ y la wāw [juntas] son lo mismo que el Él». La ه «se preserva a sí misma y a otras», mientras que la و «solo se preserva a sí misma». El Nombre del Dador lleva las dos. (Ibn ʿArabī, en Beneito y Hirtenstein, apéndice D)
+
 - **Júpiter:** Abre la corte de Júpiter: la generosidad sin límite del planeta que da más de lo que se le pide.
 - **III · La Emperatriz:** Corrige la tentación de alargar la mano y tomar: lo divino se recibe como don.
 - **V · El Papa:** Es la bendición que baja, el don libre que se espera sin forzarlo.
@@ -851,6 +853,8 @@ La amistad tiene el temperamento del aire, el sociable, el que se acerca y se un
 
 Para Sulamī, la و es la letra de los amigos de Dios: el amor (*mawadda*) que les tiene desde la creación y el reconocimiento de su amistad (*wilāyat al-awliyāʾ*), la palabra misma de este Nombre. La ل de en medio es la de la bondad (*luṭf*) que vuelve afable el corazón del místico: el Amigo hace amigos. (Sulamī, en Böwering, pp. 362 y 364)
 
+Ibn ʿArabī tiene la و por «el símbolo por excelencia del Hombre en su perfección», explican Beneito y Hirtenstein: se articula en los labios, el punto más exterior de la boca, y el aliento pasa por todas las demás letras para llegar a ella. El amigo de Dios es ese hombre. (Beneito y Hirtenstein, apéndice D)
+
 - **Júpiter:** Es el amigo protector: Júpiter tiene su gozo en la casa del Buen Daimon, el ángel custodio.
 - **VII · El Carro:** Es el Señor que abraza al que se une con Él y lo llama amigo suyo.
 - **XV · El Diablo:** Con *al-Karīm* y *al-Ḥannān*, es el amigo demasiado noble para poner a prueba a los suyos.
@@ -979,6 +983,8 @@ La ي y la و, de aire, dan al Nombre el elemento que no tiene forma propia y ll
 
 Sulamī pone a *al-Qayyūm* el primero entre los Nombres cuya llave es la ق: Dios estableció todas las cosas con su poder. La letra es también la del cumplimiento (*qiyām*) de sus mandatos, de la raíz de mantenerse en pie. La و, la de la unidad de Dios (*waḥdāniyya*), responde a lo que dice el Nombre: el que permanece a través de todos los cambios es uno solo. (Sulamī, en Böwering, pp. 362 y 364)
 
+La ا del artículo es la que Ibn ʿArabī llama «raíz subsistente por sí de las letras» (*qayyūm al-ḥurūf*), con la palabra de este Nombre: «todo depende de ella, mientras que ella no depende de nada». En los *Awrād*, *al-Qayyūm* se invoca la víspera del lunes, una de cuyas dos letras es la و. (Ibn ʿArabī, en Beneito y Hirtenstein, apéndice D)
+
 - **XII · El Colgado:** Es el sol que se sostiene a sí mismo y sostiene a los demás, el centro que atrae al Colgado.
 
 ## al-Wāŷid
@@ -1021,6 +1027,8 @@ Al-Tilimsānī lo considera la presencia de la totalidad que todo lo comprende, 
 Tres letras: la ا de fuego y dos de tierra, la ح y la د. Predomina la tierra, y las tres son secas: no hay en el Nombre nada húmedo, nada que se mezcle o tome la forma de otro. Lo seco conserva su propio término frente a todo, y la unicidad sin segundo no se suma a nada. Lo abre la ا, la primera letra del alfabeto, cuyo valor es uno.
 
 La ا es la letra de la unicidad: Sulamī la ve erguida y separada de todas las demás, como Dios es uno sin asociado, y dice que abre y cierra el «yo» (*anā*) con que Dios se nombra. Al-Ḥallāj, en el mismo tratado, repliega todo el saber en la ا, y la ا en el punto (*nuqṭa*): el centro del círculo sin circunferencia de *Physicians*. La د, la de la permanencia (*dawām*), añade que el uno que no se suma a sí mismo tampoco pasa. (Sulamī, en Böwering, pp. 352–353, 357 y 358–359)
+
+La ا, dice Ibn ʿArabī, «guarda silencio mientras las letras hablan»: está en todas y no se pronuncia en ninguna. Y el domingo es para él «el Día del Único» (*yawm al-aḥad*), el día de este Nombre, que no se cuenta entre los días porque «único» no es un número. (Ibn ʿArabī, en Beneito y Hirtenstein, apéndice D y notas)
 
 - **Saturno:** Es la polaridad de Saturno con el Sol: la unicidad sin partes frente a la unidad que se manifiesta de *al-Wāḥid*.
 
@@ -1105,6 +1113,8 @@ Todo lo que se retrasa tiene un término, y el último es la vida eterna (*julū
 Empieza por la ا, la primera letra del alfabeto, de fuego; siguen la و de aire y la ل de tierra. Es el orden en que los elementos se disponen de arriba abajo, el fuego, el aire y la tierra, sin el agua. *Physicians* lo llama la fuente primordial de la que brota todo, y en sus letras se ve el descenso de lo más leve a lo más grave.
 
 Sulamī dice de la ا que alude a la eternidad de Dios y a que es el Primero (*al-awwal*), sin nadie antes de ese primero: la palabra de este Nombre, en la letra con que empieza. Al-Muḥāsibī, en el mismo tratado, cuenta que Dios trazó las formas de las letras a partir de la ا, que quedó erguida y aparte, y Tustarī la llama el origen de las letras. (Sulamī, en Böwering, pp. 348 y 357; Tustarī, en Garrido, p. 96)
+
+Ibn ʿArabī dice de la ا: «Las letras están constituidas por la alif, y la alif las acompaña siempre sin que ellas sean conscientes de ello». El Primero no se queda atrás: sigue en todo lo que viene después. (Ibn ʿArabī, en Beneito y Hirtenstein, apéndice D)
 
 - **Sol:** Es uno de los Nombres del luminar: el Sol como principio, frente a *al-Ājir*, Saturno.
 - **XVII · La Estrella:** Forma con *al-Ājir* la polaridad de la carta: «Yo soy el Alfa», la causa eficiente.
@@ -1317,6 +1327,8 @@ Predomina el fuego, con la ا y la م, y lo cálido es lo que reúne lo semejant
 
 La ج, primera letra de la raíz, es en Sulamī la del anhelo de estar cerca de Dios (*ŷiwār*): el volver a casa que *Physicians* ve en este Nombre. La ع final reúne en Sulamī las ciencias de las criaturas, con sus ramas, y su fuente, que es el corazón de Muḥammad: muchas ramas en una sola fuente. (Sulamī, en Böwering, pp. 358 y 361)
 
+Ibn ʿArabī asocia la ج con «la esfera sin estrellas, la más elevada de las esferas celestes», la que contiene a todas las demás: el Nombre del que reúne empieza por la letra del cielo que lo abarca todo. (Beneito y Hirtenstein, notas)
+
 - **Mercurio:** Es el Nombre de mediación de Mercurio, el planeta sin pareja: el que reúne lo que separan los demás.
 - **II · La Papisa:** Guarda la tradición como un organismo completo.
 - **XIV · La Templanza:** Es la dualidad integrada de las dos vasijas.
@@ -1336,6 +1348,8 @@ La ج, primera letra de la raíz, es en Sulamī la del anhelo de estar cerca de 
 *Physicians* habla de un tesoro que llena desde dentro la vida que parece vacía, y llenar es lo que hace el aire, que ocupa todo hueco y lleva aquí dos de las tres letras, la ن y la ي. La غ, de tierra, abre el Nombre. Lo seco conserva su término propio y no necesita de otro para tener forma, como el que se basta a sí mismo: «Dios no necesita de los mundos».
 
 La غ es, para un sufí de Bagdad que cita Sulamī, la de bajar la mirada ante todas las cosas una vez alcanzado el conocimiento de Dios: quien ha encontrado el tesoro no mira lo que tienen los demás, y esa es la riqueza del ser humano que refleja este Nombre. Para el mismo Sulamī, la غ es ante todo la de lo Invisible (*al-gayb*): el tesoro está escondido. (Sulamī, en Böwering, pp. 361–362)
+
+Para Ibn ʿArabī la غ es la letra de la distancia, porque «es la primera letra de ghayr (otro)», y sin su punto queda la ʿayn de la Esencia. La víspera del martes, en la que se invoca a *al-Ganī*, pide llegar adonde «el punto del ghayn es retirado de mí y el Uno retorna al dos». El Rico es el que no necesita de otro. Las notas dan a la ŷīm la misma relación: «Esta letra manifiesta el Nombre divino al-Ghanī». (Ibn ʿArabī, en Beneito y Hirtenstein, víspera del martes y notas)
 
 ## al-Mugnī
 
@@ -1428,6 +1442,8 @@ La ن es en Sulamī la llave de este Nombre: Dios ilumina los cielos y la tierra
 La ه y la ا ponen el fuego, la luz que alumbra el camino. La د, de tierra, es el camino mismo, lo que tiene forma y se pisa, y la ي, de aire, la palabra por la que llega el mensaje que, según al-Tilimsānī, viene por la realidad del Guía. En *Nomina Dei* pertenece a Mercurio: la guía que se dice con claridad.
 
 En la ه lee Sulamī la guía (*hidāya*) de Dios, la palabra de este Nombre, y el final de las alusiones (*gāyat al-išārāt*), cuya realidad es Dios mismo: la guía y la meta en una letra. La د es la de la llamada (*daʿwa*) a seguir sus preceptos (Corán 16:125), el mensaje que según al-Tilimsānī llega por la realidad del Guía. (Sulamī, en Böwering, pp. 358–359 y 364)
+
+La ه, dice Ibn ʿArabī, «se preserva a sí misma y a otras», más que la wāw, que solo se preserva a sí misma. Es la letra de *huwa*, «Él», y en este Nombre la de la guía, que guarda al que guía. (Ibn ʿArabī, en Beneito y Hirtenstein, apéndice D)
 
 - **Mercurio:** En la corte de Mercurio es la guía como evidencia que distingue (*bayān*) el camino de la dicha del de la desdicha.
 
@@ -1523,6 +1539,8 @@ Solo Él se llama *Allāh*, y su majestad impide que el Nombre se comparta. Todo
 Dos letras de fuego en los extremos, la ا y la ه, y dos de tierra en el centro, las dos ل. Las cuatro son secas: el Nombre no tiene nada húmedo, nada que reciba su límite de otro. Lo seco es lo que conserva su propio término y no se deja contener en uno ajeno, y la Esencia, que este Nombre designa para quienes lo tienen por no derivado, no se deja delimitar por nada. El fuego es lo más alto, y la tierra, el centro.
 
 Empieza por la ا, que Sulamī ve erguida y aparte como el Uno, y termina en la ه, el final de las alusiones (*gāyat al-išārāt*), cuya realidad es Dios mismo, que todo lo abarca; al-Jarrāz lee en ella la «Él-idad» (*huwiyya*). Entre las dos van las dos ل, la de la bondad (*luṭf*) del Benévolo y la del reproche que se hace quien empieza el camino (*malāma*): lo que hay entre el Uno y la meta es el camino. (Sulamī, en Böwering, pp. 357, 362 y 364)
+
+Ibn ʿArabī llama a la ا «raíz subsistente por sí de las letras»: «todo depende de ella, mientras que ella no depende de nada». Y en otra obra: «Las letras son Moisés y la alif es la vara». En las notas de los *Awrād*, *Allāh* es el Nombre que «reúne todos los Nombres». (Ibn ʿArabī, en Beneito y Hirtenstein, apéndice D y notas)
 
 ## al-Rabb
 
@@ -1640,6 +1658,8 @@ La adoración es la subordinación del adorador al Adorado. Se manifiesta en las
 Once letras: cinco de fuego, cinco de tierra y una sola de aire, la و; ninguna de agua. Contiene las letras de *Allāh*, la ا, las ل y la ه, y tiene su misma complexión seca, fuego y tierra igualados. La única letra húmeda es la و, la que en *al-Wāḥid* volvía lo uno hacia lo múltiple, y aquí es el vínculo de la adoración, que subordina al adorador al Adorado.
 
 Cinco de sus once letras son ا, la que Sulamī ve erguida y separada de las demás como Dios es uno, y la que en el «yo» (*anā*) dicho por Dios excluye a todo rival o asociado: el Nombre que niega la divinidad de cualquier otro la lleva cinco veces. La و de *wāḥid* es la de la unidad (*wāḥidiyya*), y la ه de *ilāh*, la del final de las alusiones: lo adorado es Él mismo. (Sulamī, en Böwering, pp. 357 y 364)
+
+La و vale seis, y para Ibn ʿArabī «Es el primer número perfecto»: su mitad, su tercio y su sexto suman seis. Con la ه del Nombre escribe *huwa*, «Él»: «La hā’ y la wāw [juntas] son lo mismo que el Él». (Ibn ʿArabī, en Beneito y Hirtenstein, apéndice D)
 
 - **XV · El Diablo:** Es el Dios único, creador y supremo bien, frente a los ídolos que el hombre fabrica.
 
@@ -2123,6 +2143,8 @@ Al-Tilimsānī dice que la cobertura más bella es que Dios cubra la percepción
 Tiene las mismas letras que *al-Gaffār*, con la ا y la ف en otro orden, y su misma complexión seca: fuego y tierra igualados. Es el más simple de los tres Nombres de la raíz *g-f-r*. Al-Tilimsānī dice que la cobertura más bella es que Dios cubra la percepción de su siervo para que no vea nada fuera de Él: una cubierta que delimita y no deja pasar.
 
 Al-Tilimsānī dice que la cobertura más bella es que Dios cubra la percepción de su siervo para que no vea nada fuera de Él. Uno de los sufíes que cita Sulamī da a la غ ese sentido: el grado más alto del amor, cuando el amante pierde toda conciencia al encontrar al Amado. El perdón que cubre, llevado a su extremo. (Sulamī, en Böwering, pp. 361–362)
+
+Ibn ʿArabī lee la غ como una ʿayn, «esencia» u «ojo», «velada por un punto»: la letra misma está cubierta, y cubrir es lo que dice la raíz de este Nombre. (Beneito y Hirtenstein, notas)
 
 - **XIV · La Templanza:** Es el ángel que cubre a su protegido con las alas.
 

@@ -2,6 +2,7 @@
 # la ficha cambia de Nombre pero la lista no se mueve (antes la ficha iba encima, crecía y la empujaba: la fila bajo el
 # cursor cambiaba y todo titilaba). La ficha va debajo de la lista. Y los caminos: sin el trazado paso a paso (play), la
 # tablilla empieza solo con las letras; «Caminos» los muestra todos, y un filtro elegido (un color, una familia) solo los suyos.
+# Y la línea «En los Awrād» de la ficha abre su oración en la lectura «La semana».
 #   python3 arte/prueba_tablilla.py
 import os, re, subprocess, sys, tempfile, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -49,6 +50,14 @@ f.addEventListener('load', async () => {
     out.push(`filas=${filas.length} fichas=${vistos.size}${vistos.size < 40 ? ' MAL' : ''} ` +
              `mueve=${mueve.length ? mueve.slice(0, 5).join(',') + ' MAL' : 0} ficha_debajo=${debajo ? 'bien' : 'MAL'} ` +
              `alto_ficha=${altos.size === 1 ? 'fijo' : 'cambia MAL'}`);
+    // los Awrād: la ficha de un Nombre que se invoca en ellos lleva su línea, y el enlace abre la lectura «La semana»
+    const hadi = filas.find(b => /al-Hādī/.test(b.textContent));
+    hadi.click(); await espera(50);
+    lista.dispatchEvent(new W.PointerEvent('pointerleave', {pointerType: 'mouse'})); await espera(50);
+    const enlace = [...D.querySelectorAll('#ficha .enlace')].find(e => /víspera del domingo/.test(e.textContent));
+    enlace?.click(); await espera(100);
+    const semana = D.querySelector('#ficha h2')?.textContent || '';
+    out.push(`awrad=${enlace ? 'bien' : 'MAL'} semana=${/víspera del domingo/i.test(semana) ? 'bien' : 'MAL'} [${semana}]`);
   } catch (x) { errores.push(String(x)); }
   out.push(`errores=${JSON.stringify(errores)}`);
   document.getElementById('o').textContent = 'RESULTADO ' + out.join(' ');

@@ -479,7 +479,8 @@ CUALIDADES = {'fuego': 'cálido y seco', 'aire': 'cálido y húmedo', 'agua': 'f
 
 def fichas():
     """La ficha de cada Nombre, como la de la tablilla (tabla.js: sentido y lasLetras): su sello (camino y color) y el
-    significado, las letras con su elemento, el cielo y las cartas. Va en libro/fichas.json, que se pide al abrir una."""
+    significado, las letras con su elemento, el cielo, las cartas y las oraciones de los Awrād. Va en libro/fichas.json,
+    que se pide al abrir una."""
     out = {}
     for x in T['principal']['nombres']:
         t = TEXTOS[x['tr']]
@@ -503,6 +504,8 @@ def fichas():
             h += '<h4>En las cartas de <i>De Nominibus</i></h4>' + ''.join(
                 f'<p class="rel"><b>{num} · {carta}</b>' + (f' <span class="papel">({papel})</span>' if papel else '') +
                 (f'. {rel[num]}' if rel.get(num) else '') + '</p>' for num, carta, papel in t['cartas'])
+        if t.get('awrad'):
+            h += '<h4>En los <i>Awrād</i> de Ibn ʿArabī</h4><p class="rel">' + ' · '.join(tit for _, tit in t['awrad']) + '</p>'
         out[x['tr']] = {'c': x['camino'], 'k': x['color'], 'h': h}
     assert len(out) == 156 and all(v['h'] for v in out.values())
     return out

@@ -245,7 +245,9 @@ function lasLetras(x) {
 const sentido = x => (x.significado ? `<div class="significado">${x.significado}</div>` : '') + lasLetras(x) +
   (x.planeta ? `<h3>En el cielo de <i>Nomina Dei</i></h3>` + vinculo(x, x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
   (x.cartas.length ? `<h3>En las cartas de <i>De Nominibus</i></h3>` +
-    x.cartas.map(([num, carta, rol]) => vinculo(x, num, `${num} · ${carta}`, rol)).join('') : '');
+    x.cartas.map(([num, carta, rol]) => vinculo(x, num, `${num} · ${carta}`, rol)).join('') : '') +
+  (x.awrad?.length ? `<h3>En los <i>Awrād</i> de Ibn ʿArabī</h3><p class="rel">` +
+    x.awrad.map(([k, t]) => aLectura(lecturaDe[k], t)).join(' · ') + '</p>' : '');
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');

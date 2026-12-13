@@ -6,7 +6,7 @@
 # TABLILLAS, cada una con sus caminos y sus textos, y TEXTOS, lo que se lee de cada Nombre (una vez) y en qué tablillas
 # está. Cada Nombre lleva su número (nombres.numero, el orden alfabético); las parejas de Physicians se dicen por su número
 # en la lista (`lista`). Uso: python3 generar.py (tras scripts/tabula.py, septenario.py y elementos.py).
-import itertools, json, os, random, re, sys, unicodedata
+import glob, itertools, json, os, random, re, sys, unicodedata
 from collections import Counter, defaultdict
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -200,6 +200,12 @@ de_carta = {}
 for num, carta, papel in arcanos:
     for k, (t, rol) in papel.items():
         de_carta.setdefault(k, []).append([num, carta, rol])
+def llano_cita(t):
+    return re.sub(r'\s+', ' ', re.sub(r'[*_]|\[\^\d+\]', '', t)).lower().strip()
+
+
+AWRAD_ES = llano_cita(' '.join(open(f, encoding='utf-8').read() for f in sorted(glob.glob(os.path.join(
+    AQUI, '..', 'investigacion', 'siete_dias', 'fuente', 'es', '*.md')))))
 textos = {llano(t): c for t, c in apartados('nombres.md').items()}
 assert set(textos) == {llano(x['tr']) for x in nom}, 'nombres.md: un apartado por cada Nombre de la lista'
 for x in datos['nombres']:
@@ -223,6 +229,11 @@ for x in datos['nombres']:
     for fuente, a, b in (('Böwering', 348, 365), ('Garrido', 93, 97), ('Coullaut', 580, 598)):
         for cita in re.findall(rf'{fuente}, pp?\. ([^);]*)', let):
             assert all(a <= int(n) <= b for n in re.findall(r'\d+', cita)), f"nombres.md, {x['tr']}: {fuente}, p. {cita} fuera de {a}–{b}"
+    # tercer párrafo, en algunos: Ibn ʿArabī en los Awrād (Beneito y Hirtenstein, 2000); sus citas, tal cual en la traducción
+    for par in re.split(r'\n\s*\n', let.strip())[2:]:
+        assert re.search(r'\((Ibn ʿArabī, en )?Beneito y Hirtenstein, (apéndice D|notas|víspera del \w+)', par), f"nombres.md, {x['tr']}: tercer párrafo sin Beneito y Hirtenstein"
+        for c in re.findall(r'«([^«»]{12,})»', par):
+            assert llano_cita(c) in AWRAD_ES, f"nombres.md, {x['tr']}: «{c}» no está en los Awrād"
     x['rel'] = {r.split(' · ')[0]: html(t, False) for r, t in re.findall(r'^- \*\*([^*]+?):\*\* (.+)$', textos[k], re.M)}
     esperado = ({x['planeta'][0]} if x['planeta'] else set()) | {c[0] for c in x['cartas']}
     assert set(x['rel']) == esperado, f"nombres.md, {x['tr']}: sobra o falta {set(x['rel']) ^ esperado}"
@@ -320,6 +331,7 @@ def it_libro(titulo, ns, nota, casilla=None, traza=None, largo=''):
 
 
 i_ = lambda t: f'<i>{t}</i>'
+coma1 = lambda x: f'{x:.1f}'.replace('.', ',')
 NOTAS = {}   # lo que la ficha de una casilla dice de ella, además de sus Nombres
 
 # las esquinas y el centro
@@ -461,20 +473,84 @@ sellos_lect = {'titulo': 'Figuras de los sellos', 'cap': 14,
                                   'el que levanta a los muertos y el que recompone los huesos rotos'),
                          it_libro('El Preservador y el Uno', [ntr['al-Ḥāfiẓ'], ntr['al-Wāḥid']], 'el mismo sello')]}
 
+# kun, kawn y huwa (cap. 13, §6): las palabras de las letras de Ibn ʿArabī, leídas en la tablilla; la alif, la que más sale
+kun, kawn, huwa = leer_en('كن'), leer_en('كون'), leer_en('هو')
+nun_kun = kun[0][-1]
+assert len(kun) == 3 and all(l[-1] == nun_kun for l in kun) and duenos[nun_kun] == [ntr['al-Mubīn']] and len(kawn) == 1
+h_allah = [l for l in huwa if ntr['Allāh'] in duenos[l[0]]]
+assert len(huwa) == 4 and len(h_allah) == 1 and Counter(l for r in G for l in r).most_common(1)[0] == ('ا', 40)
+de_cam = lambda l: sorted({n for p in l for n in duenos[p]}, key=lambda n: por[n]['tr'])
+NOTAS[coord(nun_kun)] = (f"<b>La nūn de <i>kun</i>.</b> Las tres lecturas de <i>kun</i>, «¡sé!», acaban en esta ن, la de "
+                         f"{i_('al-Mubīn')}, {por[ntr['al-Mubīn']]['glosa']}.")
+NOTAS[coord(h_allah[0][0])] = (f"<b>La ه de <i>huwa</i>.</b> Desde esta ه de {i_('Allāh')} se lee <i>huwa</i>, «Él», hacia "
+                               f"la و del Dios Único.")
+kun_lect = {'titulo': 'Kun, kawn y huwa', 'cap': 13,
+            'texto': ('Palabras de la ciencia de las letras de Ibn ʿArabī leídas en las casillas de la tablilla: <i>kun</i>, la '
+                      'orden creadora, «¡sé!»; <i>kawn</i>, el ser que resulta de ella, y <i>huwa</i>, «Él», hecho de la ه y '
+                      'la و. En tablillas con las mismas letras barajadas salen tantas veces como aquí. La alif, «raíz '
+                      'subsistente por sí de las letras», es la letra que más casillas ocupa: cuarenta.'),
+            'items': [it_libro(f'<i>kun</i> · {i + 1}', de_cam(l), f'{coord(l[0])} y {coord(l[1])}; acaba en la ن de '
+                               f'{i_("al-Mubīn")}', traza=l) for i, l in enumerate(kun)] +
+                     [it_libro('<i>kawn</i>', de_cam(kawn[0]), ', '.join(coord(p) for p in kawn[0]), traza=kawn[0])] +
+                     [it_libro(f'<i>huwa</i> · {i + 1}', de_cam(l), f'{coord(l[0])} y {coord(l[1])}' +
+                               (f'; desde la ه de {i_("Allāh")}' if l in h_allah else ''), traza=l) for i, l in enumerate(huwa)]}
+
+# la semana de los Awrād (cap. 15, §5; scripts/semana.py, de datos/awrad.json): cada oración con los Nombres de la lista que
+# invoca; las vísperas con sus dos letras, las mañanas con su profeta y su planeta
+import semana as SEM
+let_tr = {x['tr']: set(x['letras']) for x in nom}
+v_ = SEM.prueba_letras('vispera', let_tr)
+pl_ = SEM.prueba_planeta()
+SIMB = {p: s for p, s, _ in PLANETAS}
+TIT_OR = {'apertura': 'la oración de apertura'} | {f'{m}-{d}': f'{"la víspera" if m == "vispera" else "la mañana"} del {d}'
+                                                    for d in SEM.DIAS for m in ('vispera', 'manana')}
+
+
+def it_oracion(o):
+    ns = [ntr[t] for t in o['nombres']]
+    if o['id'] == 'apertura':
+        return it_libro('La apertura', ns, 'antes de las catorce') | {'clave': o['id']}
+    d = o['dia']
+    if o['momento'] == 'víspera':
+        par = SEM.LETRAS[d]
+        con = [t for t in o['nombres'] if let_tr[t] & set(par)]
+        nota = (f'sus letras, <span lang="ar">{par[0]} {par[1]}</span>: las llevan {len(con)} de sus {len(ns)} Nombres')
+        tit = f'Víspera del {d} · <span lang="ar">{par[0]} {par[1]}</span>'
+    else:
+        pl = SEM.PLANETA[d]
+        de_su = pl_[4][d]
+        del_ = {'Sol': 'del Sol', 'Luna': 'de la Luna'}.get(pl, f'de {pl}')
+        nota = (f'{SEM.PROFETA[d]}, {SIMB[pl]} {pl}; ' + (f'{del_} en <i>Nomina Dei</i>: ' + ', '.join(i_(t) for t in de_su)
+                                                         if de_su else f'ninguno es {del_} en <i>Nomina Dei</i>'))
+        tit = f'Mañana del {d}'
+    return it_libro(tit, ns, nota) | {'clave': o['id']}
+
+
+semana_lect = {'titulo': 'La semana', 'cap': 15,
+               'texto': (f'Las oraciones de Ibn ʿArabī para las noches y los días de la semana, los <i>Awrād</i>: una para la '
+                         f'víspera y otra para la mañana de cada día, y una de apertura. Invocan {len({t for o in SEM.AW["oraciones"] for t in o["nombres"]})} '
+                         f'de los 156 Nombres. Cada víspera llama con dos letras del abŷad, las de la columna de su día, y '
+                         f'{v_[0]} de sus {v_[1]} Nombres llevan una de ellas; con las letras repartidas al azar entre las '
+                         f'noches, {coma1(v_[2])} de media. Los días son de los profetas, y sus Nombres no siguen al planeta '
+                         f'que <i>Nomina Dei</i> da a cada uno: {pl_[0]}, frente a {coma1(pl_[1])} al azar.'),
+               'items': [it_oracion(SEM.ORACION[k]) for k in ['apertura'] + [f'{m}-{d}' for d in SEM.DIAS for m in ('vispera', 'manana')]]}
+assert len(semana_lect['items']) == 15 and (v_[0], v_[1], pl_[0]) == (20, 47, 6)
+
 CAPS = {'Los encuentros': 7, 'Las parejas': 8, 'Los parientes por el número': 11, 'Los ecos': 11, 'El cielo': 15, 'Los arcanos': 15}
 for s in datos['lecturas']:
     s['cap'] = CAPS[s['titulo']]
-por_titulo = {s['titulo']: s for s in datos['lecturas'] + [esquinas, tabla_calamo, rimas, basmala, sellos_lect]}
+por_titulo = {s['titulo']: s for s in datos['lecturas'] + [esquinas, tabla_calamo, rimas, basmala, sellos_lect, kun_lect, semana_lect]}
 datos['lecturas'] = [por_titulo[t] for t in ('Los encuentros', 'Las esquinas y el centro', 'Las parejas', 'La Tabla y el Cálamo',
                                              'Los parientes por el número', 'Las rimas del número', 'La basmala, 786',
-                                             'Los ecos', 'Figuras de los sellos', 'El cielo', 'Los arcanos')]
+                                             'Los ecos', 'Kun, kawn y huwa', 'Figuras de los sellos', 'El cielo', 'La semana',
+                                             'Los arcanos')]
 datos['notas'] = NOTAS
 datos['basmala_lectura'] = 'La basmala, 786'
 
 LETRAS_PIE = ('Las letras de cada Nombre se reparten entre los cuatro elementos como en al-Būnī; sus cualidades se leen con '
               'el Horologium Sapientiae (capítulos 10 a 12), la Tetractys Causarum (libro V) y la Gramática sencilla (técnica '
               '1). Lo propio de cada letra viene de la ciencia de las letras: Sulamī, en Böwering (2012); Tustarī, en Garrido '
-              '(2006), y al-Būnī, en Coullaut (2009).')
+              '(2006); al-Būnī, en Coullaut (2009), y, en algunos, Ibn ʿArabī, en Beneito y Hirtenstein (2000).')
 CAMINO_PIE = 'Cada Nombre es un camino de casilla en casilla; el banderín marca la letra por la que empieza, y sus ecos, a trazos, '
 COLOR_PIE = 'Dos Nombres que comparten casilla nunca llevan el mismo color. '
 REGLAS_PIE = ('Las reglas: cada Nombre parte de la casilla que señala su valor (o salta a la siguiente), va de vecina en vecina '
@@ -485,6 +561,9 @@ datos['pie'] = CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + 
 # con las tablillas en que está: [tablilla, 'n', su número]
 CAMPOS = ('glosa', 'planeta', 'cartas', 'significado', 'elementos', 'predomina', 'elemento', 'escalon', 'razon_elemento', 'letras_txt', 'rel')
 TEXTOS = {x['tr']: {k: x.pop(k) for k in CAMPOS} for x in datos['nombres']}
+for o in SEM.AW['oraciones']:   # en qué oraciones de los Awrād está: [clave de su lectura, título]
+    for t in o['nombres']:
+        TEXTOS[t].setdefault('awrad', []).append([o['id'], TIT_OR[o['id']]])
 contra_tr = {por[a]['tr']: por[b]['tr'] for a, b in contrario.items()}
 
 
