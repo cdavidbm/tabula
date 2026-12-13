@@ -517,7 +517,7 @@ function rellenar(v) {
     const [r, c] = casilla;
     ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}${regionDe[casilla] ? ` · ${regionDe[casilla]}` : ''}</h2>` +
       `<span class="grande" lang="ar">${TABULA.tablilla[r][c]}</span></div>` + notaCasilla(casilla) +
-      (LETRAS_FUT[TABULA.tablilla[r][c]] ? `<p class="datos">${LETRAS_FUT[TABULA.tablilla[r][c]]}</p>` : '') + (ns.length
+      (LETRAS[TABULA.tablilla[r][c]] ? `<p class="datos">${LETRAS[TABULA.tablilla[r][c]]}</p>` : '') + (ns.length
         ? `<p class="datos">${ns.length === 1 ? 'La escribe un Nombre' : `La comparten ${ns.length} Nombres`}:</p>` +
           ns.map(n => fila(porN[n])).join('')
         : `<p class="datos">${TABULA.vacia}</p>`) + (TABULA.cuadrantes ? sumas(casilla) : '');

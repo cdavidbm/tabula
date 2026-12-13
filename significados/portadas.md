@@ -49,45 +49,50 @@ entrada: El Libro entero se recoge, por grados, en un punto.
 
 ## 10
 
+gigante: حروف
+entrada: Están las veintiocho letras, todas, y ninguna lleva vocal.
+
+## 11
+
 gigante: ١٩
 entrada: Leer en la figura es leer signos; que el signo esté puesto con intención o no, es la pregunta que el que lee no puede resolver desde la figura.
 
-## 11
+## 12
 
 gigante: ٧٨٦
 entrada: En árabe, como en hebreo y en griego, las letras fueron números antes de que hubiera cifras.
 
-## 12
+## 13
 
 gigante: ٢٣١
 entrada: La tablilla pertenece a una familia antigua: la de las máquinas de combinar letras para pensar lo divino.
 
-## 13
+## 14
 
 gigante: ا
 entrada: El arte islámico hizo de la escritura su forma mayor.
 
-## 14
+## 15
 
 gigante: ٢٠
 entrada: Ninguna mano les dio intención, y el ojo los llena.
 
-## 15
+## 16
 
 gigante: ٧
 entrada: La imagen elige; la letra no necesita elegir.
 
-## 16
+## 17
 
 gigante: ٤
 entrada: Los Nombres de Dios no son de ningún elemento.
 
-## 17
+## 18
 
 gigante: ٢
 entrada: La tablilla está llena, y deja fuera lo que no se cuenta.
 
-## 18
+## 19
 
 gigante: ١٥٦
 entrada: El hadiz promete el Jardín a quien aḥṣā los Nombres.
