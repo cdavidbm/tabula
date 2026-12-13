@@ -421,7 +421,8 @@ function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de seme
   if (b.dataset.grupo) return {ns: TABULA.grupos[b.dataset.grupo - 1].nombres, grupo: +b.dataset.grupo};
   if (b.dataset.unicos) return {ns: unicos(b.dataset.unicos), unicos: b.dataset.unicos};
   const it = lectura(b.dataset.lectura)[1];
-  return {ns: it.ns, lectura: b.dataset.lectura, ...(it.casilla && {casilla: it.casilla}), ...(it.traza?.length && {traza: it.traza})};
+  return {ns: it.ns, lectura: b.dataset.lectura, ...(it.casilla && {casilla: it.casilla}), ...(it.traza?.length && {traza: it.traza}),
+    ...(it.celdas?.length && {celdas: it.celdas})};
 }
 const lectura = k => { const [i, j] = k.split('.'), s = (TABULA.lecturas || PRINCIPAL.lecturas)[i]; return [s, s.items[j]]; };
 const SELECCIONABLE = 'button[data-n], button[data-fuera], button[data-grupo], button[data-unicos], button[data-lectura], button[data-intro]';
@@ -442,7 +443,7 @@ function fijar(v) {
 
 function pintar() {
   const v = vista(), ns = v.ns;
-  svg.classList.toggle('enfoque', ns.length > 0);
+  svg.classList.toggle('enfoque', ns.length > 0 || !!v.celdas);
   for (const n in trazo) trazo[n].classList.toggle('activo', ns.includes(+n));
   for (const n of ns) caminos.appendChild(trazo[n]);  // los resaltados, encima de los demás
   for (const k in letra) letra[k].classList.remove('lit', 'eco');
@@ -459,6 +460,7 @@ function pintar() {
     el('polyline', {points: v.traza.map(centro).join(' '), class: 'traza'}, caminos);
     for (const p of v.traza) letra[p].classList.add('lit');
   }
+  for (const p of v.celdas || []) letra[p].classList.add('lit');  // una lectura de casillas sin Nombres (las letras de las Futūḥāt)
   marca.setAttribute('visibility', v.casilla ? 'visible' : 'hidden');
   if (v.casilla) { marca.setAttribute('x', X0 + v.casilla[1] * T); marca.setAttribute('y', X0 + v.casilla[0] * T); }
   const fijos = estado.fijo?.ns || [];
@@ -514,7 +516,8 @@ function rellenar(v) {
   } else if (casilla) {
     const [r, c] = casilla;
     ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}${regionDe[casilla] ? ` · ${regionDe[casilla]}` : ''}</h2>` +
-      `<span class="grande" lang="ar">${TABULA.tablilla[r][c]}</span></div>` + notaCasilla(casilla) + (ns.length
+      `<span class="grande" lang="ar">${TABULA.tablilla[r][c]}</span></div>` + notaCasilla(casilla) +
+      (LETRAS_FUT[TABULA.tablilla[r][c]] ? `<p class="datos">${LETRAS_FUT[TABULA.tablilla[r][c]]}</p>` : '') + (ns.length
         ? `<p class="datos">${ns.length === 1 ? 'La escribe un Nombre' : `La comparten ${ns.length} Nombres`}:</p>` +
           ns.map(n => fila(porN[n])).join('')
         : `<p class="datos">${TABULA.vacia}</p>`) + (TABULA.cuadrantes ? sumas(casilla) : '');

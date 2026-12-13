@@ -59,6 +59,14 @@ f.addEventListener('load', async () => {
     enlace?.click(); await espera(100);
     const semana = D.querySelector('#ficha h2')?.textContent || '';
     out.push(`awrad=${enlace ? 'bien' : 'MAL'} semana=${/víspera del domingo/i.test(semana) ? 'bien' : 'MAL'} [${semana}]`);
+    // la ficha de una casilla da su letra en las Futūḥāt; una lectura de casillas (sin Nombres) las enciende
+    D.querySelector('#tabla .casillas rect').dispatchEvent(new W.MouseEvent('click', {bubbles: true})); await espera(50);
+    const fut = /Futūḥāt de Ibn ʿArabī, la .* es de .*; en al-Būnī, de/.test(D.getElementById('ficha').textContent);
+    [...D.querySelectorAll('button')].find(b => b.textContent.trim() === 'Lecturas')?.click(); await espera(50);
+    const siete = [...D.querySelectorAll('button[data-lectura]')].find(b => /Siete esferas/.test(b.textContent));
+    siete?.click(); await espera(50);
+    const lit = D.querySelectorAll('#tabla .letras text.lit').length;
+    out.push(`futuhat=${fut ? 'bien' : 'MAL'} celdas=${lit}${lit === 68 ? '' : ' MAL'}`);
   } catch (x) { errores.push(String(x)); }
   out.push(`errores=${JSON.stringify(errores)}`);
   document.getElementById('o').textContent = 'RESULTADO ' + out.join(' ');
