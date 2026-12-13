@@ -37,6 +37,20 @@ f.addEventListener('load', async () => {
       if (despues !== antes || (g && g.style.transform)) cambian++; else quietas.push(e.dataset.tipo + '@' + Math.round(ult.getBoundingClientRect().top));
     }
     out.push(`escenas=${escenas.length} dibujadas=${dibujadas} cambian=${cambian}` + (quietas.length ? ` quietas=${quietas.join(',')}` : ''));
+    // las láminas: todas vivas (dibujadas con los datos, ninguna imagen del PDF), y una casilla tocada abre su ficha
+    const vivas = [...D.querySelectorAll('figure.viva-fig')], estaticas = D.querySelectorAll('figure.lamina:not(.viva-fig)').length;
+    const vacias = vivas.filter(v => !v.querySelector('.viva svg.tab, .viva .sello-b')).length;
+    let casilla = 'sin';
+    const tv = vivas.map(v => v.querySelector('.viva svg.tab')).find(Boolean);
+    if (tv) {
+      const cam = tv.querySelector('.camino:not(.fuera)'), z = tv.querySelector('.zoom');
+      const [x, y] = cam.getAttribute('points').split(' ')[0].split(',').map(Number);
+      const p = new DOMPoint(x, y).matrixTransform(z.getScreenCTM());
+      tv.dispatchEvent(new W.MouseEvent('click', {bubbles: true, clientX: p.x, clientY: p.y}));
+      const h = D.getElementById('hoja');
+      casilla = !h.hidden && h.querySelector('h3') ? 'bien' : 'MAL'; if (!h.hidden) h.querySelector('.cerrar').click();
+    }
+    if (vivas.length || estaticas) out.push(`laminas=${vivas.length} casilla=${casilla}` + (estaticas || vacias ? ` estaticas=${estaticas} vacias=${vacias} MAL` : ''));
     const abre = sel => { const b = D.querySelector(sel); if (!b) return 'sin'; b.click(); const h = D.getElementById('hoja');
       const ok = !h.hidden && h.textContent.trim().length > 8; h.querySelector('.cerrar').click(); return ok ? 'bien' : 'MAL'; };
     out.push(`nota=${abre('button.nota')} marca=${abre('button.marca')} nombre=${abre('button.nombre')} indice=${abre('button.ind')}`);

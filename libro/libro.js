@@ -72,13 +72,21 @@ document.addEventListener('click', e => {
       'E, la fuente lo dice; D, se deriva de los datos o de dos fuentes; P, lo propone este libro; O, fuente operativa; X, de fuera de las fuentes. ' +
       'Toda lectura de la tablilla es P.</p>', b);
   } else if (b.classList.contains('nombre')) {
-    const tr = b.dataset.tr, d = DATOS.nombres[tr];
+    abrirNombre(b.dataset.tr, b);
+  } else if (b.classList.contains('ind')) {
+    abrir($('#t-indice').innerHTML, b);
+  } else if (b.classList.contains('ampliar')) {
+    abrirPantalla(b);
+  }
+});
+function abrirNombre(tr, desde) {
+    const d = DATOS.nombres[tr];
     if (!d) return;
     const [n, ar, glosa, valor] = d;
     // lo corto, enseguida; la ficha entera (la de la tablilla) llega con fichas.json, que se pide una vez
     abrir(`<h3>${esc(tr)}</h3><div class="cab-n"><span class="sello" aria-hidden="true"></span><p class="ar" lang="ar" dir="rtl">${ar}</p></div>` +
       `<p>${glosa ? esc(glosa[0].toUpperCase() + glosa.slice(1)) + ' · ' : ''}vale ${valor} · ` +
-      `<a class="ir" href="../index.html?n=${n}">verlo en la tablilla →</a></p><div class="ficha-n"></div>`, b);
+      `<a class="ir" href="../index.html?n=${n}">verlo en la tablilla →</a></p><div class="ficha-n"></div>`, desde);
     cuerpo.dataset.tr = tr;
     pedirFichas().then(F => {
       const f = F && F[tr];
@@ -86,12 +94,15 @@ document.addEventListener('click', e => {
       $('.sello', cuerpo).innerHTML = sello(f.c, f.k);
       $('.ficha-n', cuerpo).innerHTML = f.h;
     });
-  } else if (b.classList.contains('ind')) {
-    abrir($('#t-indice').innerHTML, b);
-  } else if (b.classList.contains('ampliar')) {
-    abrirPantalla(b);
-  }
-});
+}
+const TR = Object.fromEntries(Object.entries(DATOS.nombres).map(([tr, v]) => [v[0], tr]));   // n → tr
+// una casilla tocada: la ficha de su Nombre o, si pasan varios, la lista de ellos
+function abrirCasilla(t, r, k, ns, desde) {
+  if (ns.length === 1 && TR[ns[0]]) { abrirNombre(TR[ns[0]], desde); return; }
+  abrir(`<h3>La casilla ${r + 1}·${t.lado - k}</h3><p>Pasan por ella ${ns.length} Nombres:</p><p class="lista-n">` +
+    ns.filter(n => TR[n]).map(n => `<button type="button" class="nombre" data-tr="${esc(TR[n])}"><span class="punto" style="background: var(--c${t.nombres[n][1]})"></span>` +
+      `<i>${esc(TR[n])}</i></button>`).join('') + '</p>', desde);
+}
 
 let fichas = null;
 const pedirFichas = () => fichas ??= fetch('fichas.json').then(r => r.json()).catch(() => null);
@@ -113,18 +124,20 @@ function abrirPantalla(b) {
   pantalla.setAttribute('role', 'dialog'); pantalla.setAttribute('aria-label', 'Lámina a pantalla completa');
   pantalla.desde = b;
   pantalla.innerHTML = '<button type="button" class="cerrar" aria-label="Cerrar">×</button>';
-  pantalla.appendChild($('svg', b).cloneNode(true));
+  const viva = b.closest('figure') && $('.viva', b.closest('figure'));
+  if (viva) pantalla.classList.add('viva-p');
+  pantalla.appendChild((viva || $('svg', b)).cloneNode(true));
   document.body.appendChild(pantalla);
   $('.cerrar', pantalla).addEventListener('click', cerrarPantalla);
   $('.cerrar', pantalla).focus();
-  const s = $('svg', pantalla).getBoundingClientRect();
+  const s = (viva ? $('.viva', pantalla) : $('svg', pantalla)).getBoundingClientRect();
   pantalla.scrollLeft = (s.width - innerWidth) / 2;
 }
 function cerrarPantalla() { if (pantalla) { const b = pantalla.desde; pantalla.remove(); pantalla = null; b.focus({preventScroll: true}); } }
 
 /* ── Las escenas ── */
 const S = 10;   // lado de una casilla en el dibujo
-function dibujar(id) {
+function dibujar(id, op = {}) {
   const t = DATOS.tablillas[id], L = t.lado, M = t.basmala.length ? 1.7 * S : .4 * S, W = L * S + 2 * M;
   const c = (r, k) => [M + (k + .5) * S, M + (r + .5) * S];
   const svg = el('svg', {viewBox: `0 0 ${W} ${W}`, class: 'tab', role: 'img'});
@@ -137,7 +150,10 @@ function dibujar(id) {
     }
   }
   const region = {};
-  for (const [e, cs] of Object.entries(t.regiones)) for (const [r, k] of cs) region[r + ',' + k] = e;
+  for (const [e, cs] of Object.entries(t.regiones)) for (const [r, k] of cs) {
+    region[r + ',' + k] = e;
+    if (op.tinte) el('rect', {x: M + k * S, y: M + r * S, width: S, height: S, class: `tinte t-${e}`}, zoom);
+  }
   if (Object.keys(region).length) {   // la frontera de las piezas de la elemental
     const g = el('g', {class: 'pieza', 'stroke-width': 1.1}, zoom);
     for (let r = 0; r < L; r++) for (let k = 0; k < L; k++) {
@@ -164,7 +180,16 @@ function dibujar(id) {
         el('text', {x, y, 'font-size': S * .62}, g).textContent = l;
     });
   }
-  return {svg, zoom, extra, porN, porC, t, c, W};
+  svg.addEventListener('click', e => {   // la casilla tocada: quién pasa por ella (de los caminos que se ven)
+    const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(zoom.getScreenCTM().inverse());
+    const k = Math.floor((p.x - M) / S), r = Math.floor((p.y - M) / S);
+    if (r < 0 || k < 0 || r >= L || k >= L) return;
+    const ns = Object.keys(t.nombres).filter(n => !porN[n].classList.contains('fuera') && t.nombres[n][0].some(([a, b]) => a === r && b === k)).map(Number);
+    if (!ns.length) return;
+    e.stopPropagation();
+    abrirCasilla(t, r, k, ns, null);
+  });
+  return {svg, zoom, extra, porN, porC, t, c, W, M};
 }
 function enfocar(fig, celdas, maxS = 3.2) {
   if (!celdas || !celdas.length) { fig.zoom.style.transform = ''; return; }
@@ -284,6 +309,111 @@ function montar(esc_) {
   ESCENAS.push(E);
 }
 $$('.escena[data-tipo]').forEach(montar);
+
+/* ── Las láminas del libro, dibujadas con sus datos (libro.py: lamina_viva) ── */
+const leyenda = items => `<p class="leyenda">${items.join('')}</p>`;
+const VIVAS = {
+  tablillas(caja, d) {   // una o varias tablillas enteras (los 99, las planetarias, las de los elementos)
+    caja.classList.add(d.ids.length > 1 ? 'varias' : 'una');
+    for (const id of d.ids) {
+      const t = DATOS.tablillas[id], item = document.createElement('div');
+      item.className = 'mini';
+      if (d.ids.length > 1) item.innerHTML = `<a class="tit" href="../index.html${id === 'principal' ? '' : '?t=' + id}">${esc(t.corto)} · ${t.lado} × ${t.lado}</a>`;
+      const fig = dibujar(id);
+      if (id !== 'principal') for (const [n, [cam, color]] of Object.entries(t.nombres)) {
+        const [x, y] = fig.c(...cam[0]);
+        el('circle', {cx: x, cy: y, r: S * .17, fill: `var(--c${color})`}, fig.extra);
+        el('text', {x: x - S * .26, y: y - S * .3, class: 'num-n', fill: `var(--c${color})`}, fig.extra).textContent = n;
+      }
+      item.appendChild(fig.svg);
+      caja.appendChild(item);
+    }
+  },
+  todos(caja) {   // los 156 caminos, sin las letras
+    const fig = dibujar('principal');
+    fig.svg.classList.add('sin-letras');
+    caja.appendChild(fig.svg);
+  },
+  elemental(caja) {   // las cuatro piezas, teñidas; solo las letras
+    const fig = dibujar('elemental', {tinte: true});
+    fig.svg.classList.add('solo-letras');
+    caja.appendChild(fig.svg);
+    caja.insertAdjacentHTML('beforeend', leyenda(['fuego', 'aire', 'agua', 'tierra'].map(e => `<span><i class="sw t-${e}"></i>${e}</span>`)));
+  },
+  nudos(caja) {   // cada casilla compartida, más intensa cuantos más Nombres pasan; en las de cuatro o más, el número
+    const fig = dibujar('principal'), cuenta = {};
+    fig.svg.classList.add('solo-letras');
+    for (const [cam] of Object.values(fig.t.nombres)) for (const [r, k] of cam) cuenta[r + ',' + k] = (cuenta[r + ',' + k] || 0) + 1;
+    for (const [rk, v] of Object.entries(cuenta)) {
+      if (v < 2) continue;
+      const [r, k] = rk.split(',').map(Number);
+      el('rect', {x: fig.M + k * S, y: fig.M + r * S, width: S, height: S, class: `nudo n${v}`}, fig.extra);
+      if (v >= 4) el('text', {x: fig.M + k * S + 1.1, y: fig.M + r * S + 2.6, class: 'nudo-num'}, fig.extra).textContent = v;
+    }
+    caja.appendChild(fig.svg);
+    caja.insertAdjacentHTML('beforeend', leyenda([2, 3, 4, 5, 6].map(v => `<span><i class="sw nudo n${v}"></i>${v} Nombres</span>`)));
+  },
+  trazado(caja, d) {   // al-Muhaymin con el número de cada letra; al-Mannān a trazos
+    const fig = dibujar('principal'), mu = camino(fig, d.n), ma = camino(fig, d.otro);
+    for (const [n, p] of Object.entries(fig.porN)) p.classList.toggle('tenue', +n !== d.n && +n !== d.otro);
+    fig.porN[d.n].classList.add('destacado');
+    fig.porN[d.n].style.stroke = 'var(--rojo)';
+    fig.porN[d.otro].classList.add('a-trazos');
+    fig.porN[d.otro].style.stroke = 'var(--c0)';
+    mu.forEach(([r, k], i) => {
+      const [x, y] = fig.c(r, k);
+      el('circle', {cx: x + S * .34, cy: y - S * .3, r: S * .2, class: 'paso-n'}, fig.extra);
+      el('text', {x: x + S * .34, y: y - S * .3 + .1, class: 'paso-t'}, fig.extra).textContent = i + 1;
+    });
+    fig.svg.classList.add('foco');
+    marcarLetras(fig, [...mu, ...ma], mu);
+    enfocar(fig, [...mu, ...ma], 2.6);
+    caja.appendChild(fig.svg);
+    const v = DATOS.nombres[TR[d.n]];
+    caja.insertAdjacentHTML('beforeend', leyenda([`<span><i class="sw" style="background: var(--rojo)"></i>${esc(TR[d.n])} · ${v ? v[3] : ''}</span>`,
+      `<span><i class="sw sw-trazos" style="--sw: var(--c0)"></i>${esc(TR[d.otro])}, a trazos</span>`]));
+  },
+  parejas(caja, d) {   // las doce parejas, cada una en su color; tocar una en la leyenda la deja sola
+    const fig = dibujar('principal'), en = new Set(d.pares.flatMap(p => p.slice(0, 2)));
+    const color = i => `var(--c${[0, 1, 2, 3, 4, 6][i % 6]})`;
+    for (const [n, p] of Object.entries(fig.porN)) p.classList.toggle('fuera', !en.has(+n));
+    d.pares.forEach(([a, b], i) => { for (const n of [a, b]) { fig.porN[n].style.stroke = color(i); fig.porN[n].classList.add('destacado'); fig.porN[n].classList.toggle('a-trazos', i >= 6); } });
+    fig.svg.classList.add('foco');
+    marcarLetras(fig, d.pares.flatMap(([a, b]) => [...camino(fig, a), ...camino(fig, b)]), []);
+    caja.appendChild(fig.svg);
+    const ley = document.createElement('div');
+    ley.className = 'pares';
+    ley.innerHTML = d.pares.map(([a, b, dist], i) => `<button type="button" data-i="${i}" aria-pressed="false"><i class="sw${i >= 6 ? ' sw-trazos' : ''}" style="--sw: ${color(i)}"></i>` +
+      `<i>${esc(TR[a] || a)}</i> y <i>${esc(TR[b] || b)}</i> <small>· ${dist}</small></button>`).join('');
+    caja.appendChild(ley);
+    ley.addEventListener('click', e => {
+      const bt = e.target.closest('button[data-i]');
+      if (!bt) return;
+      const on = bt.getAttribute('aria-pressed') !== 'true';
+      $$('button', ley).forEach(x => x.setAttribute('aria-pressed', x === bt && on));
+      const [a, b] = d.pares[+bt.dataset.i];
+      for (const [n, p] of Object.entries(fig.porN)) if (en.has(+n)) p.classList.toggle('tenue', on && +n !== a && +n !== b);
+    });
+  },
+  raices(caja, d) {   // la sopa de letras: las lecturas en línea recta, sobre las letras
+    const fig = dibujar('principal'), L = fig.t.lado;
+    fig.svg.classList.add('solo-letras');
+    for (const cs of d.rectas) el('polyline', {points: cs.map(i => fig.c(Math.floor(i / L), i % L).join(',')).join(' '), class: 'recta'}, fig.extra);
+    caja.appendChild(fig.svg);
+  },
+  sellos(caja, d) {   // los 156 sellos por familias; cada uno abre su ficha
+    const P = DATOS.tablillas.principal.nombres;
+    caja.classList.add('sellos-viva');
+    caja.innerHTML = d.familias.map(([f, ns]) => `<h4 class="fam">${f[0].toUpperCase() + f.slice(1)} <small>${ns.length}</small></h4><div class="sellos">` +
+      ns.map(n => `<button type="button" class="nombre sello-b" data-tr="${esc(TR[n])}" title="${esc(TR[n])}">${sello(...P[n])}` +
+        `<span lang="ar" dir="rtl">${DATOS.nombres[TR[n]][1]}</span></button>`).join('') + '</div>').join('');
+  },
+};
+for (const f of $$('figure.viva-fig')) {
+  const d = JSON.parse($('script.datos', f).textContent), caja = $('.viva', f);
+  VIVAS[d.tipo](caja, d);
+  if (d.tipo !== 'sellos') $('figcaption', f).insertAdjacentHTML('afterbegin', '<button type="button" class="ampliar ampliar-v" aria-label="Ver a pantalla completa">⤢</button>');
+}
 function escenas() {
   const ancho = innerWidth >= 1000, lim = innerHeight * (ancho ? .62 : .74);
   for (const E of ESCENAS) {

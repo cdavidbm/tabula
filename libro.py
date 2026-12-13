@@ -171,10 +171,55 @@ def notas(h):
                      '<aside class="notas" id="notas"><h2>Notas</h2>')
 
 
-def laminas(h, n_lam):
-    """Las figuras del libro (../diagramas/X.png) → la lámina en SVG en línea, con sus ids propios."""
+PLANETAS_ID = ['saturno', 'jupiter', 'marte', 'sol', 'venus', 'mercurio', 'luna']   # el orden caldeo, como la lámina 8
+ELEMENTOS_ID = ['fuego', 'aire', 'agua', 'tierra']
+FAMILIAS = ['rectas', 'quiebres', 'zigzags', 'ganchos', 'compuestas']   # como scripts/sellos.py
+
+
+def lamina_viva(nombre):
+    """La lámina del PDF (diagramas/<nombre>, de scripts/dibujar.py) dibujada en la página desde los datos, con el estilo
+    del libro: (lo que necesita libro.js, las tablillas que usa), o None si aún no tiene versión viva."""
+    P = T['principal']
+    if nombre in ('lamina_tablilla', 'lamina_noventa', 'lamina_planetarias', 'lamina_elementos'):
+        ids = {'lamina_tablilla': ['principal'], 'lamina_noventa': ['noventa'], 'lamina_planetarias': PLANETAS_ID,
+               'lamina_elementos': ELEMENTOS_ID}[nombre]
+        return {'tipo': 'tablillas', 'ids': ids}, set(ids)
+    if nombre in ('lamina_todos', 'lamina_nudos'):
+        return {'tipo': nombre[7:]}, {'principal'}
+    if nombre == 'lamina_elemental':
+        return {'tipo': 'elemental'}, {'elemental'}
+    if nombre == 'lamina_trazado':   # al-Muhaymin con el número de cada letra; al-Mannān, que comparte sus dos últimas, a trazos
+        return {'tipo': 'trazado', 'n': nombre_de('principal', 'al-Muhaymin')['n'], 'otro': nombre_de('principal', 'al-Mannān')['n']}, {'principal'}
+    if nombre == 'lamina_parejas':   # las doce parejas (build/lecturas.json), con su distancia
+        L_ = json.load(open(os.path.join(PROY, 'build', 'lecturas.json'), encoding='utf-8'))
+        pares = [[q['a'], q['b'], q['dist']] for q in L_['parejas']['lista']]
+        assert len(pares) == 12 and all(str(n) in datos_tablilla('principal')['nombres'] for p in pares for n in p[:2])
+        return {'tipo': 'parejas', 'pares': pares}, {'principal'}
+    if nombre == 'lamina_sellos':   # por familias; dentro, los semejantes juntos y al final los únicos (como dibujar.py)
+        fam = [[f, [n for g in P['grupos'] if g['familia'] == f for n in g['nombres']] +
+                [x['n'] for x in P['nombres'] if x['familia'] == f and not x['grupo']]] for f in FAMILIAS]
+        assert sorted(n for _, ns in fam for n in ns) == sorted(x['n'] for x in P['nombres'])
+        return {'tipo': 'sellos', 'familias': fam}, {'principal'}
+    if nombre == 'lamina_raices':   # las lecturas en línea recta de las tres maneras (arte/raices.js; índice = fila · lado + columna)
+        rj = open(os.path.join(AQUI, 'raices.js'), encoding='utf-8').read()
+        rj = json.loads(rj[rj.index('=') + 1:rj.rindex(';')])
+        rectas = [l[:3] for x in rj['raices'] for l in x['lec'] if l[4]] + [l[0] for x in rj['mas'] for l in x['lec'] if l[2]]
+        return {'tipo': 'raices', 'rectas': rectas}, {'principal'}
+    return None
+
+
+def laminas(h, n_lam, usadas):
+    """Las figuras del libro (../diagramas/X.png) → la lámina viva (lamina_viva), o, si no la tiene, el SVG del PDF en línea."""
     def fig(m):
         nombre = m[1]
+        viva = lamina_viva(nombre)
+        if viva:
+            d, tabs = viva
+            usadas.update(tabs)
+            return (f'<figure class="lamina viva-fig" data-lamina="{d["tipo"]}"><div class="viva" role="img" aria-label="'
+                    + html.escape(re.sub('<[^>]+>', '', m[2])) + f'"></div><figcaption>{m[3]}</figcaption>'
+                    f'<script type="application/json" class="datos">{json.dumps(d, ensure_ascii=False, separators=(",", ":"))}</script></figure>')
+        print(f'libro: aviso: {nombre} no tiene versión viva; va el SVG del PDF', file=sys.stderr)
         svg = open(os.path.join(PROY, 'diagramas', nombre + '.svg'), encoding='utf-8').read()
         svg = re.sub(r'<\?xml[^>]*>\s*', '', svg)
         n_lam[0] += 1
@@ -289,9 +334,13 @@ def escena(m, pag, texto_plano, usadas):
 usados_nombres = set()
 
 
+def todos_los_nombres():
+    return {x['tr']: [x['n'], x['ar'], GLOSA.get(x['tr'], ''), x['valor']] for x in T['principal']['nombres']}
+
+
 def datos_tablilla(tab):
     t = T[tab]
-    return {'titulo': t.get('titulo', ''), 'lado': t['lado'], 'grid': t['tablilla'], 'basmala': t.get('basmala') or [], 'sombra': t.get('sombra') or [],
+    return {'titulo': t.get('titulo', ''), 'corto': t.get('corto', ''), 'lado': t['lado'], 'grid': t['tablilla'], 'basmala': t.get('basmala') or [], 'sombra': t.get('sombra') or [],
             'regiones': t.get('regiones') or {}, 'reticula': t.get('reticula') or 0,
             'nombres': {str(x['n']): [x['camino'], x['color']] for x in t['nombres']}}
 
@@ -353,7 +402,7 @@ def pagina(pag, pags, por):
     h = re.sub(r'<div class="solo-pdf">.*?</div>', '', h, flags=re.S)   # ::: solo-pdf: lo que la web ya muestra de otro modo
     h = re.sub(r'<div class="escena"([^>]*)>(.*?)</div>', lambda m: escena(m, i, texto_plano, usadas), h, flags=re.S)
     h = nombres_y_marcas(h, usados)
-    h = notas(laminas(tablas(secciones(h)), n_lam))
+    h = notas(laminas(tablas(secciones(h)), n_lam, usadas))
     # lo que copia la salida exacta de pandoc 3.1 (escenas, notas, láminas): si otra versión la cambia, que falle aquí
     if h.count('<div class="escena"') != h.count('<div class="fija">'):
         raise SystemExit(f'libro: {i}: una escena sin convertir (¿un bloque con id u otra clase, o un div dentro?)')
@@ -378,7 +427,7 @@ def pagina(pag, pags, por):
             f'{html.escape(sig[3])}</span><b>→</b></a>' if sig else '<a class="siguiente" href="index.html"><small>Fin</small><span>Volver al índice</span><b>↑</b></a>') +
            (f'<a class="anterior" href="{ant[0]}.html">← {html.escape(ant[3])}</a>' if ant else '') + '</nav>')
     datos = {'tablillas': {t: datos_tablilla(t) for t in sorted(usadas)},
-             'nombres': {tr: [PRINCIPAL[llano(tr)]['n'], PRINCIPAL[llano(tr)]['ar'], GLOSA.get(tr, ''), PRINCIPAL[llano(tr)]['valor']] for tr in sorted(usados)}}
+             'nombres': todos_los_nombres()}
     donde = f'{k} · {tit}' if tipo == 'capitulo' else f'Apéndice {k} · {tit}'
     portada = (f'<header class="portada"><span class="gigante" lang="ar" dir="rtl">{gig}</span>{rubrica}<p class="num">{numero}</p>'
                f'<h1>{html.escape(tit)}</h1><div class="filete"></div>'
@@ -398,7 +447,7 @@ def comun(pags, actual, datos):
 
 def portada_libro(pags, por):
     usados_nombres.clear()
-    datos = {'tablillas': {'principal': datos_tablilla('principal')}, 'nombres': {}}
+    datos = {'tablillas': {'principal': datos_tablilla('principal')}, 'nombres': todos_los_nombres()}
     escena_ = (f'<div class="escena tapa" data-tipo="aparecen"><div class="fija"></div><div class="pasos"></div>'
                f'<script type="application/json" class="datos">{json.dumps({"tipo": "aparecen", "tab": "principal", "orden": [y["n"] for y in sorted(T["principal"]["nombres"], key=lambda y: TRAZA["principal"][y["tr"]])]})}</script></div>')
     filas = []

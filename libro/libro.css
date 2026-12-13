@@ -248,3 +248,70 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
   .portada .gigante { right: 8vw; }
   .portada { padding-left: 8vw; }
 }
+
+/* ── Las láminas vivas (libro.js: VIVAS) ── */
+.viva-fig { position: relative; }
+.viva { background: var(--hoja); border: 1px solid var(--regla); border-radius: 6px; padding: 8px; }
+.viva svg.tab { display: block; width: 100%; height: auto; cursor: pointer; }
+.viva.varias { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px 10px; align-items: end; }
+.viva .mini .tit { display: block; text-align: center; font-variant: small-caps; letter-spacing: .05em; color: var(--rojo); text-decoration: none; margin-bottom: 4px; font-size: .95rem; }
+.tab .num-n { font-family: var(--latin); font-style: italic; font-size: 3.4px; text-anchor: middle; stroke: var(--hoja); stroke-width: .9; paint-order: stroke; }
+.tab.sin-letras .letras, .tab.sin-letras .orla-b { display: none; }
+.tab.solo-letras .caminos { display: none; }
+.tab .camino.destacado { stroke-width: 1.9; }
+.tab .camino.a-trazos { stroke-dasharray: 2.4 1.8; }
+.tab .paso-n { fill: var(--rojo); }
+.tab .paso-t { fill: var(--hoja); stroke: none; font-family: var(--latin); font-size: 2.6px; text-anchor: middle; dominant-baseline: central; }
+.tab .recta { fill: none; stroke: var(--rojo); stroke-width: .9; stroke-linecap: round; opacity: .45; }
+.tab .nudo-num { fill: var(--hoja); stroke: none; font-family: var(--latin); font-weight: 700; font-size: 3px; text-anchor: start; }
+.nudo.n2 { fill: color-mix(in srgb, var(--oro) 14%, transparent); }
+.nudo.n3 { fill: color-mix(in srgb, var(--oro) 30%, transparent); }
+.nudo.n4 { fill: color-mix(in srgb, var(--oro) 55%, transparent); }
+.nudo.n5 { fill: color-mix(in srgb, var(--oro) 78%, transparent); }
+.nudo.n6 { fill: var(--oro); }
+.tinte.t-fuego { fill: color-mix(in srgb, #d55e00 18%, transparent); }
+.tinte.t-aire { fill: color-mix(in srgb, #e69f00 18%, transparent); }
+.tinte.t-agua { fill: color-mix(in srgb, #0072b2 18%, transparent); }
+.tinte.t-tierra { fill: color-mix(in srgb, #009e73 18%, transparent); }
+.leyenda { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: .6rem 4px 0; font-size: .88rem; color: var(--tinta-2); }
+.leyenda span { display: inline-flex; align-items: center; gap: 6px; }
+.sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid var(--regla); flex: none; }
+span .sw.nudo, .leyenda .sw.tinte { background: currentColor; }
+.leyenda .sw.nudo.n2 { background: color-mix(in srgb, var(--oro) 14%, transparent); }
+.leyenda .sw.nudo.n3 { background: color-mix(in srgb, var(--oro) 30%, transparent); }
+.leyenda .sw.nudo.n4 { background: color-mix(in srgb, var(--oro) 55%, transparent); }
+.leyenda .sw.nudo.n5 { background: color-mix(in srgb, var(--oro) 78%, transparent); }
+.leyenda .sw.nudo.n6 { background: var(--oro); }
+.leyenda .sw.t-fuego { background: color-mix(in srgb, #d55e00 30%, transparent); }
+.leyenda .sw.t-aire { background: color-mix(in srgb, #e69f00 30%, transparent); }
+.leyenda .sw.t-agua { background: color-mix(in srgb, #0072b2 30%, transparent); }
+.leyenda .sw.t-tierra { background: color-mix(in srgb, #009e73 30%, transparent); }
+.pares .sw { background: var(--sw); }
+.sw.sw-trazos { background: repeating-linear-gradient(90deg, var(--sw) 0 4px, transparent 4px 7px); border: 0; height: 4px; }
+.pares { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2px 10px; margin-top: .6rem; }
+.pares button { display: flex; align-items: center; gap: 7px; text-align: left; background: none; border: 0; border-radius: 4px; padding: 5px 6px;
+  color: var(--tinta); font: inherit; font-size: .9rem; cursor: pointer; line-height: 1.25; }
+.pares button[aria-pressed=true] { background: color-mix(in srgb, var(--oro) 18%, transparent); }
+.pares small { color: var(--tinta-3); }
+.lamina .ampliar.ampliar-v { float: right; display: block; width: 34px; height: 34px; padding: 0; margin: 0 0 4px 10px; border: 1px solid var(--regla);
+  border-radius: 50%; background: var(--hoja); color: var(--tinta-2); font-size: 1.05rem; font-style: normal; cursor: zoom-in; line-height: 1; }
+.pantalla.viva-p { background: var(--papel); }
+.pantalla.viva-p button.cerrar { color: var(--tinta-2); }
+.pantalla.viva-p > .viva { width: 200vmin; max-width: none; margin: 0 auto; border: 0; }
+.pantalla.viva-p > .viva.varias { grid-template-columns: repeat(auto-fill, minmax(70vmin, 1fr)); }
+.pantalla .viva svg.tab { cursor: default; }
+/* los sellos: todos de un trazo, como en la lámina del PDF; cada uno abre su ficha */
+.sellos-viva { padding: 10px 10px 4px; }
+.sellos-viva .fam { margin: .9rem 0 .4rem; font-weight: normal; font-variant: small-caps; letter-spacing: .08em; color: var(--rojo);
+  border-bottom: 1px solid color-mix(in srgb, var(--rojo) 40%, transparent); padding-bottom: 3px; font-size: 1.05rem; }
+.sellos-viva .fam:first-child { margin-top: 0; }
+.sellos-viva .fam small { color: var(--tinta-3); font-variant: normal; letter-spacing: 0; margin-left: 4px; }
+.sellos { display: grid; grid-template-columns: repeat(auto-fill, minmax(58px, 1fr)); gap: 4px; }
+.sellos .sello-b { display: flex; flex-direction: column; align-items: center; justify-content: space-between; gap: 4px; min-height: 76px;
+  padding: 6px 2px 4px; border: 0; border-radius: 5px; background: none; }
+.sellos .sello-b:hover, .sellos .sello-b:focus-visible { background: color-mix(in srgb, var(--oro) 14%, transparent); }
+.sellos .sello-b svg { width: auto; height: auto; max-width: 44px; max-height: 44px; color: var(--tinta) !important; }
+.sellos .sello-b span { font-family: var(--arabe); font-size: .8rem; color: var(--tinta-2); line-height: 1.2; }
+.lista-n { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
+.lista-n .nombre { display: inline-flex; align-items: center; gap: 8px; border: 0; }
+.punto { width: 10px; height: 10px; border-radius: 50%; flex: none; }
