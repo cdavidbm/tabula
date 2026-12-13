@@ -63,6 +63,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape') { cerrar(); 
 document.addEventListener('click', e => {
   const b = e.target.closest('button');
   if (!hoja.hidden && !e.target.closest('#hoja') && !(b && b.matches('.nota, .marca, .nombre, .ind'))) cerrar();
+  if (e.target.closest('#hoja a')) cerrar();   // un enlace de la hoja (una sección de esta página) no debe quedar tapado
   if (!b) return;
   if (b.classList.contains('nota')) {
     const li = document.getElementById('fn' + b.dataset.nota);
@@ -75,6 +76,11 @@ document.addEventListener('click', e => {
     abrirNombre(b.dataset.tr, b);
   } else if (b.classList.contains('ind')) {
     abrir($('#t-indice').innerHTML, b);
+    const act = $('li.actual', hoja);   // el capítulo de la página, desplegado: a la vista, cerca de arriba
+    if (act) { const d = act.getBoundingClientRect().top - hoja.getBoundingClientRect().top; if (d > hoja.clientHeight * .5) hoja.scrollTop += d - 72; }
+  } else if (b.classList.contains('desplegar')) {   // las secciones de un capítulo, en los índices
+    const abre = b.getAttribute('aria-expanded') !== 'true';
+    b.setAttribute('aria-expanded', abre); b.nextElementSibling.hidden = !abre;
   } else if (b.classList.contains('ampliar')) {
     abrirPantalla(b);
   }

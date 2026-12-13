@@ -152,6 +152,8 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 .enfoque .letras text { fill: var(--tinta-3); }
 .enfoque .letras text.eco { fill: color-mix(in srgb, var(--rojo) 75%, var(--hoja)); font-weight: 700; }
 .enfoque .letras text.lit { fill: var(--tinta); font-weight: 700; }
+/* en las lecturas de letras (tabla.js, «halo»), las encendidas llevan además un halo del rojo del tema */
+.halo.enfoque .letras text.lit { filter: drop-shadow(0 0 2px var(--rojo)) drop-shadow(0 0 7px color-mix(in srgb, var(--rojo) 70%, transparent)); }
 
 .casillas rect { fill: transparent; cursor: pointer; }
 
@@ -258,6 +260,9 @@ summary.cabeza::-webkit-details-marker { display: none; }
 summary.cabeza::before { content: '▸'; color: var(--tinta-3); transition: transform .15s; }
 details[open] > summary.cabeza::before { transform: rotate(90deg); }
 @media (prefers-reduced-motion: reduce) { summary.cabeza::before { transition: none; } }
+.lista .apartado { padding: 1rem .9rem .35rem; color: var(--tinta-2); font-size: .85rem; letter-spacing: .14em; text-transform: uppercase;
+  border-bottom: 1px solid var(--regla); }
+.lista .apartado:first-child { padding-top: .5rem; }
 .lista .cabeza small, .titulo small { color: var(--tinta-2); font-variant: normal; letter-spacing: 0; }
 .titulo {
   display: flex; align-items: baseline; gap: .5rem; width: 100%; text-align: left; cursor: pointer;

@@ -67,6 +67,21 @@ f.addEventListener('load', async () => {
     siete?.click(); await espera(50);
     const lit = D.querySelectorAll('#tabla .letras text.lit').length;
     out.push(`futuhat=${fut ? 'bien' : 'MAL'} celdas=${lit}${lit === 68 ? '' : ' MAL'}`);
+    // las lecturas, en tres apartados (las de letras, las de Nombres, la lista agrupada); las de letras encienden con
+    // halo; la lectura 5.0 sigue siendo la alif (las direcciones ?l=i.j no cambian)
+    const halo = () => D.getElementById('tabla').classList.contains('halo');
+    const conHalo = halo();
+    const ap = [...D.querySelectorAll('#lista li.apartado')].map(x => x.textContent.trim());
+    const deLetras = [], cab = [...D.querySelectorAll('#lista > li')];
+    let enLetras = false;
+    for (const li of cab) { if (li.classList.contains('apartado')) enLetras = li.textContent.trim() === 'Las letras';
+      else if (enLetras) deLetras.push(li.querySelector('summary')?.textContent || ''); }
+    const encuentro = [...D.querySelectorAll('button[data-lectura]')].find(b => b.closest('details')?.querySelector('summary').textContent.startsWith('Los encuentros'));
+    encuentro?.click(); await espera(50);
+    const sinHalo = !halo(), alif = /alif/.test(D.querySelector('button[data-lectura="5.0"]')?.textContent || '');
+    const bienAp = JSON.stringify(ap) === JSON.stringify(['Las letras', 'Los Nombres en la tablilla', 'La lista agrupada'])
+      && deLetras.some(t => t.startsWith('El alfabeto')) && deLetras.some(t => t.startsWith('Los mundos')) && !deLetras.some(t => t.startsWith('Los encuentros'));
+    out.push(`apartados=${bienAp ? 'bien' : 'MAL'} halo=${conHalo && sinHalo && alif ? 'bien' : 'MAL'} [${ap}]`);
   } catch (x) { errores.push(String(x)); }
   out.push(`errores=${JSON.stringify(errores)}`);
   document.getElementById('o').textContent = 'RESULTADO ' + out.join(' ');

@@ -702,6 +702,14 @@ datos['lecturas'] = [por_titulo[t] for t in ('Los encuentros', 'Las esquinas y e
                                              'Los parientes por el número', 'Las rimas del número', 'La basmala, 786', 'Los ecos',
                                              'Figuras de los sellos', 'El cielo', 'La semana', 'Los arcanos',
                                              'Los elementos en las Futūḥāt')]
+# los apartados de la lista de lecturas (docs/2026-12-13-lecturas-indice-portada-diseno.md): las que se leen casilla a
+# casilla (las letras) y las de los Nombres; las agrupaciones de lista.js son el tercero («La lista agrupada», tabla.js)
+DE_LETRAS = {'El alfabeto', 'Los mundos y las clases', 'Las letras en las Futūḥāt', 'El Aliento del Misericordioso',
+             'Kun, kawn y huwa', 'La Tabla y el Cálamo', 'El registro claro', 'Las esquinas y el centro',
+             'Los elementos en las Futūḥāt'}
+assert DE_LETRAS <= {x['titulo'] for x in datos['lecturas']}
+for x in datos['lecturas']:
+    x['grupo'] = 'letras' if x['titulo'] in DE_LETRAS else 'nombres'
 datos['notas'] = NOTAS
 datos['basmala_lectura'] = 'La basmala, 786'
 

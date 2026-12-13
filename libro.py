@@ -405,6 +405,23 @@ def barra(donde):
 '''
 
 
+def secciones_md(f):
+    """Las secciones numeradas de un capítulo (sus «## N. Título»), para los índices: [(N, título en html)]."""
+    md = open(os.path.join(LIBRO, f), encoding='utf-8').read()
+    return [(m[1], re.sub(r'\*([^*]+)\*', r'<i>\1</i>', html.escape(m[2].strip())))
+            for m in re.finditer(r'^## (\d+)\. (.+)$', md, flags=re.M)]
+
+
+def plegable(i, f, num_, abierto=False):
+    """La flecha que despliega las secciones de un capítulo y su lista (en el índice ☰ y en la portada); '' sin secciones."""
+    ss = secciones_md(f)
+    if not ss:
+        return ''
+    return (f'<button type="button" class="desplegar" aria-expanded="{"true" if abierto else "false"}" '
+            f'aria-label="Las secciones del capítulo {num_}"></button><ol class="secciones"{"" if abierto else " hidden"}>'
+            + ''.join(f'<li><a href="{i}.html#s{n}"><span>{n}</span><span class="t-s">{t}</span></a></li>' for n, t in ss) + '</ol>')
+
+
 def indice_html(pags, actual=None):
     P = partes()
     out, parte = ['<ol class="indice">'], None
@@ -415,8 +432,9 @@ def indice_html(pags, actual=None):
             if p:
                 out.append(f'<li class="parte">{p[0]}{" · " + p[1] if p[1] else ""}</li>')
         num_ = str(k) if tipo == 'capitulo' else k
-        cl = ' class="actual"' if i == actual else ''
-        out.append(f'<li{cl}><a href="{i}.html"><span>{num_}</span>{html.escape(tit)}</a></li>')
+        pl = plegable(i, f, num_, i == actual) if tipo == 'capitulo' else ''
+        cl = ' '.join(c for c in ('actual' if i == actual else '', 'con-secc' if pl else '') if c)
+        out.append(f'<li{f" class=\"{cl}\"" if cl else ""}><a href="{i}.html"><span>{num_}</span>{html.escape(tit)}</a>{pl}</li>')
     return ''.join(out) + '</ol>'
 
 
@@ -484,8 +502,9 @@ def portada_libro(pags, por):
     for (i, f, k, tit, tipo) in pags:
         po = por.get(i, {})
         n_ = f'{k:02d}' if tipo == 'capitulo' else k
-        filas.append(f'<li><a href="{i}.html"><span class="n">{n_}</span><span class="t">{html.escape(tit)}</span>'
-                     + (f'<span class="e">{html.escape(po["entrada"])}</span>' if po.get('entrada') and tipo == 'capitulo' else '') + '</a></li>')
+        pl = plegable(i, f, k) if tipo == 'capitulo' else ''
+        filas.append(f'<li{" class=\"con-secc\"" if pl else ""}><a href="{i}.html"><span class="n">{n_}</span><span class="t">{html.escape(tit)}</span>'
+                     + (f'<span class="e">{html.escape(po["entrada"])}</span>' if po.get('entrada') and tipo == 'capitulo' else '') + f'</a>{pl}</li>')
     P = partes()
     cuerpo, parte = [], 0   # 0: ninguna lista abierta aún (None es «sin parte», el capítulo 1)
     for (pg, fila) in zip(pags, filas):
@@ -499,8 +518,8 @@ def portada_libro(pags, por):
     cuerpo.append('</ol>')
     return (cabeza('El libro') + '<body class="pagina-libro portada-libro">\n' + barra('Tabula Nominum') +
             f'<header class="portada tapa-libro">{escena_}<div class="titulos"><p class="num">Tabula Nominum</p><h1>La tabla de los Nombres de Dios</h1>'
-            f'<div class="filete"></div><p class="entr">Cuaderno de estudio</p><p class="botones"><a class="empezar" href="01.html">Empezar a leer</a>'
-            f'<a class="a-tablilla" href="../tablilla.html">La tablilla</a><a class="a-tablilla" href="datos.html">Algunos datos</a></p></div></header>'
+            f'<div class="filete"></div><p class="entr">Cuaderno de estudio</p><p class="botones"><a class="destacado" href="../tablilla.html">La tablilla</a>'
+            f'<a class="a-tablilla" href="datos.html">Algunos datos</a></p></div><p class="baja" aria-hidden="true">Desliza</p></header>'
             f'<main class="texto indice-libro" id="texto">{"".join(cuerpo)}</main>\n' + comun(pags, None, datos) + '</body>\n</html>\n')
 
 

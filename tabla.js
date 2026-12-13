@@ -10,6 +10,7 @@ let alTocarCasilla = null;  // en la capa de las raíces, lo que hace un toque e
 const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
 for (const x of [...TABULA.nombres, ...TABULA.fuera]) Object.assign(x, TEXTOS[x.tr]);
 const DEL = {fuego: 'del fuego', aire: 'del aire', agua: 'del agua', tierra: 'de la tierra'};
+const APARTADOS = [['letras', 'Las letras'], ['nombres', 'Los Nombres en la tablilla'], ['lista', 'La lista agrupada']];
 // en la principal, las lecturas acaban con cinco agrupaciones de los Nombres que hace lista.py (lista.js); se leen solo aquí,
 // no en nombres.html:
 // por el valor, por el número de letras, los semejantes y las familias de Physicians, cada grupo con sus Nombres
@@ -20,7 +21,7 @@ if (ID === 'principal' && typeof LISTA !== 'undefined') {
   for (const id of Object.keys(titulos)) {
     const sis = LISTA.sistemas.find(s => s.id === id);
     if (!sis) continue;
-    TABULA.lecturas.push({titulo: titulos[id],
+    TABULA.lecturas.push({titulo: titulos[id], grupo: 'lista',
       texto: sis.nota,
       items: sis.grupos.map(g => ({titulo: g.titulo, ns: g.nombres.map(m => m.n),
         nota: `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`,
@@ -320,11 +321,15 @@ function ponerLista() {
         `${TABULA.secciones[x.seccion].titulo}</li><li class="aviso">${TABULA.secciones[x.seccion].aviso}</li>`) +
         `<li>${filaFuera(i)}</li>`).join('');
   } else if (estado.modo === 'lecturas') {
-    // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta
-    lista.innerHTML = TABULA.lecturas.map((s, i) => `<li><details name="lecturas"><summary class="cabeza">${s.titulo} ` +
-      `<small>${s.cap ? `cap. ${s.cap} · ` : ''}${s.items.length}</small></summary><ol>` +
-      s.items.map((it, j) => `<li><button type="button" class="titulo lectura" data-lectura="${i}.${j}">` +
-        `${it.titulo}${it.nota ? `<small>${it.nota}</small>` : ''}</button></li>`).join('') + '</ol></details></li>').join('');
+    // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta; en tres apartados y,
+    // dentro, por capítulo; cada una guarda su índice en los datos (las direcciones ?l=i.j no cambian)
+    lista.innerHTML = APARTADOS.map(([g, t]) => {
+      const ls = TABULA.lecturas.map((s, i) => [s, i]).filter(([s]) => (s.grupo || 'nombres') === g).sort((a, b) => (a[0].cap || 99) - (b[0].cap || 99));
+      return ls.length ? `<li class="apartado">${t}</li>` + ls.map(([s, i]) => `<li><details name="lecturas"><summary class="cabeza">${s.titulo} ` +
+        `<small>${s.cap ? `cap. ${s.cap} · ` : ''}${s.items.length}</small></summary><ol>` +
+        s.items.map((it, j) => `<li><button type="button" class="titulo lectura" data-lectura="${i}.${j}">` +
+          `${it.titulo}${it.nota ? `<small>${it.nota}</small>` : ''}</button></li>`).join('') + '</ol></details></li>').join('') : '';
+    }).join('');
   } else {
     let h = '';
     for (const f of TABULA.familias) {
@@ -420,8 +425,8 @@ function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de seme
   if (b.dataset.intro) return {ns: [], intro: true};
   if (b.dataset.grupo) return {ns: TABULA.grupos[b.dataset.grupo - 1].nombres, grupo: +b.dataset.grupo};
   if (b.dataset.unicos) return {ns: unicos(b.dataset.unicos), unicos: b.dataset.unicos};
-  const it = lectura(b.dataset.lectura)[1];
-  return {ns: it.ns, lectura: b.dataset.lectura, ...(it.casilla && {casilla: it.casilla}), ...(it.traza?.length && {traza: it.traza}),
+  const [s, it] = lectura(b.dataset.lectura);
+  return {ns: it.ns, lectura: b.dataset.lectura, ...(s.grupo === 'letras' && {letras: true}), ...(it.casilla && {casilla: it.casilla}), ...(it.traza?.length && {traza: it.traza}),
     ...(it.celdas?.length && {celdas: it.celdas})};
 }
 const lectura = k => { const [i, j] = k.split('.'), s = (TABULA.lecturas || PRINCIPAL.lecturas)[i]; return [s, s.items[j]]; };
@@ -444,6 +449,7 @@ function fijar(v) {
 function pintar() {
   const v = vista(), ns = v.ns;
   svg.classList.toggle('enfoque', ns.length > 0 || !!v.celdas);
+  svg.classList.toggle('halo', !!v.letras);  // en las lecturas de letras, las encendidas con un halo de color
   for (const n in trazo) trazo[n].classList.toggle('activo', ns.includes(+n));
   for (const n of ns) caminos.appendChild(trazo[n]);  // los resaltados, encima de los demás
   for (const k in letra) letra[k].classList.remove('lit', 'eco');

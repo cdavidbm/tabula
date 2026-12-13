@@ -133,6 +133,43 @@ f.addEventListener('load', async () => {
     const abre = sel => { const b = D.querySelector(sel); if (!b) return 'sin'; b.click(); const h = D.getElementById('hoja');
       const ok = !h.hidden && h.textContent.trim().length > 8; h.querySelector('.cerrar').click(); return ok ? 'bien' : 'MAL'; };
     out.push(`nota=${abre('button.nota')} marca=${abre('button.marca')} nombre=${abre('button.nombre')} indice=${abre('button.ind')}`);
+    // el índice con secciones: los 19 capítulos con su flecha; en el ☰, el capítulo de la página desplegado; otro se
+    // despliega y su primera sección lleva a NN.html#s1; en la portada, la lista de capítulos también
+    {
+      const pag = W.location.pathname.split('/').pop().replace('.html', ''), bi = D.querySelector('button.ind');
+      let ok = !!bi;
+      if (bi) {
+        bi.click(); const h = D.getElementById('hoja'), bs = [...h.querySelectorAll('button.desplegar')];
+        const act = h.querySelector('li.actual'), ba = act && act.querySelector('button.desplegar');
+        const actOk = !ba || (ba.getAttribute('aria-expanded') === 'true' && !act.querySelector('ol.secciones').hidden);
+        const otro = bs.find(b => b.getAttribute('aria-expanded') === 'false');
+        otro?.click();
+        const ol = otro?.closest('li').querySelector('ol.secciones');
+        const otroOk = !!ol && !ol.hidden && otro.getAttribute('aria-expanded') === 'true' && /\d\d\.html#s1$/.test(ol.querySelector('a')?.getAttribute('href') || '');
+        ok = bs.length === 19 && actOk && otroOk;
+        h.querySelector('.cerrar').click();
+        // al abrir el ☰, el capítulo de la página queda a la vista (en la mitad de arriba de la hoja); tocar una de sus
+        // secciones, que está en la misma página, cierra la hoja
+        if (ba) {
+          bi.click();
+          const a2 = h.querySelector('li.actual'), r = a2.getBoundingClientRect(), hr = h.getBoundingClientRect();
+          const visto = r.top >= hr.top && r.top <= hr.top + h.clientHeight * .5;
+          a2.querySelector('ol.secciones a').click(); await espera(50);
+          const cierra = h.hidden;
+          if (!h.hidden) h.querySelector('.cerrar').click();
+          ok = ok && visto && cierra;
+          if (!visto || !cierra) out.push(`indice_actual=MAL (visto=${visto} cierra=${cierra})`);
+        }
+      }
+      if (pag === 'index') ok = ok && D.querySelectorAll('main ol.capitulos button.desplegar').length === 19;
+      out.push(`secciones=${ok ? 'bien' : 'MAL'}`);
+      // la portada del libro: sin «Empezar a leer»; la tablilla, el botón destacado; abajo, «Desliza»
+      if (pag === 'index') {
+        const empezar = [...D.querySelectorAll('a')].some(a => /Empezar a leer/.test(a.textContent));
+        const tab = D.querySelector('.botones a[href="../tablilla.html"]'), desliza = D.querySelector('header.tapa-libro .baja');
+        out.push(`portada=${!empezar && tab?.classList.contains('destacado') && /Desliza/.test(desliza?.textContent || '') ? 'bien' : 'MAL'}`);
+      }
+    }
     // la ficha entera de un Nombre (fichas.json): su sello y su significado
     const bn = D.querySelector('button.nombre');
     if (bn) {
@@ -210,6 +247,7 @@ def main():
                 bien = (m and m[1] == m[2] == m[3] and 'MAL' not in res and 'errores=[]' in res and not err
                         and (not letras or 'letras=29/29 vacios=0 opaca=bien' in res and 'fondo=bien' in res and 'noche=bien' in res
                                          and 'se_van=bien' in res and 'asoma=bien' in res)
+                        and 'secciones=bien' in res
                         and not re.search(r'(arabe|marcas|partida|pie|tapada)=true', res)
                         and (p == 'index' or re.search(r'voz=(\d+)', res) and int(re.search(r'voz=(\d+)', res)[1]) > 3))
                 print(('ok   ' if bien else 'MAL  ') + p + ': ' + res + (f' consola={err[:2]}' if err else ''))
