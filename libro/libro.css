@@ -13,9 +13,12 @@
   --c0: #0072b2; --c1: #d55e00; --c2: #009e73; --c3: #cc79a7; --c4: #e69f00; --c5: #5f5f5f; --c6: #7b52ae;
   --latin: "EB Garamond", Georgia, serif; --arabe: "Noto Naskh Arabic", "Amiri", serif;
   --alto-barra: 52px;
+  /* la página hacia la noche de la escena de las letras: --noche (0–1) lo pone noche() en libro.js */
+  --noche-c: #07060a; --papel-n: color-mix(in oklab, var(--papel), var(--noche-c) calc(var(--noche, 0) * 100%));
   color-scheme: light;
 }
-:root[data-tema=oscuro] {
+/* de noche (--noche ≥ .5), la barra lleva los colores del tema oscuro */
+:root[data-tema=oscuro], :root[data-noche] .barra {
   --papel: #14110d; --hoja: #1d1914; --tinta: #ece4d4; --tinta-2: #b5a890; --tinta-3: #7d705e; --tenue: #6a5f4f;
   --regla: #3b342b; --rojo: #d9735f; --oro: #c9a24a; --otro: #9c7f45;
   --resalte: rgb(201 162 74 / .26); --fondo-voz: rgb(217 115 95 / .08); --sombra: rgb(0 0 0 / .6);
@@ -25,7 +28,7 @@
 }
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; scroll-padding-top: calc(var(--alto-barra) + 12px); }
-body { margin: 0; background: var(--papel); color: var(--tinta); font-family: var(--latin); font-size: 1.14rem; line-height: 1.62;
+body { margin: 0; background: var(--papel-n); color: var(--tinta); font-family: var(--latin); font-size: 1.14rem; line-height: 1.62;
   transition: background .4s, color .4s; }
 [lang=ar] { font-family: var(--arabe); font-size: 1.08em; line-height: 1.3; }
 .texto p.ar-sola { text-align: center; font-size: 1.25rem; }   /* un renglón solo en árabe (la basmala letra a letra) */
@@ -35,7 +38,7 @@ button { font: inherit; }
 /* la barra de arriba: el botón del tema siempre; el índice, el capítulo y la voz, al dejar la portada */
 .barra { position: fixed; z-index: 30; top: 0; left: 0; right: 0; height: var(--alto-barra); display: flex; align-items: center; gap: 8px;
   padding: 0 max(12px, env(safe-area-inset-right)) 0 max(12px, env(safe-area-inset-left)); transition: background .3s, box-shadow .3s; }
-.leyendo .barra { background: color-mix(in srgb, var(--papel) 92%, transparent); box-shadow: 0 1px 0 var(--regla);
+.leyendo .barra { background: color-mix(in srgb, var(--papel-n) 92%, transparent); box-shadow: 0 1px 0 var(--regla);
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
 .barra [hidden] { display: none; }   /* la voz solo donde hay texto que leer: .redondo no debe pisar el hidden */
 .barra .ind, .barra .donde, .barra .voz { opacity: 0; visibility: hidden; transition: opacity .3s, visibility 0s .3s; }
@@ -115,6 +118,55 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
 .escena .paso p { margin: 0 0 24px; padding: 14px 16px; border-radius: 6px; background: var(--hoja); border: 1px solid var(--regla);
   box-shadow: 0 2px 10px rgb(0 0 0 / .07); width: 100%; }
 .escena .paso p.voz-actual { box-shadow: 0 0 0 2px var(--rojo), 0 2px 10px rgb(0 0 0 / .08); }
+/* la escena de las letras (docs/2026-12-13-letras-escena-diseno.md): un escenario de noche, en los dos temas, donde cada
+   letra brilla con el color de su elemento; sus colores son de la noche y no del tema */
+.escena[data-tipo=letras] .fija { padding: 0; background: var(--noche-c); box-shadow: 0 10px 22px var(--noche-c); }
+/* los umbrales: sin texto, para que el paso del papel a la noche nunca deje texto a media luz; el texto corrido cambia de
+   tinta a media noche y las tarjetas guardan la suya */
+.escena[data-tipo=letras] > .umbral { height: 75svh; }
+.escena[data-tipo=letras] .pasos { padding-bottom: 0; }
+:root[data-noche] .texto { color: #ece4d4; }
+.escena[data-tipo=letras] .paso p { color: var(--tinta); }
+.letras-fija { --fuego: #f28a4c; --aire: #cfe6f6; --agua: #52b8de; --tierra: #cfa064; --alif: #f2d27c;
+  --l1: var(--alif); --l2: var(--l1); --tinta-n: #f1eadb; --tinta-n2: #ada28d; --oro-n: #c9a24a;
+  position: relative; height: calc(64svh - var(--alto-barra)); overflow: hidden; color: var(--tinta-n);
+  background: radial-gradient(ellipse 80% 70% at 50% 46%, #17141d 0%, #0b0a0f 62%, #07060a 100%); }
+.letras-fija canvas.fondo { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.letras-fija .arco { position: absolute; top: 6px; left: 50%; width: min(96%, 520px); transform: translateX(-50%); overflow: visible; }
+/* las letras del arco salen como estrellas al caer la noche, de la garganta a los labios, y se apagan al revés al acabar */
+.arco .a-l { --estrella: clamp(0, (var(--noche, 1) * 1.25 - var(--j)) * 4, 1);
+  font-family: var(--arabe); font-size: 12px; fill: var(--tinta-n); opacity: calc(.28 * var(--estrella)); text-anchor: middle; dominant-baseline: central;
+  transition: opacity .5s, fill .5s; }
+.arco .a-l.pasada { opacity: calc(.55 * var(--estrella)); fill: var(--oro-n); }
+.arco .a-l.ahora { opacity: var(--estrella); fill: var(--l1); font-size: 15px; }
+.arco .extremo { font-family: var(--latin); font-size: 7.5px; letter-spacing: .14em; fill: var(--tinta-n2); font-variant: small-caps; }
+.letras-fija .placa { position: absolute; inset: 0; display: grid; padding: 92px 18px 12px; gap: 0 14px;
+  grid-template: "nom val" auto ". ." minmax(0, 1fr) "ali cas" auto "fic fic" auto / minmax(0, 1fr) auto; }
+/* la letra, detrás de todo y ocupando el escenario; la ficha, en las esquinas, por encima */
+.letras-fija .placa > :not(.glifo) { position: relative; z-index: 1; text-shadow: 0 0 6px #07060a, 0 0 14px #07060a; }
+.letras-fija.vacia .placa { visibility: hidden; }
+.l-nombre { grid-area: nom; margin: 0; font-size: 1.75rem; line-height: 1.05; }
+.l-nombre i { color: var(--tinta-n); }
+.l-elem { display: block; margin-top: 4px; font-size: .84rem; font-variant: small-caps; letter-spacing: .12em; color: var(--l1); }
+.letras-fija[data-dos] .l-elem { color: color-mix(in oklab, var(--l1) 50%, var(--l2)); }
+.l-valor { grid-area: val; margin: 0; text-align: right; font-size: .84rem; color: var(--tinta-n2); line-height: 1.1; max-width: 8em; }
+.l-valor b { display: block; font-weight: normal; font-size: 2.3rem; color: var(--tinta-n); font-variant-numeric: lining-nums; line-height: 1; }
+.glifo { position: absolute; inset: 70px 0 24px; display: grid; place-items: center; container-type: size; pointer-events: none; }
+.glifo span { grid-area: 1 / 1; font-family: var(--arabe); font-weight: 700; font-size: min(74cqh, 86cqw); line-height: 1; color: var(--l1);
+  text-shadow: 0 0 .04em color-mix(in srgb, var(--l2) 90%, transparent), 0 0 .16em color-mix(in srgb, var(--l2) 55%, transparent),
+    0 0 .5em color-mix(in srgb, var(--l2) 30%, transparent); }
+/* con dos elementos, el cuerpo de la letra es del primero y su luz, del segundo */
+.l-aliento { grid-area: ali; margin: 0; align-self: end; font-size: .92rem; line-height: 1.25; }
+.l-aliento [lang=ar] { font-size: 1.15rem; color: var(--tinta-n); }
+.l-aliento i { color: var(--tinta-n); }
+.l-aliento small { display: block; font-size: .8rem; color: var(--tinta-n2); }
+.l-casillas { grid-area: cas; align-self: end; text-align: center; font-size: .78rem; color: var(--tinta-n2); }
+.l-casillas b { font-weight: normal; color: var(--tinta-n); font-variant-numeric: lining-nums; }
+.constelacion { display: block; width: 72px; height: 72px; margin: 0 auto 3px; }
+.constelacion circle { fill: var(--tinta-n); opacity: .14; transition: opacity .5s, fill .5s; }
+.constelacion circle.on { fill: var(--l1); opacity: 1; }
+.l-ficha { grid-area: fic; margin: 8px 0 0; font-size: .8rem; line-height: 1.4; color: var(--tinta-n2); text-align: center; text-wrap: balance; }
+.l-ficha [lang=ar] { color: var(--tinta-n); letter-spacing: .1em; }
 /* la tablilla dibujada */
 .tab text { font-family: var(--arabe); fill: var(--tinta-2); stroke: var(--papel); stroke-linejoin: round; paint-order: stroke;
   text-anchor: middle; dominant-baseline: central; transition: fill .4s; }
@@ -245,8 +297,31 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
   .escena:not(.cita):not(.tapa) .fija svg.tab { max-height: calc(84vh - var(--alto-barra)); }
   .escena .paso { min-height: 80vh; align-items: center; }
   .escena .pasos { padding-bottom: 20vh; }
+  .escena[data-tipo=letras] .pasos { padding-bottom: 0; }
   .portada .gigante { right: 8vw; }
   .portada { padding-left: 8vw; }
+}
+/* el escenario al lado de las tarjetas: en el escritorio y en el móvil apaisado, donde debajo no asomaría ninguna */
+@media (min-width: 1000px), (orientation: landscape) and (max-height: 500px) {
+  .escena[data-tipo=letras] { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 16px; }
+  .escena[data-tipo=letras] > .fija { padding: 0; grid-column: 1; grid-row: 2; align-self: start; }
+  .escena[data-tipo=letras] > .pasos { grid-column: 2; grid-row: 2; }
+  .escena[data-tipo=letras] > .umbral { grid-column: 1 / -1; }
+  .escena[data-tipo=letras] > .umbral.entrada { grid-row: 1; }
+  .escena[data-tipo=letras] > .umbral.salida { grid-row: 3; }
+}
+@media (orientation: landscape) and (max-height: 500px) and (max-width: 999px) {
+  .letras-fija { height: calc(100svh - var(--alto-barra)); }
+  .letras-fija .placa { padding: 64px 12px 6px; }
+  .letras-fija .glifo { inset: 56px 0 16px; }
+  .letras-fija .l-ficha { font-size: .7rem; line-height: 1.3; }
+}
+@media (min-width: 1000px) {
+  .letras-fija { height: 100%; border-radius: 4px; }
+  .letras-fija .placa { padding: 122px 34px 26px; }
+  .letras-fija .glifo { inset: 110px 0 40px; }
+  .l-nombre { font-size: 2.2rem; }
+  .constelacion { width: 96px; height: 96px; }
 }
 
 /* ── Las láminas vivas (libro.js: VIVAS) ── */

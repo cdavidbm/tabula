@@ -1,7 +1,7 @@
 # Prueba de arte/libro/ en Chrome sin cabeza: cada página carga sin errores de consola; cada escena dibuja su figura y
 # cambia al bajar; las notas, las marcas y los Nombres abren su ficha; el tema cambia; la voz (con una síntesis simulada:
 # el Chrome sin cabeza no tiene voces) recorre el texto sin leer el árabe ni las marcas y mueve las escenas.
-# Uso: python3 arte/prueba_libro.py [página …]   (sin argumentos, todas)
+# Uso: python3 arte/prueba_libro.py [página …]   (sin argumentos, todas; QUIETO=1: con movimiento reducido)
 import os, re, subprocess, sys, tempfile, time
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -26,7 +26,7 @@ f.addEventListener('load', async () => {
       // como un lector: primero se llega a la escena (se prepara en su estado inicial), luego se baja hasta su último párrafo
       W.scrollTo(0, e.getBoundingClientRect().top + W.scrollY - 300); W.libroEscenas();
       await espera(700);
-      if (fija.querySelector('svg.tab, .grande')) dibujadas++;
+      if (fija.querySelector('svg.tab, .grande, .letra-grande')) dibujadas++;
       const antes = fija.innerHTML.length + '|' + fija.textContent;
       const pasos = e.querySelectorAll('.paso');
       if (!pasos.length) { cambian++; continue; }
@@ -37,6 +37,85 @@ f.addEventListener('load', async () => {
       if (despues !== antes || (g && g.style.transform)) cambian++; else quietas.push(e.dataset.tipo + '@' + Math.round(ult.getBoundingClientRect().top));
     }
     out.push(`escenas=${escenas.length} dibujadas=${dibujadas} cambian=${cambian}` + (quietas.length ? ` quietas=${quietas.join(',')}` : ''));
+    // la escena de las letras: en cada tarjeta, la letra grande es la de su párrafo; ninguna ficha con huecos; tarjetas opacas
+    const el_ = D.querySelector('.escena[data-tipo="letras"]');
+    if (el_) {
+      const ps_ = [...el_.querySelectorAll('.paso p')], fija = el_.querySelector('.fija');
+      let n = 0, vacios = 0, opaca = 'bien';
+      for (const q of ps_) {
+        W.scrollTo(0, q.getBoundingClientRect().top + W.scrollY - W.innerHeight * .4); W.libroEscenas();
+        await espera(80);
+        const l = (q.textContent.match(/\(([\u0600-\u06FF])/) || [])[1], g = fija.querySelector('.letra-grande');
+        if (g && l && g.textContent.trim() === l) n++;
+        if (/undefined|NaN|null/.test(fija.textContent)) vacios++;
+        const m = W.getComputedStyle(q).backgroundColor.match(/rgba?\(([^)]+)\)/), a = m ? +(m[1].split(',')[3] ?? 1) : 0;
+        if (a < 1) opaca = 'MAL';
+      }
+      out.push(`letras=${n}/${ps_.length} vacios=${vacios} opaca=${opaca}`);
+      // el fondo: sobre una letra de fuego (no la hamza), el bucle anda y el canvas pinta; pasada la escena, se para.
+      // (el coste por fotograma no se puede medir aquí: con el tiempo virtual los relojes no avanzan; lo mide
+      // investigacion/libro_web/medir_fondo.py en tiempo real)
+      const dd = JSON.parse(el_.querySelector('script.datos').textContent);
+      const j = dd.letras.findIndex(x => x.fut.length === 1 && x.fut[0] === 'fuego' && x.l !== 'ء');
+      W.scrollTo(0, ps_[j].getBoundingClientRect().top + W.scrollY - W.innerHeight * .4); W.libroEscenas(); await espera(300);
+      const cv = el_.querySelector('canvas.fondo'), px = cv.getContext('2d').getImageData(0, 0, cv.width, cv.height).data;
+      let pintados = 0; for (let k = 3; k < px.length; k += 28) if (px[k] > 8) pintados++;
+      const anda = W.libroLetras.estado().animando;
+      W.scrollTo(0, el_.getBoundingClientRect().bottom + W.scrollY + W.innerHeight * 1.5); W.libroEscenas(); await espera(100);
+      const parado = !W.libroLetras.estado().animando;
+      // las partículas que se van, se van: del umbral (estrellas) a una letra de agua no queda ninguna estrella; con
+      // movimiento reducido, de una letra de fuego a una de agua no queda ninguna chispa: sobre el agua, solo agua
+      const ja = dd.letras.findIndex(x => x.fut.length === 1 && x.fut[0] === 'agua'), quieto_ = W.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const ir_ = y => { W.scrollTo(0, y); W.libroEscenas(); };
+      ir_(el_.querySelector('.umbral.entrada').getBoundingClientRect().bottom + W.scrollY - W.innerHeight * .3);
+      if (!quieto_) W.libroLetras.medir(30);
+      ir_(ps_[j].getBoundingClientRect().top + W.scrollY - W.innerHeight * .4);
+      ir_(ps_[ja].getBoundingClientRect().top + W.scrollY - W.innerHeight * .4);
+      if (!quieto_) W.libroLetras.medir(90);   // un segundo y medio
+      const quedan = W.libroLetras.cuenta ? W.libroLetras.cuenta() : {noche: -1, fuego: -1}, limpio = quedan.agua > 0 && Object.keys(quedan).every(k => k === 'agua');
+      out.push(`se_van=${limpio ? 'bien' : 'MAL'} (${JSON.stringify(quedan)})`);
+      // en una pantalla baja (un móvil pequeño, uno apaisado), al cambiar de letra la tarjeta asoma bajo el escenario
+      // (40 px al menos) o está a su lado
+      const asoma = async (w, h) => {
+        const fr = document.createElement('iframe'); fr.width = w; fr.height = h; document.body.append(fr);
+        await new Promise(r => { fr.onload = r; fr.src = 'libro/02.html'; }); await espera(400);
+        const W2 = fr.contentWindow, e2 = fr.contentDocument.querySelector('.escena[data-tipo=letras]'), q = e2.querySelectorAll('.paso p')[5];
+        const lim2 = h * (w >= 1000 ? .62 : .74);
+        W2.scrollTo(0, q.getBoundingClientRect().top + W2.scrollY - lim2 + 2); W2.libroEscenas();
+        const fb = e2.querySelector('.fija').getBoundingClientRect(), qb = q.getBoundingClientRect();
+        const aLado = fb.right <= qb.left + 1 || fb.left >= qb.right - 1, ok = aLado || fb.bottom <= qb.top - 40;
+        fr.remove();
+        return ok ? '' : `${w}x${h}:${Math.round(qb.top - fb.bottom)}`;
+      };
+      const tapadas = [await asoma(375, 548), await asoma(844, 360), await asoma(390, 844)].filter(Boolean);
+      out.push(`asoma=${tapadas.length ? 'MAL ' + tapadas.join(',') : 'bien'}`);
+      // la noche (tema claro): papel antes del umbral de entrada, noche en la escena, papel pasado el de salida; a media
+      // luz, el texto se lee (contraste ≥ 4); entrar de golpe a la tarjeta 20 la da ya de noche y con su letra; cambiar el
+      // tema dentro no aclara el escenario
+      // cualquier color css (Chrome da las mezclas en oklab) a rgb, por un canvas de un píxel
+      const cx_ = D.createElement('canvas').getContext('2d', {willReadFrequently: true});
+      const rgb = c => { cx_.clearRect(0, 0, 1, 1); cx_.fillStyle = '#000'; cx_.fillStyle = c; cx_.fillRect(0, 0, 1, 1); return [...cx_.getImageData(0, 0, 1, 1).data].slice(0, 3); };
+      const lum = c => { const v = rgb(c).map(x => { x /= 255; return x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4; });
+        return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; };
+      const fondoLum = () => lum(W.getComputedStyle(D.body).backgroundColor);
+      // las transiciones del tema no avanzan con el tiempo virtual: se terminan antes de medir
+      const ir = y => { W.scrollTo(0, y); W.libroEscenas(); D.getAnimations().forEach(a => { try { a.finish(); } catch (x) {} }); };
+      const top_ = el_.getBoundingClientRect().top + W.scrollY, bot_ = el_.getBoundingClientRect().bottom + W.scrollY;
+      if (D.documentElement.dataset.tema === 'oscuro') D.getElementById('tema').click();
+      ir(top_ - W.innerHeight * 1.5); const antes = fondoLum();
+      ir(ps_[14].getBoundingClientRect().top + W.scrollY - W.innerHeight * .4); const dentro = fondoLum();
+      D.getElementById('tema').click(); const osc = fondoLum(); D.getElementById('tema').click(); const cla = fondoLum();
+      ir(bot_ + 10); const despues = fondoLum();
+      let lo = top_ - W.innerHeight * 1.5, hi = top_ + W.innerHeight;   // el punto de media noche, por bisección
+      for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; ir(m); if (W.libroLetras.estado().noche < .5) lo = m; else hi = m; }
+      ir(hi); const a_ = lum(W.getComputedStyle(D.getElementById('texto')).color), b_ = fondoLum(), contraste = (Math.max(a_, b_) + .05) / (Math.min(a_, b_) + .05);
+      ir(0); ir(ps_[20].getBoundingClientRect().top + W.scrollY - W.innerHeight * .4);
+      const golpe = W.libroLetras.estado(), bienGolpe = golpe.noche > .95 && golpe.letra === dd.letras[20].l;
+      const bienNoche = antes > .6 && dentro < .1 && osc < .1 && cla < .1 && despues > .6 && contraste >= 4 && bienGolpe;
+      out.push(`noche=${bienNoche ? 'bien' : 'MAL'} (antes=${antes.toFixed(2)} dentro=${dentro.toFixed(3)} tema=${osc.toFixed(3)},${cla.toFixed(3)} despues=${despues.toFixed(2)} contraste=${contraste.toFixed(1)} golpe=${bienGolpe})`);
+      const reducido = W.matchMedia('(prefers-reduced-motion: reduce)').matches;   // entonces, un solo cuadro quieto
+      out.push(`fondo=${(reducido ? !anda : anda) && pintados > 20 && parado ? 'bien' : 'MAL'} (anda=${anda} pinta=${pintados} parado=${parado}${reducido ? ' reducido' : ''})`);
+    }
     // las láminas: todas vivas (dibujadas con los datos, ninguna imagen del PDF), y una casilla tocada abre su ficha
     const vivas = [...D.querySelectorAll('figure.viva-fig')], estaticas = D.querySelectorAll('figure.lamina:not(.viva-fig)').length;
     const vacias = vivas.filter(v => !v.querySelector('.viva svg.tab, .viva .sello-b')).length;
@@ -105,6 +184,7 @@ def probar(pag, puerto, perfil):
     open(sonda, 'w', encoding='utf-8').write(SONDA.replace('PAGINA', pag))
     try:
         r = subprocess.run(['google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox', f'--user-data-dir={perfil}',
+                            *(['--force-prefers-reduced-motion'] if os.environ.get('QUIETO') else []),
                             '--enable-logging=stderr', '--v=0', '--virtual-time-budget=120000', '--dump-dom',
                             f'http://127.0.0.1:{puerto}/_sonda_libro.html'], capture_output=True, text=True, timeout=240)
     finally:
@@ -126,7 +206,10 @@ def main():
             for p in pags:
                 res, err = probar(p, puerto, perfil)
                 m = re.search(r'escenas=(\d+) dibujadas=(\d+) cambian=(\d+)', res)
+                letras = 'data-tipo="letras"' in open(os.path.join(AQUI, 'libro', p + '.html'), encoding='utf-8').read()
                 bien = (m and m[1] == m[2] == m[3] and 'MAL' not in res and 'errores=[]' in res and not err
+                        and (not letras or 'letras=29/29 vacios=0 opaca=bien' in res and 'fondo=bien' in res and 'noche=bien' in res
+                                         and 'se_van=bien' in res and 'asoma=bien' in res)
                         and not re.search(r'(arabe|marcas|partida|pie|tapada)=true', res)
                         and (p == 'index' or re.search(r'voz=(\d+)', res) and int(re.search(r'voz=(\d+)', res)[1]) > 3))
                 print(('ok   ' if bien else 'MAL  ') + p + ': ' + res + (f' consola={err[:2]}' if err else ''))

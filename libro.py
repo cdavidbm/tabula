@@ -312,6 +312,9 @@ def escena(m, pag, texto_plano, usadas):
             raise SystemExit(f'libro: {donde}: ids «{a.get("ids")}» no casan con {len(ps)} párrafos o no existen')
         d['ids'] = ids
         usadas.update(ids)
+    elif tipo == 'letras':
+        d['lado'], d['letras'] = T['principal']['lado'], letras_de(ps, donde)
+        del d['tab']
     elif tipo == 'cifras':
         vs, qs = grupos_de(a.get('valores', '')), grupos_de(a.get('quien', ''))
         if not (len(vs) == len(qs) == len(ps)):
@@ -326,13 +329,39 @@ def escena(m, pag, texto_plano, usadas):
     if 'tab' in d:
         usadas.add(tab)
     pasos = ''.join(f'<section class="paso" data-i="{i}">{p}</section>' for i, p in enumerate(ps))
-    fig = '<div class="cifra-fija"><div class="grande">0</div><div class="quien"></div><div class="regla"></div></div>' \
-        if tipo == 'cifras' else ''
-    return (f'<div class="escena" data-tipo="{tipo}"><div class="fija">{fig}</div><div class="pasos">{pasos}</div>'
+    fig = {'cifras': '<div class="cifra-fija"><div class="grande">0</div><div class="quien"></div><div class="regla"></div></div>',
+           'letras': '<div class="letras-fija"></div>'}.get(tipo, '')   # la de las letras la llena libro.js
+    entra, sale = ('<div class="umbral entrada"></div>', '<div class="umbral salida"></div>') if tipo == 'letras' else ('', '')
+    return (f'<div class="escena" data-tipo="{tipo}">{entra}<div class="fija">{fig}</div><div class="pasos">{pasos}</div>{sale}'
             f'<script type="application/json" class="datos">{json.dumps(d, ensure_ascii=False)}</script></div>')
 
 
 usados_nombres = set()
+
+
+def letras_de(ps, donde):
+    """Las 29 letras del §9 del capítulo 2, una por párrafo («La alif (ا, I 65)…»), en el orden de la articulación, con
+    lo que la escena muestra de cada una: de scripts/alfabeto.py, de elementos.DE (al-Būnī) y de la tablilla principal."""
+    sys.path.insert(0, os.path.join(PROY, 'scripts'))
+    import alfabeto as A, elementos as E
+    grid, out = T['principal']['tablilla'], []
+    for p in ps:
+        m = re.search(r'<strong>La [^<]+</strong> \(([\u0600-\u06FF])', p)
+        if not m:
+            raise SystemExit(f'libro: {donde}: un párrafo sin su letra («La … (ل, I nn)»): {re.sub("<[^>]+>", "", p)[:60]}…')
+        l, f = m[1], A.FUT.get(m[1], {})
+        cs = [[r, k] for r, fila in enumerate(grid) for k, x in enumerate(fila) if x == l]
+        n = re.search(r'está en (\d+) casillas', p)
+        if (int(n[1]) if n else 0 if 'no tiene casilla propia' in p else -1) != len(cs):
+            raise SystemExit(f'libro: {donde}: la {l} está en {len(cs)} casillas y su párrafo dice otra cosa')
+        al = A.ALIENTO.get(l)
+        out.append({'l': l, 'nombre': A.NOMBRE.get(l), 'valor': A.VALOR.get(l), 'mundo': A.MUNDO.get(l), 'clase': A.CLASE.get(l),
+                    'puntos': A.PUNTOS.get(l, 0), 'rango': f.get('rango'), 'esferas': f.get('esferas'), 'fut': f.get('elementos', []),
+                    'iguales': bool(f.get('iguales')), 'deducido': bool(f.get('deducido')), 'buni': E.DE.get(l),
+                    'aliento': {k: al[k] for k in ('ar', 'tr', 'grado')} if al else None, 'basait': A.BASAIT.get(l, ''), 'casillas': cs})
+    if [x['l'] for x in out] != list(A.ARTICULACION):
+        raise SystemExit(f'libro: {donde}: las letras no son las 29 en el orden de la articulación ({A.ARTICULACION})')
+    return out
 
 
 def todos_los_nombres():
