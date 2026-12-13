@@ -23,10 +23,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
   <figure class="lamina">
     <svg id="tabla" role="img" aria-labelledby="tabla-titulo"><title id="tabla-titulo">La tabla principal, lado A, con la basmala alrededor y el camino de cada Nombre</title></svg>
     <div class="trazado">
-      <button type="button" id="play" aria-label="Trazar los Nombres uno tras otro">▶</button>
-      <input type="range" id="paso" min="0" step="1" aria-label="Nombres trazados">
-      <span id="paso-txt" aria-live="polite"></span>
-      <button type="button" id="solo" aria-pressed="false" title="Los caminos aparecen al pasar por una letra">Solo letras</button>
+      <button type="button" id="solo" aria-pressed="false" title="Sin él, solo las letras: los caminos aparecen al pasar por una letra o al elegir un color o una familia">Caminos</button>
     </div>
     <div id="globo" class="globo" hidden></div>
   </figure>
@@ -37,7 +34,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
       <button type="button" data-modo="sellos" aria-pressed="false">Por sello</button>
       <button type="button" data-modo="lecturas" aria-pressed="false">Lecturas</button>
     </div>
-    <div class="filtros" id="filtros" role="group" aria-label="Mostrar u ocultar caminos"></div>
+    <div class="filtros" id="filtros" role="group" aria-label="Mostrar solo los caminos elegidos"></div>
     <input type="search" class="busca" id="busca" placeholder="Buscar: nombre, sentido, letras o número" aria-label="Buscar un Nombre" autocomplete="off" spellcheck="false">
     <p class="busca-n" id="busca-n" aria-live="polite"></p>
     <ol class="lista" id="lista" aria-label="Los Nombres trazados"></ol>

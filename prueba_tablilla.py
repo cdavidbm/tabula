@@ -1,6 +1,7 @@
 # Prueba de la tablilla en escritorio (index.html, ventana de 1400 × 900) en Chrome sin cabeza: al pasar el ratón por la lista,
 # la ficha cambia de Nombre pero la lista no se mueve (antes la ficha iba encima, crecía y la empujaba: la fila bajo el
-# cursor cambiaba y todo titilaba). La ficha va debajo de la lista. También en la capa de las raíces.
+# cursor cambiaba y todo titilaba). La ficha va debajo de la lista. Y los caminos: sin el trazado paso a paso (play), la
+# tablilla empieza solo con las letras; «Caminos» los muestra todos, y un filtro elegido (un color, una familia) solo los suyos.
 #   python3 arte/prueba_tablilla.py
 import os, re, subprocess, sys, tempfile, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -28,6 +29,23 @@ f.addEventListener('load', async () => {
       if (donde().join() !== antes.join()) mueve.push(b.dataset.n);
     }
     const debajo = caja.getBoundingClientRect().top >= lista.getBoundingClientRect().bottom - 1;
+    lista.dispatchEvent(new W.PointerEvent('pointerleave', {pointerType: 'mouse'}));
+    await espera(50);
+    // los caminos que se ven en la tablilla
+    const vistos_t = () => [...D.querySelectorAll('#tabla .nombre')].filter(g => W.getComputedStyle(g).display !== 'none').length;
+    const filas_v = () => filas.filter(b => !b.closest('li').hidden).length;
+    const caminos = D.getElementById('solo'), chips = [...D.querySelectorAll('#filtros .chip')];
+    const al_abrir = vistos_t(), sin_play = !D.getElementById('play') && !D.getElementById('paso');
+    const apagados = chips.every(c => c.getAttribute('aria-pressed') === 'false');
+    caminos.click(); const todos = vistos_t(); caminos.click(); const otra_vez = vistos_t();
+    const c0 = chips[0], n0 = +c0.querySelector('small').textContent;
+    c0.click(); const con_uno = [vistos_t(), filas_v()];
+    chips[1].click(); const n1 = +chips[1].querySelector('small').textContent, con_dos = vistos_t();
+    chips[1].click(); c0.click(); const sin_ninguno = [vistos_t(), filas_v()];
+    out.push(`sin_play=${sin_play ? 'bien' : 'MAL'} al_abrir=${al_abrir}${al_abrir ? ' MAL' : ''} filtros_apagados=${apagados ? 'bien' : 'MAL'} ` +
+             `caminos=${todos}/${otra_vez}${todos === filas.length && !otra_vez ? '' : ' MAL'} ` +
+             `un_color=${con_uno}${con_uno[0] === n0 && con_uno[1] === n0 ? '' : ' MAL'} dos=${con_dos}${con_dos === n0 + n1 ? '' : ' MAL'} ` +
+             `ninguno=${sin_ninguno}${!sin_ninguno[0] && sin_ninguno[1] === filas.length ? '' : ' MAL'}`);
     out.push(`filas=${filas.length} fichas=${vistos.size}${vistos.size < 40 ? ' MAL' : ''} ` +
              `mueve=${mueve.length ? mueve.slice(0, 5).join(',') + ' MAL' : 0} ficha_debajo=${debajo ? 'bien' : 'MAL'} ` +
              `alto_ficha=${altos.size === 1 ? 'fijo' : 'cambia MAL'}`);

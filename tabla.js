@@ -269,10 +269,12 @@ const filtros = document.getElementById('filtros');
 const busca = document.getElementById('busca'), buscaN = document.getElementById('busca-n');
 busca.addEventListener('input', () => { estado.busca = llano(busca.value.trim()); aplicarFiltros(); });
 busca.addEventListener('keydown', e => { if (e.key === 'Escape' && busca.value) { e.stopPropagation(); busca.value = ''; busca.dispatchEvent(new Event('input')); } });
-const estado = {modo: 'colores', apagados: new Set(), casilla: null, rect: null, sobre: null, fijo: null, busca: ''};
+const estado = {modo: 'colores', elegidos: new Set(), caminos: false, casilla: null, rect: null, sobre: null, fijo: null, busca: ''};
 const unicos = f => nombres.filter(x => x.familia === f && !x.grupo).map(x => x.n);
 
-// los filtros: cada Nombre se ve si ninguna de sus claves está apagada; al cambiar de modo se encienden todas
+// los filtros: sin nada elegido se ven todos en la lista y ninguno en la tablilla (solo las letras); al elegir, solo lo
+// elegido, en las dos: dentro de un mismo tipo (color, familia, semejantes o únicos), cualquiera; entre tipos, todos.
+// Al cambiar de modo se apagan
 const claves = x => [`c${x.color}`, `f:${x.familia}`, x.grupo ? 't:semejantes' : 't:unicos'];
 const llano = t => t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652ʿʾ'’\-\s]/g, '').toLowerCase();
 const pajar = Object.fromEntries(nombres.map(x => [x.n, llano(`${x.tr} ${x.glosa || ''} ${x.ar}`) + '|' + llano(x.tr.replace(/^al-/, ''))]));
@@ -281,10 +283,11 @@ function casa(n) {  // el Nombre casa con lo buscado: un número busca el númer
   if (!q || estado.modo === 'lecturas') return true;
   return /^\d+$/.test(q) ? porN[n].n === +q || porN[n].valor === +q : pajar[n].includes(q);
 }
-const seVe = n => !claves(porN[n]).some(k => estado.apagados.has(k)) && casa(n);
+const pasa = n => claves(porN[n]).every(k => { const del = [...estado.elegidos].filter(e => e[0] === k[0]); return !del.length || del.includes(k); });
+const seVe = n => pasa(n) && casa(n);
 const cuantos = f => nombres.filter(f).length;
 const chip = (k, texto, cuenta, marca) =>
-  `<button type="button" class="chip" aria-pressed="true" data-filtro="${k}">${marca}${texto} <small>${cuenta}</small></button>`;
+  `<button type="button" class="chip" aria-pressed="false" data-filtro="${k}">${marca}${texto} <small>${cuenta}</small></button>`;
 function ponerFiltros() {
   filtros.hidden = estado.modo === 'lecturas';
   busca.hidden = estado.modo === 'lecturas';
@@ -296,6 +299,7 @@ function ponerFiltros() {
 }
 function aplicarFiltros() {
   for (const x of nombres) trazo[x.n].classList.toggle('apagado', !seVe(x.n));
+  svg.classList.toggle('solo-letras', !estado.caminos && !estado.elegidos.size);   // «Caminos» o algo elegido
   for (const li of lista.querySelectorAll('li[data-n]')) li.hidden = !seVe(li.dataset.n);
   for (const li of lista.querySelectorAll('li[data-miembros]')) li.hidden = !li.dataset.miembros.split(',').some(seVe);
   const n = estado.busca && estado.modo !== 'lecturas' ? nombres.filter(x => casa(x.n)).length : null;
@@ -344,9 +348,9 @@ function ponerLista() {
 filtros.addEventListener('click', e => {
   const b = e.target.closest('.chip');
   if (!b) return;
-  const k = b.dataset.filtro, ve = estado.apagados.has(k);
-  estado.apagados[ve ? 'delete' : 'add'](k);
-  b.setAttribute('aria-pressed', ve);
+  const k = b.dataset.filtro, ya = estado.elegidos.has(k);
+  estado.elegidos[ya ? 'delete' : 'add'](k);
+  b.setAttribute('aria-pressed', !ya);
   aplicarFiltros();
 });
 document.getElementById('modos').addEventListener('click', e => {
@@ -354,7 +358,7 @@ document.getElementById('modos').addEventListener('click', e => {
   if (!b || b.dataset.modo === estado.modo) return;
   estado.modo = b.dataset.modo;
   for (const m of document.querySelectorAll('[data-modo]')) m.setAttribute('aria-pressed', m === b);
-  estado.apagados.clear();
+  estado.elegidos.clear();
   ponerFiltros();
   ponerLista();
 });
@@ -602,43 +606,14 @@ if (basmalaLectura >= 0 && !CAPA_RAICES) {
 ponerFiltros();
 ponerLista();
 
-// ---- el trazado: los caminos uno tras otro, por su casilla de partida en el orden de lectura (cada fila de derecha a
-// izquierda, de arriba abajo), sobre las letras ya escritas
-const paso = document.getElementById('paso'), play = document.getElementById('play');
-// en el móvil la barra del trazado va al índice y se va con la página: fija arriba queda solo la tablilla
+// ---- la barra de la tablilla: «Caminos», todos a la vez; sin él, solo las letras y lo que se elige o se señala
 const barra = document.querySelector('.trazado');
+// en el móvil la barra va al índice y se va con la página: fija arriba queda solo la tablilla
 const colocarBarra = () => movil.matches ? document.querySelector('.indice').prepend(barra) : document.getElementById('globo').before(barra);
 movil.addEventListener('change', colocarBarra);
 colocarBarra();
-const enOrden = [...nombres].sort((a, b) => a.camino[0][0] - b.camino[0][0] || b.camino[0][1] - a.camino[0][1] || a.n - b.n);
-paso.max = enOrden.length;
-function trazar(k) {
-  paso.value = k;
-  enOrden.forEach((x, i) => {
-    trazo[x.n].classList.toggle('futuro', i >= k);
-    trazo[x.n].classList.toggle('ultimo', i === k - 1 && k < enOrden.length);
-  });
-  document.getElementById('paso-txt').innerHTML = k === 0 ? 'ningún camino'
-    : k < enOrden.length ? `${k} · ${enOrden[k - 1].tr}` : `${k} Nombres`;
-}
-let reloj = null;
-function parar() {
-  clearInterval(reloj);
-  reloj = null;
-  play.textContent = '▶';
-  play.setAttribute('aria-label', 'Trazar los Nombres uno tras otro');
-}
-play.addEventListener('click', () => {
-  if (reloj) return parar();
-  if (+paso.value >= nombres.length) trazar(0);
-  play.textContent = '❚❚';
-  play.setAttribute('aria-label', 'Pausa');
-  reloj = setInterval(() => { trazar(+paso.value + 1); if (+paso.value >= nombres.length) parar(); }, 300);
-});
-paso.addEventListener('input', () => { parar(); trazar(+paso.value); });
 const solo = document.getElementById('solo');
-solo.addEventListener('click', () => solo.setAttribute('aria-pressed', svg.classList.toggle('solo-letras')));
-trazar(nombres.length);
+solo.addEventListener('click', () => { estado.caminos = !estado.caminos; solo.setAttribute('aria-pressed', estado.caminos); aplicarFiltros(); });
 
 // lo que el enlace pide dejar fijo al abrir
 if (porN[Q.get('n')]) fijar({ns: [+Q.get('n')]});

@@ -133,11 +133,9 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 /* el elegido, en su color pleno y más grueso, para que sus ecos a trazos no se confundan con él */
 .enfoque .nombre.activo { opacity: 1; mix-blend-mode: normal; filter: drop-shadow(0 0 2.5px var(--c)); }
 .enfoque .nombre.activo line { stroke-width: 9; }
-.nombre.apagado, .nombre.futuro { display: none; }
+.nombre.apagado { display: none; }
 /* solo letras: los caminos aparecen al pasar por una casilla o por un Nombre (y el que se traza, en la animación) */
-.solo-letras .nombre:not(.activo):not(.ultimo) { display: none; }
-.nombre.ultimo { opacity: 1; }
-.nombre.ultimo line { stroke-width: 7.5; }
+.solo-letras .nombre:not(.activo) { display: none; }
 .ecos { opacity: .72; }  /* los ecos, tenues: se leen ahí, pero no son su camino */
 .ecos polyline { fill: none; stroke: var(--c); stroke-width: 3.6; stroke-dasharray: 7 6; stroke-linecap: round; stroke-linejoin: round; }
 .ecos circle { fill: var(--hoja); stroke: var(--c); stroke-width: 2; }
@@ -157,18 +155,12 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 
 .casillas rect { fill: transparent; cursor: pointer; }
 
-.trazado { display: flex; align-items: center; gap: .6rem; padding: .3rem .3rem .35rem; color: var(--tinta-2); font-size: .85rem; }
-.trazado input { flex: 1; min-width: 0; height: 1.8rem; margin: 0; accent-color: var(--rojo); }
-#play {
-  flex: none; width: 2.3rem; height: 2.3rem; border-radius: 50%; border: 1px solid var(--regla);
-  background: var(--hoja); color: var(--rojo); font-size: .85rem; cursor: pointer;
-}
+.trazado { display: flex; align-items: center; justify-content: flex-end; gap: .6rem; padding: .3rem .3rem .35rem; color: var(--tinta-2); font-size: .85rem; }
 #solo, #vuelta {
   flex: none; font: inherit; font-size: .85rem; border: 1px solid var(--regla); border-radius: 999px;
   padding: .2rem .7rem .25rem; background: var(--hoja); color: var(--tinta-2); cursor: pointer;
 }
 #solo[aria-pressed=true] { background: var(--tinta); border-color: var(--tinta); color: var(--hoja); }
-#paso-txt { flex: 0 1 42%; font-style: italic; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .globo {
   position: absolute; pointer-events: none; transform: translate(-50%, calc(-100% - 6px));
   background: var(--tinta); color: var(--hoja); font-size: .85rem; line-height: 1.3;
@@ -294,7 +286,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 .lista .aviso { padding: .55rem .9rem; font-size: .88rem; font-style: italic; line-height: 1.35; color: var(--tinta-2);
   border-bottom: 1px solid var(--linea); }
 .fila.fijo { background: var(--fijo); box-shadow: inset 3px 0 0 var(--c); }
-#play:focus-visible, #solo:focus-visible, #vuelta:focus-visible, .trazado input:focus-visible, .fila:focus-visible, .chip:focus-visible, .cruce:focus-visible, .titulo:focus-visible, summary.cabeza:focus-visible,
+#solo:focus-visible, #vuelta:focus-visible, .fila:focus-visible, .chip:focus-visible, .cruce:focus-visible, .titulo:focus-visible, summary.cabeza:focus-visible,
 .modos button:focus-visible, .enlace:focus-visible, .asa button:focus-visible, .tema:focus-visible { outline: 2px solid var(--rojo); outline-offset: -2px; }
 
 .sello polyline { fill: none; stroke: var(--c); stroke-width: 2.2; stroke-linejoin: round; stroke-linecap: round; }
@@ -309,7 +301,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 /* con cursor: lo que está debajo se resalta */
 @media (hover: hover) {
   .casillas rect:hover { fill: color-mix(in srgb, var(--rojo) 7%, transparent); stroke: var(--rojo); stroke-width: 1; }
-  button.fila:hover, .titulo:hover, summary.cabeza:hover, .cruce:hover, #play:hover, #solo[aria-pressed=false]:hover, #vuelta:hover, .tema:hover,
+  button.fila:hover, .titulo:hover, summary.cabeza:hover, .cruce:hover, #solo[aria-pressed=false]:hover, #vuelta:hover, .tema:hover,
   .tablillas a:not([aria-current]):hover { background: var(--realce); }
   .tablillas .hermanas a:not([aria-current]):hover { border-radius: 999px; }
 }
@@ -348,7 +340,6 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
   .enfoque .nombre.activo line { stroke-width: 8; }
   .letras text { font-size: 29px; stroke-width: 4.5px; }
   .trazado { gap: .8rem; padding: .5rem .8rem .2rem; font-size: .95rem; }
-  #paso-txt { flex: none; width: 15rem; }
   .indice { position: sticky; top: 1rem; height: calc(100vh - 2rem); padding: 0; gap: .8rem; }
   .modos { display: flex; align-self: flex-start; }
   .modos button { font-size: .9rem; padding: .15rem .9rem .2rem; }
