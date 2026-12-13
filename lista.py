@@ -14,7 +14,7 @@ import formas   # arte/formas.py: el patrón de cada Nombre
 APENDICE_G = os.path.join(AQUI, '..', '..', '05. Nomina Dei - Los Nombres divinos y los siete planetas', '02_libro',
                           '17_Apendice_G_Raices.md')
 PLANETAS = ['Saturno', 'Júpiter', 'Marte', 'Sol', 'Venus', 'Mercurio', 'Luna']       # el orden caldeo
-ELEMENTOS = ['fuego', 'aire', 'agua', 'tierra']                                     # el del capítulo 4, §2
+ELEMENTOS = ['fuego', 'aire', 'agua', 'tierra']                                     # el del capítulo 5, §2
 ROMANOS = {r: i for i, r in enumerate('I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII XIX XX XXI XXII'.split(), 1)}
 
 
@@ -359,9 +359,9 @@ def construir(P, T):
              'del sitio de estudio del Corán (Corpus Árabe Coránico), marcadas. En <i>al-Muhaymin</i> el apéndice dice '
              '<span lang="ar">أ م ن</span> y el sitio, <span lang="ar">ه م ن</span>: se sigue al apéndice.', 'grupos': raiz},
             forma(P, R)[0],
-            {'id': 'planeta', 'titulo': 'Planeta', 'nota': 'El reparto de <i>Nomina Dei</i> (capítulo 4, §1, del libro).',
+            {'id': 'planeta', 'titulo': 'Planeta', 'nota': 'El reparto de <i>Nomina Dei</i> (capítulo 5, §1, del libro).',
              'grupos': [grupo(p, pl[p]) for p in PLANETAS] + [grupo('Sin planeta', pl.get(None, []))]},
-            {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento de cada Nombre (capítulo 4, §2, del libro): el que '
+            {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento de cada Nombre (capítulo 5, §2, del libro): el que '
              'predomina en sus letras, según el reparto de al-Būnī; si empatan, el de sus cualidades; y si también empatan, '
              'el de su sentido.',
              'grupos': [grupo(e.capitalize(), el[e]) for e in ELEMENTOS]},

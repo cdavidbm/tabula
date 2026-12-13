@@ -116,9 +116,10 @@ def aleyas(t):
 def capitulos(t, ids):
     def una(n, sec=''):
         return f'{n}' if f'{int(n):02d}' not in ids else f'<a class="cap" href="{int(n):02d}.html{sec}">{n}</a>'
-    t = re.sub(r'(capítulo )(\d{1,2})(, §§?(\d+))?',
+    # no parte un número mayor («capítulo 198») ni enlaza el de otra obra, cuyo título en cursiva sigue tras «de»
+    t = re.sub(r'(capítulo )(\d{1,2})(?!\d)(?! de (?:las |la |los |el )?$)(, §§?(\d+))?',
                lambda m: m[1] + una(m[2], f'#s{m[4]}' if m[4] else '') + (m[3] or ''), t)
-    return re.sub(r'(capítulos )(\d{1,2})( y | a )(\d{1,2})', lambda m: m[1] + una(m[2]) + m[3] + una(m[4]), t)
+    return re.sub(r'(capítulos )(\d{1,2})( y | a )(\d{1,2})(?!\d)', lambda m: m[1] + una(m[2]) + m[3] + una(m[4]), t)
 
 
 def arabe(t):
@@ -409,7 +410,7 @@ def pagina(pag, pags, por):
     for resto, que in (('footnote', 'una nota'), ('../diagramas/', 'una lámina')):
         if resto in h:
             raise SystemExit(f'libro: {i}: {que} sin convertir; ¿cambió la salida de pandoc?')
-    h = por_texto(h, ids)
+    h = por_texto(h, ids - {i})   # un capítulo no se enlaza a sí mismo: su «capítulo 2» es el de otra obra
     h = re.sub(r'<p>(<span lang="ar" dir="rtl">[^<]*</span>)</p>', r'<p class="ar-sola">\1</p>', h)
     usados |= {x for x in usados_nombres}
     po = por.get(i, {})

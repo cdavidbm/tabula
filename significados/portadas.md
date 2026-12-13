@@ -7,47 +7,47 @@
 gigante: ٣٦١
 entrada: Caben todos, y no sobra nada: ninguna casilla queda vacía.
 
-## 02
+## 03
 
 gigante: ١٥٦
 entrada: Una raíz árabe da una familia de formas, y la lista guarda familias enteras.
 
-## 03
+## 04
 
 gigante: البارئ
 entrada: Cada Nombre se escribe sobre lo que dejaron los anteriores, así que el orden decide la tablilla.
 
-## 04
+## 05
 
 gigante: ٧
-entrada: Todas se trazan con las reglas del capítulo 3.
+entrada: Todas se trazan con las reglas del capítulo 4.
 
-## 05
+## 06
 
 gigante: ٩٩
 entrada: La revelación dio un número y dejó el hueco.
 
-## 06
+## 07
 
 gigante: ا ل ل ه
 entrada: Una casilla por la que pasan seis Nombres no se parte en seis: cada uno la tiene entera.
 
-## 07
+## 08
 
 gigante: ن
 entrada: La escuela de Ibn al-ʿArabī habla de las «presencias» (ḥaḍarāt) de los Nombres: los grados en que cada uno se hace presente.
 
-## 08
+## 09
 
 gigante: جمال
 entrada: Si la tablilla supiera algo de los contrarios, los pondría juntos.
 
-## 09
+## 10
 
 gigante: ب
 entrada: El Libro entero se recoge, por grados, en un punto.
 
-## 10
+## 02
 
 gigante: حروف
 entrada: Están las veintiocho letras, todas, y ninguna lleva vocal.
@@ -105,7 +105,7 @@ entrada: Las casillas se cuentan como en las láminas: la fila de arriba abajo, 
 ## b
 
 gigante: ١٥٦
-entrada: Con él y con las reglas del capítulo 3, la tablilla se rehace a mano.
+entrada: Con él y con las reglas del capítulo 4, la tablilla se rehace a mano.
 
 ## c
 

@@ -216,7 +216,7 @@ for x in datos['nombres']:
     # las letras como se trazan, con su elemento; el texto que las lee solo cita letras del Nombre y nombra el que predomina
     x['elementos'] = [[l, DE[l]] for l in letras(x['ar'])]
     x['predomina'] = predomina(x)                  # el de sus letras (escalón 1), o None si empatan
-    x['elemento'], x['escalon'] = elemento_y_escalon(x)   # el que le da la regla de los tres escalones (capítulo 4, §2)
+    x['elemento'], x['escalon'] = elemento_y_escalon(x)   # el que le da la regla de los tres escalones (capítulo 5, §2)
     x['razon_elemento'] = SENTIDO[x['tr']]['razon'] if x['escalon'] == 'sentido' else ''
     assert let.strip(), f"nombres.md, {x['tr']}: falta «### Las letras»"
     x['letras_txt'] = html(let)
@@ -290,7 +290,7 @@ datos['lecturas'] = [
      'items': [arcano(*a) for a in arcanos]},
 ]
 
-# ---- lecturas del libro (2026-12-10): las esquinas y el centro (cap. 7), la Tabla y el Cálamo (cap. 9), las rimas del
+# ---- lecturas del libro (2026-12-10): las esquinas y el centro (cap. 8), la Tabla y el Cálamo (cap. 10), las rimas del
 # número y el 786 de la basmala (cap. 12), figuras de los sellos (cap. 15). Todo se calcula aquí; los asserts guardan que
 # los textos digan lo que dan los datos (las mismas cifras las comprueba scripts/verificar.py para el libro).
 LADO = D['lado']
@@ -353,7 +353,7 @@ ESQ = [('1·1', 'La primera que se lee', f"La ح de {i_('al-Ḥayy')}, el Vivien
         f"En el centro de la figura, el oído.")]
 for f, t, txt in ESQ:
     NOTAS[f] = f'<b>{t}.</b> {txt}'
-esquinas = {'titulo': 'Las esquinas y el centro', 'cap': 7,
+esquinas = {'titulo': 'Las esquinas y el centro', 'cap': 8,
             'texto': 'Las cuatro esquinas y la casilla del medio: dónde empieza y acaba la lectura, y dónde la cuenta.',
             'items': [it_libro(f'{f} · {t}', pasan_por(esq[f]), txt, esq[f]) for f, t, txt in ESQ]}
 
@@ -366,7 +366,7 @@ assert len(q512) == 1 and ntr['al-ʿĀlim'] in duenos[c512] and ntr['al-ʿĀlim'
 NOTAS['5·12'] = (f"<b>La Tabla y el Cálamo.</b> En esta ل se tocan la única lectura de <i>lawḥ</i>, tabla, y una de las siete "
                  f"de <i>qalam</i>, cálamo; pasa por ella {i_('al-ʿĀlim')}, el Conocedor.")
 raiz = lambda r, t: f'<a class="enlace" href="?t=raices&r={r}">{t}</a>'
-tabla_calamo = {'titulo': 'La Tabla y el Cálamo', 'cap': 9,
+tabla_calamo = {'titulo': 'La Tabla y el Cálamo', 'cap': 10,
                 'texto': 'La Tabla Preservada y el Cálamo, que escribe en ella lo decretado, leídos en las letras de la tablilla.',
                 'items': [it_libro('<i>lawḥ</i>, la tabla', sorted({n for p in lwh[0] for n in duenos[p]}, key=lambda n: por[n]['tr']), 'una sola vez, en línea '
                                    'recta: 5·12, 6·12, 7·12', traza=lwh[0], largo='<p>' + raiz('لوح', 'La raíz l-w-ḥ en la capa de raíces') + '.</p>'),
@@ -473,7 +473,7 @@ sellos_lect = {'titulo': 'Figuras de los sellos', 'cap': 15,
                                   'el que levanta a los muertos y el que recompone los huesos rotos'),
                          it_libro('El Preservador y el Uno', [ntr['al-Ḥāfiẓ'], ntr['al-Wāḥid']], 'el mismo sello')]}
 
-# kun, kawn y huwa (cap. 10, §6): las palabras de las letras de Ibn ʿArabī, leídas en la tablilla; la alif, la que más sale
+# kun, kawn y huwa (cap. 2, §6): las palabras de las letras de Ibn ʿArabī, leídas en la tablilla; la alif, la que más sale
 kun, kawn, huwa = leer_en('كن'), leer_en('كون'), leer_en('هو')
 nun_kun = kun[0][-1]
 assert len(kun) == 3 and all(l[-1] == nun_kun for l in kun) and duenos[nun_kun] == [ntr['al-Mubīn']] and len(kawn) == 1
@@ -484,7 +484,7 @@ NOTAS[coord(nun_kun)] = (f"<b>La nūn de <i>kun</i>.</b> Las tres lecturas de <i
                          f"{i_('al-Mubīn')}, {por[ntr['al-Mubīn']]['glosa']}.")
 NOTAS[coord(h_allah[0][0])] = (f"<b>La ه de <i>huwa</i>.</b> Desde esta ه de {i_('Allāh')} se lee <i>huwa</i>, «Él», hacia "
                                f"la و del Dios Único.")
-kun_lect = {'titulo': 'Kun, kawn y huwa', 'cap': 10,
+kun_lect = {'titulo': 'Kun, kawn y huwa', 'cap': 2,
             'texto': ('Palabras de la ciencia de las letras de Ibn ʿArabī leídas en las casillas de la tablilla: <i>kun</i>, la '
                       'orden creadora, «¡sé!»; <i>kawn</i>, el ser que resulta de ella, y <i>huwa</i>, «Él», hecho de la ه y '
                       'la و. En tablillas con las mismas letras barajadas salen tantas veces como aquí. La alif, «raíz '
@@ -536,7 +536,7 @@ semana_lect = {'titulo': 'La semana', 'cap': 16,
                'items': [it_oracion(SEM.ORACION[k]) for k in ['apertura'] + [f'{m}-{d}' for d in SEM.DIAS for m in ('vispera', 'manana')]]}
 assert len(semana_lect['items']) == 15 and (v_[0], v_[1], pl_[0]) == (20, 47, 6)
 
-# las Futūḥāt de Ibn ʿArabī (caps. 9, §7; 10, §4; 17, §7): las letras del capítulo 2 (datos/letras_futuhat.json, de
+# las Futūḥāt de Ibn ʿArabī (caps. 10, §7; 2, §4; 17, §7): las letras del capítulo 2 (datos/letras_futuhat.json, de
 # investigacion/futuhat/letras.py) y el registro claro del 22. Un ítem con `celdas` enciende esas casillas, sin Nombres.
 FU = json.load(open(os.path.join(AQUI, '..', 'datos', 'letras_futuhat.json'), encoding='utf-8'))['letras']
 mayor_fu = lambda l: (FU[l]['elementos'] or [None])[0]
@@ -559,7 +559,7 @@ N_ALIF = ['Allāh', 'al-Mubdiʾ', 'al-Bāʿiṯ', 'al-Wāsiʿ', 'al-Ḥāfiẓ',
           'al-Raqīb', 'al-Mubīn', 'al-Ḥaqq']           # Fut. I 65 (Marconi, 2022): el Nombre, los de los actos y los de la esencia
 N_HAMZA = ['al-Qahhār', 'al-Qāhir', 'al-Muqtadir', 'al-Qawiyy', 'al-Qādir']   # I 66: además de los de la alif, la wāw y la yāʾ
 assert all(t in ntr for t in N_ALIF + N_HAMZA)
-letras_fut = {'titulo': 'Las letras en las Futūḥāt', 'cap': 10,
+letras_fut = {'titulo': 'Las letras en las Futūḥāt', 'cap': 2,
               'texto': ('El capítulo 2 de <i>al-Futūḥāt al-makkiyya</i>, el de las letras, las reparte en cuatro rangos por el '
                         'número de esferas de que procede cada una: siete, las de la Presencia divina; ocho, las del hombre; '
                         'nueve, las de los genios; diez, las de los ángeles. Las tres de la Presencia divina, <bdi lang="ar">ا ز ل</bdi>, '
@@ -599,7 +599,7 @@ elem_fut = {'titulo': 'Los elementos en las Futūḥāt', 'cap': 17,
                 it_libro('Donde coinciden', [], f'{len(coinc)} casillas tienen el mismo elemento en los dos repartos') | {'celdas': coinc},
                 it_libro('Los que conservan su elemento', conserva, 'el elemento que predomina en sus letras es el mismo en '
                          'los dos repartos')]}
-registro = {'titulo': 'El registro claro', 'cap': 9,
+registro = {'titulo': 'El registro claro', 'cap': 10,
             'texto': ('En el capítulo 22 de las <i>Futūḥāt</i>, Ibn ʿArabī ordena las ciencias del mundo creado en diecinueve '
                       'moradas, y pone las letras de la basmala, que ciñen la tablilla, entre sus correspondencias, con los '
                       'diecinueve guardianes del Fuego y los doce signos y los siete astros. La morada que las reúne «es la que '
@@ -635,7 +635,7 @@ CLASE_TXT = {'común': 'una de las seis comunes', 'de la apertura': 'una de las 
              'ni común ni de la apertura': ''}
 PUNTOS_TXT = ['sin punto', 'con un punto', 'con dos puntos', 'con tres puntos']
 cel_de = lambda l: celdas_si(lambda x: x == l)
-alfabeto_lect = {'titulo': 'El alfabeto', 'cap': 10,
+alfabeto_lect = {'titulo': 'El alfabeto', 'cap': 2,
                  'texto': ('Las veintiocho letras de la tablilla, en el orden en que salen de la boca, de la garganta a los '
                            'labios, como las recorre el capítulo 2 de las <i>Futūḥāt</i>: cada una con sus casillas encendidas. '
                            'La hamza no tiene casilla propia: la tablilla la escribe por su soporte.'),
@@ -647,7 +647,7 @@ assert len(alfabeto_lect['items']) == 28 and sum(len(i['celdas']) for i in alfab
 it_mundo = [it_libro(f'{m[0].upper() + m[1:]}', [], f'{ar_(list(ls))}: {len(c)} casillas') | {'celdas': c}
             for m, ls in ALF.MUNDOS if (c := celdas_si(lambda x, ls=ls: x in ls))]
 con_p = celdas_si(lambda x: x in ALF.PUNTOS)
-mundos_lect = {'titulo': 'Los mundos y las clases', 'cap': 10,
+mundos_lect = {'titulo': 'Los mundos y las clases', 'cap': 2,
                'texto': ('Para Ibn ʿArabī las letras son «una comunidad» con sus mundos y sus clases (<i>Futūḥāt</i>, I 58). '
                          'Los mundos siguen al punto de articulación; la wāw y la yāʾ se cuentan en el de sus consonantes, '
                          'porque la tablilla no lleva vocales. Las clases van de las seis comunes, que no abren ni cierran '
@@ -671,7 +671,7 @@ def it_aliento(x):
                                                               '; la hamza no tiene casilla propia')) | {'celdas': cel_de(x['letra'])}
 
 
-aliento_lect = {'titulo': 'El Aliento del Misericordioso', 'cap': 10,
+aliento_lect = {'titulo': 'El Aliento del Misericordioso', 'cap': 2,
                 'texto': ('En el capítulo 198 de las <i>Futūḥāt</i>, cada letra sale del Aliento del Misericordioso con un '
                           'Nombre que se orienta a producirla y un grado del cosmos: del Cálamo y la Tabla al hombre, de la '
                           'garganta a los labios. Cada una, con sus casillas y su Nombre.'),
@@ -691,7 +691,7 @@ def ficha_letra(l):
 
 LETRAS = {l: ficha_letra(l) for l in ORD_AB}
 
-CAPS = {'Los encuentros': 7, 'Las parejas': 8, 'Los parientes por el número': 12, 'Los ecos': 12, 'El cielo': 16, 'Los arcanos': 16}
+CAPS = {'Los encuentros': 8, 'Las parejas': 9, 'Los parientes por el número': 12, 'Los ecos': 12, 'El cielo': 16, 'Los arcanos': 16}
 for s in datos['lecturas']:
     s['cap'] = CAPS[s['titulo']]
 por_titulo = {s['titulo']: s for s in datos['lecturas'] + [esquinas, tabla_calamo, rimas, basmala, sellos_lect, kun_lect, semana_lect,
