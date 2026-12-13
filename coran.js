@@ -1,5 +1,5 @@
 // Dónde dice el Corán cada Nombre (CORAN, en datos.js; de ../datos/coran_nombres.json): el bloque «En el Corán» de su
-// tarjeta, en la tablilla (tabla.js) y en la lista (nombres.js). Las aleyas, su raíz, su cuadrado mágico y su cúfico
+// tarjeta, en la tablilla (tabla.js). Las aleyas, su raíz, su cuadrado mágico y su cúfico
 // enlazan al sitio de estudio del Corán, que los tiene para cada Nombre.
 'use strict';
 function enElCoran(tr) {

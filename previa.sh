@@ -22,4 +22,4 @@ commit=$(TZ=UTC GIT_AUTHOR_NAME=$QUIEN GIT_AUTHOR_EMAIL=$CORREO GIT_COMMITTER_NA
   git commit-tree "$arbol" -p refs/publica/main -m "Tabula Nominum, vista previa, $(date -u +%F)")
 git push -q "$PUBLICO" "$commit:refs/heads/main"
 git update-ref refs/publica/main "$commit"
-echo "Vista previa: https://cdavidbm.github.io/tabula/previa/nombres.html"
+echo "Vista previa: https://cdavidbm.github.io/tabula/previa/"

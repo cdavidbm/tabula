@@ -34,7 +34,7 @@ const portada = $('.portada'), avance = $('#avance');
 function alDesplazar() {
   const max = document.documentElement.scrollHeight - innerHeight;
   avance.style.width = (max > 0 ? 100 * scrollY / max : 0) + '%';
-  document.body.classList.toggle('leyendo', scrollY > (portada ? portada.offsetHeight * .55 : 0));
+  document.body.classList.toggle('leyendo', scrollY > (portada ? portada.offsetHeight * .55 : -1));
 }
 
 /* ── Los párrafos entran con un fundido ── */

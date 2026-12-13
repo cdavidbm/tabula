@@ -421,7 +421,7 @@ def portada_libro(pags, por):
     return (cabeza('El libro') + '<body class="pagina-libro portada-libro">\n' + barra('Tabula Nominum') +
             f'<header class="portada tapa-libro">{escena_}<div class="titulos"><p class="num">Tabula Nominum</p><h1>La tabla de los Nombres de Dios</h1>'
             f'<div class="filete"></div><p class="entr">Cuaderno de estudio</p><p class="botones"><a class="empezar" href="01.html">Empezar a leer</a>'
-            f'<a class="a-tablilla" href="../index.html">La tablilla</a></p></div></header>'
+            f'<a class="a-tablilla" href="../index.html">La tablilla</a><a class="a-tablilla" href="datos.html">Algunos datos</a></p></div></header>'
             f'<main class="texto indice-libro" id="texto">{"".join(cuerpo)}</main>\n' + comun(pags, None, datos) + '</body>\n</html>\n')
 
 
@@ -459,6 +459,16 @@ def fichas():
     return out
 
 
+def pagina_datos(pags):
+    """Algunos datos: las cifras (con las letras) y las curiosidades, que pinta datos.js con ../lista.js (de lista.py)."""
+    return (cabeza('Algunos datos').replace('</head>', '<link rel="stylesheet" href="datos.css">\n</head>') +
+            '<body class="pagina-libro pagina-datos">\n' + barra('Algunos datos') +
+            '<main><header class="cab-datos"><p class="rub">Tabula Nominum</p><h1>Algunos datos</h1><div class="filete"></div>'
+            '<p class="entr">Las cifras de la tablilla, sus letras y algunas curiosidades.</p>'
+            '<nav class="vistas" id="vistas" aria-label="Los datos"></nav></header><div class="listado" id="listado" aria-live="polite"></div></main>\n' +
+            comun(pags, None, {'tablillas': {}, 'nombres': {}}) + '<script src="../lista.js"></script>\n<script src="datos.js"></script>\n</body>\n</html>\n')
+
+
 def main():
     os.makedirs(SAL, exist_ok=True)
     json.dump(fichas(), open(os.path.join(SAL, 'fichas.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
@@ -472,6 +482,7 @@ def main():
         open(os.path.join(SAL, p[0] + '.html'), 'w', encoding='utf-8').write(pagina(p, pags, por))
         hechas.append(p[0])
     open(os.path.join(SAL, 'index.html'), 'w', encoding='utf-8').write(portada_libro(pags, por))
+    open(os.path.join(SAL, 'datos.html'), 'w', encoding='utf-8').write(pagina_datos(pags))
     for f in os.listdir(SAL):   # lo que ya no es una página del libro
         if re.fullmatch(r'(\d\d|[a-z])\.html', f) and f[:-5] not in hechas:
             os.remove(os.path.join(SAL, f))

@@ -3,7 +3,7 @@
 #   python3 arte/prueba_raices.py
 import json, os, re, sys, tempfile, subprocess, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from prueba_nombres import libre, abrir, AQUI
+from prueba_datos import libre, abrir, AQUI
 
 
 def datos():

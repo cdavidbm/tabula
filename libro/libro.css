@@ -37,6 +37,7 @@ button { font: inherit; }
   padding: 0 max(12px, env(safe-area-inset-right)) 0 max(12px, env(safe-area-inset-left)); transition: background .3s, box-shadow .3s; }
 .leyendo .barra { background: color-mix(in srgb, var(--papel) 92%, transparent); box-shadow: 0 1px 0 var(--regla);
   -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px); }
+.barra [hidden] { display: none; }   /* la voz solo donde hay texto que leer: .redondo no debe pisar el hidden */
 .barra .ind, .barra .donde, .barra .voz { opacity: 0; visibility: hidden; transition: opacity .3s, visibility 0s .3s; }
 .leyendo .barra .ind, .leyendo .barra .donde, .leyendo .barra .voz { opacity: 1; visibility: visible; transition: opacity .3s; }
 .donde { flex: 1; min-width: 0; font-size: .92rem; color: var(--tinta-2); font-variant: small-caps; letter-spacing: .06em; white-space: nowrap;

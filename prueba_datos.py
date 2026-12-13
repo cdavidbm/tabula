@@ -1,5 +1,5 @@
-# Prueba de arte/nombres.html («Algunos datos») en Chrome sin cabeza: cada vista carga sin errores de consola, con sus
-# apartados, y no repite ningún id. Uso: python3 arte/prueba_nombres.py [vista …]   (sin argumentos, las tres)
+# Prueba de arte/libro/datos.html («Algunos datos», en el libro) en Chrome sin cabeza: cada vista carga sin errores de
+# consola, con sus apartados, y no repite ningún id. Uso: python3 arte/prueba_datos.py [vista …]   (sin argumentos, las dos)
 import collections, json, os, re, socket, subprocess, sys, tempfile, time
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
@@ -24,7 +24,7 @@ def lista():
 
 def vistas():
     # los sistemas de lista.js se leen en la tablilla («Lecturas» de index.html), y cada Nombre en su ficha
-    return ['letras', 'cifras', 'curiosidades']
+    return ['cifras', 'curiosidades']
 
 
 def plegables(v):
@@ -33,14 +33,14 @@ def plegables(v):
     if v == 'curiosidades':
         return len(L['curiosidades'])
     if v == 'cifras':
-        return len(L['cifras'])
+        return len(L['cifras']) + 1   # y «Las letras», el primero
     s = next((x for x in L['sistemas'] if x['id'] == v), None)
     return sum(1 for g in s['grupos'] if g['titulo']) if s else 0
 
 
 # lo que el volcado del DOM no ve: en una pantalla de 320 px, ninguna cifra de barra partida en dos líneas
 SONDA = """<!DOCTYPE html><html><head><meta charset="utf-8"></head><body>
-<iframe id="a" src="nombres.html?s=cifras" width="320" height="3000"></iframe><pre id="o"></pre>
+<iframe id="a" src="libro/datos.html?s=cifras" width="320" height="3000"></iframe><pre id="o"></pre>
 <script>setTimeout(() => {
   const A = document.getElementById('a').contentWindow.document, alturas = [];
   for (const d of A.querySelectorAll('details.cifras')) {
@@ -61,8 +61,8 @@ def sonda(puerto, perfil):
     finally:
         os.remove(f)
     m = re.search(r'sonda partidas=(\d+) de (\d+) visibles=(\d+)', dom)
-    bien = bool(m) and m.group(1) == '0' and int(m.group(2)) > 100 and int(m.group(3)) == len(lista()['cifras']) and not errores
-    print(f"{'ok ' if bien else 'MAL'} {m.group(0) if m else 'la sonda no respondió'} (esperadas: 0 partidas, {len(lista()['cifras'])} visibles)")
+    bien = bool(m) and m.group(1) == '0' and int(m.group(2)) > 100 and int(m.group(3)) == plegables('cifras') and not errores
+    print(f"{'ok ' if bien else 'MAL'} {m.group(0) if m else 'la sonda no respondió'} (esperadas: 0 partidas, {plegables('cifras')} visibles)")
     return bien
 
 
@@ -74,25 +74,24 @@ def main(pedidas):
         time.sleep(1)
         with tempfile.TemporaryDirectory() as perfil:
             for v in pedidas:
-                dom, errores = abrir(f'http://127.0.0.1:{puerto}/nombres.html?s={v}', perfil)
+                dom, errores = abrir(f'http://127.0.0.1:{puerto}/libro/datos.html?s={v}', perfil)
                 ids = [i for i, k in collections.Counter(re.findall(r'\sid="([^"]+)"', dom)).items() if k > 1]
                 n = len(re.findall(r'class="entrada[ "]', dom))
                 activo = re.search(r'aria-pressed="true"[^>]*data-vista="([^"]+)"|data-vista="([^"]+)"[^>]*aria-pressed="true"', dom)
                 activo = activo and (activo.group(1) or activo.group(2))
                 minimo = 0
-                esperado = 'letras' if v == 'xyz' else v
+                esperado = 'cifras' if v in ('xyz', 'letras') else v
                 pl = len(re.findall(r'<details class="grupo[ "]', dom))
                 abiertos = len(re.findall(r'<details class="grupo[ "][^>]*\sopen', dom))
                 bien = (not errores and not ids and n >= minimo and activo == esperado
                         and pl == plegables(esperado) and abiertos == 0)
-                if v == 'letras':   # una cifra en cada barra (28 por gráfico) y la tabla por elementos, con su subtotal
-                    cifras, sub = len(re.findall(r'class="cifra"', dom)), len(re.findall(r'class="subtotal"', dom))
-                    bien = bien and cifras == 56 and sub == 4
-                    print(f'    letras: {cifras} cifras en las barras, {sub} subtotales por elemento')
                 if v == 'cifras':   # una cifra en cada barra de cada gráfico, y los Nombres de las frases enlazados
-                    barras = sum(len(b['filas']) for c in lista()['cifras'] for b in c['barras'])
-                    cifras, enl = len(re.findall(r'class="cifra"', dom)), len(re.findall(r'href="index\.html\?n=\d+"', dom))
-                    bien = bien and cifras == barras and enl >= 20
+                    # una cifra en cada barra: las de las letras (28 por gráfico, dos) y las de cada apartado; la tabla
+                    # por elementos, con su subtotal; y los Nombres de las frases, enlazados a la tablilla
+                    barras = 56 + sum(len(b['filas']) for c in lista()['cifras'] for b in c['barras'])
+                    cifras, enl = len(re.findall(r'class="cifra"', dom)), len(re.findall(r'href="\.\./index\.html\?n=\d+"', dom))
+                    sub = len(re.findall(r'class="subtotal"', dom))
+                    bien = bien and cifras == barras and enl >= 20 and sub == 4
                     print(f'    cifras: {cifras} de {barras} barras con su cifra, {enl} Nombres enlazados')
                 print(f"{'ok ' if bien else 'MAL'} {v}: {n} Nombres, {pl} plegables ({abiertos} abiertos), vista {activo}, ids repetidos {ids[:3]}, errores {errores[:2]}")
                 if not bien:
@@ -106,4 +105,4 @@ def main(pedidas):
 
 
 if __name__ == '__main__':
-    sys.exit(0 if main(sys.argv[1:] or vistas() + ['xyz']) else 1)
+    sys.exit(0 if main(sys.argv[1:] or vistas() + ['xyz', 'letras']) else 1)

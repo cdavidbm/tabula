@@ -6,7 +6,7 @@ import os, re, subprocess, sys, tempfile, time
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, AQUI)
-from prueba_nombres import libre   # noqa: E402
+from prueba_datos import libre   # noqa: E402
 
 SONDA = """<!DOCTYPE html><html><head><meta charset="utf-8"></head><body>
 <iframe id="f" src="libro/PAGINA.html" width="390" height="844"></iframe><pre id="o"></pre>
@@ -15,6 +15,8 @@ const f = document.getElementById('f'), out = [], espera = ms => new Promise(r =
 f.addEventListener('load', async () => {
   const W = f.contentWindow, D = W.document, errores = [];
   W.addEventListener('error', e => errores.push(e.message));
+  const vz = D.getElementById('voz');   // sin texto que leer, el botón de la voz no se ve
+  if (vz && vz.hidden && W.getComputedStyle(vz).display !== 'none') errores.push('la voz se ve sin texto');
   try {
     const escenas = [...D.querySelectorAll('.escena[data-tipo]')];
     let dibujadas = 0, cambian = 0; const quietas = [];

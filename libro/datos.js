@@ -1,22 +1,7 @@
-// Algunos datos de la tablilla (nombres.html): las letras, las cifras y las curiosidades, de LISTA (lista.js, de
-// lista.py). ?s=<vista> elige cuál; los Nombres que se citan llevan a su ficha en la tablilla.
+// Algunos datos (libro/datos.html, la hace libro.py): las cifras (con las letras) y las curiosidades, de LISTA (../lista.js,
+// de lista.py). ?s=<vista> elige cuál; los Nombres que se citan llevan a su ficha en la tablilla. El tema y esc(), libro.js.
 'use strict';
 
-// el tema claro u oscuro, como en index.html
-const botonTema = document.getElementById('tema');
-function ponerTema(t) {
-  document.documentElement.dataset.tema = t;
-  botonTema.setAttribute('aria-pressed', t === 'oscuro');
-  botonTema.textContent = t === 'oscuro' ? '☀' : '☾';
-}
-ponerTema(document.documentElement.dataset.tema === 'oscuro' ? 'oscuro' : 'claro');
-botonTema.addEventListener('click', () => {
-  const t = document.documentElement.dataset.tema === 'oscuro' ? 'claro' : 'oscuro';
-  ponerTema(t);
-  try { localStorage.setItem('tema', t); } catch (e) {}
-});
-
-const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]);
 
 // un gráfico de barras: las filas [etiqueta, cuenta] en su orden, cada barra con su cifra; la escala, la del gráfico.
 // Con `ar`, las etiquetas son letras árabes (las letras); si no, texto (las cifras)
@@ -26,7 +11,7 @@ function barras(titulo, filas, total, ar = false) {
     const pc = (100 * k / total).toLocaleString('es', {maximumFractionDigits: 1});
     return `<div class="fila-letra" title="${esc(e)} · ${k} de ${total} (${pc} %)">` +
       (ar ? `<span class="letra" lang="ar">${e}</span>` : `<span class="etiqueta">${esc(e)}</span>`) +
-      `<span class="pista"><span class="barra" style="width: ${(86 * k / max).toFixed(1)}%"></span>` +
+      `<span class="pista"><span class="tira" style="width: ${(86 * k / max).toFixed(1)}%"></span>` +
       `<span class="cifra">${k}</span></span></div>`;
   }).join('');
   return `<figure class="grafico${ar ? '' : ' con-etiquetas'}"><figcaption>${titulo}</figcaption>${html}</figure>`;
@@ -63,7 +48,8 @@ function letras() {
 }
 // las cifras: un apartado plegable por tema, con su frase (de lista.py) y sus gráficos
 function cifras() {
-  return LISTA.cifras.map(c =>
+  return `<details class="grupo curiosidad cifras" name="cifras" id="ci-letras"><summary><h2>Las letras</h2></summary>${letras()}</details>` +
+    LISTA.cifras.map(c =>
     `<details class="grupo curiosidad cifras" name="cifras" id="ci-${c.id}"><summary><h2>${esc(c.titulo)}</h2></summary>` +
     `${c.texto}<div class="graficos">${c.barras.map(b => barras(b.titulo, b.filas, b.total)).join('')}</div></details>`).join('');
 }
@@ -74,7 +60,7 @@ function curiosidades() {
     `${c.texto}</details>`).join('');
 }
 
-const VISTAS = [['letras', 'Las letras', letras], ['cifras', 'Las cifras', cifras], ['curiosidades', 'Curiosidades', curiosidades]];
+const VISTAS = [['cifras', 'Las cifras', cifras], ['curiosidades', 'Curiosidades', curiosidades]];
 const nav = document.getElementById('vistas'), lista = document.getElementById('listado');
 nav.innerHTML = VISTAS.map(([id, t]) => `<button type="button" data-vista="${id}" aria-pressed="false">${esc(t)}</button>`).join('');
 
