@@ -86,7 +86,7 @@ function abrirNombre(tr, desde) {
     // lo corto, enseguida; la ficha entera (la de la tablilla) llega con fichas.json, que se pide una vez
     abrir(`<h3>${esc(tr)}</h3><div class="cab-n"><span class="sello" aria-hidden="true"></span><p class="ar" lang="ar" dir="rtl">${ar}</p></div>` +
       `<p>${glosa ? esc(glosa[0].toUpperCase() + glosa.slice(1)) + ' · ' : ''}vale ${valor} · ` +
-      `<a class="ir" href="../index.html?n=${n}">verlo en la tablilla →</a></p><div class="ficha-n"></div>`, desde);
+      `<a class="ir" href="../tablilla.html?n=${n}">verlo en la tablilla →</a></p><div class="ficha-n"></div>`, desde);
     cuerpo.dataset.tr = tr;
     pedirFichas().then(F => {
       const f = F && F[tr];
@@ -318,7 +318,7 @@ const VIVAS = {
     for (const id of d.ids) {
       const t = DATOS.tablillas[id], item = document.createElement('div');
       item.className = 'mini';
-      if (d.ids.length > 1) item.innerHTML = `<a class="tit" href="../index.html${id === 'principal' ? '' : '?t=' + id}">${esc(t.corto)} · ${t.lado} × ${t.lado}</a>`;
+      if (d.ids.length > 1) item.innerHTML = `<a class="tit" href="../tablilla.html${id === 'principal' ? '' : '?t=' + id}">${esc(t.corto)} · ${t.lado} × ${t.lado}</a>`;
       const fig = dibujar(id);
       if (id !== 'principal') for (const [n, [cam, color]] of Object.entries(t.nombres)) {
         const [x, y] = fig.c(...cam[0]);

@@ -167,7 +167,7 @@ def las_cifras(P, T):
     RZ = json.loads(rz[rz.index('=') + 1:rz.rindex(';')])
     N = sorted(P['nombres'], key=lambda x: x['n'])
     nb = {x['tr']: x for x in B['nombres']}
-    nom = lambda x: f'<a href="../index.html?n={x["n"]}"><i>{x["tr"]}</i></a>'   # su ficha en la tablilla (desde libro/datos.html)
+    nom = lambda x: f'<a href="../tablilla.html?n={x["n"]}"><i>{x["tr"]}</i></a>'   # su ficha en la tablilla (desde libro/datos.html)
     y = lambda xs: ', '.join(xs[:-1]) + ' y ' + xs[-1] if len(xs) > 1 else ''.join(xs)
     mil = lambda k: f'{k:,}'.replace(',', ' ') if k >= 10000 else str(k)
     dec = lambda f: (str(int(f)) if f == int(f) else f'{f:.1f}'.replace('.', ','))
@@ -317,7 +317,7 @@ def las_cifras(P, T):
         + f". {tam[0]} compuestos "
         f"quedan sin raíz. En la tablilla se leen además {sum(m)} de las {RZ['total']} raíces de tres letras del Corán: "
         f"{m[0]} letra a letra, {m[1]} más como se escriben y {m[2]} más como palabra "
-        f"(<a href=\"../index.html?t=raices\">la capa de raíces</a>).</p>",
+        f"(<a href=\"../tablilla.html?t=raices\">la capa de raíces</a>).</p>",
         'barras': [barra('Nombres por los que comparten su raíz', [['raíz propia', tam[1]]] +
                          [[f'la comparten {k}', tam[k]] for k in sorted(tam) if k > 1] + [['sin raíz', tam[0]]], 156),
                    barra('Raíces del Corán que se leen en la tablilla', [['letra a letra', m[0]], ['además, como se escribe', m[1]],

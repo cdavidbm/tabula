@@ -1,15 +1,16 @@
-# Prueba de la tablilla en escritorio (index.html, ventana de 1400 × 900) en Chrome sin cabeza: al pasar el ratón por la lista,
+# Prueba de la tablilla en escritorio (tablilla.html, ventana de 1400 × 900) en Chrome sin cabeza: al pasar el ratón por la lista,
 # la ficha cambia de Nombre pero la lista no se mueve (antes la ficha iba encima, crecía y la empujaba: la fila bajo el
 # cursor cambiaba y todo titilaba). La ficha va debajo de la lista. Y los caminos: sin el trazado paso a paso (play), la
 # tablilla empieza solo con las letras; «Caminos» los muestra todos, y un filtro elegido (un color, una familia) solo los suyos.
-# Y la línea «En los Awrād» de la ficha abre su oración en la lectura «La semana».
+# Y la línea «En los Awrād» de la ficha abre su oración en la lectura «La semana». La raíz del sitio (index.html) lleva al
+# libro, y una dirección vieja de la tablilla (index.html?n=…), a tablilla.html.
 #   python3 arte/prueba_tablilla.py
 import os, re, subprocess, sys, tempfile, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from prueba_datos import libre, abrir, AQUI
 
 SONDA = """<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0">
-<iframe id="f" src="index.html" width="1400" height="900" style="border:0"></iframe><pre id="o"></pre>
+<iframe id="f" src="tablilla.html" width="1400" height="900" style="border:0"></iframe><pre id="o"></pre>
 <script>
 const f = document.getElementById('f'), out = [], espera = ms => new Promise(r => setTimeout(r, ms));
 f.addEventListener('load', async () => {
@@ -77,8 +78,11 @@ def main():
             r = subprocess.run(['google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox', f'--user-data-dir={perfil}',
                                 '--window-size=1400,1000', '--virtual-time-budget=15000', '--dump-dom',
                                 f'http://127.0.0.1:{puerto}/_sonda_tablilla.html'], capture_output=True, text=True, timeout=120)
+            # la raíz del sitio lleva al libro; una dirección vieja de la tablilla (index.html?n=…), a la tablilla
+            raiz, vieja = (abrir(f'http://127.0.0.1:{puerto}/{q}', perfil)[0] for q in ('', '?n=1'))
         m = re.search(r'RESULTADO ([^<]*)', r.stdout)
         res = m[1] if m else 'SIN RESULTADO'
+        res += ' raiz=' + ('libro' if 'tapa-libro' in raiz else 'MAL') + ' vieja=' + ('tablilla' if 'id="tabla"' in vieja else 'MAL')
     finally:
         srv.terminate()
         os.remove(sonda)

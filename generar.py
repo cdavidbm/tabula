@@ -1,4 +1,4 @@
-# Datos de la visualización (index.html): lee ../build/tabula.json (la principal), ../build/noventa.json (la de los 99 de
+# Datos de la visualización (tablilla.html): lee ../build/tabula.json (la principal), ../build/noventa.json (la de los 99 de
 # la tradición), ../build/septenario.json (las siete
 # planetarias) y ../build/elementos.json (las cuatro de los elementos). Da a cada Nombre un color de modo que dos Nombres
 # que comparten casilla nunca coincidan y dos que se tocan (casillas vecinas) coincidan lo menos posible, le añade lo que

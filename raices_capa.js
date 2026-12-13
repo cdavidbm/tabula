@@ -1,4 +1,4 @@
-// La capa de las raíces del Corán (index.html?t=raices): sobre la tablilla principal que dibuja tabla.js (sin los caminos),
+// La capa de las raíces del Corán (tablilla.html?t=raices): sobre la tablilla principal que dibuja tabla.js (sin los caminos),
 // las raíces de tres letras que se leen en ella, de tres maneras (raices.py): letra a letra, como se escriben y como
 // palabra; en el índice, el buscador, la ficha de una raíz o de una casilla y las
 // listas. Lee RAICES (raices.js, de raices.py), que tabla.js carga antes que este. ?r=<raíz> abre una raíz; ?c=<f·c>,

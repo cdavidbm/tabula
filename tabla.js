@@ -44,7 +44,7 @@ const COLORES = ['azul', 'bermellón', 'verde', 'rosa', 'ocre', 'gris', 'violeta
 const etiqueta = i => TABULA.etiquetas?.[i] ?? COLORES[i];  // en las de los elementos, el color es el elemento
 const NS = 'http://www.w3.org/2000/svg';
 
-// el tema claro u oscuro: se recuerda el elegido (index.html lo pone antes de pintar)
+// el tema claro u oscuro: se recuerda el elegido (tablilla.html lo pone antes de pintar)
 const botonTema = document.getElementById('tema');
 function ponerTema(t) {
   document.documentElement.dataset.tema = t;
