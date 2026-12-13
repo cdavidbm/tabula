@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Tabula Nominum</title>
+<!-- La página de entrada del proyecto es el libro (libro/). La tablilla vive en tablilla.html: las direcciones viejas de la
+     tablilla (index.html?n=…, ?t=…, ?l=…, ?r=…, ?c=…) llevan allí con su consulta. -->
+<script>location.replace((location.search ? 'tablilla.html' + location.search : 'libro/') + location.hash);</script>
+<noscript><meta http-equiv="refresh" content="0; url=libro/"></noscript>
+</head>
+<body><p><a href="libro/">Tabula Nominum, el libro</a> · <a href="tablilla.html">La tablilla</a></p></body>
+</html>
