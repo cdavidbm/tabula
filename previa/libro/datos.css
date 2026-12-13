@@ -1,0 +1,60 @@
+/* Algunos datos (libro/datos.html): las cifras y las curiosidades, con las variables y la barra de libro.css. Móvil primero. */
+.pagina-datos main { max-width: 46rem; margin: 0 auto; padding: calc(var(--alto-barra) + 2rem) .8rem 3rem; overflow-wrap: anywhere; }
+.cab-datos { text-align: center; margin-bottom: 1rem; }
+.cab-datos .rub { margin: 0; color: var(--rojo); font-variant: small-caps; letter-spacing: .25em; font-size: .95rem; }
+.cab-datos h1 { margin: .2rem 0 .6rem; font-weight: 400; font-variant: small-caps; letter-spacing: .06em; font-size: clamp(2rem, 9vw, 2.8rem); line-height: 1.05; }
+.cab-datos .filete { width: 7rem; margin: 0 auto .8rem; border-top: 1px solid var(--oro); border-bottom: 1px solid var(--oro); height: 3px; }
+.cab-datos .entr { margin: 0; color: var(--tinta-2); font-style: italic; }
+.listado a { color: var(--rojo); }
+
+.vistas { display: flex; flex-wrap: wrap; justify-content: center; gap: .35rem; margin: 1rem auto 0; }
+.vistas button {
+  font: inherit; font-size: .95rem; padding: .3rem .85rem; border: 1px solid var(--regla); border-radius: 999px;
+  background: var(--hoja); color: var(--tinta); cursor: pointer;
+}
+.vistas button[aria-pressed=true] { background: var(--rojo); border-color: var(--rojo); color: var(--hoja); }
+.vistas button:focus-visible { outline: 2px solid var(--rojo); outline-offset: 2px; }
+
+.nota-sistema { color: var(--tinta-2); font-style: italic; text-align: center; }
+/* los apartados, en acordeón: el título es el resumen del <details> */
+details.grupo { border-bottom: 1px solid var(--regla); }
+details.grupo > summary { list-style: none; cursor: pointer; display: flex; align-items: baseline; gap: .5rem; padding: .5rem .2rem; }
+details.grupo > summary::-webkit-details-marker { display: none; }
+details.grupo > summary::before { content: '▸'; color: var(--rojo); transition: transform .15s; flex: none; }
+details.grupo[open] > summary::before { transform: rotate(90deg); }
+details.grupo > summary:hover h2 { color: var(--rojo); }
+details.grupo > summary:focus-visible { outline: 2px solid var(--rojo); outline-offset: 2px; }
+details.grupo[open] { padding-bottom: .8rem; }
+.grupo h2 { font-weight: 400; font-size: 1.2rem; margin: 0; }
+
+/* las barras: horizontales finas, extremo redondeado, 2 px de aire entre filas (skill dataviz) */
+:root { --tira: #a8432f; }
+:root[data-tema=oscuro] { --tira: #d9735f; }
+.graficos { display: grid; gap: 1.5rem; margin: 1rem 0; }
+.grafico { margin: 0; }
+.grafico figcaption { font-size: .95rem; color: var(--tinta-2); margin-bottom: .4rem; }
+.fila-letra { display: grid; grid-template-columns: 2rem 1fr; align-items: center; margin-bottom: 2px; }
+.fila-letra .letra { font-family: var(--arabe); font-size: 1.15rem; line-height: 1.3; text-align: center; color: var(--tinta); }
+.pista { display: flex; align-items: center; gap: .35rem; }
+.tira { display: block; height: 14px; background: var(--tira); border-radius: 0 4px 4px 0; min-width: 2px; }
+.cifra { font-size: .85rem; color: var(--tinta-2); font-variant-numeric: tabular-nums; flex: none; }   /* la cifra no se encoge ni se parte: cede la barra */
+/* etiquetas de texto (tramos, flechas, planetas, cartas), a la derecha y en su columna */
+.con-etiquetas .fila-letra { grid-template-columns: 9.5rem 1fr; gap: .5rem; }
+.fila-letra .etiqueta { font-size: .85rem; line-height: 1.2; text-align: right; color: var(--tinta-2); overflow-wrap: anywhere; }
+.cifras .graficos { margin-top: .5rem; }
+.tabla-letras { width: 100%; border-collapse: collapse; margin: 1rem 0 2rem; font-size: .95rem; }
+.tabla-letras caption { color: var(--tinta-2); font-style: italic; margin-bottom: .3rem; }
+.tabla-letras th, .tabla-letras td { padding: .15rem .4rem; border-bottom: 1px solid var(--regla); text-align: right; }
+.tabla-letras td[lang=ar] { font-family: var(--arabe); font-size: 1.15rem; text-align: center; }
+.tabla-letras .subtotal th, .tabla-letras .subtotal td { padding-top: .8rem; border-bottom: 1px solid var(--tinta-3); font-weight: 600; }
+.tabla-letras .subtotal th { text-align: left; color: var(--rojo); font-weight: 400; font-size: 1.05rem; }
+.tabla-letras .pc { color: var(--tinta-2); font-weight: 400; font-size: .85rem; }
+
+/* las curiosidades */
+.entrada-curiosidades { color: var(--tinta-2); font-style: italic; margin: 1rem 0; }
+.curiosidad bdi[lang=ar] { font-family: var(--arabe); font-size: 1.15em; white-space: nowrap; }
+
+@media (min-width: 700px) {
+  .graficos { grid-template-columns: 1fr 1fr; }
+  .pagina-datos main { padding-left: 1.5rem; padding-right: 1.5rem; }
+}
