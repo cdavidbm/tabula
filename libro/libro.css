@@ -180,9 +180,6 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
 .tab .camino.tenue { opacity: .14; }
 .tab .tramo { stroke: var(--rojo); stroke-linecap: round; transition: stroke-dashoffset .7s ease; }
 .tab .anillo { fill: none; stroke: var(--rojo); transition: opacity .5s; }
-.tab .sombra { fill: color-mix(in srgb, var(--regla) 60%, transparent); }
-.tab .reticula { stroke: var(--regla); }
-.tab .pieza { fill: none; stroke: var(--oro); }
 /* las cifras */
 .cifra-fija { text-align: center; padding: 14px 10px 4px; }
 .cifra-fija .grande { font-size: clamp(4.4rem, 20vw, 6.5rem); line-height: 1; font-variant-numeric: oldstyle-nums; }
@@ -357,14 +354,10 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
 .nudo.n4 { fill: color-mix(in srgb, var(--oro) 55%, transparent); }
 .nudo.n5 { fill: color-mix(in srgb, var(--oro) 78%, transparent); }
 .nudo.n6 { fill: var(--oro); }
-.tinte.t-fuego { fill: color-mix(in srgb, #d55e00 18%, transparent); }
-.tinte.t-aire { fill: color-mix(in srgb, #e69f00 18%, transparent); }
-.tinte.t-agua { fill: color-mix(in srgb, #0072b2 18%, transparent); }
-.tinte.t-tierra { fill: color-mix(in srgb, #009e73 18%, transparent); }
 .leyenda { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: .6rem 4px 0; font-size: .88rem; color: var(--tinta-2); }
 .leyenda span { display: inline-flex; align-items: center; gap: 6px; }
 .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid var(--regla); flex: none; }
-span .sw.nudo, .leyenda .sw.tinte { background: currentColor; }
+span .sw.nudo { background: currentColor; }
 .leyenda .sw.nudo.n2 { background: color-mix(in srgb, var(--oro) 14%, transparent); }
 .leyenda .sw.nudo.n3 { background: color-mix(in srgb, var(--oro) 30%, transparent); }
 .leyenda .sw.nudo.n4 { background: color-mix(in srgb, var(--oro) 55%, transparent); }

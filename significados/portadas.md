@@ -80,7 +80,7 @@ entrada: Ninguna mano les dio intención, y el ojo los llena.
 ## 16
 
 gigante: ٧
-entrada: La imagen elige; la letra no necesita elegir.
+entrada: La tablilla, en cambio, los escribe a todos
 
 ## 17
 
@@ -115,7 +115,7 @@ entrada: Los Nombres de cada casilla van en el orden en que se trazaron: el prim
 ## d
 
 gigante: ٩٩
-entrada: Las reglas son las de la principal, sin la basmala.
+entrada: Alrededor, en lugar de la basmala, las catorce letras solares, arriba y abajo, y las catorce lunares, a los lados
 
 ## e
 

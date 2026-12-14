@@ -144,30 +144,10 @@ function cerrarPantalla() { if (pantalla) { const b = pantalla.desde; pantalla.r
 /* ── Las escenas ── */
 const S = 10;   // lado de una casilla en el dibujo
 function dibujar(id, op = {}) {
-  const t = DATOS.tablillas[id], L = t.lado, M = t.basmala.length ? 1.7 * S : .4 * S, W = L * S + 2 * M;
+  const t = DATOS.tablillas[id], L = t.lado, M = t.orla.length || t.basmala.length ? 1.7 * S : .4 * S, W = L * S + 2 * M;
   const c = (r, k) => [M + (k + .5) * S, M + (r + .5) * S];
   const svg = el('svg', {viewBox: `0 0 ${W} ${W}`, class: 'tab', role: 'img'});
   const zoom = el('g', {class: 'zoom'}, svg);
-  for (const [r, k] of t.sombra) el('rect', {x: M + k * S, y: M + r * S, width: S, height: S, class: 'sombra'}, zoom);
-  if (t.reticula && t.reticula < L) {
-    for (let i = t.reticula; i < L; i += t.reticula) {
-      el('line', {x1: M + i * S, y1: M, x2: M + i * S, y2: M + L * S, class: 'reticula', 'stroke-width': .5}, zoom);
-      el('line', {x1: M, y1: M + i * S, x2: M + L * S, y2: M + i * S, class: 'reticula', 'stroke-width': .5}, zoom);
-    }
-  }
-  const region = {};
-  for (const [e, cs] of Object.entries(t.regiones)) for (const [r, k] of cs) {
-    region[r + ',' + k] = e;
-    if (op.tinte) el('rect', {x: M + k * S, y: M + r * S, width: S, height: S, class: `tinte t-${e}`}, zoom);
-  }
-  if (Object.keys(region).length) {   // la frontera de las piezas de la elemental
-    const g = el('g', {class: 'pieza', 'stroke-width': 1.1}, zoom);
-    for (let r = 0; r < L; r++) for (let k = 0; k < L; k++) {
-      const a = region[r + ',' + k];
-      if (k + 1 < L && region[r + ',' + (k + 1)] !== a) el('line', {x1: M + (k + 1) * S, y1: M + r * S, x2: M + (k + 1) * S, y2: M + (r + 1) * S}, g);
-      if (r + 1 < L && region[(r + 1) + ',' + k] !== a) el('line', {x1: M + k * S, y1: M + (r + 1) * S, x2: M + (k + 1) * S, y2: M + (r + 1) * S}, g);
-    }
-  }
   const caminos = el('g', {class: 'caminos'}, zoom), porN = {};
   for (const [n, [cam, color]] of Object.entries(t.nombres)) {
     porN[n] = el('polyline', {points: cam.map(([r, k]) => c(r, k).join(',')).join(' '), class: 'camino',
@@ -178,13 +158,14 @@ function dibujar(id, op = {}) {
     const [x, y] = c(r, k), e = el('text', {x, y: y + .3, 'font-size': S * .58, 'stroke-width': S * .13}, letras);
     e.textContent = l; porC[r + ',' + k] = e;
   }));
-  if (t.basmala.length) {
-    const g = el('g', {class: 'orla-b'}, zoom), n = t.basmala.length, ext = M - .85 * S;
-    t.basmala.forEach((l, i) => {
-      const q = (i + .5) / n;
-      for (const [x, y] of [[M + (1 - q) * L * S, ext], [ext, M + q * L * S], [M + q * L * S, W - ext], [W - ext, M + (1 - q) * L * S]])
-        el('text', {x, y, 'font-size': S * .62}, g).textContent = l;
-    });
+  const lados = t.orla.length ? t.orla : t.basmala.length ? [t.basmala, t.basmala, t.basmala, t.basmala] : [];
+  if (lados.length) {   // la orla, en una sola vuelta: arriba, la izquierda, abajo, la derecha
+    const g = el('g', {class: 'orla-b'}, zoom), ext = M - .85 * S;
+    lados.forEach((lado, s) => lado.forEach((l, i) => {
+      const q = (i + .5) / lado.length;
+      const [x, y] = [[M + (1 - q) * L * S, ext], [ext, M + q * L * S], [M + q * L * S, W - ext], [W - ext, M + (1 - q) * L * S]][s];
+      el('text', {x, y, 'font-size': S * .62}, g).textContent = l;
+    }));
   }
   svg.addEventListener('click', e => {   // la casilla tocada: quién pasa por ella (de los caminos que se ven)
     const p = new DOMPoint(e.clientX, e.clientY).matrixTransform(zoom.getScreenCTM().inverse());
@@ -566,7 +547,7 @@ $$('.escena[data-tipo]').forEach(montar);
 /* ── Las láminas del libro, dibujadas con sus datos (libro.py: lamina_viva) ── */
 const leyenda = items => `<p class="leyenda">${items.join('')}</p>`;
 const VIVAS = {
-  tablillas(caja, d) {   // una o varias tablillas enteras (los 99, las planetarias, las de los elementos)
+  tablillas(caja, d) {   // una o varias tablillas enteras (la de los 99)
     caja.classList.add(d.ids.length > 1 ? 'varias' : 'una');
     for (const id of d.ids) {
       const t = DATOS.tablillas[id], item = document.createElement('div');
@@ -582,7 +563,7 @@ const VIVAS = {
       caja.appendChild(item);
     }
   },
-  todos(caja) {   // los 156 caminos, sin las letras
+  todos(caja) {   // los caminos de todos los Nombres, sin las letras
     const fig = dibujar('principal');
     fig.svg.classList.add('sin-letras');
     caja.appendChild(fig.svg);
@@ -648,7 +629,7 @@ const VIVAS = {
     for (const cs of d.rectas) el('polyline', {points: cs.map(i => fig.c(Math.floor(i / L), i % L).join(',')).join(' '), class: 'recta'}, fig.extra);
     caja.appendChild(fig.svg);
   },
-  sellos(caja, d) {   // los 156 sellos por familias; cada uno abre su ficha
+  sellos(caja, d) {   // los sellos de todos los Nombres, por familias; cada uno abre su ficha
     const P = DATOS.tablillas.principal.nombres;
     caja.classList.add('sellos-viva');
     caja.innerHTML = d.familias.map(([f, ns]) => `<h4 class="fam">${f[0].toUpperCase() + f.slice(1)} <small>${ns.length}</small></h4><div class="sellos">` +

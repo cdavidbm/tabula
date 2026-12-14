@@ -746,6 +746,19 @@ TEXTOS = {x['tr']: {k: x.pop(k) for k in CAMPOS} for x in datos['nombres']}
 for o in SEM.AW['oraciones']:   # en qué oraciones de los Awrād está: [clave de su lectura, título]
     for t in o['nombres']:
         TEXTOS[t].setdefault('awrad', []).append([o['id'], TIT_OR[o['id']]])
+# en qué presencia del capítulo 558 de las Futūḥāt está (investigacion/futuhat/cap558/presencias.json): la del Nombre del
+# encabezado o, si el encabezado no nombra ninguno de la lista, la de su siervo; su título, de la traducción, y su página
+_PRES = json.load(open(os.path.join(AQUI, '..', 'investigacion', 'futuhat', 'cap558', 'presencias.json'), encoding='utf-8'))
+_ENC = re.findall(r'^## (\d+)\. (.+)$', open(os.path.join(AQUI, '..', 'investigacion', 'futuhat', 'fuente', 'es', 'cap558.md'),
+                                             encoding='utf-8').read(), re.M)
+assert [int(k) for k, _ in _ENC] == list(range(len(_PRES))), 'la traducción y presencias.json no tienen las mismas presencias'
+_NTR = {x['n']: x['tr'] for x in D['nombres']}
+for p_, (_, enc) in zip(_PRES, _ENC):
+    tit = re.search(r'la presencia[^(]*\([^)]*\)', enc, re.I)[0]
+    tit = re.sub(r'\*(.+?)\*', r'<i>\1</i>', tit[0].upper() + tit[1:])
+    for n_ in p_['encabezado'] or [h['n'] for h in p_['tabula']]:
+        TEXTOS[_NTR[n_]].setdefault('futuhat', []).append(f"{tit}, IV {p_['pagina']}")
+assert sum('futuhat' in v for v in TEXTOS.values()) >= 100, 'faltan presencias en las fichas'
 contra_tr = {por[a]['tr']: por[b]['tr'] for a, b in contrario.items()}
 
 
@@ -772,7 +785,7 @@ trad = {x['n']: x['tradicion'] for x in NOV['nombres']}
 ns.sort(key=lambda x: trad[x['n']])   # en la lista, en el orden de la tradición
 assert len(ns) == 99 and len({tuple(p) for x in ns for p in x['camino']}) == L * L
 TABLILLAS['noventa'] = {
-    'lado': L, 'basmala': [], 'tablilla': NOV['tablilla'], 'alfabeto': [], 'sombra': [],
+    'lado': L, 'basmala': [], 'orla': NOV['orla'], 'tablilla': NOV['tablilla'], 'alfabeto': [], 'sombra': [],
     'nombres': ns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': grupos, 'clave': None,
     'corto': '99', 'titulo': 'La tablilla de los noventa y nueve',
     'sub': f"Los 99 Nombres de la tradición en las {L * L} casillas de {L} × {L}, sin que sobre ninguna: "
@@ -781,7 +794,8 @@ TABLILLAS['noventa'] = {
     'intro': "<p>Los noventa y nueve Nombres de la lista más difundida, la de al-Tirmiḏī completada con <i>al-Aḥad</i> "
              "(la de <i>Physicians of the Heart</i> con <i>al-Māŷid</i> en lugar de <i>al-Muʿṭī</i>), en su orden en la lista, trazados con las "
              f"reglas de la principal en la tablilla más pequeña en que caben todos sin que sobre ninguna casilla: {L} × {L}. "
-             f"{NOV['en_su_casilla']} parten de la casilla exacta de su valor.</p>",
+             f"{NOV['en_su_casilla']} parten de la casilla exacta de su valor. Alrededor, en lugar de la basmala, las catorce "
+             "letras solares, arriba y abajo, y las catorce lunares, a los lados.</p>",
     'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + REGLAS_PIE + LETRAS_PIE}
 
 

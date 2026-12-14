@@ -365,8 +365,7 @@ def todos_los_nombres():
 
 def datos_tablilla(tab):
     t = T[tab]
-    return {'titulo': t.get('titulo', ''), 'corto': t.get('corto', ''), 'lado': t['lado'], 'grid': t['tablilla'], 'basmala': t.get('basmala') or [], 'sombra': t.get('sombra') or [],
-            'regiones': t.get('regiones') or {}, 'reticula': t.get('reticula') or 0,
+    return {'titulo': t.get('titulo', ''), 'corto': t.get('corto', ''), 'lado': t['lado'], 'grid': t['tablilla'], 'basmala': t.get('basmala') or [], 'orla': t.get('orla') or [],
             'nombres': {str(x['n']): [x['camino'], x['color']] for x in t['nombres']}}
 
 
@@ -550,6 +549,8 @@ def fichas():
                 (f'. {rel[num]}' if rel.get(num) else '') + '</p>' for num, carta, papel in t['cartas'])
         if t.get('awrad'):
             h += '<h4>En los <i>Awrād</i> de Ibn ʿArabī</h4><p class="rel">' + ' · '.join(tit for _, tit in t['awrad']) + '</p>'
+        if t.get('futuhat'):
+            h += '<h4>En las <i>Futūḥāt</i>, capítulo 558</h4><p class="rel">' + ' · '.join(t['futuhat']) + '</p>'
         out[x['tr']] = {'c': x['camino'], 'k': x['color'], 'h': h}
     assert len(out) == len(PRINCIPAL) and all(v['h'] for v in out.values())
     return out
