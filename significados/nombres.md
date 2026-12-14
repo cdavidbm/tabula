@@ -2,14 +2,17 @@
 
 Un apartado por Nombre, en el orden de la lista: qué significa y, en una línea por cada uno, qué aporta a su planeta (de
 *Nomina Dei*) y a sus cartas (de *De Nominibus*). Fuentes: *Physicians of the Heart* (por número), al-Tilimsānī (por §),
-el *Kašf al-maʿnà* (por número, como en *Nomina Dei*). Los lee `arte/generar.py`, que comprueba que cada Nombre lleve
-una línea por cada planeta y carta suyos, y ninguna más.
+el *Kašf al-maʿnà* (por número, como en *Nomina Dei*) y su presencia del capítulo 558 de las *Futūḥāt* (por página).
+Los significados se reescribieron el 2026-12-14 (`investigacion/significados/reescritura/`, con su encargo y su modelo).
+Los lee `arte/generar.py`, que comprueba que cada Nombre lleve una línea por cada planeta y carta suyos, y ninguna más,
+y que cada significado pase `investigacion/significados/reescritura/comprobar.py` (su glosa, las glosas de los otros,
+las citas en el corpus, la página de su presencia, el estilo y el largo).
 
 ## al-Raḥmān
 
-*Al-Raḥmān*, el Omnicompasivo, nombra la misericordia de Dios en su forma más amplia: la que alcanza a todo lo que existe por el solo hecho de existir. Viene de la raíz *r-ḥ-m*, la de *raḥim*, «matriz»: la misericordia como el seno donde se forma la vida. Como *Allāh*, solo Dios recibe este Nombre, y la tradición lo tiene por el que abarca a casi todos los demás.
+*Al-Raḥmān*, el Omnicompasivo, es para *Physicians* amor sin fin, la realidad infinita e incondicional del amor, el sol de compasión que brilla sin cesar, y la fuente que incluye a todos los demás Nombres. Su raíz viene de *raḥm*, la matriz, y su invocación es remedio para quien se siente desconectado de Dios o herido de autodesprecio; se recita con *al-Raḥīm*, el Misericordioso. El *Kašf* le da la misericordia general, la de dar la existencia, que comprende todas las cosas (Corán 7:156). Al-Tilimsānī recuerda que, como *Allāh*, solo la Esencia santa recibe este Nombre; lo propio de él es un movimiento sin principio ni fin del que nacen todas las formas, espirituales, imaginales y sensibles (*Physicians*, n.º 1; al-Tilimsānī, §2; *Kašf*, n.º 2).
 
-Al-Tilimsānī dice que se mueve con un movimiento sin principio ni fin, del que nacen todas las formas, espirituales, imaginales y sensibles. El *Kašf* lo llama la misericordia de la existenciación, la que da el ser a las cosas: «Mi misericordia abarca todas las cosas» (Corán 7:156). *Physicians* lo describe como amor sin condiciones, un sol de compasión que no deja de brillar, y lo propone para quien se siente desconectado de Dios o herido de desprecio por sí mismo (*Physicians*, n.º 1; al-Tilimsānī, §2; *Kašf*, n.º 2).
+En las *Futūḥāt*, la presencia de la compasión superlativa (*raḥamūt*) lleva un nombre intensivo por su universalidad, porque toda cosa entra en ella, y como guarda relación con los posibles, que no tienen número, la misericordia de Dios es infinita. De ella salieron los posibles y la cólera divina, que salió separada para que la misericordia quedara pura y sin mezcla; todo lo demás llegó a existir desde la misericordia y no salió de ella. De la universalidad de su misericordia procede el Aliento del Misericordioso (*Fut.* IV 201–202).
 
 ### Las letras
 
@@ -25,9 +28,9 @@ La ر abre el Nombre con la letra que Sulamī da a la misericordia: por ella Dio
 
 ## al-Raḥīm
 
-*Al-Raḥīm*, el Misericordioso, comparte raíz con *al-Raḥmān* (*r-ḥ-m*, «matriz») y se recita con él. Su forma árabe intensifica: para al-Tilimsānī, *al-Raḥmān* nombra la perfección de la misericordia y *al-Raḥīm* su perfección superlativa, la estación de la realización. *Physicians* lo describe como una presencia infinita que se manifiesta en un número ilimitado de cosas finitas y lleva el amor divino a las relaciones humanas.
+*Al-Raḥīm*, el Misericordioso, es para *Physicians* la encarnación de la misericordia amorosa: una presencia infinita que se manifiesta en un número ilimitado de cosas finitas y alcanza a todos los seres sin excepción. Su raíz viene de *raḥm*, la matriz; lleva el amor divino a las relaciones humanas y es antídoto para quien se siente abandonado por Dios. Se recita con *al-Raḥmān*, el Omnicompasivo. Para al-Tilimsānī su forma (*faʿīl*) intensifica: *al-Raḥmān* nombra la perfección de la misericordia, y *al-Raḥīm*, su perfección superlativa, que es la estación de la realización. El *Kašf* hace de él la compasión del siervo con aquel de quien Dios le manda compadecerse, que no se extiende a todos en toda circunstancia (*Physicians*, n.º 2; al-Tilimsānī, §4; *Kašf*, n.º 3).
 
-El *Kašf* hace de él el modelo de la compasión del siervo, que se ejerce con discernimiento: con quien Dios manda compadecerse, y no con todos en toda circunstancia. *Physicians* lo propone para quien se siente abandonado por Dios y necesita sentir el amor en lo hondo (*Physicians*, n.º 2; al-Tilimsānī, §4; *Kašf*, n.º 3).
+En las *Futūḥāt*, *al-Raḥmān al-Raḥīm* es un solo Nombre compuesto, como Baʿlabakk, y la composición responde a que la misericordia de Dios con sus siervos es de dos clases. La de pura gracia hizo manifestarse el mundo y lo sustenta entero; la obligatoria tiene un objeto propio, ligado a los atributos que Dios menciona en su Libro. «El límite último de Su ciencia es el límite último de Su misericordia», y todo lo que es distinto de Dios la recibe (*Fut.* IV 201–202).
 
 ### Las letras
 
@@ -43,9 +46,9 @@ Comparte con *al-Raḥmān* la ر y la ح, la misericordia y la clemencia. Lo pr
 
 ## al-Malik
 
-*Al-Malik*, el Rey, nombra a Dios como soberano de todo lo que existe. *Physicians* lo describe como un abrazo majestuoso que sostiene la esencia de cada cosa, y relaciona la palabra con *malak*, «ángel»: los ángeles, hechos de luz, se sostienen en las manos de Dios.
+*Al-Malik*, el Rey, sostiene en sus manos todo lo que hay en el universo: *Physicians* lo describe como «un abrazo omniabarcante y majestuoso» que sostiene la esencia interior de cada cosa. Se recita con *Mālik al-Mulk*, el Dueño del Reino, que sostiene las formas exteriores. Al-Tilimsānī distingue el Rey, de *mulk*, «reino», del Dueño, de *milk*, «posesión». Para Ibn ʿArabī, el Rey es aquel cuyo mandato «se cumple eficazmente si a él Su voluntad va unida», y el siervo lo adopta cuando su voluntad es la de Dios (*Physicians*, n.º 3; al-Tilimsānī, §5; *Kašf*, n.º 4).
 
-Se recita con *Mālik al-Mulk*, el Dueño del Reino: *al-Malik* sostiene la esencia interior de las cosas y *Mālik al-Mulk* sus formas exteriores, y juntos dan confianza en el cielo y en la tierra. Es remedio para quien se siente sin lugar en el mundo o sin derecho a poseer nada (*Physicians*, n.º 3).
+En las *Futūḥāt*, a la presencia del reino y la soberanía le corresponden *al-Ẓāhir* y *al-Bāṭin*, el mundo visible y el invisible. «Cuando su mandato penetra en lo exterior de su reino y en su interior, eso es la soberanía»; si solo alcanza lo exterior, es el reino. Así siguen a los enviados el creyente, por fuera y por dentro; el hipócrita, solo por fuera, y el desobediente, solo por dentro. El siervo es rey cuando refrena a su alma en lo que desea, y quien asiste a esta presencia sin conocer el mundo ni su relación con el Real no tiene parte en el Nombre (*Fut.* IV 202).
 
 ### Las letras
 
@@ -59,9 +62,9 @@ La م es la letra del Rey en Sulamī, que la comenta con una sentencia: quien bu
 
 ## al-Quddūs
 
-*Al-Quddūs*, el Santo, viene de la raíz *q-d-s*, la de la pureza: santificar es purificar. Dicho de Dios, nombra su libertad trascendente de toda asociación en la esencia, las cualidades, la palabra y el acto. Dicho del camino, es la purificación de quien contempla: los desvelamientos que borran lo que queda del yo (al-Tilimsānī).
+*Al-Quddūs*, el Santo, es para *Physicians* el purificador incesante: pide soltar aquello a lo que uno se aferra para llegar a la unión íntima y deja atrás lo efímero para entrar en lo eterno. Una variante de la raíz significa volver a casa, a la propia aldea. Para al-Tilimsānī santificar es purificar, porque la santidad es pureza: dicho de Dios, es su libertad trascendente de toda asociación en la esencia, las cualidades, la palabra y el acto; dicho del camino, es la purificación de quienes contemplan, por los desvelamientos que borran lo que queda de sus huellas. El *Kašf* pide al siervo apartar su esencia de los malos rasgos de carácter, de las faltas contra la Ley y de las aspiraciones cortas (*Physicians*, n.º 4; al-Tilimsānī, §127; *Kašf*, n.º 5).
 
-*Physicians* lo describe como un purificador incesante que pide soltar aquello a lo que uno se aferra, deja atrás lo efímero y mueve hacia el Uno. Una variante de la raíz significa volver a casa, a la propia aldea (*Physicians*, n.º 4; al-Tilimsānī, §127).
+En las *Futūḥāt*, *al-Quddūs* es el purificado de los nombres incompletos, los que solo se completan con una oración de relativo, como «el que» o «lo que»: esos nombres designan las causas con que Dios se veló de sus criaturas al crear los efectos. Ibn ʿArabī lo ilustra con el vidrio de colores: la luz que lo atraviesa parece teñirse, y sabemos que ningún color la tiñe. Así el Real queda santificado de cambiar por las determinaciones de los posibles que se manifiestan en Él (*Fut.* IV 202–203).
 
 ### Las letras
 
@@ -76,9 +79,9 @@ Sulamī cuenta a *al-Quddūs* entre los Nombres cuya llave es la ق: Dios establ
 
 ## al-Salām
 
-*Al-Salām*, la Paz, es la paz misma y el que está en paz. Su raíz significa también estar a salvo: quien obtiene paz de Él queda a salvo de la desgracia. Cuando un creyente saluda a otro con «la paz sea contigo», le desea la paz de Dios, porque toda paz viene de Él y a Él vuelve (al-Tilimsānī).
+*Al-Salām*, la Paz, es para *Physicians* «la paz misma»: no es resultado de nada, y no hay paz excepto la que se halla en ella. Una forma de su raíz significa estar a salvo. La describe como una energía divina, la palabra que Dios pronuncia a las almas. Se recita contra la discordia en las relaciones y como bendición por los difuntos. Para al-Tilimsānī, quien saluda a su hermano con la paz le desea la paz de Dios, porque toda paz viene de Él y a Él vuelve; quien persevera en invocarlo obtiene intimidad con Él. El *Kašf* lo distingue de *al-Quddūs*, el Santo: la santidad llega tras purificarse, y la paz puede preservar al siervo desde el principio de que el defecto persista (*Physicians*, n.º 5; al-Tilimsānī, §128; *Kašf*, n.º 6).
 
-*Physicians* la describe como una energía divina, la palabra que Dios pronuncia al alma. Se recita contra la discordia en las relaciones y como bendición por los difuntos, a quienes asegura que no quedan abandonados en la muerte (*Physicians*, n.º 5; al-Tilimsānī, §128).
+En las *Futūḥāt*, el Profeta prohibió a los Compañeros decir «la paz sea sobre Dios», porque Dios es *al-Salām*. En esta presencia el Real es un espejo: quien ve en él su propia forma se ha visto a sí mismo, y quien ve otra forma ve una forma del Real y queda a salvo del influjo de la otra. De ella vienen el «¡Paz!» con que se responde a los ignorantes y el saludo de los ángeles a la gente del Paraíso (*Fut.* IV 203–204).
 
 ### Las letras
 
@@ -94,9 +97,9 @@ La س es, para Sulamī, la llave del Nombre *al-Salām*. Dios honró a sus amigo
 
 ## al-Muʾmin
 
-*Al-Muʾmin* reúne dos sentidos de la raíz *ʾ-m-n*: el que da seguridad y el fiel. Dios da a sus siervos seguridad frente a los temores del Día de la Resurrección y es fiel a quienes son fieles a su pacto (al-Tilimsānī).
+*Al-Muʾmin*, el que Da Seguridad, ofrece para *Physicians* una fe verdadera y una confianza libre de temor, ardid y engaño: da al corazón seguridad y protección, y enseña a confiar solo en Dios sin dejarse engañar por las causas segundas. Su invocación es antídoto contra la hipocresía, la fe de palabra, el fanatismo y la fe ciega; comparte raíz con *al-Muhaymin*, el Custodio. Al-Tilimsānī le da dos sentidos: el que asegura a sus siervos contra los temores del Día del Levantamiento, y el fiel con quienes fueron fieles a su pacto. El *Kašf* llama creyente al siervo que tiene por verídica toda noticia que aparece en el cosmos (*Physicians*, n.º 6; al-Tilimsānī, §129; *Kašf*, n.º 7).
 
-En el corazón humano es el don de la fe verdadera: una confianza sin miedo ni engaño, puesta en Dios y no en las causas segundas. *Physicians* lo propone contra la hipocresía de la fe de labios afuera y también contra el fanatismo. Comparte raíz con *al-Muhaymin* (*Physicians*, n.º 6; al-Tilimsānī, §129).
+En las *Futūḥāt*, Ibn ʿArabī cuenta que se realizó en la presencia de la seguridad «uno o dos años después de mi entrada en esta vía»: Dios lo preservó de pensar acerca de Dios, y solo lo conoció por su dicho, su noticia y su contemplación. La presencia rige las noticias divinas: las de la revelación y, para algunos grandes, toda noticia de cualquier hablante, que llevan al grado que le corresponde. Ese oyente perfecto toma el discurso según su grado, sin seguir la intención de quien habla, y deja en seguridad al grado y al destinatario (*Fut.* IV 205–206).
 
 ### Las letras
 
@@ -113,9 +116,9 @@ Termina en ن, la letra que Sulamī dedica a la luz que Dios pone en el corazón
 
 ## al-Muhaymin
 
-*Al-Muhaymin*, el Custodio, es el que vigila y guarda. Al-Tilimsānī lo deriva de *āmana*, dar seguridad, como *al-Muʾmin*, con la *hamza* cambiada en *hāʾ*, y le añade el sentido de lo que todo lo abarca: está incluido en todos los Nombres y todos en él.
+*Al-Muhaymin*, el Custodio, es para *Physicians* «la cualidad divina que preserva la esencia de una cosa de la corrupción a través de todas las vicisitudes del tiempo». Es un atributo del Corán, cuya esencia no menguan la traducción ni el añadido, y para invocar su protección propone recitarlo con *al-Bāqī* y *al-Malik*. Al-Tilimsānī lo deriva de *āmana*, dar seguridad, con la *hamza* vuelta *hāʾ*: contiene el sentido de *al-Muʾmin* y el del que todo lo abarca, y está incluido en todos los Nombres y todos en él. En el *Kašf*, su función es supervisar y dar testimonio de todas las cosas, protegiéndolas y cuidando de ellas (*Physicians*, n.º 7; al-Tilimsānī, §130; *Kašf*, n.º 8).
 
-*Physicians* lo describe como la cualidad que preserva la esencia de cada cosa de la corrupción del tiempo, y recuerda que es un atributo del Corán, cuya esencia no menguan la traducción ni la añadidura. Para pedir protección se recita con *al-Bāqī* y *al-Malik* (*Physicians*, n.º 7; al-Tilimsānī).
+En las *Futūḥāt*, su presencia es la del testimonio, y a quien la tiene se le llama ʿAbd al-Muhaymin. *Al-Muhaymin* es «el testigo sobre la cosa respecto a lo que está a su favor y en su contra», porque Dios tiene derechos sobre los siervos y los siervos sobre Dios, y quien posee esta presencia ha de conocer unos y otros. De ella descendió el Corán, y de ella nació la comunidad de Muḥammad, puesta como testigo sobre los hombres; en la Resurrección sube más alto quien más Corán guarda (*Fut.* IV 206–207).
 
 ### Las letras
 
@@ -127,9 +130,9 @@ La ه del centro es, en Sulamī, la letra con que terminan las alusiones: su rea
 
 ## al-ʿAzīz
 
-*Al-ʿAzīz*, el Inexpugnable, viene de *ʿizza*, la fuerza que nada puede vencer. Al-Tilimsānī la entiende como la unicidad de Dios: nada puede existir junto a Él, y así se hace inexpugnable a toda alteridad.
+*Al-ʿAzīz*, el Inexpugnable, es para *Physicians* una fuerza divina más allá del elogio y el reproche, que brota del valor intrínseco y esencial; su poder es dulce, y significa también lo precioso y lo raro. Su invocación es remedio para quien se siente indefenso o poco valorado: es «el matrimonio entre la fuerza y la propia estima», y se repite a menudo con *al-Muʿizz*, el que Ennoblece. Al-Tilimsānī lo deriva de la inexpugnabilidad: la presencia de la *ʿizza* es la unicidad de Dios, la imposibilidad de que algo exista junto a Él, de modo que se hace inexpugnable a toda alteridad (*Physicians*, n.º 8; al-Tilimsānī, §20).
 
-*Physicians* subraya otros sentidos de la raíz: lo precioso y lo raro, y una fuerza dulce que nace del valor propio y queda más allá del elogio y el reproche. Es remedio para quien se siente indefenso o poco valorado, y se recita con *al-Muʿizz* (*Physicians*, n.º 8; al-Tilimsānī, §20).
+En las *Futūḥāt*, Ibn ʿArabī dice que en ninguna presencia gustó un gusto más delicioso que el de esta. A ella pertenece el límite que distingue cada cosa de las demás, y por él toda cosa es inexpugnable: lo que impide que una cosa sea idéntica a otra es su inexpugnabilidad. El signo del siervo que la alcanza por el gusto es que no recibe ninguna influencia que no quiera. En la existencia no hay inexpugnabilidad absoluta: la aleya la da a Dios, a su Enviado y a los creyentes; la de Dios es por su propia esencia, y la de los creyentes, por Dios y por su Enviado (*Fut.* IV 207–208).
 
 ### Las letras
 
@@ -142,9 +145,9 @@ Sulamī hace de la ع la llave de dos Nombres: *al-ʿAzīz* es uno, y el otro, *
 
 ## al-Ŷabbār
 
-*Al-Ŷabbār* tiene dos lecturas, según el sentido que se dé a *ŷabr*. Si es «recomponer», como se recompone un hueso roto, es un Nombre de misericordia; si es «coaccionar», es un Nombre de rigor (al-Tilimsānī). La serie lo traduce el que Recompone.
+*Al-Ŷabbār*, el que Recompone, es para *Physicians* una fuerza sanadora: su raíz significa componer un hueso fracturado. Sana sin cesar lo quebrantado, y a quien lo recita le da una fuerza que nada hace tambalear. Para al-Tilimsānī, si *ŷabr* se entiende como recomponer, es un Nombre de misericordia, y si se entiende como coacción, un Nombre de venganza. El maestro lo asigna en el retiro a quien está desbordado por la contemplación de la belleza, porque al que está en expansión le devuelve una contracción. En el *Kašf*, el siervo lo manifiesta obrando por su energía espiritual, la *himma* (*Physicians*, n.º 9; al-Tilimsānī, §131; *Kašf*, n.º 10).
 
-*Physicians* lo lee en el primer sentido: la fuerza que sana sin cesar lo quebrado. A quien lo recita le da una firmeza que nada hace tambalear, porque unifica una existencia fracturada (*Physicians*, n.º 9; al-Tilimsānī, §131).
+En las *Futūḥāt*, la suya es la presencia de la omnipotencia (*ŷabarūt*). Coacciona a los inexpugnables por lo que en ellos admite influjo, y quien elige está coaccionado en su elección. Entre las criaturas, la coacción impuesta por la fuerza alcanza solo lo exterior, y la de la beneficencia, que obliga por la avidez o por el pudor, alcanza también lo interior: «No hay, pues, coacción mayor que la coacción de la beneficencia». La omnipotencia es también un istmo: la divinidad está entre la creación y la Esencia, con un rostro hacia cada una, y la Esencia solo coacciona al mundo por medio de los Nombres más bellos (*Fut.* IV 208–209).
 
 ### Las letras
 
@@ -157,9 +160,9 @@ La ج evoca en Sulamī la omnipotencia de Dios (*ŷabbāriyya*), la palabra mism
 
 ## al-Mutakabbir
 
-*Al-Mutakabbir*, el Altivo, es el que posee la grandeza. La forma verbal árabe indica un movimiento continuo, y *Physicians* lo lee como un ir siempre más allá de toda comprensión y de toda frontera; lo compara con el mantra del Sutra del Corazón, *gate gate paragate*. Su raíz incluye la dignidad, el honor y la bondad en el obrar.
+*Al-Mutakabbir*, el Altivo, es para *Physicians* el camino hacia la vastedad, una ola en constante expansión que disuelve las fronteras: su forma gramatical dice un ir siempre más allá de la comprensión presente, y su «mayor» no se compara con nada. Lo empareja con *al-Kabīr*, el Grande. Al-Tilimsānī lo une a *al-Ŷabbār*, el que Recompone, y lo prescribe para devolver el temor a quien domina la expansión: la altivez solo le pertenece a Él, y la gente de Dios ve en la arrogancia de los hombres al verdadero Altivo. Para el *Kašf*, adquirir grandeza es propio del siervo, que ha de engrandecerse en su servidumbre, sin soberbia sobre las criaturas (*Physicians*, n.º 10; al-Tilimsānī, §132; *Kašf*, n.º 11).
 
-Al-Tilimsānī recuerda que el orgullo solo pertenece a Dios, y que en el retiro este Nombre se asigna para devolver el temor reverencial a quien se ha perdido en la expansión. Se recita con *al-Kabīr* (*Physicians*, n.º 10; al-Tilimsānī, §132).
+En las *Futūḥāt*, la presencia de la adquisición de la altivez da un nombre raro, *ʿAbd al-Mutakabbir*. Ibn ʿArabī lee la aleya «Así sella Dios todo corazón altivo, opresor»: la altivez la adquiere el inferior en rango, y el siervo adquiere la grandeza, que es atributo del Real. Dios se llama altivo por su descenso, cuando se describe con atributos de las criaturas, y se muestra altivo por encima de quienes los entienden como los de lo creado. En el corazón dominado por la grandeza del Real no cabe la transgresión; por eso los siervos de *al-Mutakabbir* son pocos (*Fut.* IV 209–210).
 
 ### Las letras
 
@@ -169,9 +172,9 @@ La ت da en Sulamī el desconcierto de los hombres ante la esencia y los atribut
 
 ## al-Jāliq
 
-*Al-Jāliq*, el Creador, es la fuente de la creación y su actividad continua, sin principio, sin fin y sin descanso. *Physicians* explica la raíz con la imagen del curtidor: medir la pieza de cuero y comprobar que el diseño está bien proporcionado antes de cortarla.
+*Al-Jāliq*, el Creador, es para *Physicians* el único que crea, la fuente activa de la creación y su actividad continua, sin principio, sin fin y sin descanso. Una variante de la raíz significa medir una pieza de cuero y comprobar que está bien proporcionada antes de cortarla. Antes de que nada se haga, el Creador imagina todas las posibilidades, «como imaginar todas las letras posibles que podrían escribirse con la tinta de un tintero», y el ser humano lo refleja en su capacidad de imaginar al amado. Al-Tilimsānī lo lee como determinación: las cosas salen de lo invisible a lo visible por el conocimiento que todo lo abarca. No lo prescribe a quien está preparado para el hallazgo interior, porque lo acercaría al saber discursivo (*Physicians*, n.º 11; al-Tilimsānī, §133).
 
-Es el primero de tres Nombres de la creación: *al-Jāliq* imagina y mide todas las posibilidades, *al-Bāriʾ* las individualiza y *al-Muṣawwir* les da forma. El ser humano refleja esa disposición en su capacidad de imaginar (*Physicians*, n.º 11).
+En las *Futūḥāt* es la presencia de la creación y el mandato: «¿Acaso no le pertenecen la creación y el mandato?». La creación de determinación precede al mandato; la de existenciación lo acompaña, y es la presencia de *al-Bāriʾ*, el Hacedor. Decir «¡Sé!» es ya la aceptación del ente, y la sucesión de «y entonces es» se da solo en el rango. El desvelamiento completo ve a la vez las entidades de los posibles en el espejo de la existencia del Real y al Real manifestado en ellas (*Fut.* IV 210–212).
 
 ### Las letras
 
@@ -183,9 +186,9 @@ La ا, en el centro, es la letra de la que salen las demás: según al-Muḥāsi
 
 ## al-Bāriʾ
 
-*Al-Bāriʾ*, el Hacedor, separa e individualiza lo creado. En la imagen del curtidor, es el acto de cortar las piezas que *al-Jāliq* ha medido. Pertenece todavía a lo que precede a la forma física: *Physicians* lo sitúa en el *ŷabarūt*, donde los Nombres existen ya individualizados como posibilidades.
+*Al-Bāriʾ*, el Hacedor, es para *Physicians* el originador de la individuación: en la imagen del cuero, el acto de recortar las piezas que *al-Jāliq*, el Creador, ha medido. Es el comienzo de la individuación, todavía antes de la manifestación física, y define el *ŷabarūt*, donde los Nombres divinos están individuados como potencialidades. En lo personal, libra de la impureza, de la culpa y de la enfermedad. Al-Tilimsānī lo lee en la aleya que lo nombra junto al Creador: significa lo mismo, porque hacer es crear, y lo que varía es el aspecto bajo el que se considera, para que se realice el sentido de la pluralidad (*Physicians*, n.º 12; al-Tilimsānī, §134).
 
-La raíz *b-r-ʾ* significa también quedar libre de una enfermedad o de una culpa, y de ahí su aspecto sanador: purificar el alma. Al-Tilimsānī nota que el Corán lo junta con *al-Jāliq* («Él es Dios, el Creador, el Hacedor») para distinguir los momentos de la creación (*Physicians*, n.º 12; al-Tilimsānī).
+En las *Futūḥāt*, todo fue creado en la Nube, el Aliento del Misericordioso, que recibe las formas de cuanto es distinto de Dios. De aquí lee Ibn ʿArabī la noticia de que el Real se creó a Sí mismo: cada creyente concibe en su alma lo que llama Dios y lo adora, y es Dios quien lo crea en ese receptáculo y se le manifiesta en la forma de su creencia. Los profetas trajeron una sola doctrina, que no cambia, y el más salvado de los grupos es el que cree de Dios lo que Él dijo de Sí por boca de sus enviados (*Fut.* IV 212–213).
 
 ### Las letras
 
@@ -197,9 +200,9 @@ Sulamī lee en la ب que por Dios (*bihi*) las cosas vienen a la existencia y po
 
 ## al-Muṣawwir
 
-*Al-Muṣawwir*, el Formador, completa la obra de *al-Jāliq* y *al-Bāriʾ*: las piezas cortadas se cosen y toman volumen. De los tres Nombres de la creación es el más cercano a las cosas materiales, aunque todavía no a lo visible, que corresponde a *al-Ẓāhir*. En él lo infinito recibe una forma finita, como Adán creado a imagen de Dios.
+*Al-Muṣawwir*, el Formador, es para *Physicians* quien modela continuamente el corazón y da forma a todas las cosas. Completa la obra de *al-Jāliq*, el Creador, y *al-Bāriʾ*, el Hacedor: las piezas de cuero cortadas se cosen en una forma tridimensional. En él termina la individuación y lo infinito recibe una forma finita, como Adán, creado a imagen de Dios. Al-Tilimsānī lo acerca al Creador, porque las formas son creaciones modeladas, en los cuerpos y en las realidades suprasensibles. El *Kašf* pide al siervo dar existencia a las formas de las obras de adoración y de los conocimientos en que reside su felicidad (*Physicians*, n.º 13; al-Tilimsānī, §135; *Kašf*, n.º 14).
 
-*Physicians* añade que modela sin cesar el corazón y no descuida lo que crea ni el espacio de un aliento (*Physicians*, n.º 13).
+En las *Futūḥāt*, la presencia de la formación es la última de la creación, y la ciencia, la primera. Dios censura al formador humano que forma lo que admite vida sin poder dársela. Al crear a Adán según su forma, puso en él la facultad de formar: el hombre se forma la creencia en el Señor que adora, y así es formador y criatura formada. Al creyente le toca erigir del modo más perfecto las formas de las obras e insuflarles el espíritu, que es la presencia y la sinceridad. La producción de formas no tiene fin ni en este mundo ni en el otro (*Fut.* IV 213–214).
 
 ### Las letras
 
@@ -213,9 +216,9 @@ La ص pertenece en Sulamī a Dios como el Impenetrable (*ṣamadiyya*), que no a
 
 ## al-Gaffār
 
-*Al-Gaffār* es el que perdona sin cesar. Su forma árabe dice la repetición: por muchas veces que uno caiga en la misma falta, no llega al final del perdón de Dios. *Physicians* explica la raíz con una sustancia que hacen las abejas y que los árabes usaban para tapar las grietas de un odre viejo y reseco: el perdón repara así la sequedad y la fragilidad humanas.
+*Al-Gaffār*, el que Perdona sin cesar, es para *Physicians* el perdón inagotable: aunque se repita el mismo error, nunca se llega al término del perdón de Dios. Su raíz designa también la sustancia de las abejas con que los árabes tapaban las grietas de un odre reseco, y así repara el perdón la fragilidad humana. *Physicians* aconseja recitarlo con *al-Gafūr*, el Perdonador. Para al-Tilimsānī, perdonar es cubrir: el Nombre protege al siervo del castigo o cubre su pecado, y en un grado más alto le oculta su propia acción para que vea que el Agente es Dios. En el *Kašf* es el velo que protegió a las criaturas para que no las aniquilaran los resplandores de su Faz (*Physicians*, n.º 14; al-Tilimsānī, §92; *Kašf*, n.º 15).
 
-Es bálsamo contra el desprecio de sí, la culpa y el reproche, sobre todo donde una sensación de insuficiencia se ha grabado a fuerza de repetirse. *Physicians* aconseja recitarlo con *al-Gafūr*, de la misma raíz (*Physicians*, n.º 14).
+En las *Futūḥāt*, los tres Nombres del perdón comparten la presencia de dejar caer los velos, la del celo y la protección. Todas las cosas son velos unas sobre otras: el más alto es *al-Ẓāhir*, que vela a *al-Bāṭin*; debajo están el corazón, las letras y los nombres. Entre los perdonados, el siervo de *al-Gaffār* está en medio, entre el menos velado, el de *al-Gāfir*, y el más velado, el de *al-Gafūr* (*Fut.* IV 214–215).
 
 ### Las letras
 
@@ -228,9 +231,9 @@ La غ que lo abre es la de lo oculto (*gayb*) y la del velo (*igāna*) que el Pr
 
 ## al-Qahhār
 
-*Al-Qahhār* es el que todo lo vence: no hay nada que escape a su dominio, y todo lo que existe, por el solo hecho de estar delimitado, le está sometido (al-Tilimsānī). *Physicians* da un sentido físico de la raíz: el efecto del fuego sobre la carne, que hace correr sus jugos. El fuego es el amor y la carne es el corazón.
+*Al-Qahhār*, el que Todo lo Vence, es para *Physicians* una fuerza que avasalla todo lo demás. Su raíz tiene un sentido físico, el efecto abrasador del fuego sobre un trozo de carne, que hace correr sus jugos: el fuego es el amor y la carne es el corazón. Disuelve la coraza de la personalidad y vence al yo inferior sin destruir a la persona, y por su intensidad se recita con otros Nombres que lo equilibren. Para al-Tilimsānī nada escapa a su dominio: todo lo que existe le está sometido por el solo hecho de estar delimitado. El *Kašf* lo opone a las pretensiones del siervo al señorío, que reduce mientras lo ayuda a realizar su servidumbre (*Physicians*, n.º 15; al-Tilimsānī, §80; *Kašf*, n.º 16).
 
-Así leído, *al-Qahhār* es el anhelo de Dios que nada apaga: disuelve la coraza de la personalidad, consume todo apego y vence al yo inferior sin destruir a la persona. Por su intensidad, *Physicians* aconseja recitarlo junto a otros Nombres que lo equilibren (*Physicians*, n.º 15; al-Tilimsānī, §80).
+En la presencia del sojuzgamiento, Ibn ʿArabī dice que el mayor de los sabios es el que no se llama ʿAbd al-Qahhār ni ʿAbd al-Qāhir, porque está preservado. Lo más sutil de la oposición es la contienda contra lo divino por la egoidad del siervo: cuando el siervo se aparta de ella, *al-Qahhār* no halla a quien someter, «pues la flecha no va sino hacia su blanco». Quejarse a Dios, que es humillación e indigencia, es más alto que la paciencia que no pide que se retire la prueba (*Fut.* IV 216).
 
 ### Las letras
 
@@ -243,9 +246,9 @@ La ق trae el poder (*qudra*) y la fuerza (*quwwa*) con que Dios establece y end
 
 ## al-Wahhāb
 
-*Al-Wahhāb*, el Dador, da sin pedir nada a cambio, por pura bondad. Al-Tilimsānī lo distingue de *al-Muʿṭī*, el que Concede, más amplio: *al-Wahhāb* es el don gratuito, y sus dones son la lluvia, los frutos que hace crecer, lo que dan los mares y todo lo que contienen la noche y el día.
+*Al-Wahhāb*, el Dador, otorga para *Physicians* bendiciones continuas y universales: es «un caudal ininterrumpido que se concede gratuitamente sin esperar nada a cambio». Una palabra de su raíz, *mawhiba*, es la nube que llueve sobre todo. *Physicians* lo agrupa con *al-Razzāq* y *al-Fattāḥ*, que comparten su forma de actividad continua: *al-Wahhāb* es la lluvia gratuita, *al-Razzāq* el agua de las acequias y *al-Fattāḥ* el fruto que se cosecha. Para al-Tilimsānī da por pura bondad, sin contrapartida, y es una cualidad particular de *al-Muʿṭī*, el que Concede; sus dones son la lluvia, los frutos, lo útil de los mares y cuanto sostiene a toda criatura. En el *Kašf*, el siervo dador da sin compensación ni interés personal (*Physicians*, n.º 16; al-Tilimsānī, §40; *Kašf*, n.º 17).
 
-*Physicians* lo lee con *al-Razzāq* y *al-Fattāḥ*, que tienen la misma forma árabe de acción continua: *al-Wahhāb* es la lluvia que cae sobre todos, *al-Razzāq* el agua que corre por las acequias y *al-Fattāḥ* el fruto que se cosecha. Una palabra de su raíz designa la nube que llueve copiosamente (*Physicians*, n.º 16; al-Tilimsānī, §40).
+En las *Futūḥāt*, el don es la dádiva hecha a título de favor, sin pensar en retribución ni en agradecimiento; si busca agradecimiento, es una dádiva comercial. Desde esta presencia el siervo hace el bien con su cuerpo y sus bienes sin buscar recompensa, y en sus adoraciones produce formas bellas que glorifican a Dios y antes no existían, como Jesús hizo del barro un pájaro con el permiso de Dios. Una mujer vio en sueños subir hasta el Trono la oración de un discípulo, y el maestro exclamó: «¡Una oración con espíritu!» (*Fut.* IV 217–218).
 
 ### Las letras
 
@@ -263,9 +266,9 @@ La و y la ه escriben *huwa*, «Él», y para Ibn ʿArabī «La hā’ y la wā
 
 ## al-Razzāq
 
-*Al-Razzāq*, el que Provee, da a cada ser los medios de su sustento diario. Su forma árabe es enfática, y al-Tilimsānī la hace depender de *al-Raḥmān*: se realiza en el mundo cada vez que alguien recibe su provisión. La palabra *rizq*, de su raíz, es un don del que todos pueden beneficiarse.
+*Al-Razzāq*, el que Provee, es para *Physicians* «quien provee continuamente los medios para que cada uno de nosotros obtenga lo necesario para el sustento diario». Lo ilustra un adagio: la generosidad de los dátiles se percibe en el fondo del pozo, y quien saca el agua y riega a diario sus palmeras obtiene los dátiles. Los dones verdaderamente infinitos son los de la misericordia: compasión y amor. Al-Tilimsānī lo subordina a *al-Raḥmān*, el Omnicompasivo, y da una escala de provisiones: la de los intelectos es la contemplación, la de las almas las ciencias, la de los cuerpos el alimento y la de las esferas el movimiento. Según el *Kašf*, el siervo adopta este Nombre cuando su palabra trae felicidad al corazón de quien la escucha (*Physicians*, n.º 17; al-Tilimsānī, §117; *Kašf*, n.º 18).
 
-*Physicians* lo ilustra con un dicho: la generosidad de los dátiles se ve en el fondo del pozo; quien saca el agua y riega a diario sus palmeras obtiene los dátiles. Los dones más altos de este Nombre son los de la misericordia: compasión y amor, que no se agotan (*Physicians*, n.º 17; al-Tilimsānī, §117).
+En las *Futūḥāt*, el sustento es sensible e inteligible: todo aquello por lo que subsiste la entidad de quien lo recibe. El de la tierra sostiene los cuerpos y el del cielo los espíritus, y todo es sustento para que sea verdadera la indigencia de toda criatura. Dios se situó en el rango del hambriento: «Tuve hambre y no Me diste de comer». La ciencia puede tomar la forma de la leche, y su sustento es la interpretación acertada (*Fut.* IV 218–220).
 
 ### Las letras
 
@@ -277,9 +280,9 @@ La ر que lo abre es, en Sulamī, la de contemplar la gracia (*ruʾyat al-faḍl
 
 ## al-Fattāḥ
 
-*Al-Fattāḥ* significa a la vez abrir y comenzar. Abre las formas del mundo en la sustancia de la luz y domina así todos los grados de la manifestación; invocarlo apresura la apertura espiritual (al-Tilimsānī). La raíz implica abrir algo con otra cosa, con una llave.
+*Al-Fattāḥ*, el que Abre, significa a la vez comenzar y abrir, y *Physicians* lo lee como la llave del corazón: abre los velos de oscuridad que lo cubren para desvelar la luz interior y, aun en medio de la desesperación, trae la posibilidad de despertar al amor. Al-Tilimsānī lo acerca a *al-Fātiq*, el que Separa, porque abre las formas del mundo en la sustancia de la luz; invocarlo apresura la apertura espiritual. En el *Kašf*, el siervo le pide las llaves que revelan los secretos y el permiso de usarlas (*Physicians*, n.º 18; al-Tilimsānī, §109; *Kašf*, n.º 19).
 
-*Physicians* hace de él la llave del corazón: abre los velos que lo cubren para que aparezca la luz interior, despeja los obstáculos del camino y, aun en la desesperación, deja abierta la posibilidad de despertar al amor. Su apertura es continua (*Physicians*, n.º 18; al-Tilimsānī, §109).
+En las *Futūḥāt*, la apertura tiene forma, término medio y sentido, y solo la alcanzaron en plenitud Adán, por la ciencia de los nombres, y Muḥammad, por las palabras omnicomprensivas. A su forma pertenece el cómputo de las letras: un amigo de Ibn ʿArabī leyó en las de «una victoria manifiesta» el año de la victoria. Su término medio es la ciencia de los estados, como la confianza que sosiega a quien no tiene otra causa que Dios. Su sentido es lo que el siervo contempla de la ciencia de Dios cuando el Real es sus atributos: desde ahí, toda palabra dicha en el mundo glorifica a Dios con su alabanza (*Fut.* IV 220–221).
 
 ### Las letras
 
@@ -297,9 +300,9 @@ La ف es en Sulamī la de liberar el alma (*fakk al-nafs*) de las ataduras de la
 
 ## al-ʿAlīm
 
-*Al-ʿAlīm*, el que Sabe, nombra el conocimiento de Dios, que abarca lo interior (*al-Jabīr*) y lo exterior (*al-Šahīd*), lo invisible y lo visible. Con todas sus formas, es el atributo que el Corán menciona más veces. La raíz da también *ʿālamīn*, los mundos, en la primera sura, y *ʿalāma*, un manantial al pie de un monte (*Physicians*).
+*Al-ʿAlīm*, el que Sabe, es para *Physicians* «el conocimiento omnisciente de Dios»: abarca el conocimiento interior, *al-Jabīr*, y el exterior, *al-Šahīd*, lo invisible y lo visible. Con todas sus formas, es el atributo que el Corán menciona más veces; su raíz da *ʿālamīn*, los mundos de la primera sura, y el Corán lo empareja a menudo con *al-Wāsiʿ*, el Inmenso. Al-Tilimsānī explica que su forma intensiva no indica un saber que aumente, porque el de Dios abarca todo lo cognoscible en cada instante y sin división. En el *Kašf*, el siervo se reviste de este Nombre por las ciencias que adquiere, sobre todo las que descubre por su propia indagación (*Physicians*, n.º 19; al-Tilimsānī, §8; *Kašf*, n.º 20).
 
-Al-Tilimsānī advierte que su forma intensiva no indica un saber que aumente: el conocimiento de Dios abarca todo lo cognoscible en cada instante y sin división. El Corán lo junta a menudo con *al-Wāsiʿ*, el Inmenso: omnisciente y presente en todo (*Physicians*, n.º 19; al-Tilimsānī, §8).
+En las *Futūḥāt*, los sabios de la presencia de la ciencia «están en tres grados»: aquel cuya ciencia es su esencia, aquel cuya ciencia es otorgada y aquel cuya ciencia es adquirida. Los tres se dan en Dios: su ciencia de toda cosa por su esencia; la adquirida, la de su palabra «hasta que sepamos»; y la otorgada, la que el siervo le da al disponer libremente de lo lícito. Al cerrar el capítulo, Ibn ʿArabī llama a Dios *al-ʿAlīm* «por la multitud de Sus objetos conocidos» (*Fut.* IV 222; IV 323).
 
 ### Las letras
 
@@ -312,9 +315,9 @@ Sulamī ve en la ع el conocimiento inmediato (*ʿilm*) que Dios tiene de todas 
 
 ## al-Qābiḍ
 
-*Al-Qābiḍ* es el que contrae y retiene. El Corán lo junta con su contrario: «Dios retiene y prodiga». Al-Tilimsānī lo lee como el que impide y como el que sostiene: «nadie las sostiene sino el Misericordioso», de las aves que extienden las alas.
+*Al-Qābiḍ*, el que Contrae, es la fuente de toda contracción: la que se ve en la naturaleza, en el latido del corazón y en la respiración, y la de los estados pasajeros del alma, que *Physicians* llama sobria frente al éxtasis de la expansión. Recitado con *al-Bāsiṭ*, el que Expande, equilibra a quien se aferra a los estados gratos y a quien huye de los penosos, y con *al-Jāfiḍ* y *al-Rāfiʿ* forma los cuatro reguladores de los estados espirituales. Al-Tilimsānī lo lee también como el que retiene, como el Misericordioso retiene en el aire a las aves que extienden las alas (Corán 67:19): contener lo que crece es una forma de misericordia (*Physicians*, n.º 20; al-Tilimsānī, §31).
 
-*Physicians* lo pone en el ritmo de toda la naturaleza, en el latido del corazón y la respiración, y en los estados pasajeros del alma: la contracción es sobria y la expansión extática. Recitado con *al-Bāsiṭ*, equilibra a quien se apega a los estados gratos y a quien huye de los penosos. Con *al-Jāfiḍ* y *al-Rāfiʿ* forma los cuatro reguladores de los estados espirituales (*Physicians*, n.º 20; al-Tilimsānī, §31).
+En las *Futūḥāt*, la presencia de la contracción se da entre quien toma, lo tomado y aquel de quien se toma. Dios recoge las limosnas de sus siervos y las hace crecer para ellos, y lo primero que lo posible recibe de su Señor es su existencia. Al que siente en sí una contracción cuya causa desconoce, Ibn ʿArabī le pide que permanezca quieto en lo que está y se mueva conforme a la balanza de la Ley. De esta presencia sale también el préstamo que se hace a Dios, que Él devuelve multiplicado (*Fut.* IV 223–224).
 
 ### Las letras
 
@@ -328,9 +331,9 @@ La ق, de agua, abre el Nombre con el frío que contrae y recoge; pero predomina
 
 ## al-Bāsiṭ
 
-*Al-Bāsiṭ* es el que expande y prodiga. Los exégetas limitan su sentido a prodigar el sustento; para los que saben por experiencia, su sentido es más amplio, porque es el contrario exacto de *al-Qābiḍ* (al-Tilimsānī).
+*Al-Bāsiṭ*, el que Expande, es para *Physicians* «la única fuente de expansión», y su sentido está unido al gozo: un éxtasis que empieza en el comer, la música o la belleza natural y crece hasta que uno se ausenta de sí y halla a Dios en su interior. Esos estados pasan, y quien madura comprende que la sobriedad y el éxtasis van juntos. Para al-Tilimsānī, que lo lee como la contrapartida exacta de *al-Qābiḍ*, el que Contrae, abarca el ámbito de la belleza, la estación de Jesús. En el *Kašf*, el siervo le pide que ponga en sus manos las alegrías lícitas de los siervos (*Physicians*, n.º 21; al-Tilimsānī, §32; *Kašf*, n.º 22).
 
-*Physicians* asocia su expansión con el gozo: un éxtasis que empieza en el comer, la música o la belleza natural y crece hasta que uno se ausenta de sí y halla a Dios dentro. Esos estados pasan, y por eso el movimiento entre *al-Qābiḍ* y *al-Bāsiṭ* es horizontal: la madurez está en comprender que la sobriedad y el éxtasis van juntos (*Physicians*, n.º 21; al-Tilimsānī, §32).
+En las *Futūḥāt*, la expansión difiere según los lugares: en este mundo Dios da el sustento con medida, porque si lo expandiera sus siervos cometerían excesos, y en el Paraíso la deja libre. El siervo que sigue la Ley y hacia quien Dios se expande guarda la cortesía, que es una contracción leve. La contracción viene siempre de una expansión; la expansión puede venir también de entrada, como la misericordia precede a la ira. De esta presencia es quien alegra a la gente con lo lícito, como el Profeta bromeaba con la anciana y con el pequeño (*Fut.* IV 224–225).
 
 ### Las letras
 
@@ -343,9 +346,9 @@ La ط del final es, según al-Ḥallāj en Sulamī, la de las irrupciones de Dio
 
 ## al-Jāfiḍ
 
-*Al-Jāfiḍ*, el que Rebaja, hace descender a los seres por las estaciones espirituales. Con *al-Rāfiʿ* describe un movimiento vertical, que afecta a la estación del caminante, lo ya realizado, mientras que *al-Qābiḍ* y *al-Bāsiṭ* mueven los estados pasajeros.
+*Al-Jāfiḍ*, el que Rebaja, es para *Physicians* el único que hace descender a los seres por las estaciones espirituales. Con *al-Rāfiʿ*, el que Eleva, traza un movimiento vertical que afecta a la estación, lo ya realizado, mientras que *al-Qābiḍ* y *al-Bāsiṭ* mueven los estados pasajeros. El descenso nace de una solicitud amorosa por el alma del caminante: una acepción de la raíz es bajar el ala, como la gallina sobre sus polluelos. Se recita siempre con *al-Rāfiʿ*, y los dos protegen de la avidez espiritual y de subir demasiado deprisa. En el *Kašf*, el siervo rebaja a quien Dios rebaja, aunque en el mundo tenga autoridad (*Physicians*, n.º 22; *Kašf*, n.º 23).
 
-El descenso nace de una solicitud amorosa: una acepción de la raíz es bajar el ala, como la gallina sobre sus polluelos. Recitado siempre con *al-Rāfiʿ*, protege de la avidez espiritual y de subir demasiado deprisa sin estar preparado (*Physicians*, n.º 22).
+En las *Futūḥāt*, a lo eterno le pertenecen la anterioridad y la elevación, y a lo originado, la posterioridad y el rebajamiento. Cuando el Real quiere obrar en lo originado, desciende a esta presencia, y al elevarse luego se llama *al-Mutakabbir*, el Altivo. Ibn ʿArabī lo lee en la gramática: las partículas que rigen el caso rebajado rebajan a los nombres, aunque estén por debajo de ellos, como la *bāʾ* de *aʿūḏu bi-Llāhi* rebaja la última letra de *Allāh*. Desde esta presencia el Real se manifestó en la forma de la creación, «Fui su oído y su vista», y por ella la obra se atribuye al siervo y la creación a Dios (*Fut.* IV 225–227).
 
 ### Las letras
 
@@ -357,9 +360,9 @@ La خ, la única letra fría, es en Sulamī la de recibir la parte que Dios ha d
 
 ## al-Rāfiʿ
 
-*Al-Rāfiʿ*, el que Eleva, hace subir a los seres por las estaciones espirituales y los acerca a Dios. Permite dejar atrás los estados inferiores, las opiniones, los prejuicios y las obsesiones, hasta quedar libre.
+*Al-Rāfiʿ*, el que Eleva, es para *Physicians* el único que eleva a los seres a través de las estaciones espirituales y los acerca a Dios; permite dejar atrás los estados inferiores, las opiniones y los prejuicios hasta quedar libre. Su acción, como la de *al-Jāfiḍ*, el que Rebaja, ocurre «en el tiempo de Dios, que es eterno», y no sirve para buscar euforia: quien lo invoca no puede estar apegado a estar arriba o abajo. Recitado con *al-Jāfiḍ*, puede dejar ver los mecanismos interiores del alma (*Physicians*, n.º 23).
 
-*Physicians* precisa que su acción, como la de *al-Jāfiḍ*, ocurre en el tiempo de Dios, que es eterno, y advierte contra usarlo para buscar euforia: para recibirla hay que desapegarse de estar arriba o abajo. Recitados juntos, pueden dejar ver los mecanismos interiores del alma (*Physicians*, n.º 23).
+Al-Tilimsānī parte de la aleya de la sura de José en que Dios eleva en grados a quien quiere, y da al Nombre tres consideraciones: una general, otra específica y otra más específica aún. La general es la elevación de las criaturas en las cosas del mundo: califas, reyes y notables, y también alimentos, bebidas, moradas, vestidos y monturas, unos más altos que otros; cuando la camella del Profeta perdió una carrera, él dijo que es derecho de Dios rebajar todo lo que eleva en este mundo. La específica eleva a los sabios (al-Tilimsānī, §78). El *Kašf* da al siervo este Nombre cuando exalta a quien Dios exalta, aunque entre su gente se lo tenga por insignificante y despreciable (*Kašf*, n.º 23).
 
 ### Las letras
 
@@ -371,9 +374,9 @@ La ف es la letra que Sulamī da a la liberación del alma (*fakk al-nafs*) de l
 
 ## al-Muʿizz
 
-*Al-Muʿizz*, el que Ennoblece, da la dignidad verdadera. Comparte raíz con *al-ʿAzīz*, y *Physicians* lo ve como el camino hacia él: la fuerza que nace de conocer el propio valor. «Tú ennobleces a quien quieres», dice el Corán.
+*Al-Muʿizz*, el que Ennoblece, da para *Physicians* la autoestima y la verdadera dignidad, y puede llevar al estado de *al-ʿAzīz*, el Inexpugnable, con quien comparte raíz. Su repetición es antídoto contra el apego a la reputación y el engrandecimiento propio; conviene emparejarlo con *al-Muḏill*, el que Humilla, porque los dos se equilibran. Al-Tilimsānī distingue grados: Dios ennoblece a reyes, profetas, sabios y adoradores; a los conocedores, haciéndolos volver de lo otro a Él; y más alto están los que pasan a la presencia del Inexpugnable al perder su yo. El *Kašf* llama ennoblecedor al siervo que, con la fuerza de su aspiración, cubre de honor a otro (*Physicians*, n.º 24; al-Tilimsānī, §44; *Kašf*, n.º 25).
 
-Al-Tilimsānī distingue dos grados: el del velo, en que Dios ennoblece a reyes y personas de rango exterior, y el de la realidad. *Physicians* lo propone contra el apego a la reputación y el engrandecimiento propio, y aconseja recitarlo con *al-Muḏill*: cuando el alma toca fondo, recuerda que fue creada a imagen divina (*Physicians*, n.º 24; al-Tilimsānī, §44).
+En las *Futūḥāt*, la presencia del ennoblecimiento hace al siervo de recinto inexpugnable frente a quien le disputa su estación con una pretensión falsa. De ella deriva Ibn ʿArabī la analogía como cuarto principio de la Ley. Para él, «la mayor inexpugnabilidad es la de quien protege su alma de que subsista en él un atributo señorial»: ese siervo nada pierde cuando lo destituyen, como pierden los sultanes que se vanaglorian de su jefatura. Y el siervo realizado puede ennoblecer a su Señor, disipando con buena enseñanza las dudas de quienes no lo estiman en su justa medida (*Fut.* IV 229–230).
 
 ### Las letras
 
@@ -386,9 +389,9 @@ Su ع es la que Sulamī da como llave de *al-ʿAzīz*; aquí la precede la م de
 
 ## al-Muḏill
 
-*Al-Muḏill*, el que Humilla, es el contrario de *al-Muʿizz*: «ennobleces a quien quieres y humillas a quien quieres». Para al-Tilimsānī su objeto es el rango, no la existencia: cuando uno es elevado sobre otro, el otro queda rebajado de paso.
+*Al-Muḏill*, el que Humilla, es en *Physicians* «quien te conduce al terreno donde te contemplas a ti mismo como lo más bajo de lo bajo», donde se construyó el yo aislado, que solo desde ahí empieza a disolverse. Es remedio para quien vive atrapado en la vergüenza, y se recomienda recitarlo rara vez solo y mejor con *al-Muʿizz*, el que Ennoblece. Al-Tilimsānī lo lee en el rango de las cosas: cuando una es elevada sobre otra, la otra queda rebajada de paso. Para los amantes, la humillación es eminencia, porque no conceden la gloria sino al Amado (*Physicians*, n.º 25; al-Tilimsānī, §45).
 
-*Physicians* lo lee como el que lleva al terreno donde uno se ve como lo más bajo, donde se construyó el yo aislado; solo desde ahí empieza a disolverse. Puede ser remedio para quien vive atrapado en la vergüenza, pero se recomienda recitarlo con *al-Muʿizz* y rara vez solo (*Physicians*, n.º 25; al-Tilimsānī, §45).
+En las *Futūḥāt*, a quien tiene esta presencia se le llama ʿAbd al-Muḏill, el humillado, y sus versos dicen que *al-Muḏill* es *al-Muʿizz* mismo. Dios creó a la creación desde esta presencia. Adán obtuvo «el rango de la nobleza por la postración ante él, y el rango del abatimiento por su ciencia»; algunos de sus hijos se enorgullecieron por el grado de su padre, y el Nombre los adiestró y los sacó de la presunción. A Abū Yazīd le dijo su Señor: «Acércate a Mí con lo que no es Mío: el abatimiento y la indigencia» (*Fut.* IV 230–231).
 
 ### Las letras
 
@@ -402,9 +405,9 @@ Las dos letras que siguen a la م dicen la humillación del lado de quien la viv
 
 ## al-Samīʿ
 
-*Al-Samīʿ*, el que Oye, nombra el oído divino, que lo oye todo sin límite, en el detalle y en el conjunto. Al-Tilimsānī recoge dos sentidos: el que oye y el que hace oír. «Tú eres el que Oye, el que Sabe», dice la oración de Abraham.
+*Al-Samīʿ*, el que Oye, denota para *Physicians* el oído divino, que oye todo sin limitación, en el detalle y en la totalidad. Da un oído verdadero para percibir el sonido de los signos de Dios: «El corazón se convierte en un oído», y escucha el sonido que no es efecto de una causa secundaria. Es antídoto para quien percibe las palabras e ignora su sentido, y se recita con *al-Baṣīr*, el que Ve. Al-Tilimsānī le da dos sentidos, el que oye y el que hace oír: Dios crea el oído en los que oyen e hizo oír su palabra a Moisés. Según el *Kašf*, cuando el siervo oye y ve como se le ha ordenado, Dios lo ama y es su oído y su vista (*Physicians*, n.º 26; al-Tilimsānī, §19; *Kašf*, n.º 27).
 
-*Physicians* lo describe como el don de un oído verdadero, que percibe los signos de Dios y oye todos los sonidos como sagrados: el corazón se vuelve oído y escucha el sonido más allá de los sonidos. Es remedio para quien oye las palabras y no su sentido. Se recita con *al-Baṣīr* (*Physicians*, n.º 26; al-Tilimsānī, §19).
+En las *Futūḥāt*, de esta presencia viene el oír de todo oyente. La audición es la comprensión de aquello para lo cual vino lo oído, y quien oye sin comprender es el sordo del Corán, que solo oye una llamada y un clamor. Dios está junto a la lengua de todo el que habla y oye las confidencias. Por eso ʿAbd al-Samīʿ «se guarda en su hablar», y toma toda palabra del mundo como dirigida a él por el Real (*Fut.* IV 231–233).
 
 ### Las letras
 
@@ -417,9 +420,9 @@ La س abre el Nombre con el secreto (*sirr*) que, según Ibn ʿAṭāʾ en Sulam
 
 ## al-Baṣīr
 
-*Al-Baṣīr*, el que Ve, nombra la visión completa: todo a la vez y cada cosa en su detalle, lo visible y lo invisible. Al-Tilimsānī recoge que puede significar también el que da la vista, y recuerda que la ortodoxia afirma en Dios la vista, el oído y la palabra sin compararlos con los humanos.
+*Al-Baṣīr*, el que Ve, es para *Physicians* la visión en su totalidad: ver todo de una vez y cada cosa en su detalle, lo visible y lo invisible. Es el ojo del corazón, el órgano interior por el que el hombre percibe el signo supremo de la presencia divina, y esa visión vence la sensación de separación y soledad; se empareja en la repetición con *al-Samīʿ*, el que Oye. Para al-Tilimsānī significa también el que da la vista, y los sunníes afirman en Dios la vista, el oído y la palabra sin compararlo con nada. En el *Kašf*, el siervo que oye y ve como se le ha ordenado es amado por Dios, que es entonces su oído y su vista (*Physicians*, n.º 27; al-Tilimsānī, §12; *Kašf*, n.º 27).
 
-*Physicians* lo llama el ojo del corazón, el órgano interior con que el ser humano percibe el signo de la presencia divina, viendo de dentro afuera y de fuera adentro. Esa visión vence la sensación de separación y soledad. Se recita con *al-Samīʿ* (*Physicians*, n.º 27; al-Tilimsānī, §12).
+En las *Futūḥāt*, al siervo de *al-Baṣīr* le incumbe el pudor ante Dios en todos sus movimientos, y no suelta la balanza de la Ley, con la que los pesa antes de que ocurran. Adora a Dios como si lo viera, o porque sabe que Dios lo ve, o por Dios, que es la adoración de los sabios: estos contemplan lo que el creyente cree por la noticia. Los ojos de las criaturas son su ojo, de modo que «no ven sino por Él, aunque no lo sepan» (*Fut.* IV 233–234).
 
 ### Las letras
 
@@ -432,9 +435,9 @@ La ر del final abre en Sulamī la contemplación: ver la gracia de Dios (*ruʾy
 
 ## al-Ḥakam
 
-*Al-Ḥakam*, el Juez, es la sabiduría que discierne y decide. Juzga entre sus siervos el Día de la Resurrección y también en este mundo, porque «el juicio solo pertenece a Dios» (al-Tilimsānī). La raíz *ḥ-k-m* da *ḥikma*, sabiduría: meditar los secretos de la esencia divina y vivir de acuerdo con ello.
+*Al-Ḥakam*, el Juez, es para *Physicians* la sabiduría que discierne, penetrante y precisa: un ver con el ojo del corazón por la luz de Dios. Su raíz da *ḥikma*, meditar los secretos de la esencia divina y vivir conforme a ello. Separa lo real de lo transitorio y despeja la duda en la confusión; se recita con *al-Ḥakīm*, el Sabio, más abarcador. Para al-Tilimsānī juzga entre sus siervos en la Resurrección y en este mundo, y el conocedor ve su realidad en los jueces y gobernantes y hasta en el jardinero que arranca la mala hierba. El *Kašf* pide al siervo juzgar a favor de la Verdad por encima de sí mismo y nunca a su favor contra nadie (*Physicians*, n.º 28; al-Tilimsānī, §46; *Kašf*, n.º 29).
 
-*Physicians* lo describe como una mirada con el ojo del corazón, a la luz de Dios, que separa lo real de lo pasajero y despeja la duda en medio de la confusión. Ayuda a ver una situación con objetividad y a no quedar a merced de los deseos. Se recita con *al-Ḥakīm*, más abarcador (*Physicians*, n.º 28; al-Tilimsānī, §46).
+En las *Futūḥāt*, el Juez juzga las cosas por sus definiciones, de modo que ellas son juez de sí mismas, y quien contempla esta presencia conoce el secreto de la determinación: «no se ha juzgado sobre las cosas sino por medio de las cosas». Por eso *al-Ḥakam* es hermano de *al-ʿAlīm*, el que Sabe: juzga cada cosa conforme a lo que es en su esencia, sin darle nada de sí. Lo más asombroso de ella es el nombramiento de dos jueces en un mismo caso, que unas veces coinciden y otras difieren, como el Libro y la Sunna (*Fut.* IV 234–235).
 
 ### Las letras
 
@@ -450,9 +453,9 @@ La ح es, entre otras cosas, la de la prueba (*ḥuŷŷa*): Sulamī recuerda que
 
 ## al-ʿAdl
 
-*Al-ʿAdl*, el Justo, es la justicia de Dios entendida como equilibrio. *Physicians* la describe como una cualidad fluida y misericordiosa que pone todo lo que existe en armonía: es lo equilibrado y lo que equilibra. Contrapesa los Nombres de belleza con los de majestad, y cada Nombre con su contrario; llega a equilibrar el equilibrio mismo, para que el conjunto avance hacia el Uno.
+*Al-ʿAdl*, el Justo, es para *Physicians* «una cualidad fluida y misericordiosa que media y sitúa cuanto existe en un verdadero equilibrio y armonía»: lo equilibrado y lo que equilibra. Contrapesa cada Nombre con su contrario y «equilibra incluso el equilibrio»; su invocación es remedio para quien está descompensado consigo mismo y con el mundo. En el *Kašf*, Ibn ʿArabī define la justicia como dar a cada cual su derecho según lo que pide, y quiere que el siervo tome partido por ella por la causa de la Verdad (*Physicians*, n.º 29; *Kašf*, n.º 30).
 
-Es remedio para quien está descompensado consigo mismo o con el mundo, y lo reintegra (*Physicians*, n.º 29).
+En las *Futūḥāt*, la justicia es la inclinación hacia uno de los dos lados que exige el juicio recto. Desde esta presencia creó Dios el mundo: se inclinó desde la necesidad esencial hacia la posibilidad e inclinó a los posibles desde su inmutabilidad hacia la existencia, y como la existencia solo apareció por esa inclinación, «no hay en el universo sino justicia dondequiera que lo supongas». Ibn ʿArabī identifica a *al-ʿAdl* con *al-Rabb*, que está sobre un camino recto, y ve la rectitud en la inclinación misma: el juez se inclina hacia quien tiene el derecho, y las ramas de los árboles, que se entrelazan, son rectas en su desviación (*Fut.* IV 235–236).
 
 ### Las letras
 
@@ -465,9 +468,9 @@ La د del centro es, en Sulamī, la de la permanencia de Dios (*dawām*), sin pr
 
 ## al-Laṭīf
 
-*Al-Laṭīf*, el Sutil, es a la vez el que conoce lo más fino y el amable. *Physicians* lo describe como un amor sutil que revela los misterios más finos y reside dentro de todas las cosas. Los centros sutiles que usan las prácticas sufíes se llaman *laṭāʾif*, de su raíz.
+*Al-Laṭīf*, el Sutil, es para *Physicians* un amor sutil que revela los misterios más finos y reside dentro de todas las cosas. Los centros sutiles que usan las prácticas sufíes se llaman *laṭāʾif*, de su raíz. Da una fuerza suave para domar el ego y ablanda sus rigideces; se recita con *al-Jabīr*, el Conocedor de lo íntimo. Al-Tilimsānī lo une al Creador, por la sutileza de las vías por las que engendra en la tierra, en los mares y en los vientres, y al Guía, que guía con dulzura, como el aroma, el agua fresca, la música devocional, el amor y el anhelo. El *Kašf* pone al siervo en el recuerdo interior permanente (*Physicians*, n.º 30; al-Tilimsānī, §64; *Kašf*, n.º 31).
 
-Es el secreto de la bondad y la ternura, y la cualidad que más refina el carácter y el trato. Su fuerza es suave: doma el ego y ablanda las rigideces y defensas. El Corán lo junta a menudo con *al-Jabīr*, y juntos dicen un conocimiento sumamente fino (*Physicians*, n.º 30).
+En las *Futūḥāt*, lo que hizo sutil a Dios y lo ocultó a la percepción fue la intensidad de su manifestación. La sutileza solo gobierna donde hay creación, y la entidad de lo sutil es la de lo denso: el vapor sube sin que la vista lo perciba, se junta en nube y llueve, y la sombra se extiende y se contrae sin que se vea su movimiento, «¿No has visto a tu Señor cómo extendió la sombra?». Ibn ʿArabī dice que no ha visto a nadie poner el pie en esta presencia donde él lo ha puesto (*Fut.* IV 237–238).
 
 ### Las letras
 
@@ -482,9 +485,9 @@ Sulamī ve en la ل la bondad (*luṭf*) de *al-Laṭīf*, que se muestra al cor
 
 ## al-Jabīr
 
-*Al-Jabīr* conoce lo interior de las cosas. Al-Tilimsānī lo define como una cualidad particular del conocimiento: «¿Acaso no sabe el que creó? Él es el Sutil, el Conocedor». Las formas de la raíz significan labrar la tierra y el campo donde crece un árbol: un conocimiento que penetra hasta lo más hondo.
+*Al-Jabīr*, el Conocedor de lo íntimo, abarca para *Physicians* todo el ámbito del conocimiento interior, una percepción que penetra en los parajes más secretos de la tierra. Las formas de su raíz significan «labrar la tierra» y el campo donde crece un árbol, y parte de su sentido es ser puesto a prueba para alcanzar el fondo del secreto. Se recita con *al-Laṭīf*, el Sutil, y con su complemento, *al-Šahīd*, el Testigo, que atestigua a Dios en el mundo exterior; los dos llevan a *al-ʿAlīm*, el que Sabe, que contiene a ambos. Para al-Tilimsānī, este conocimiento es una cualidad particular del saber, y el Corán lo junta con la sutileza porque todas las cosas, sutiles y densas, subsisten por Él (*Physicians*, n.º 31; al-Tilimsānī, §30).
 
-*Physicians* lo empareja con *al-Laṭīf* para los misterios sutiles, y con su complemento, *al-Šahīd*, el testimonio de lo exterior; los dos llevan a *al-ʿAlīm*, que abarca ambos (*Physicians*, n.º 31; al-Tilimsānī, §30).
+En las *Futūḥāt* es la presencia de la experiencia y del examen, que pone a prueba con los favores y con las adversidades: su ciencia es la que se obtiene tras la prueba. El origen de la prueba es la pretensión, y quien no pretende nada no es examinado. Dios mismo entró en la pretensión, y su palabra de que perdona todos los pecados solo la prueban por el gusto los que se exceden. Ibn ʿArabī aconseja: «cuando pretendas algo, que tu pretensión sea con verdad, y aguarda la prueba» (*Fut.* IV 238–239).
 
 ### Las letras
 
@@ -498,9 +501,9 @@ La خ que lo abre es en Sulamī la de la sinceridad de intención (*ijlāṣ*), 
 
 ## al-Ḥalīm
 
-*Al-Ḥalīm*, el Indulgente, es el que no se apresura a castigar. Al-Tilimsānī recoge que los árabes antiguos usaban la palabra como contrario de la ignorancia y como contrario de la venganza, y la entiende como acertar: tratar al siervo según su verdadero bien, aunque él, en su ignorancia, lo sienta como castigo.
+*Al-Ḥalīm*, el Indulgente, es para *Physicians* un amor tierno y nutricio. Un sentido físico de la raíz es la timidez y la delicadeza de una muchacha que entra en la pubertad. El Nombre da la suavidad que facilita la perseverancia y se repite contra la ira y la impaciencia. De la raíz vienen también las palabras del sueño (*ḥulm*, *aḥlām*), y es cauce de la imaginación creadora, como se dice que Dios sueña amorosamente el universo. Al-Tilimsānī recoge que los árabes antiguos usaban la palabra como contraria de la ignorancia y de la venganza, y la entiende como acierto: tratar al siervo según su verdadero bien, aunque él, en su ignorancia, lo tome por castigo (*Physicians*, n.º 32; al-Tilimsānī, §29).
 
-*Physicians* lo describe como un amor tierno y nutricio, con algo recogido y pudoroso, que da la suavidad necesaria para perseverar. De su raíz vienen las palabras del sueño (*ḥulm*), y es cauce de la imaginación creadora. Es antídoto contra la ira y la impaciencia (*Physicians*, n.º 32; al-Tilimsānī, §29).
+En las *Futūḥāt*, la indulgencia es el aplazamiento de quien puede castigar: da plazo al siervo hasta un término contado sin desatenderlo, y cubre la falta con el ropaje de la belleza, porque Dios no devuelve a la nada lo que hizo existir. Supone el poder: «no hay indulgente sino quien posee poder efectivo». De la misma raíz es el sueño, que altera la forma de lo que muestra, como el conocimiento que se ve como leche, y el intérprete lo devuelve a su origen. Ibn ʿArabī pide mirar qué se ve, cómo y dónde, y permanecer con conocimiento en todos los estados (*Fut.* IV 239–240).
 
 ### Las letras
 
@@ -512,9 +515,9 @@ La ح es la letra de la clemencia (*ḥilm*) en Sulamī, que la junta con el per
 
 ## al-ʿAẓīm
 
-*Al-ʿAẓīm*, el Magnífico, nombra la grandeza que sobrecoge. *Physicians* relaciona su raíz con los huesos (*ʿaẓm*): sentir la presencia divina en lo hondo del alma, hasta los huesos, y encarnarla de un modo pleno y físico.
+*Al-ʿAẓīm*, el Magnífico, actualiza para *Physicians* la presencia divina y la hace sentir en lo hondo del alma, «literalmente hasta en los mismos huesos»: su raíz significa fortalecerse en los huesos. Es encarnar la presencia divina de un modo pleno y físico, y por eso lo recomienda a quien atiende a la realización de manera abstracta y no logra llevarla a la vida cotidiana. Para al-Tilimsānī, la magnificencia es, ante el intelecto, orgullo, y el orgullo supone alguien sobre quien alzarse, cuando en la unidad no hay nada fuera de Él: se manifiesta en los grados del cosmos y se vela a los intelectos, que no alcanzan su núcleo (*Physicians*, n.º 33; al-Tilimsānī, §36).
 
-Por eso lo propone a quien vive la realización de forma abstracta y no sabe llevarla a la vida diaria. Al-Tilimsānī advierte que la magnificencia supone, para el intelecto, alguien sobre quien se alza, cuando en la unidad no hay nada fuera de Él: se manifiesta en los grados del cosmos como un velo (*Physicians*, n.º 33; al-Tilimsānī, §36).
+En las *Futūḥāt*, el estado del siervo de esta presencia es el total menosprecio de sí, aun siendo lugar de la magnificencia. La magnificencia es el estado del que magnifica, y tiene dos grados: la que nace de la fe, por el conocimiento de los efectos de los Nombres, y la que da la teofanía a quien contempla a Dios con la vista del Real, que es la magnificencia esencial. La forma *faʿīl* de *ʿaẓīm* mira a la vez al agente y al paciente, porque Dios es magnífico ante Sí mismo: Él es «quien magnifica y quien es magnificado» (*Fut.* IV 240–241).
 
 ### Las letras
 
@@ -524,9 +527,9 @@ La ظ es, para un sufí que cita Sulamī, la llave de *al-Ẓāhir*, el Manifies
 
 ## al-Gafūr
 
-*Al-Gafūr*, el Perdonador, viene de la raíz *g-f-r*, cubrir: cubre el pecado o el castigo de aquel a quien perdona (al-Tilimsānī). *Physicians* lo llama la esencia del perdón, el que llega hasta los cimientos, a los secretos más reprimidos del corazón.
+*Al-Gafūr*, el Perdonador, es para *Physicians* la esencia del perdón: perdona hasta los cimientos y penetra en los secretos más reprimidos del corazón. Su presencia permite aceptar que hay perdón aun para el peor crimen cometido o para el peor agravio sufrido, y es bálsamo para quien se identifica con la vergüenza y la indignidad. Al-Tilimsānī lo deriva de cubrir: cubre el castigo para proteger a quien perdona, o cubre sus pecados, y por eso está incluido en *al-Raḥīm*, el Misericordioso. Todo velo en la existencia procede de él, y los que saben por desvelamiento ven los velos como lugares del Real. En el *Kašf*, el siervo le pide que deje caer el velo protector del perdón entre él y todo daño (*Physicians*, n.º 34; al-Tilimsānī, §25; *Kašf*, n.º 35).
 
-Su presencia permite aceptar que hay perdón aun para la peor falta cometida o sufrida, y es bálsamo para la herida de quien se identifica con la vergüenza. Comparte raíz y la imagen del odre agrietado con *al-Gaffār*, y se recita con él (*Physicians*, n.º 34; al-Tilimsānī, §25).
+En las *Futūḥāt*, el siervo de *al-Gafūr* es, entre los perdonados, el más velado. El mayor velo es como el del sol, que borra las luces de las estrellas: preguntado si había visto a su Señor, el Profeta respondió «Es luz, ¿cómo?». Verlo es no verlo, y el campo del perdón es vasto (*Fut.* IV 215–216). En otro pasaje, el Nombre se dice «por lo que tendió de velos, de seres creados y de no creados» (*Fut.* IV 322).
 
 ### Las letras
 
@@ -538,9 +541,9 @@ Comparte con *al-Gaffār* la غ de lo oculto. Lo que añade es la و, la del amo
 
 ## al-Šakūr
 
-*Al-Šakūr*, el Muy Agradecido, es el que agradece y el que infunde la gratitud en el corazón. Varias formas de su raíz se refieren a las ubres que se llenan y a la subida de la leche: una plenitud que desborda. Otra acepción es perdonar y bendecir.
+*Al-Šakūr*, el Muy Agradecido, es para *Physicians* «Aquel que infunde la gratitud en la profundidad del corazón del amante». Varias formas de su raíz se refieren a las ubres que se llenan y a la bajada de la leche, y otra acepción es perdonar y bendecir. En el ser humano es dirigir la atención agradecida hacia la perfección interior; luego la mirada se vuelve hacia los signos de Dios en el mundo y el corazón desborda hacia la lengua y los actos. Es remedio para la queja perpetua del ego. Para al-Tilimsānī, Dios se agradece a Sí mismo en nombre del siervo que reconoce su incapacidad de agradecer. Según el *Kašf*, el siervo agradece a Dios y a sus padres, por la causalidad que lo une a ellos (*Physicians*, n.º 35; al-Tilimsānī, §111; *Kašf*, n.º 36).
 
-En el ser humano es la atención agradecida a la perfección interior, que luego se vuelve hacia los signos de Dios en el mundo y desborda en la lengua y los actos: el Profeta se llamó a sí mismo «siervo agradecido». Es remedio para la queja perpetua del ego (*Physicians*, n.º 35).
+En las *Futūḥāt*, Dios pidió a Moisés el debido agradecimiento y le explicó: «Cuando ves que la gracia procede de Mí, ya Me has agradecido». Dios agradece a sus siervos y les pide la gratitud para que se manifiesten con su atributo, y el agradecimiento pide el acrecentamiento: «*Si agradecéis, ciertamente os acrecentaré*». Como nadie otorga la gracia ni la recibe sino Él, Dios es quien agradece y a quien se agradece (*Fut.* IV 241–242).
 
 ### Las letras
 
@@ -552,9 +555,9 @@ Sulamī da a la ش la gratitud (*šukr*): por el aumento de la fe, por las graci
 
 ## al-ʿAlī
 
-*Al-ʿAlī*, el Altísimo, nombra a Dios por encima de todo, más allá de toda forma. Al-Tilimsānī expone dos lecturas de los exégetas: la altura de sus cualidades, a la que nada se asemeja y que no es espacial, y la del Trono sobre el que se asentó. «No le cansa guardarlos, y Él es el Altísimo, el Magnífico».
+*Al-ʿAlī*, el Altísimo, es para *Physicians* lo excelso más allá de toda forma, lo puramente trascendente. Como el sol, que debe alcanzar su cenit para iluminarlo todo, manifiesta su trascendencia en la inmanencia; su repetición es antídoto contra el apego del ego a la reputación, el rango y la jerarquía. Al-Tilimsānī expone dos lecturas de los exégetas: una altura de sus cualidades, a la que nada se asemeja y que no puede ser espacial, y otra, por la aleya del asentamiento sobre el Trono, por encima de los lugares de los siervos. La opinión correcta, concluye, es abstenerse de entrar en lo que dice cada grupo (*Physicians*, n.º 36; al-Tilimsānī, §35).
 
-*Physicians* lo compara con el sol en el cenit, que tiene que estar en lo más alto para iluminarlo todo: es trascendencia que se manifiesta en la inmanencia. Es antídoto contra el apego al rango y la jerarquía (*Physicians*, n.º 36; al-Tilimsānī, §35).
+En las *Futūḥāt*, todo lo distinto de Dios es un trono, y Él tiene una alteza de rango, absoluta, y otra de lugar, que establece la fe. Los sabios en Dios no desean la alteza en la tierra, que es adquirida, y saben que «la elevación del hombre es su servidumbre». El asentamiento sobre el Trono da a Dios el rango, y el descenso al cielo más bajo, la elevación de lugar: así se generaliza su elevación y se verifica su cercanía. La elevación es una relación, y cuando desaparece quien la reivindica, a Dios le conviene *ʿalī*, altísimo, y ya no el comparativo *aʿlā* (*Fut.* IV 243–245).
 
 ### Las letras
 
@@ -566,9 +569,9 @@ La ي final, la única letra leve, es en Sulamī la del Dios que acerca a quien 
 
 ## al-Kabīr
 
-*Al-Kabīr*, el Grande, es la grandeza sin comparación, un océano sin orillas. Comparte raíz con *Allāhu akbar*. Al-Tilimsānī lo identifica con el Magnífico: la grandeza que se atribuye a cualquier cosa grande pertenece a Dios, y solo a Él la grandeza en sí (*kibriyāʾ*).
+*Al-Kabīr*, el Grande, es para *Physicians* la grandeza incomparable, fuera del tiempo y del espacio y más allá de la expansión y la contracción: la presencia infinita de Dios, «como un océano sin orillas». Comparte raíz con *Allāhu akbar*, escapa a la mente racional y se invoca para salir de las construcciones mentales estrechas; se recita con *al-Mutakabbir*, el Altivo. Para al-Tilimsānī, el Grande es aquí el Magnífico: la grandeza que se atribuye a cualquier cosa grande pertenece a Dios, y solo a Él la grandeza en sí (*kibriyāʾ*). El *Kašf* pide al siervo adornarse con todos los atributos de perfección que caben en lo creado (*Physicians*, n.º 37; al-Tilimsānī, §81; *Kašf*, n.º 38).
 
-*Physicians* lo describe como la presencia infinita de Dios, más allá de la expansión y la contracción, que escapa a la mente racional; por eso lo propone para salir de las construcciones mentales estrechas. Se recita con *al-Mutakabbir* (*Physicians*, n.º 37; al-Tilimsānī, §81).
+En las *Futūḥāt*, la grandeza es el manto del Real, y el manto es el siervo: el Real se revistió de él como de su forma, y por eso se le manifiesta por él mismo; «Quien se conoce a sí mismo, conoce a su Señor». En la Resurrección, Dios se manifiesta con el manto de la grandeza sobre su rostro. La cara exterior del manto no Lo ve, y es verdad la palabra «No me verás»; la interior Lo ve, y es verdad la promesa de que se verá al Señor. Quien disputa a Dios su grandeza disputa consigo mismo. Y «si no fuera por la grandeza, no se conocería a *al-Kabīr*» (*Fut.* IV 245–246).
 
 ### Las letras
 
@@ -581,9 +584,9 @@ La ب dice que todas las cosas vienen por Él (*bihi*) y por Él perecen: la gra
 
 ## al-Ḥafīẓ
 
-*Al-Ḥafīẓ*, el Guardián, guarda a sus siervos y vela sobre ellos, y contiene el sentido de *al-Raqīb*, porque preservar es vigilar con vistas al bien. Lo hace por medio de los ángeles custodios, ramas de este Nombre (al-Tilimsānī). «Mi Señor es guardián de todas las cosas».
+*Al-Ḥafīẓ*, el Guardián, tiene bajo su protección cuanto hay en los cielos y en la tierra, hasta la partícula más diminuta. En el ser humano se vuelve atención y un guardar hondo en el corazón, y por eso *Physicians* lo hace paralelo exacto del *ḏikr*: «Acordaos de mí, que yo me acordaré de vosotros» (Corán 2:152). Es la matriz de los Nombres de protección. Para al-Tilimsānī guarda a sus siervos por medio de los ángeles custodios, ramas de su manifestación, y contiene el sentido de *al-Raqīb*, el Vigilante, porque preservar es vigilar con vistas al bien. El *Kašf* da al siervo que lo adopta el cuidado de sí y de lo que se le ha encomendado (*Physicians*, n.º 38; al-Tilimsānī, §72; *Kašf*, n.º 39).
 
-*Physicians* subraya que preservar es también recordar: «Acordaos de mí y Yo me acordaré de vosotros». Por este Nombre se guardan el orden y el ritmo del universo, y es la matriz de todos los Nombres de protección. Se invoca contra el miedo y el desánimo (*Physicians*, n.º 38; al-Tilimsānī, §72).
+En las *Futūḥāt*, Dios guarda la nave de Noé, que «navega bajo Nuestros ojos», y todo el que guarda algo en ella, del que la gobierna al que cuida la carga, es ojo del Real. Quien quiere quedarse a solas con su pasión siente la guarda como un estorbo y desobedece tras la ceguera del corazón: si su mirada se reuniera con la del Real, ardería, y parte de la guarda del mundo es que las dos no se reúnan. Al siervo le toca situar las cosas en su lugar y guardarles sus límites, «de modo que seas guardián» (*Fut.* IV 246–247).
 
 ### Las letras
 
@@ -599,9 +602,9 @@ La ف es en Sulamī la de confiar a Dios todos los asuntos (*tafwīḍ*): lo que
 
 ## al-Muqīt
 
-*Al-Muqīt*, el Sustentador, provee a cada cosa de lo que necesita. La raíz significa dar con regularidad una medida de grano que evita el hambre. Al-Tilimsānī lo lee como el que tiene poder para alimentar a todo necesitado, y añade que todo lo que existe busca alimento, porque todo depende de una provisión divina continua.
+*Al-Muqīt*, el Sustentador, es para *Physicians* la capacidad ilimitada de proveer a cada cosa, la fuente segura del sustento; un sentido físico de su raíz es dar con regularidad una medida de grano contra el hambre. Con el *Qūt al-qulūb*, lo presenta como lo que nutre el espíritu aliento tras aliento, y lo empareja con *al-Šahīd*, el Testigo. Al-Tilimsānī lo lee como el que tiene poder para alimentar a todo necesitado: el Cálamo se nutre de lo oculto de Dios, la Tabla del Cálamo, los elementos de la Tabla y los cuerpos unos de otros. El *Kašf* le da el alimento propio (*qūt*) que mantiene la complexión de cada ser y el momento en que se da (*Physicians*, n.º 39; al-Tilimsānī, §55; *Kašf*, n.º 40).
 
-*Physicians* recuerda que una obra sufí clásica, *El alimento de los corazones*, hace de este Nombre lo que nutre el espíritu aliento tras aliento: el aliento mismo es alimento que preserva de la muerte del corazón (*Physicians*, n.º 39; al-Tilimsānī, §55).
+En las *Futūḥāt*, *ʿAbd al-Muqīt* es hermano de *ʿAbd al-Razzāq*, porque la provisión es el sustento del provisto, en una medida que no aumenta ni disminuye. De esta presencia procede la fijación de los tiempos de los sustentos y de sus pesos, según la aleya «y determinó en ella sus sustentos»: el sustento en la tierra es como el mandato en el cielo. Todos los sustentos son remedios, y la única enfermedad es la indigencia. Preguntado por el alimento, Sahl al-Tustarī respondió: «Dios» (*Fut.* IV 247–249).
 
 ### Las letras
 
@@ -614,9 +617,9 @@ Quien recibe cada día su medida de grano sin acumular vive de la confianza en D
 
 ## al-Ḥasīb
 
-*Al-Ḥasīb* lleva la cuenta de todo: nada queda sin registrar ni se pierde. La raíz significa asentar con exactitud y honradez una operación en un libro de cuentas. Al-Tilimsānī recoge otro sentido: el que basta, «Dios basta como contable».
+*Al-Ḥasīb*, el que Pide Cuentas, da cuenta del sentido pleno de todas las cosas: nada queda sin registrar y nada se pierde. La raíz significa asentar con exactitud y honradez una operación en un libro de cuentas. En el ser humano es asumir la responsabilidad de los propios actos, palabras y pensamientos, y eso abre un nuevo comienzo; los sufíes practican el examen de sí (*muḥāsaba*) sin olvidar que están inmersos en el océano de la misericordia. En el versículo de la sura de las Mujeres según el cual Dios basta como contable, al-Tilimsānī lee el Nombre como el que da suficiencia, el que pide cuentas o el Poderoso (*Physicians*, n.º 40; al-Tilimsānī, §52).
 
-En el ser humano es asumir la responsabilidad de los propios actos, palabras y pensamientos, lo que abre un nuevo comienzo. Los sufíes practican el examen de sí (*muḥāsaba*) sin olvidar que se está dentro del océano de la misericordia (*Physicians*, n.º 40; al-Tilimsānī, §52).
+En las *Futūḥāt* es la presencia de la suficiencia: a quien se encomienda a Dios, Él le basta, y el velado descubre que nunca necesitó a nadie más que a Dios, aunque no Lo reconocía en las formas de las causas. Desde ella se le cuentan al que respira sus alientos hasta un término fijado, y de ella salieron los números de las cosas contadas y la multiplicidad de los Nombres divinos. La tierra que el cómputo del cielo despojó de su adorno perdió sus nombres, «se despojó de las vestiduras del número y se manifestó con el atributo de *al-Aḥad*», el Único (*Fut.* IV 249–250).
 
 ### Las letras
 
@@ -629,9 +632,9 @@ La ح es, entre los sentidos que reúne Sulamī, la del celo (*ḥaṯṯ*) con 
 
 ## al-Ŷalīl
 
-*Al-Ŷalīl*, el Majestuoso, nombra la majestad de Dios: el poder que se manifiesta en todas las cosas sin excepción. Su contrario es *al-Ŷamīl*, la belleza que igualmente lo penetra todo. De su raíz toma nombre una de las dos grandes familias en que la tradición agrupa los Nombres: los de majestad (*ŷalālī*), frente a los de belleza (*ŷamālī*); un grupo pequeño, los de perfección (*kamālī*), está más allá de ambos.
+*Al-Ŷalīl*, el Majestuoso, es para *Physicians* el poder y la fuerza divina omnipotente que se manifiesta en todo sin excepción. Su opuesto es *al-Ŷamīl*, el Bello, la belleza divina que igualmente lo penetra todo. De estas dos raíces toman nombre los dos grandes conjuntos de Nombres, los de majestad (*ŷalālī*) y los de belleza (*ŷamālī*); un grupo pequeño de Nombres trascendentes y eternos se llama de perfección (*kamālī*). *Physicians* estudia los dos sobre todo en *Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, que conjuga poder, belleza y perfección (*Physicians*, n.º 41).
 
-*Physicians* lo estudia sobre todo en *Ḏū l-Ŷalāl wa-l-Ikrām*, el Nombre que reúne poder, belleza y perfección (*Physicians*, n.º 41).
+En las *Futūḥāt*, de la presencia de la majestad se manifestó la divinidad, y la creación no pudo conocerla. Todo lo grande es *ŷalīl* y todo lo ínfimo es *ŷalīl*, porque la palabra es de los términos opuestos, y Abū Saʿīd al-Jarrāz decía haber conocido a Dios «Por reunir Él los dos opuestos». El que influye y el que recibe el influjo se dicen uno a otro «¡Oh *Ŷalīl*!», como el eco, que devuelve lo mismo que se pronunció. Es la única presencia de la que proceden los dos contradictorios en una misma entidad, y la majestad es atributo del Rostro, que no se extingue: «*Y permanecerá el Rostro de tu Señor, el Poseedor de la Majestad y la Munificencia*» (*Fut.* IV 250–252).
 
 ### Las letras
 
@@ -643,9 +646,9 @@ La ج es en Sulamī la de obrar según la omnipotencia de Dios (*ŷabbāriyya*) 
 
 ## al-Karīm
 
-*Al-Karīm*, el Generoso, es la generosidad que llega a todo y no se agota, como un arroyo que mana de un pozo sin fondo. La raíz *k-r-m* significa dar sin condiciones desde la intención del amor; en lo físico, designa la tierra fértil, y expresa también dignidad e integridad. Su forma intensiva, *ikrām*, está en *Ḏū l-Ŷalāl wa-l-Ikrām*.
+*Al-Karīm*, el Generoso, es para *Physicians* la generosidad plenamente manifestada que llega a todo sin excepción, «como un arroyo que fluye desde un pozo insondable». La raíz *k-r-m* significa dar sin condiciones desde la intención interior del amor; en lo físico designa la tierra fértil, y expresa también dignidad e integridad. Los ángeles se postraron ante Adán al ver en él la generosidad de Dios manifestada, y el Nombre se repite contra la avaricia. Para al-Tilimsānī significa el que ennoblece (*mukrim*): Dios ennoblece a sus criaturas al crearlas y al prolongar su permanencia. El *Kašf* llama Generoso al que da cuando se le pide (*Physicians*, n.º 42; al-Tilimsānī, §104; *Kašf*, n.º 43).
 
-Quien lo encarna da lo que tiene sin esperar respuesta. *Physicians* recuerda que los ángeles se postraron ante Adán al ver en él la generosidad de Dios manifestada, y propone el Nombre contra la avaricia en todas sus formas, que toca el núcleo más denso del ego (*Physicians*, n.º 42).
+En las *Futūḥāt*, el siervo de esta presencia sigue a *al-Ŷalīl*, el Majestuoso, como en la aleya del Poseedor de la Majestad y la Munificencia (Corán 55:27): la majestad sola desespera al que la oye, y la munificencia lo levanta, porque Dios honra a sus criaturas descendiendo hacia ellas, y la primera honra es la existencia. El Profeta prohibió llamar a la uva *karm*, porque «*al-karm* es el corazón del creyente», la sede de la generosidad. La forma *faʿīl* da al Nombre el que es generoso y aquel con quien se es generoso: Dios pide préstamos y se describe con hambre, sed y enfermedad para que sus siervos sean generosos con Él (*Fut.* IV 252–253).
 
 ### Las letras
 
@@ -659,9 +662,9 @@ La ر es en Sulamī la de contemplar la gracia (*faḍl*) de Dios, el favor dado
 
 ## al-Raqīb
 
-*Al-Raqīb*, el Vigilante, reúne la protección y la vigilancia. *Physicians* explica la raíz con dos imágenes: mirar las estrellas hasta el alba y velar el sueño de un niño. Es una atención amorosa unida a la quietud interior que hace posible la concentración.
+*Al-Raqīb*, el Vigilante, reúne la protección y la vigilancia. *Physicians* explica su sentido con dos imágenes, contemplar las estrellas hasta el alba y velar a un niño dormido: una atención amorosa unida a la quietud interior que hace posible la concentración, de la que procede la *murāqaba*. Para al-Tilimsānī, en los que están tras el velo es la fe en que Dios conoce lo exterior y lo interior, y en el grado de la excelencia, adorar a Dios como si se le viera. El *Kašf* llama vigilante al siervo que observa en su corazón las huellas de su Señor para distinguirlas de las de su deseo, y que cuida de quienes Dios le ha confiado (*Physicians*, n.º 43; al-Tilimsānī, §51; *Kašf*, n.º 44).
 
-De su raíz viene la *murāqaba*, la contemplación sufí que empieza por vigilar la respiración. Al-Tilimsānī distingue grados: para los que viven tras el velo, es creer que Dios conoce lo exterior y lo interior, «el secreto y lo aún más oculto»; para los que ven, es su presencia, «el cuarto de cada tres que hablan en secreto» (*Physicians*, n.º 43; al-Tilimsānī, §51).
+En las *Futūḥāt*, es la única presencia que avisa de que Dios está con el siervo por su esencia, «dondequiera que estéis». Ibn ʿArabī deriva el Nombre de la *ruqbā*: quien posee la sustancia (*raqaba*) de una cosa posee con ella todos sus atributos. Dios vigila al siervo en sus movimientos y reposos, y el siervo vigila sus efectos en el corazón y crece sin cesar en conocimiento divino. El más dichoso es quien vigila a su Señor «con la misma vigilancia con que su Señor lo vigila a él» (*Fut.* IV 253–254).
 
 ### Las letras
 
@@ -673,9 +676,9 @@ La ق es en Sulamī también la de los corazones de los místicos que permanecen
 
 ## al-Muŷīb
 
-*Al-Muŷīb*, el que Responde, contesta a quien lo invoca: «Invocadme y os responderé». Los exégetas dicen que concede lo pedido, antes o después, o aparta en su lugar un mal mayor; para la gente de Dios, Él es también el que llama (al-Tilimsānī).
+*Al-Muŷīb*, el que Responde, es para *Physicians* quien responde a todas las oraciones, en la medida de la autenticidad de la petición; el Corán dice: «Invocadme y os responderé». Ignorar cuándo y cómo responde protege de las expectativas limitadas. Una forma de su raíz es cavar la roca para llegar al agua, y pedir es una luz que muestra lo que de verdad se pide; invocarlo es también escuchar con el corazón. Para los sabios, dice al-Tilimsānī, Dios concede lo pedido, pronto o tarde, o aparta un mal mayor; la gente de Dios lo ve también como el que llama, y para quien ha borrado las huellas de la alteridad Él solo llama y Él responde (*Physicians*, n.º 44; al-Tilimsānī, §27).
 
-*Physicians* explica la raíz con dos imágenes: cavar en la roca hasta encontrar agua y la luna que, al salir, aclara lo que estaba a oscuras. Pedir es una luz que entra en la confusión interior y revela lo que de verdad se pide. Por eso invocarlo es también escuchar: la respuesta siempre está, y hay que estar cerca para oírla (*Physicians*, n.º 44; al-Tilimsānī, §27).
+En las *Futūḥāt*, la presencia de la respuesta se llama también de la pasividad, porque quien la tiene «permanece siempre pasivo». No hay cercanía mayor que la de esta relación: la criatura es pasiva por esencia, y el Real se hace pasivo ante quien le pide. La respuesta es de acatamiento, la de la criatura cuando el Real la llama, o de merced, la del Real cuando la criatura lo llama. Su cercanía es la del hombre que llama a su alma a hacer algo: el tiempo de la llamada es el tiempo de la respuesta (*Fut.* IV 254–255).
 
 ### Las letras
 
@@ -690,9 +693,9 @@ La ي es la letra en que Sulamī lee que Dios acerca a quien lo busca a lo que e
 
 ## al-Wāsiʿ
 
-*Al-Wāsiʿ*, el Inmenso, es la presencia de Dios que lo abarca todo: «Adondequiera que os volváis, allí está la faz de Dios». Envuelve sin contener ni estrechar. Al-Tilimsānī lo considera el Nombre que más se ajusta al nivel humano, el que reúne lo invisible y lo visible: por él se manifiesta la Esencia de la manera más completa.
+*Al-Wāsiʿ*, el Inmenso, es para *Physicians* la presencia infinita, circundante y acogedora de Dios: adondequiera que uno se vuelva, allí está la faz de Dios. «Abarca sin contener, estrechar ni limitar» y disuelve las fronteras rígidas. Para al-Tilimsānī es el Nombre que más se ajusta al nivel humano, el que reúne lo invisible y lo visible, y ninguno manifiesta con más plenitud la Esencia. *Physicians* e Ibn ʿArabī lo leen en el hadiz sagrado en que a Dios no lo abarcan sus cielos ni su tierra y sí el corazón de su siervo creyente: quien alcanza esa estación se ha revestido del Nombre (*Physicians*, n.º 45; al-Tilimsānī, §16; *Kašf*, n.º 46).
 
-*Physicians* lo enlaza con la misericordia que abarca todas las cosas y con el dicho sagrado: «Ni mis cielos ni mi tierra me contienen, pero me contiene el corazón de mi siervo creyente». Disuelve los límites viejos; es remedio para quien vive encerrado en fronteras rígidas (*Physicians*, n.º 45; al-Tilimsānī, §16).
+En las *Futūḥāt*, los ángeles dicen que Dios todo lo abarca en misericordia y en ciencia, y la misericordia va primero porque Él amó ser conocido. Por esta amplitud «no repite nada en la existencia, pues los posibles no tienen fin». Su dádiva es toda ella bien, y el daño lo pone el temperamento de quien la recibe, como la miel, que es curación y al que tiene la bilis en la lengua le sabe amarga. Inmenso en el perdón quiere decir inmenso en el velo: la existencia vela todas las cosas, y sin ese velo no se le diría a Dios «Él» ni «Tú» (*Fut.* IV 256–257).
 
 ### Las letras
 
@@ -705,9 +708,9 @@ La ا es, entre otras cosas, la del poder de Dios de unir los opuestos, como el 
 
 ## al-Ḥakīm
 
-*Al-Ḥakīm*, el Sabio, es aquel cuya sabiduría es perfecta, según Ibn ʿAbbās. Otros lo leen como el que da firmeza a lo que crea (al-Tilimsānī). *Physicians* lo llama la sabiduría que sana, la que pone cada experiencia en equilibrio, y recuerda que *ḥakama* es la brida: la sabiduría refrena las pasiones.
+*Al-Ḥakīm*, el Sabio, es para *Physicians* la sabiduría que sana y pone toda experiencia en equilibrio y armonía. La brida se dice *ḥakama*, y refrenar pasiones como la ira pide una sabiduría que se haga práctica; su sentido más concreto es el de médico, «un médico de los corazones», y ayuda a quien se pierde en generalidades. Es el Nombre de sabiduría más abarcador, incluye a *al-Ḥakam*, el Juez, y se recita con él. Al-Tilimsānī recoge con Ibn ʿAbbās que su sabiduría es perfecta, y con otros, que da firmeza a lo que crea y lo protege de corromperse. El *Kašf* pide al sabio conocer las ciencias, enseñarlas, obrar con ellas e invocar a Dios con el Nombre que conviene a cada necesidad (*Physicians*, n.º 46; al-Tilimsānī, §9; *Kašf*, n.º 47).
 
-Un sentido muy concreto del Nombre es el de médico, médico de los corazones. Ayuda a quien se pierde en generalidades a convertir el saber en práctica. Es el Nombre de sabiduría más amplio, e incluye el de *al-Ḥakam*, con el que se recita (*Physicians*, n.º 46; al-Tilimsānī, §9).
+En las *Futūḥāt*, a quien se concede la sabiduría «se le ha concedido un bien abundante». Esta presencia da el conocimiento del orden: dar a cada cosa su derecho y situarla en su rango. La sabiduría instituye, «mientras que al conocimiento no le corresponde tal cosa, porque el conocimiento sigue a lo conocido»; por eso, para el conocedor, *al-Ḥakīm* precede a *al-ʿAlīm*, el que Sabe. Quien sabe que todo lo que acaece está en el puño de la sabiduría divina pierde la indignación y la impaciencia, y se encomienda a Dios en todos sus asuntos (*Fut.* IV 257–258).
 
 ### Las letras
 
@@ -725,9 +728,9 @@ La ك, la de la perfección (*kamāl*) en Sulamī, responde a la lectura de Ibn 
 
 ## al-Wadūd
 
-*Al-Wadūd*, el Amoroso, es el amor divino en su forma más íntima. Al-Tilimsānī recoge dos lecturas: el Amado y el que ama, y prefiere la segunda, que es la de la experiencia: Dios ama a sus siervos rectos.
+*Al-Wadūd*, el Amoroso, es para *Physicians* «la manifestación más íntima del amor divino»: a Dios se aprende a amarlo aprendiendo a amar, sobre todo en la intimidad, también la física. De su raíz sale «estaca de tienda»: el deseo más hondo sujeta la tienda de la existencia. Ayuda a ver el amor divino en las relaciones tumultuosas, emparejado con *al-Tawwāb*, el que siempre Vuelve. Al-Tilimsānī lo lee como el Amado o el que ama, y prefiere lo segundo: Dios ama a sus siervos rectos, y su amor precede al de ellos. Ibn ʿArabī llama amoroso al siervo en cuyo corazón prevalece el amor de Dios en todo lo que le sobrevenga del Amado, le agrade o no (*Physicians*, n.º 47; al-Tilimsānī, §74; *Kašf*, n.º 48).
 
-*Physicians* explica la raíz con la estaca de la tienda: el deseo más hondo sujeta la tienda de la existencia. A Dios se aprende a amarlo aprendiendo a amar y a ser íntimo, y el Nombre incluye la intimidad física. Ayuda a ver el amor divino aun en las relaciones tormentosas y a usar lo más denso de ellas para volverse hacia Dios; se recita con *al-Tawwāb* (*Physicians*, n.º 47; al-Tilimsānī, §74).
+En las *Futūḥāt*, el afecto (*wudd*) es la firmeza del amor, el segundo de sus cuatro estados: tras la pasión (*hawā*), su primera caída en el corazón, y antes del amor (*ḥubb*) y del amor apasionado (*ʿišq*). Dios no ha dejado de amar y por eso da la existencia continuamente: «Si hubiera tenido consigo algo más perfecto que eso, no se lo habría escatimado». Los amantes, como Qays con Laylā, amaron a Dios en sus lugares de teofanía sin saberlo; por ese velo el Corán junta al Amoroso con *al-Gafūr*, el Perdonador (*Fut.* IV 258–260).
 
 ### Las letras
 
@@ -742,9 +745,9 @@ Dos veces está la و, que es en Sulamī la del amor (*mawadda*) de Dios a sus a
 
 ## al-Maŷīd
 
-*Al-Maŷīd*, el Glorioso, es la gloria que nace de una nobleza antigua: Dios es glorioso por sus favores desde la eternidad, y toda gloria de un ser glorioso le viene de Él (al-Tilimsānī). «Él es digno de alabanza, Glorioso».
+*Al-Maŷīd*, el Glorioso, es para *Physicians* «la superabundancia sublime e infinita que irradia hacia la totalidad de la manifestación». Su raíz subraya la abundancia y la conciencia de estar colmado, con algo de don inesperado, como la risa de Sara ante la noticia de un hijo a su edad, que da nombre a Isaac; y lo compara con la luz del sol naciente. Para al-Tilimsānī, glorioso es en la lengua el noble por un linaje antiguo, y Dios es glorioso por sus favores desde la eternidad y da la gloria a todo glorioso. En el *Kašf*, la nobleza del siervo consiste en adoptar en general los caracteres de Dios (*Physicians*, n.º 48; al-Tilimsānī, §73; *Kašf*, n.º 49).
 
-*Physicians* subraya en su raíz la abundancia y la conciencia de estar colmado, con algo de sorpresa: el ejemplo es la risa de Sara ante la noticia de un hijo a su edad, que da nombre a Isaac. Lo compara con la luz del sol naciente, que ilumina más cuanto más se la admira (*Physicians*, n.º 48; al-Tilimsānī, §73).
+En las *Futūḥāt*, el Corán es glorioso porque es su palabra, y a quien tiene esta presencia se le llama ʿAbd al-Maŷīd. Cuando el orante dice «Rey del Día del Juicio», Dios responde: «Mi siervo me ha glorificado». La gloria es relativa, porque pide a alguien sobre quien ser honrado: «No le dio la gloria sino la existencia del siervo». Como las obras de los siervos revierten sobre ellos, la gloria con que glorificaron al Real vuelve a ellos, y en la otra vida tendrán la gloria adquirida y la heredada (*Fut.* IV 260–262).
 
 ### Las letras
 
@@ -756,9 +759,9 @@ La د del final es la de la permanencia de Dios (*dawām*), sin principio: la no
 
 ## al-Bāʿiṯ
 
-*Al-Bāʿiṯ*, el que Resucita, levanta a los muertos de las tumbas, y en sentido amplio despierta: resucita a las almas cuando las devuelve del sueño (al-Tilimsānī). Su raíz significa también enviar: es el que envía el mensaje y a los mensajeros.
+*Al-Bāʿiṯ*, el que Resucita, es para *Physicians* quien envía plenamente el mensaje de Dios y a sus mensajeros, y elimina los bloqueos al fluir divino: despierta del sueño letárgico, resucita a las almas y revive los corazones muertos para que puedan abrirse. Una forma de su raíz significa quitar el dique de una corriente para que el agua fluya con fuerza; recitado con *al-Wāriṯ*, el Heredero, ayuda a morir antes de morir. Al-Tilimsānī recuerda que solo al-Gazālī lo menciona como Nombre divino: resucita en todo sentido, a los muertos de las tumbas y a las almas que despiertan del sueño; enviar y resucitar son sinónimos (*Physicians*, n.º 49; al-Tilimsānī, §95).
 
-*Physicians* lo lee como el que quita los bloqueos, como quien abre la presa de un río; el ejemplo es Jonás, arrojado del vientre del pez. Revive los corazones muertos y saca del letargo. Con *al-Wāriṯ* ayuda a «morir antes de morir» y despertar a lo que dura (*Physicians*, n.º 49; al-Tilimsānī, §95).
+En las *Futūḥāt*, desde esta presencia envía Dios a los Enviados, y a los hombres a sus moradas tras resucitarlos: el envío no cesa en este mundo, en el istmo ni en la otra vida. Los mensajeros van a los reyes, y Dios los envía a las almas racionales, reinas de sus cuerpos, cuyos súbditos son los miembros y las facultades. Del mismo Nombre proceden los mensajeros de los pensamientos, que Dios envía al interior del hombre, y los profetas, que envía al exterior; cuando discrepan, Ibn ʿArabī aconseja seguir al Enviado del exterior y guardarse de «la perfidia de los mensajeros del interior» (*Fut.* IV 276–278).
 
 ### Las letras
 
@@ -773,9 +776,9 @@ La raíz *b-ʿ-ṯ* nombra también al enviado, y la ث final es en Sulamī la d
 
 ## al-Šahīd
 
-*Al-Šahīd*, el Testigo, presencia todas las cosas: «Dios es testigo de todo». Al-Tilimsānī lo une a la confesión de la unidad: «Dios atestigua que no hay dios sino Él». *Physicians* lo hace el conocimiento exterior, el que perciben los sentidos, y su complemento es *al-Jabīr*, el conocimiento interior.
+*Al-Šahīd*, el Testigo, es para *Physicians* «la cualidad que expresa el atestiguamiento por parte de Dios de todas las cosas sin limitación»: el ámbito entero del conocimiento exterior que perciben los cinco sentidos. Quien la refleja atestigua sin prejuicio lo que surge en su percepción y conoce a Dios en la naturaleza. *Šahāda*, de su raíz, comparte su sentido originario con la palabra «tierra», que es un testigo silencioso. Su complemento es *al-Jabīr*, el Conocedor de lo íntimo; recitados juntos, son un antídoto contra el apego al mundo exterior y al interior. Para al-Tilimsānī, el testimonio tiene efecto porque está unido al Testigo, y lo ilustra con la historia de un emir al que el sultán al-Kāmil hizo crucificar por un crimen cuyo único testigo había sido una perdiz. Su lugar de manifestación más perfecto es el polo supremo, en el centro de los círculos del ser (*Physicians*, n.º 50; al-Tilimsānī, §53).
 
-El ser humano que lo refleja atestigua lo que percibe sin prejuicio y conoce a Dios en la naturaleza. La palabra *šahāda* comparte su sentido originario con la tierra, testigo silenciosa. Se recita con *al-Jabīr*, contra el apego a lo exterior y a lo interior (*Physicians*, n.º 50; al-Tilimsānī, §53).
+Según el *Kašf*, si sabes que eres objeto de la contemplación de Dios, esfuérzate para que «Él no te vea en cuanto te ha prohibido, ni te pierda de vista en cuanto te ha ordenado»; y si eres tú el testigo de Él, aférrate al pudor ante Él (*Kašf*, n.º 51).
 
 ### Las letras
 
@@ -788,9 +791,9 @@ La contemplación (*mušāhada*), de la misma raíz que este Nombre, es uno de l
 
 ## al-Ḥaqq
 
-*Al-Ḥaqq*, la Verdad, es la única realidad: Dios tal como es, y no como la mente intenta concebirlo. Al-Tilimsānī recuerda el verso de Labīd que el Profeta llamó lo más verdadero que dijo un poeta: «Todo lo que no es Dios es vano», es decir, no existe por sí.
+*Al-Ḥaqq*, la Verdad, es para *Physicians* la sola y única realidad: Dios tal como es en realidad, más allá de la forma en que la mente intenta concebirlo. Su raíz da *ḥaqḥaqa*, viajar al corazón de la noche; nombra el momento en que el sol sale y hace visible todo, y lo que se vuelve necesario; y una de sus formas designa la tela de araña, un entramado de velos de luz y oscuridad. Se invoca contra el apego al concepto limitado que la mente tiene de lo infinito. Al-Tilimsānī recuerda el verso de Labīd que el Profeta llamó lo más verdadero que dijo un poeta, que todo lo que no es Dios es vano, es decir, inexistente. El *Kašf* enseña al siervo que es un ser necesario por Él (*Physicians*, n.º 51; al-Tilimsānī, §96; *Kašf*, n.º 52).
 
-*Physicians* reúne los sentidos de la raíz: viajar al corazón de la noche, el sol que al salir hace visible todo, lo que se vuelve necesario; y una forma que designa la tela de araña, un tejido de velos de luz y sombra. Es remedio contra el apego a la idea limitada que la mente se hace de lo infinito (*Physicians*, n.º 51; al-Tilimsānī, §96).
+En las *Futūḥāt*, la presencia se abre con la aleya «¿Qué hay después de la verdad sino el extravío?» (Corán 10:32). El Real es la entidad misma de la existencia, y la creación, su restricción dentro de lo absoluto: Él existe necesariamente por Sí, y la creación, por Él. La creación se extravía en la creación como en una noche sin día, y aun los selectos quedan perplejos. «El conocimiento de Dios es perplejidad, y el conocimiento de la creación es perplejidad» (*Fut.* IV 278–279).
 
 ### Las letras
 
@@ -808,9 +811,9 @@ Sulamī, cuando explica las letras, nombra a Dios a menudo *al-Ḥaqq*: la perma
 
 ## al-Wakīl
 
-*Al-Wakīl* es aquel en quien se puede confiar todo asunto. *Physicians* compara al que confía por entero en Dios con el niño que no sabe más que buscar el pecho de su madre. Esa confianza (*tawakkul*) es para los sufíes una estación duradera, y se alcanza por etapas, a medida que se dejan las cualidades del yo inferior y se adoptan las divinas.
+*Al-Wakīl*, el Fiduciario, es para *Physicians* el único digno de total confianza: quien confía en Él por entero es como el lactante que solo sabe recurrir al pecho de su madre, y el Nombre da «firmeza unida a la flexibilidad y a la ausencia de actitudes defensivas». Al-Tilimsānī distingue grados. Los adoradores toman a Dios por fiduciario porque la aleya lo ordena; los sufíes, por la buena opinión que tienen de su munificencia. El amante no tiene nada que confiarle, y el conocedor le confía sus asuntos por necesidad, hasta que, borrado su rastro, no queda quien confíe. El maestro da este Nombre al discípulo apegado al mundo para que pase del mundo de los medios al retiro sin ordenárselo. Ibn ʿArabī lo relaciona con el velo de las causas segundas, tras el cual Dios puso a los siervos para pedirles que lo tomaran por valedor (*Physicians*, n.º 52; al-Tilimsānī, §50; *Kašf*, n.º 53).
 
-Da una protección fiable, firmeza sin rigidez y sin actitud defensiva. Es remedio para quien tiene grandes dificultades para confiar (*Physicians*, n.º 52).
+En las *Futūḥāt*, Dios es nuestro fiduciario porque conoce de nosotros lo que no conocemos, conocimiento que le dimos nosotros mismos, en nuestro estado de inmutabilidad; por eso quien le reprocha un acto descubre que él mismo lo dispuso. La fiduciaría «ha penetrado en el cosmos como penetra la vida»: no hay en él sino un fiduciario que es a la vez mandante (*Fut.* IV 279–280).
 
 ### Las letras
 
@@ -825,9 +828,9 @@ La ك es en Sulamī la de Dios como «el que basta» (*al-Kāfī*): quien se con
 
 ## al-Qawiyy
 
-*Al-Qawiyy*, el Fuerte, es la fuerza como perfección del poder; al-Tilimsānī lo incluye en el sentido de *al-Qādir*. «Tu Señor es el Fuerte».
+*Al-Qawiyy*, el Fuerte, es para *Physicians* la fuerza avasalladora, y también «la fuerza para no utilizar el poder que sentimos a punto de estallar desde nuestro interior» y para dejar de sentirse siempre el agente; manda sobre el yo que ordena el mal y lo desarma. Una forma física de la raíz significa vaciar por completo la propia casa. Es antídoto para quien necesita tenerlo todo bajo control, y por esa vía, para el miedo a la muerte. Para al-Tilimsānī la fuerza es la perfección del poder. El *Kašf* sitúa su revestimiento en la fuerza para cargar con las obras de adoración, y cita el hadiz según el cual el fuerte es el que se domina en la ira (*Physicians*, n.º 53; al-Tilimsānī, §71; *Kašf*, n.º 54).
 
-*Physicians* lo lee hacia dentro: la fuerza para no usar el poder que uno siente a punto de estallar, para dejar de creerse el agente de todo y para dominar el yo que ordena el mal. Una forma de la raíz significa vaciar del todo la propia casa. Es remedio para quien necesita controlarlo todo, y por esa vía, para el miedo a la muerte (*Physicians*, n.º 53; al-Tilimsānī, §71).
+Para Ibn ʿArabī la presencia de la fuerza es mixta. Dios se llama «el Dueño de la fuerza», y la del hombre es instituida: Dios lo creó de debilidad, le dio fuerza y lo devuelve a la debilidad y a la canicie. Esa debilidad primera es la falta de autonomía para dar existencia, porque el poder no obra solo y necesita la receptividad del posible. La fuerza puesta en el hombre abarca el obrar y el abstenerse, y abstenerse es impedir al alma seguir su pasión (*Fut.* IV 280–281).
 
 ### Las letras
 
@@ -842,9 +845,9 @@ Todas sus letras son húmedas: la ق de agua y la و y la ي de aire. Predomina 
 
 ## al-Matīn
 
-*Al-Matīn*, el Firme, es la fuerza que hace constante y fiable. *Physicians* la reconoce en el ritmo: el del universo y el de la vida diaria, que da equilibrio y armonía. Quien la recibe se vuelve como una roca o una montaña, arraigado en el mundo porque está arraigado en su propio ser.
+*Al-Matīn*, el Firme, es la clase de fuerza que vuelve a uno constante y fiable. *Physicians* ve su signo en el ritmo cotidiano y dice de quien lo recibe: «Llegas a ser como una roca o una montaña». Para al-Tilimsānī, toda firmeza que se ve en algo viene del verdaderamente Firme, al que nadie vence. En el *Kašf*, el siervo firme es aquel sobre quien las pasiones no influyen: «al ser fuerte ejerce influjo y al ser firme no se deja influir» (*Physicians*, n.º 54; al-Tilimsānī, §118; *Kašf*, n.º 55).
 
-Da la fuerza para perseverar día tras día, para afrontar el éxito y el fracaso y para armonizar las necesidades propias con las del grupo (*Physicians*, n.º 54).
+En las *Futūḥāt*, a quien tiene esta presencia se le llama ʿAbd al-Matīn, y *al-Matīn* es «aquel que no vacila respecto de aquello a lo que le corresponde necesariamente la estabilidad, por su arraigo y su peso». La entidad permanece fija mientras las formas de la teofanía cambian. La firmeza se ve sobre todo en las creencias: el dios establecido por la especulación se va cuando llega la duda, y solo es firme el Real, en quien el buscador siente su apoyo sin saber qué es. Esa firmeza es su velo, y conocer este apoyo es saber que no se le conoce: «La incapacidad de alcanzar la percepción es percepción», dijo al-Ṣiddīq (*Fut.* IV 281–282).
 
 ### Las letras
 
@@ -856,9 +859,9 @@ La ت es en Sulamī la de la confianza que se entrega (*tawakkul*, *tafwīḍ*, 
 
 ## al-Walī
 
-*Al-Walī*, el Amigo, es el amigo más cercano, el que tiene una relación íntima y amorosa con todo y con todos. Al-Tilimsānī distingue grados en la *wilāya*: el auxilio que Dios presta a los creyentes, la tutela de un asunto, como la del niño o la del contrato, y por encima de ellas la amistad de la excelencia espiritual, la estación de los santos (*awliyāʾ*). «No tenéis otro amigo que Él».
+*Al-Walī*, el Amigo, es para *Physicians* el amigo más cercano, el que tiene una relación profunda, íntima y amorosa con todo y con todos. Lo más humano de cada uno es su relación íntima con Dios, y este Nombre es «la expresión más íntima del amor divino que resulta posible», una unidad mayor que la de la simple fusión. Lo propone contra la falta de intimidad, sobre todo en la familia, y contra la soledad. Al-Tilimsānī distingue grados en la amistad (*wilāya*): el auxilio de Dios a los creyentes, la tutela de un asunto, como la del niño o la del contrato, y por encima la de la excelencia espiritual, adorar a Dios como si se lo viera. Deriva la palabra del verbo *waliya*, estar contiguo, sin barrera (*Physicians*, n.º 55; al-Tilimsānī, §14).
 
-*Physicians* lo llama la expresión más íntima posible del amor divino, una unidad mayor que la mera fusión, y lo propone para quien ha sufrido falta de intimidad, sobre todo en la familia, y contra la soledad (*Physicians*, n.º 55; al-Tilimsānī, §14).
+Ibn ʿArabī lo ve en la aleya de los que toman por amigos a Dios, a su Enviado y a los creyentes, cuyo partido vencerá (Corán 5:56); el siervo lo necesita para contarse entre los amigos de Dios, los *awliyāʾ*. En las *Futūḥāt*, al siervo de la presencia del auxilio se le llama ʿAbd al-Walī, porque «*al-Walī* es *al-Nāṣir*»: Dios es el Amigo de los creyentes, que los saca de las tinieblas a la luz de la visión directa (*Kašf*, n.º 56; *Fut.* IV 282).
 
 ### Las letras
 
@@ -875,9 +878,9 @@ Ibn ʿArabī tiene la و por «el símbolo por excelencia del Hombre en su perfe
 
 ## al-Ḥamīd
 
-*Al-Ḥamīd*, el Alabado, está en la fórmula *al-ḥamdu li-llāh*: toda alabanza vuelve a Dios, y también tiene en Él su origen. *Physicians* recuerda que, según el Corán, cada ave conoce su propia manera de alabar: cada pájaro que canta muestra la diversidad de la alabanza, y cada átomo dice *al-ḥamdu li-llāh* a su modo.
+*Al-Ḥamīd*, el Alabado, está en la fórmula *al-ḥamdu li-llāh*: toda gratitud y toda alabanza vuelven a Dios y tienen en Él su origen. *Physicians* recuerda que, según el Corán, cada una de las aves que vuelan en hileras conoce su propio modo de alabar: «Cada pájaro que canta muestra la diversidad de la gratitud», y cada átomo del universo dice *al-ḥamdu li-llāh* a su manera. La raíz tiene sentidos físicos de fuego intenso y de día abrasador, y el Nombre está en cada cosa creada como un amor ardiente. Es muy cercano a *al-Šakūr*, el Muy Agradecido, pero mira más a las cualidades divinas, y aquel, a los dones concretos (*Physicians*, n.º 56).
 
-La raíz tiene sentidos físicos de fuego intenso y de día abrasador: la alabanza como un amor ardiente presente en todo. Se acerca a *al-Šakūr*, pero mira más a las cualidades divinas que a los dones concretos (*Physicians*, n.º 56).
+En las *Futūḥāt*, la forma *faʿīl* da al Nombre los dos sentidos: «es el que alaba y el alabado». Todo elogio vuelve a Dios, porque las cualidades que se alaban en una criatura las hizo existir Él, y lo censurable no encuentra a qué aplicarse y se desvanece. Ibn ʿArabī lo ilustra con un compañero que vio al gobernador golpear a un hombre y, arrebatado de sí, contempló que quien ordenaba los golpes no era el gobernador, y se le disipó el enojo. Por eso «La alabanza es para Dios» llena la balanza, y la glorificación y todo recuerdo son partes de ella (*Fut.* IV 286–287).
 
 ### Las letras
 
@@ -889,9 +892,9 @@ La raíz tiene sentidos de fuego intenso y de día abrasador, y la م de fuego e
 
 ## al-Muḥṣī
 
-*Al-Muḥṣī*, el que Enumera, cuenta todas las cosas: «enumera todas las cosas en número». Conoce cada cabello de la cabeza, y nada se pierde en su conocimiento. La raíz significa llevar la cuenta sin perder el rastro de nada, y en lo físico contar ovejas con piedrecitas negras.
+*Al-Muḥṣī*, el que Enumera, es para *Physicians* «quien cuantifica y enumera», el que conoce cada cabello de la cabeza. Su raíz significa «tener todo en cuenta sin perder el rastro de nada», y una forma física de ella es contar ovejas con pequeñas piedras negras. *Physicians* lo distingue de *al-Raqīb*, el Vigilante, que tiene un elemento activo: *al-Muḥṣī* acentúa el conocimiento, y lo propone para quien piensa que lo que sabe no cuenta y que su vida carece de valor. Para al-Tilimsānī contiene el sentido del que sabe y del que crea por determinación. En el *Kašf* es el que abarca en toda su amplitud la realidad de lo que se puede enumerar (*Physicians*, n.º 57; al-Tilimsānī, §140; *Kašf*, n.º 58).
 
-*Physicians* lo distingue de *al-Raqīb*, más activo: *al-Muḥṣī* acentúa el conocimiento. Es antídoto para quien cree que lo que sabe no cuenta y que su vida carece de valor (*Physicians*, n.º 57; al-Tilimsānī, §140).
+En las *Futūḥāt*, a quien tiene esta presencia se le llama ʿAbd al-Muḥṣī. Es la estación del escriba de la Presencia divina, y ese escriba es el registro claro. Es hermana de la presencia del abarcamiento, que alcanza lo existente y lo inexistente, «mientras que la enumeración no se da sino en lo existente»; por eso se pueden enumerar los noventa y nueve Nombres, que indican un existente, y «todo lo enumerado es abarcado, pero no todo lo abarcado es enumerado» (*Fut.* IV 287–288).
 
 ### Las letras
 
@@ -903,9 +906,9 @@ La ص es en Sulamī, primero, la del examen del alma y la sinceridad (*ṣidq*) 
 
 ## al-Mubdiʾ
 
-*Al-Mubdiʾ*, el que Inicia, hace que algo empiece por primera vez, como el primer pensamiento creador. *Physicians* lo distingue de *al-Awwal*: este es el primero sin segundo, trascendente, mientras que *al-Mubdiʾ* hace lo primero y sigue con lo segundo. Una forma de la raíz se dice de la segunda dentición.
+*Al-Mubdiʾ*, el que Inicia, hace que algo empiece por primera vez, «como el primer pensamiento creativo». *Physicians* lo distingue de *al-Awwal*, el Primero, que es el primero sin segundo: *al-Mubdiʾ* hace algo en primer lugar y prosigue hacia lo segundo, y un sentido físico de su raíz es echar la segunda dentición. Con *al-Muʿīd*, el que hace Volver, completa el círculo: uno va de lo invisible a lo visible y el otro devuelve lo visible a lo invisible. Para al-Tilimsānī significa aquí el Creador. En el *Kašf*, el siervo lo adopta en las acciones que concibe sin conocerlas antes, como quien establece una buena costumbre (*Physicians*, n.º 58; al-Tilimsānī, §106; *Kašf*, n.º 59).
 
-Da a lo manifestado un asombro de niño que descubre. Con *al-Muʿīd* completa el círculo: uno lleva de lo invisible a lo visible y el otro devuelve lo visible a lo invisible. Juntos ayudan a quien no sabe empezar o terminar las cosas (*Physicians*, n.º 58; al-Tilimsānī, §106).
+En las *Futūḥāt*, a quien tiene esta presencia se le llama ʿAbd al-Mubdiʾ. Lo comenzado está en el segundo rango, el de lo posible; el primero es el del Necesario por sí, y al referir el segundo al primero se concibe el comienzo. Dios no cesa de comenzar, porque hace existir sin cesar en lo que existe aquello sin lo cual no podría permanecer, y por eso «Todo Nombre divino se llama, por tanto, *al-Mubdiʾ*, por el dictamen que tiene en lo que hizo existir el primer *Mubdiʾ*» (*Fut.* IV 288).
 
 ### Las letras
 
@@ -919,9 +922,9 @@ La ب, primera letra de la raíz *b-d-ʾ*, es en Sulamī la de que por Él (*bih
 
 ## al-Muʿīd
 
-*Al-Muʿīd*, el que hace Volver, devuelve las cosas a su estado original: «Él es quien origina la creación y luego la hace volver». Las originó de Él y a Él las devuelve; desde la estación más alta, dice al-Tilimsānī, nunca llegaron a salir.
+*Al-Muʿīd*, el que hace Volver, es para *Physicians* el que devuelve la manifestación visible a la esencia invisible. A diferencia de *al-Ājir*, el Último, que es último sin penúltimo, hace volver por etapas hasta un lugar definitivo y acoge a todos en su retorno a la fuente. Se repite con su contrario, *al-Mubdiʾ*, el que Inicia, y, con *al-Ḥayy*, *al-Muḥyī* y *al-Qawiyy*, ayuda a vencer el miedo a la muerte. Para al-Tilimsānī, Dios devuelve las cosas a su estado original, como las sacó de Él, aunque desde la estación de la detención nunca llegaron a salir. El *Kašf* da al siervo la reiteración del espíritu de la adoración, que Dios produce en él y le atribuye (*Physicians*, n.º 59; al-Tilimsānī, §107; *Kašf*, n.º 60).
 
-*Physicians* lo distingue de *al-Ājir*, el Último sin penúltimo: *al-Muʿīd* hace volver por etapas hasta un lugar definitivo, y acoge a todo en su retorno a la fuente. Con *al-Ḥayy*, *al-Muḥyī* y *al-Qawiyy* ayuda a vencer el miedo a la muerte (*Physicians*, n.º 59; al-Tilimsānī, §107).
+En las *Futūḥāt*, la presencia de la reiteración enseña que Dios reitera el hacer existir: al crear los semejantes vuelve a hacer existir, perpetuamente, sin devolver la entidad de lo que se fue. La sustancia nunca deja de existir: pasa de este mundo al *barzaj*, a la Congregación y al Jardín o al Fuego, en «un traslado de existencia a existencia», y la configuración de la otra vida es un comienzo. «Así, cada vez que termina, comienza» (*Fut.* IV 288–289).
 
 ### Las letras
 
@@ -935,9 +938,9 @@ La ع es, entre los sentidos que reúne Sulamī, la de la esencia de las cosas (
 
 ## al-Muḥyī
 
-*Al-Muḥyī*, el que da la Vida, es la única causa de la vida. Al-Tilimsānī la ve dada en grados infinitos, desde la primera determinación de la existencia. *Physicians* lo empareja con *al-Mumīt*: las causas segundas producen la vida y la muerte, pero Dios es la causa última de ambas, y recitarlos juntos conduce a *al-Ḥayy*, que contiene a los dos.
+*Al-Muḥyī*, el que da la Vida, es para *Physicians* la única causa de la vida. Con su contrario, *al-Mumīt*, el que da la Muerte, lleva más allá de las causas segundas: Dios es la causa última de la vida y de la muerte. Recitados juntos conducen a *al-Ḥayy*, que incluye a los dos; *Physicians* aconseja recitar los tres en el duelo y lo recomienda a quien ha perdido la vitalidad. Al-Tilimsānī ve su don de vida en grados infinitos, desde la primera determinación de la existencia, y el *Kašf* llama vivificador a quien vivifica una tierra yerma o, por la reflexión, su propia alma (*Physicians*, n.º 60; al-Tilimsānī, §48; *Kašf*, n.º 61).
 
-Se recomienda en el duelo, recitando primero *al-Mumīt* y *al-Muḥyī* y añadiendo luego *al-Ḥayy*, y para quien ha perdido la vitalidad o desea morir (*Physicians*, n.º 60; al-Tilimsānī, §48).
+En las *Futūḥāt*, la presencia de la vivificación enseña que todo es viviente, porque todo glorifica a Dios con su alabanza y solo glorifica un viviente. La vida de las cosas desborda de la del Real, como la luz del sol sobre los lugares, y por eso es *al-Muḥyī*: esa vida procede del Nombre *al-Ḥayy*. Las cosas vivían ya en el estado de su inmutabilidad, y así oyeron el «¡Sé!». La muerte no está entre sus Nombres: es la destitución de un gobernador y el nombramiento de otro, y al muerto se le pregunta en su tumba porque está vivo (*Fut.* IV 289).
 
 ### Las letras
 
@@ -954,9 +957,9 @@ Tustarī da a la ي la facultad natural, la vegetativa, y le atribuye las fuerza
 
 ## al-Mumīt
 
-*Al-Mumīt*, el que da la Muerte, es el contrario de *al-Muḥyī* y abarca lo mismo que él: desata lo que el otro ató (al-Tilimsānī). Recitado con *al-Muḥyī*, da ecuanimidad ante la vida y la muerte de los seres y eleva por encima de las causas segundas.
+*Al-Mumīt*, el que da la Muerte, es para *Physicians* el único que causa la muerte, la otra cara de *al-Muḥyī*; recitados juntos llevan a la ecuanimidad ante la vida y la muerte. Un hadiz invita a «morir antes de morir»: la muerte física es símbolo de la extinción del yo (*fanāʾ*), y cada muerte que Dios envía acerca al amante al Amado. Al-Tilimsānī lo hace coextensivo con *al-Muḥyī*: desata lo que este ató y rige la mengua, la corrupción y el fin de los tiempos. El *Kašf* llama mortificador al que mata en sí las innovaciones y los errores, por su propia bienaventuranza (*Physicians*, n.º 61; al-Tilimsānī, §49; *Kašf*, n.º 62).
 
-Para el sufismo la muerte física es símbolo de la extinción del ego: «morid antes de morir». Cada muerte del yo acerca al amante al Amado, y el día de la muerte de un santo se celebra como sus bodas (*Physicians*, n.º 61; al-Tilimsānī, §49).
+En las *Futūḥāt*, la muerte es el traslado de la morada de esta vida a la de la otra: la vida permanece en el muerto, y lo que se retira es el espíritu, el gobernador de ese reino. El muerto sabe que está vivo. Al final se traerá a la muerte en forma de carnero, y Yaḥyà la degollará entre el Jardín y el Fuego; la gente del Fuego quedará como el durmiente, que «no muere ni vive», señal, para Ibn ʿArabī, de que el desenlace es la misericordia. «La muerte en esta vida es el regalo del creyente y la pesadumbre del infiel» (*Fut.* IV 289–290).
 
 ### Las letras
 
@@ -969,9 +972,9 @@ La م, que abre el Nombre y se repite, es en Sulamī también la del deseo de la
 
 ## al-Ḥayy
 
-*Al-Ḥayy*, el Viviente, es la vida perfecta y perdurable, la única que vive de verdad. «Dios, no hay dios sino Él, el Viviente, el Subsistente». Los exégetas lo entienden como permanencia que no pasa y como lo opuesto a la muerte (al-Tilimsānī).
+*Al-Ḥayy*, el Viviente, es para *Physicians* la perfección de la vida perdurable, el único que vive de verdad. Está presente en todo, muerto o vivo, animado o inanimado, y queda más allá de la pareja de *al-Muḥyī*, el que da la Vida, y *al-Mumīt*, el que da la Muerte. Es la vida interior del corazón, y su repetición despierta una energía vital que remedia el corazón marchito por el dolor. Al-Tilimsānī recoge dos lecturas, la permanencia que no pasa y lo opuesto a la muerte; para quien conoce por el gusto, la vida es la cualidad más propia de la existencia, y cuanto más fuerte es la existencia de algo, más fuerte es su vida. En el *Kašf* vive de verdad el siervo cuyo secreto vive por la luz de Dios, cuyo corazón vive en el recuerdo y cuyos miembros viven en la obediencia (*Physicians*, n.º 62; al-Tilimsānī, §33; *Kašf*, n.º 63).
 
-*Physicians* lo hace trascendente: vive en todo, muerto o vivo, animado o inanimado, y está más allá de la pareja de *al-Mumīt* y *al-Muḥyī*. Es la vida interior del corazón; despierta una energía vital que remedia el corazón marchito por el dolor. Se recita con *al-Qayyūm* y *al-Ḥaqq* (*Physicians*, n.º 62; al-Tilimsānī, §33).
+En las *Futūḥāt*, la presencia se abre con un verso: «La vida es la vida del corazón, no la del cuerpo». El Corán lo nombra con el Subsistente porque la subsistencia lo acompaña necesariamente. «La vida es al Viviente lo que la luz del sol es al sol»: ilumina sin hacerse sentir, y por Él vive todo el que Lo ve, de modo que «toda cosa vive por Él» (*Fut.* IV 290–291).
 
 ### Las letras
 
@@ -987,9 +990,9 @@ La vida que *Physicians* ve en todo, en lo muerto y en lo vivo, está ahí sin v
 
 ## al-Qayyūm
 
-*Al-Qayyūm*, el Subsistente, permanece a través de todos los cambios del tiempo y del espacio, y da la existencia a todo lo demás. Al-Tilimsānī recoge las lecturas de los primeros comentaristas: el que vela sobre todas las cosas, el que no tiene fin, el que cuida de cada alma proveyéndola y protegiéndola.
+*Al-Qayyūm*, el Subsistente, es para *Physicians* el único que subsiste a través de todas las permutaciones del tiempo y del espacio, una actividad continua que confiere la existencia a todo lo demás. Una variante de la raíz, *qāma*, significa mantenerse en pie: «Las cosas van y vienen», y Él permanece en pie; por Él todo existe de manera continua, también tras la muerte. Se recita con *al-Ḥayy*, el Viviente. Al-Tilimsānī reúne lo que dijeron los primeros: para Muŷāhid es el que vela sobre todas las cosas; para Ibn ʿAbbās, el que no tiene fin. Lo compara con el hilo que ensarta las perlas de un collar. El *Kašf* da su parte al siervo que atiende a las necesidades de quien busca apoyo en él (*Physicians*, n.º 63; al-Tilimsānī, §34; *Kašf*, n.º 64).
 
-Una variante de la raíz significa mantenerse en pie: las cosas van y vienen, y Él sigue en pie. Por Él todo existe de modo continuo, también después de la muerte. Se recita con *al-Ḥayy* (*Physicians*, n.º 63; al-Tilimsānī, §34).
+En las *Futūḥāt*, la subsistencia es un atributo de *al-Ḥayy* y lo acompaña siempre. «La subsistencia penetró por sí misma en toda cosa», y por eso Dios manda a los hombres alzarse ante Él; Ibn ʿArabī se asombra de quien niega que el siervo pueda asumirla como carácter. La alif es el *qayyūm* de las letras: sin ser letra, las hace aparecer en sus puntos de articulación, como la subsistencia que penetra el aliento hace aparecer las letras y las palabras (*Fut.* IV 291).
 
 ### Las letras
 
@@ -1004,9 +1007,9 @@ La ا del artículo es la que Ibn ʿArabī llama «raíz subsistente por sí de 
 
 ## al-Wāŷid
 
-*Al-Wāŷid*, el que Encuentra, comparte la raíz *w-ŷ-d* con la existencia (*wuŷūd*) y con el éxtasis (*waŷd*). *Physicians* lo hace la fuente del éxtasis, presente en el tejido mismo de la existencia, y describe sus grados: empieza por la expansión, sigue con destellos y resplandores, y se profundiza con la práctica hasta que Dios es el ojo con que se ve y el oído con que se oye.
+*Al-Wāŷid*, el que Encuentra, es para *Physicians* la única fuente del éxtasis, presente en el tejido mismo de la existencia: la existencia (*wuŷūd*) y el éxtasis (*waŷd*) son de su misma raíz. Se manifiesta primero en destellos y resplandores, y con la práctica se ahonda hasta que Dios es el ojo con que se ve y el oído con que se oye. Al final el éxtasis se estabiliza y uno queda receptivo a la acción de Dios. Ibn ʿArabī lo pone en la estación en que nada le falta al siervo, que sabe guardado junto a Dios lo que necesita para la eternidad (*Physicians*, n.º 64; *Kašf*, n.º 65).
 
-Al final el éxtasis se estabiliza y uno queda receptivo a la acción de Dios: es una medida de la propia estación espiritual (*Physicians*, n.º 64).
+En las *Futūḥāt*, la presencia del hallazgo es la de «¡Sé!». *Al-Wāŷid* es aquel a quien nada se le resiste, el Rico por las cosas: a lo que dice «¡Sé!», es. Si pide algo, como la fe de Abū Ŷahl, y no se da, el impedimento viene de Él, que no le dio el auxilio. El siervo que se realiza en esta presencia, con el Real por lengua, encuentra toda cosa; pero como el siervo habla siempre por Dios y en asociación, lo que ordena puede producirse o no. El conocimiento de Dios que la gente del éxtasis encuentra en sí es de esta presencia (*Fut.* IV 292–293).
 
 ### Las letras
 
@@ -1018,7 +1021,9 @@ La و es en Sulamī la de la llegada (*wurūd*) de iluminaciones y de alegría a
 
 ## al-Wāḥid
 
-*Al-Wāḥid*, el Uno, es el uno presente en lo múltiple: la singularidad de Dios reflejada en cada aspecto de lo manifestado. *Physicians* lo distingue de *al-Aḥad*: cada cosa es un espejo de la faz de Dios, y se puede ver a la vez como finita e infinita, el infinito en un grano de arena. Todo lo que se oye es el Uno, y todo lo que se ve es el Uno (*Physicians*, n.º 65).
+*Al-Wāḥid*, el Uno, es para *Physicians* «el único presente en lo múltiple, el uno que está en todo»: la singularidad de Dios reflejada en cada aspecto de la manifestación. Todo es un espejo para la faz de Dios: en un grano de arena se ve lo infinito, y a esa visión de lo finito como infinito se llama *wāḥidiyya*. Cualquier cosa que se escucha es el Uno, y cualquier cosa que se ve. Ibn ʿArabī dice que quien se reviste de este Nombre llega al rango del Polo, «único Eje del tiempo» en su momento (*Physicians*, n.º 65; *Kašf*, n.º 67).
+
+En las *Futūḥāt*, *al-Wāḥid* comparte con *al-Aḥad* la presencia de la afirmación de la unidad: su siervo se llama ʿAbd al-Wāḥid si se quiere el nombre y ʿAbd al-Aḥad si se quiere el atributo. La unidad (*waḥdāniyya*) es la subsistencia de la unicidad (*aḥadiyya*) en el uno. Dios es uno por su rango, en su divinidad. Ningún uno carece de relaciones, y los Nombres son esas relaciones: cada uno da lo que no da otro, y la Esencia no se multiplica por ellos. Así, «no hay en la existencia nada que sea uno desde todos los aspectos, y no hay en la existencia sino uno, uno». La unicidad de cada cosa indica la del Real (*Fut.* IV 293–294).
 
 ### Las letras
 
@@ -1033,9 +1038,9 @@ La و, que este Nombre añade a las letras de *al-Aḥad*, es la que Sulamī da 
 
 ## al-Aḥad
 
-*Al-Aḥad*, el Único, es la unicidad absoluta, el uno del uno, sin segundo y sin contrario: el uno de *al-Aḥad* no se puede sumar a sí mismo para obtener dos. «Di: Él es Dios, Único». *Physicians* lo llama el centro de un círculo sin circunferencia.
+*Al-Aḥad*, el Único, es para *Physicians* «la unicidad total y absoluta», el uno del uno, sin segundo: su uno no se suma a sí mismo para dar dos, no tiene opuesto y nada se le asemeja. Es «el centro de un círculo sin circunferencia»; se recita a menudo con *al-Ṣamad*. Al-Tilimsānī recuerda que solo Ibn Barraŷān lo menciona como Nombre divino. La unicidad es para él la presencia de la totalidad que todo lo comprende y rodea a todos los Nombres; difícil de contemplar, es la estación más eminente de los Nombres divinos, y la reconocen los que hacen el segundo viaje, el que acaba en la estación del Polo (*Physicians*, n.º 66; al-Tilimsānī, §142).
 
-Al-Tilimsānī lo considera la presencia de la totalidad que todo lo comprende, la estación más eminente de los Nombres, difícil de contemplar; la reconocen los que hacen el segundo viaje, el que acaba en la estación del Polo (*Physicians*, n.º 66; al-Tilimsānī, §142).
+En las *Futūḥāt* comparte con *al-Fard*, el Singular, y *al-Witr*, el Impar, la presencia de los singulares, y se aparta de ellos: «en *al-Aḥad* no entra asociación alguna ni es en absoluto resultado de un par». Por eso el hadiz de los noventa y nueve exceptúa el uno de los cien por su propio nombre: en la unicidad no hay comunidad (*Fut.* IV 275). En la presencia de la afirmación de la unidad, la unicidad de cada cosa indica la del Real en su entidad y en sus Nombres (*Fut.* IV 293–294).
 
 ### Las letras
 
@@ -1049,9 +1054,9 @@ La ا, dice Ibn ʿArabī, «guarda silencio mientras las letras hablan»: está 
 
 ## al-Ṣamad
 
-*Al-Ṣamad*, el Sostén absoluto, es aquel a quien se acude en la necesidad; lingüísticamente, lo compacto, lo que no tiene hueco. *Physicians* lo lee como la continuidad de la eternidad y como la relación entre *al-Aḥad*, el punto, y *al-Wāḥid*, el uno de lo múltiple: es el círculo infinito que se expande, cuyo centro está en todas partes.
+*Al-Ṣamad*, el Sostén absoluto, es para *Physicians* «la continuidad de la eternidad»: la circunferencia del círculo que se expande eternamente, cuyo centro está en todas partes. Es la relación entre *al-Aḥad*, el Único, el uno del uno, y *al-Wāḥid*, el Uno, el uno de lo múltiple, que en él se reconcilian; recitado con *al-Aḥad*, que es el punto infinito, da equilibrio a la vida. Su raíz se relaciona con *ṣamda*, castillo o alcázar, y transmite la certeza de que el suelo que se pisa es infinito. Para al-Tilimsānī es lo que no tiene hueco, o aquel a quien se acude en la necesidad. Según el *Kašf*, el hombre revestido del carácter divino se vuelve refugio de todas las almas (*Physicians*, n.º 67; al-Tilimsānī, §143; *Kašf*, n.º 68).
 
-Recitado con *al-Aḥad*, da equilibrio a la vida. La palabra *ṣamda*, fortaleza, transmite la certeza de que el suelo que se pisa es infinito (*Physicians*, n.º 67; al-Tilimsānī, §143).
+En las *Futūḥāt*, es la presencia del refugio y del apoyo, en la que se refugia todo el que necesita algo. Sus tesoros son los objetos de conocimiento inmutables, y los más pobres de los pobres son esas cosas atesoradas, que piden salir a la existencia. Las causas a veces traicionan a quien se apoya en ellas, y el Real no abandona a quien se confía a Él. Al siervo le toca una parte del sostén, porque el conocimiento de Dios solo se manifiesta por él (*Fut.* IV 294–295).
 
 ### Las letras
 
@@ -1063,9 +1068,9 @@ Sulamī lee en la ص la impenetrabilidad de Dios (*ṣamadiyya*), con la palabra
 
 ## al-Qādir
 
-*Al-Qādir*, el Capaz, tiene poder para hacer lo que quiere y también para abstenerse (al-Tilimsānī). *Physicians* lo describe como todo el propósito, la fuerza y la voluntad del universo reunidos en un solo poder: quien despierta a él sabe que hay un camino y un destino, y que su vida tiene sentido.
+*Al-Qādir*, el Capaz, es para *Physicians* la expresión de todo el propósito, la fuerza y la voluntad del universo como un único poder, del que nada está desvinculado. Quien despierta a él comprende que hay un camino y un destino, y que todo tiene un sentido. Es también la capacidad ilimitada, que toda persona posee, de recibir lo que le acontezca como un don divino. Es poder, perseverancia y proporción; su invocación es antídoto contra la sensación de impotencia y de vida desperdiciada, y se recita con *al-Muqtadir*, el que Cumple su designio. Para al-Tilimsānī es el poder de lograr lo que se quiere, que vale para obrar y para abstenerse, y la raíz del poder está en *al-Raḥmān*, que es existencia pura (*Physicians*, n.º 68; al-Tilimsānī, §61).
 
-Significa también capacidad ilimitada: cada persona puede recibir lo que le ocurra como un don divino. Es poder, perseverancia y proporción; antídoto contra la sensación de impotencia y de vida desperdiciada. Se recita con *al-Muqtadir* (*Physicians*, n.º 68; al-Tilimsānī, §61).
+En la presencia del ejercicio del poder, Ibn ʿArabī lo distingue de *al-Muqtadir*: Dios es *al-Qādir* en cuanto a la orden, lo que hace existir sin causa, y *Muqtadir* en cuanto a la creación, lo que hace existir por las manos de las causas, como se dice que el emir cortó la mano del ladrón aunque la cortara un alguacil. «Dios crea con instrumento, y así es *al-Muqtadir*; y crea sin instrumento, y así es *Qādir*», y «el poder es más oculto que el ejercicio del poder» (*Fut.* IV 296).
 
 ### Las letras
 
@@ -1077,9 +1082,9 @@ La ق es en Sulamī la letra del poder (*qudra*) con que Dios estableció todas 
 
 ## al-Muqtadir
 
-*Al-Muqtadir*, el que Cumple su designio, es el poder de *al-Qādir* llevado a efecto. *Physicians* lo describe como el que pone a cada uno en un sendero concreto hacia Dios y le da firmeza para recorrerlo paso a paso: cada alma tiene un propósito único, y nada en su situación es un error ni se pierde.
+*Al-Muqtadir*, el que Cumple su designio, es para *Physicians* quien sitúa a cada uno en un sendero concreto hacia Dios y le da firmeza para recorrerlo y realizar el propósito divino: cada alma tiene un propósito único, y nada se desperdicia. Para realizarlo hay que reconocer a *al-Qādir*, el Capaz, y comprometer con amor la voluntad; por eso se recitan juntos. Al-Tilimsānī lo ve en la docilidad de la materia, que recibe las formas que el Nombre le da, como el cielo y la tierra, que, llamados por Dios, vinieron de grado (Corán 41:11); el jeque lo da al discípulo del que quiere prodigios (*Physicians*, n.º 69; al-Tilimsānī, §87).
 
-Para realizarlo hay que reconocer a *al-Qādir* y comprometer la propia voluntad en cumplirlo, usando con sabiduría y proporción el poder que se ha recibido. Una acepción de la raíz es medir bien para el ajuste exacto, como al cortar el cuero. Se recita con *al-Qādir* (*Physicians*, n.º 69).
+En las *Futūḥāt* comparte la presencia del ejercicio del poder con *al-Qādir* y *al-Qadīr*, el Todopoderoso, cuyo único efecto es dar la existencia a los posibles. Dios oculta su poder tras el «¡Sé!», y lo primero del posible fue oír y obedecer; por eso la desobediencia le sobreviene como un accidente, y el desenlace es la misericordia. *Al-Muqtadir* rige lo que Dios hace existir por las manos de las causas, el mundo de la creación; *al-Qādir*, lo que hace existir sin causa, el mundo de la orden: como el emir que manda cortar la mano del ladrón, Dios crea con instrumento como *al-Muqtadir* (*Fut.* IV 295–296).
 
 ### Las letras
 
@@ -1092,9 +1097,9 @@ A la ق del poder (*qudra*), que comparte con *al-Qādir*, este Nombre añade la
 
 ## al-Muqaddim
 
-*Al-Muqaddim*, el que Adelanta, hace avanzar las cosas en el tiempo. La raíz significa dar un paso al frente, un pie delante del otro. Quien refleja esta cualidad comprende que todo ocurre a su tiempo y en su orden, y avanza paso a paso hacia el santuario interior.
+*Al-Muqaddim*, el que Adelanta, es para *Physicians* quien hace avanzar continuamente las cosas en el tiempo; *qaddama*, una forma de su raíz, es dar un paso al frente, un pie delante del otro. Quien refleja el Nombre comprende que todo ocurre a su debido tiempo y en perfecta secuencia. Su invocación es remedio contra la impaciencia y la necesidad de controlar el tiempo y el orden de los acontecimientos; se empareja con *al-Muʾajjir*, el que Retrasa. El *Kašf* trata a los dos como un solo Nombre con dos aspectos: el siervo es anteponedor cuando adelanta lo que el Verdadero le ha ordenado anteponer, sea él mismo u otro (*Physicians*, n.º 70; *Kašf*, n.º 71).
 
-Es remedio contra la impaciencia y contra la necesidad de controlar el tiempo y el orden de los acontecimientos: da sosiego a quien siente que debe forzar las cosas para que vayan más rápido. Se recita con *al-Muʾajjir* (*Physicians*, n.º 70).
+En las *Futūḥāt*, de la presencia del adelantamiento sale una prueba de que Dios da la preponderancia: todos los posibles están en igualdad respecto de la existencia, y si uno precede a otro, «ello indica que ha recibido la preponderancia por algo que no es él mismo». Ibn ʿArabī la tiene por más completa que la prueba del ašʿarí por el tiempo, porque alcanza a todo posible, en el tiempo o fuera de él. Dios dispuso después grados en el cosmos, y el Real adelanta en ellos a quien quiere y retrasa al otro; así corren la profecía, el mensaje y el mando (*Fut.* IV 296–297).
 
 ### Las letras
 
@@ -1106,9 +1111,9 @@ Contra la impaciencia, *Physicians* propone avanzar paso a paso hacia el santuar
 
 ## al-Muʾajjir
 
-*Al-Muʾajjir*, el que Retrasa, devuelve cada cosa a su lugar justo en el tiempo, para que se manifieste lo que ya está completo en su fuente. La raíz significa dar un paso atrás, hacia el origen. Por eso es también el que lleva cada cosa a su término en el momento oportuno.
+*Al-Muʾajjir*, el que Retrasa, es quien «continuamente hace retroceder cada cosa a su ubicación perfecta en el tiempo», para que se manifieste lo que ya está completo en su fuente. Su raíz significa dar un paso atrás hacia la fuente de todo ser, y por eso es también el que lleva cada cosa a su culminación a su debido tiempo. *Physicians* lo propone para cumplir lo que se ha empezado y para quien no encuentra el ritmo de su vida, y lo empareja con *al-Muqaddim*, el que Adelanta. El *Kašf* trata a los dos como un solo Nombre con dos aspectos: el siervo los adopta cuando antepone lo que el Real le ordena anteponer y pospone lo que le ordena posponer (*Physicians*, n.º 71; *Kašf*, n.º 71).
 
-Ayuda a acabar lo que se ha empezado y a encontrar el ritmo adecuado para cumplir las metas. Se recita con *al-Muqaddim* (*Physicians*, n.º 71).
+En las *Futūḥāt*, a quien tiene esta presencia se le llama ʿAbd al-Muʾajjir. Cuando el Real retrasa a un siervo respecto de un grado, otro se adelanta en él. Dios retrasa y adelanta por intención, y quien se retrasa por implicación pertenece a esta presencia en otro aspecto. «De este modo se reunió lo intencionado con lo no intencionado en el retraso mismo y en el adelantamiento», y por eso los dos Nombres van emparejados entre los Nombres más bellos (*Fut.* IV 297).
 
 ### Las letras
 
@@ -1120,9 +1125,9 @@ Todo lo que se retrasa tiene un término, y el último es la vida eterna (*julū
 
 ## al-Awwal
 
-*Al-Awwal*, el Primero, es el primero sin segundo y sin antes. «Él es el Primero y el Último, el Manifiesto y el Oculto». Al-Tilimsānī precisa que su primacía se dice respecto de la aparición de lo existente: Él era y nada había con Él, y luego creó.
+*Al-Awwal*, el Primero, es para *Physicians* el primero sin un segundo y sin un antes: pura potencialidad y fuente primordial de la que brotan todas las cosas, distinto de *al-Mubdiʾ*, el que Inicia, que inicia las cosas en lo finito. En la meditación se descubre en la quietud del vértice de cada inhalación. Al-Tilimsānī entiende su primacía respecto de la aparición de los existentes: Dios era y nada había con Él, y luego creó. En el *Kašf*, a Dios le toca la prioridad en la existencia, y al siervo, en el conocimiento, porque quien se conoce a sí mismo conoce a su Señor (*Physicians*, n.º 72; al-Tilimsānī, §123; *Kašf*, n.º 73).
 
-*Physicians* lo llama la fuente primordial de la que brota todo, pura potencialidad, y lo distingue de *al-Mubdiʾ*, que inicia en lo finito. En la meditación se descubre en la quietud del final de la inspiración. Se contempla con los otros tres Nombres del versículo; invocarlo en el retiro ayuda a renunciar a todo lo que no es Él (*Physicians*, n.º 72; al-Tilimsānī, §123).
+En las *Futūḥāt*, al siervo de esta presencia se le da el sobrenombre de «Padre del instante», porque el primero es padre de los instantes como Adán lo es de los hombres. De la presencia de la primacía sale todo primero de cada especie: Adán entre los hombres, el Jardín del Edén entre los jardines, el Intelecto primero entre los espíritus, el Trono entre los cuerpos, el agua entre los elementos y el círculo entre las figuras. La primera casa de culto es la Kaʿba, y el primer Nombre divino en rango, *al-Ḥayy*, el Viviente (*Fut.* IV 297–298).
 
 ### Las letras
 
@@ -1138,9 +1143,9 @@ Ibn ʿArabī dice de la ا: «Las letras están constituidas por la alif, y la a
 
 ## al-Ājir
 
-*Al-Ājir*, el Último, es el último sin penúltimo y sin después: nada puede seguirle. Al-Tilimsānī lo lee como subsistencia infinita, y le ve también el sentido del Heredero y del Perdurable.
+*Al-Ājir*, el Último, es para *Physicians* «el último sin un penúltimo» y sin un después: nada puede sucederle. En la meditación se descubre en el punto de quietud que se siente al concluir la exhalación. Es el destino final del retorno de todas las cosas, distinto de *al-Muʿīd*, que las lleva a término en lo finito, y se contempla con *al-Awwal*, el Primero, *al-Ẓāhir* y *al-Bāṭin*. Para al-Tilimsānī significa que Dios subsiste infinitamente, y contiene el sentido del Heredero y del Perdurable; invocado en el retiro, lleva a renunciar a todo lo que no es Él (*Physicians*, n.º 73; al-Tilimsānī, §124).
 
-*Physicians* lo hace el destino final del retorno de todas las cosas, distinto de *al-Muʿīd*, que conduce a término en lo finito. En la meditación se descubre en la quietud del final de la espiración. Se contempla con *al-Awwal*, *al-Ẓāhir* y *al-Bāṭin* (*Physicians*, n.º 73; al-Tilimsānī, §124).
+En las *Futūḥāt*, a Dios pertenecen la primacía, porque hace existir toda cosa, y la postrimería, porque todo vuelve a Él: «entre el Primero y el Último se manifiestan los grados de los Nombres divinos». Si Dios es el Primero, el Hombre perfecto es el último: está en el segundo rango, como lugarteniente, y es el último de los seres engendrados, el fin para el que se pobló este mundo, que desaparece cuando él lo deja. *Al-Awwal* rige esta vida y *al-Ājir* la otra, que es mejor porque detrás de lo último no hay meta: quien llega a su grado ya no se traslada (*Fut.* IV 298–299).
 
 ### Las letras
 
@@ -1154,9 +1159,9 @@ La خ, letra de la raíz *ʾ-j-r*, es en Sulamī la de la vida eterna (*julūd*)
 
 ## al-Ẓāhir
 
-*Al-Ẓāhir*, el Manifiesto, es lo más exterior y lo más visible. *Physicians* lo compara con el sol en el cenit: tan evidente y resplandeciente que tal vez no se advierta; lo más manifiesto de Dios se esconde a plena vista.
+*Al-Ẓāhir*, el Manifiesto, es para *Physicians* lo plenamente presente, lo más exterior y lo más visible. Como el sol en su cenit, es tan resplandeciente que tal vez no se advierta: lo más manifiesto de Dios se oculta a plena vista. Para al-Tilimsānī, quien lo contempla sabe que solo Él se manifiesta en los grados infinitos del ser, y eso lo percibe solo aquel cuyo ojo es la luz misma, porque nuestra vista no lo alcanza: hay que dejarla por Él para verlo. En el *Kašf*, el siervo manifiesto se muestra por sus actos loables y oculta los atributos que sería reprobable mostrar (*Physicians*, n.º 74; al-Tilimsānī, §125; *Kašf*, n.º 75).
 
-Al-Tilimsānī dice que quien lo contempla sabe que solo Él se manifiesta en los grados infinitos del ser, pero que esto lo percibe solo aquel cuyo ojo es la luz misma: «la vista no lo alcanza», la nuestra; déjala por Él y lo verás (*Physicians*, n.º 74; al-Tilimsānī, §125).
+En las *Futūḥāt*, al siervo de esta presencia se le apoda «el Manifiesto por la orden de Dios». Dios es manifiesto para Sí mismo y nadie más lo percibe; lo que se manifiesta son las determinaciones de sus Nombres y de nuestras entidades en la existencia del Real, como las formas en un espejo. Cuando Moisés pidió verlo, Dios se manifestó al monte, que se desmoronó, y Moisés cayó fulminado; de haberlo visto, ninguno habría caído, porque Él solo da la existencia. Ante la perplejidad de quién ve y quién es visto, Ibn ʿArabī aconseja inclinarse a la paz y ocuparse de las obras prescritas (*Fut.* IV 299–300).
 
 ### Las letras
 
@@ -1170,9 +1175,9 @@ Uno de los sufíes que cita Sulamī hace de la ظ la llave de este Nombre: *al-�
 
 ## al-Bāṭin
 
-*Al-Bāṭin*, el Oculto, es el tesoro escondido, el secreto de los secretos: la esencia de Dios está oculta sin estar escondida dentro de nada. Al-Tilimsānī lo define como el aspecto oculto de todas las cosas y dice que coincide con *al-Ẓāhir*: entre los dos solo hay una división mental.
+*Al-Bāṭin*, el Oculto, es para *Physicians* «el tesoro más oculto, el secreto de los secretos»: la esencia de Dios está oculta sin estar escondida dentro de nada. Con *al-Awwal*, el Primero, *al-Ājir*, el Último, y *al-Ẓāhir*, el Manifiesto, forma las cuatro esquinas del Trono que describe Ibn ʿArabī, con la quietud en el centro, y *Physicians* recomienda invocar los cuatro juntos. Al-Tilimsānī lo define como el aspecto oculto de todas las cosas y dice que entre él y *al-Ẓāhir* solo hay una división mental. Según el *Kašf*, el siervo que lo adopta guarda oculto lo que en él sería reprobable mostrar (*Physicians*, n.º 75; al-Tilimsānī, §126; *Kašf*, n.º 75).
 
-*Physicians* recoge la imagen de Ibn ʿArabī: *al-Awwal*, *al-Ājir*, *al-Ẓāhir* y *al-Bāṭin* son las cuatro esquinas del Trono, y en el centro mora la quietud, que no es primero ni último, manifiesto ni oculto. Se recomienda invocar los cuatro juntos contemplando el Trono (*Physicians*, n.º 75; al-Tilimsānī, §126).
+En las *Futūḥāt*, Dios es Oculto respecto de nosotros: no lo está para Sí, y escapa a nuestra percepción sensible e intelectiva porque no hay nada como Él. Ibn ʿArabī lee el Nombre por los vientres (*buṭūn*), lugares de la formación y del nacimiento: por ser Oculto, el mundo apareció de Él, y pide tomarlo «con el intelecto y no con la fantasía». Es Oculto también en el corazón del creyente, que lo contiene sin contemplar su propio interior. Si Él es la vista del siervo, el siervo ve por Él y no lo ve (*Fut.* IV 300–301).
 
 ### Las letras
 
@@ -1187,9 +1192,9 @@ La ن del final es en Sulamī la de declarar a Dios por encima de toda comprensi
 
 ## al-Wālī
 
-*Al-Wālī*, el Gobernador, es la protección que nace de una relación íntima. Comparte raíz con *al-Walī*, el Amigo, y acentúa su lado protector. Una forma de la raíz significa volverse de nuevo hacia el amado con familiaridad, y también apartarse de la ira y de la alienación; su imagen es recostarse junto a alguien para ampararlo.
+*Al-Wālī*, el Gobernador, es para *Physicians* la protección que brota de una relación íntima. Una forma de su raíz significa volverse hacia el amado con familiaridad, y apartarse de la ira y de la alienación; su metáfora es recostarse junto a alguien para ampararlo. Comparte raíz y sentido con *al-Walī*, el Amigo, y acentúa el lado protector de esa intimidad: los amigos de Dios «son protegidos y provistos mediante este amor y amistad compartidos». *Physicians* lo recomienda a quien fue herido por alguien poderoso al que había acudido con amor buscando amparo (*Physicians*, n.º 76).
 
-Los amigos de Dios son protegidos y provistos por ese amor compartido. *Physicians* lo recomienda a quien fue herido por alguien poderoso a quien había acudido con amor en busca de protección (*Physicians*, n.º 76).
+En las *Futūḥāt*, la suya es la presencia del imamato. ʿAbd al-Wālī es el que se ocupa de los asuntos por sí mismo y los atiende sin interrupción; el que juzga por la pasión deja de ser gobernador. El gobernador verdadero es Dios, y el designado juzga con lo que Dios le hace ver: por eso está siempre en el bien, también al aplicar una pena, que purifica: el mal no es cosa suya. Dios hizo imam a Abraham sin que él lo pidiera, porque a quien se le da el mando sin pedirlo se le ayuda en él. A Adán, ante quien se postraron los ángeles, le ordenó postrarse ante la Kaʿba, remedio contra el engreimiento que trae el rango (*Fut.* IV 304–305).
 
 ### Las letras
 
@@ -1201,9 +1206,9 @@ Las letras que comparte con *al-Walī* le traen la amistad de la و. La ي es en
 
 ## al-Mutaʿālī
 
-*Al-Mutaʿālī*, el Sublime, es el que está por encima de todo. Al-Tilimsānī dice que su trascendencia es suprasensible en su Esencia y sensible en ciertos grados de su revelación: entonces Dios es visible, pero con sus propios ojos, cuando Él es nuestro oído y nuestra vista.
+*Al-Mutaʿālī*, el Sublime, es para *Physicians* el medio por el que el hombre se une a Dios a través del espíritu (*rūḥ*): una travesía que eleva y una invitación a la pura trascendencia, que lleva al caminante de la inmanencia a la trascendencia, «más alto que lo más alto». Su invocación es antídoto para quien se siente atascado en el camino, y se empareja con *al-ʿAlī*, el Altísimo. Para al-Tilimsānī su trascendencia es suprasensible en la Esencia y sensible en algunos grados de su teofanía, cuando Dios se ve con sus propios ojos; reúne los sentidos de *al-Mutakabbir*, *al-Quddūs* y *al-ʿAzīz*, y devuelve el equilibrio a quien la cercanía divina abruma (*Physicians*, n.º 77; al-Tilimsānī, §82).
 
-*Physicians* lo lee como una invitación a la pura trascendencia: un vuelo del espíritu que lleva de la inmanencia a lo más alto, y que muestra que todo lo manifestado está penetrado de trascendencia. Es remedio para quien se siente atascado en el camino. Se recita con *al-ʿAlī* (*Physicians*, n.º 77; al-Tilimsānī, §82).
+El *Kašf* lo ve como el que, cuando se le atribuye una incomparabilidad verdadera, se eleva por encima de ella hacia algo que el saber no alcanza. El siervo necesita de Él para que le dé humildad, porque a quien se humilla ante Dios, Dios lo eleva. Y es sublime entre los siervos el que, cuando se manifiesta en él un atributo loable, no se detiene en él y asciende hacia lo que está por encima, sabiendo que junto a su Señor hay algo más alto, como el Profeta pidió que se le aumentara el saber (Corán 20:114; *Kašf*, n.º 85).
 
 ### Las letras
 
@@ -1213,9 +1218,9 @@ La ع es en Sulamī también la del ojo (*ʿayn*), y la ilustra con versos de po
 
 ## al-Barr
 
-*Al-Barr*, el Bondadoso, manifiesta el amor incondicional. *Physicians* lo describe como una perfección sin distinción entre interior y exterior; una variante de su raíz significa ser dulce de parte a parte. Puede contemplarse como todas las variaciones del Bien, en el sentido platónico.
+*Al-Barr*, el Bondadoso, anuncia para *Physicians* «el misterio del estado perfecto» y manifiesta el amor incondicional; una variante de su raíz significa ser dulce de parte a parte, y en él no hay distinción entre interior y exterior. Su perfección trasciende el bien y el mal, y puede contemplarse como todas las variaciones del Bien en el sentido platónico. Quien lo realiza obra con coherencia entre pensamiento, palabra y obra, y conserva la serenidad del alma en todas las condiciones de la vida; su invocación remedia el sentirse roto por haber visto destrozados los propios ideales. Al-Tilimsānī, que lo lee en la sura del Monte junto a *al-Raḥīm*, el Misericordioso, lo entiende como el que hace el bien por su misericordia, una cualidad propia de *al-Raḥīm* que deriva de *al-Raḥmān*; invocarlo da intimidad y apresura la apertura espiritual parcial (*Physicians*, n.º 78; al-Tilimsānī, §119).
 
-Quien lo realiza actúa con coherencia entre pensamiento, palabra y obra, y conserva una serenidad de alma en todas las condiciones. Es remedio para quien se siente roto porque vio destrozados sus ideales (*Physicians*, n.º 78; al-Tilimsānī, §119).
+En el *Kašf*, Ibn ʿArabī llama bienhechor a aquel cuya beneficencia (*iḥsān*) es general y alcanza al necesitado y al que no lo es, en lo sensible y en lo inteligible, con petición o sin ella. Cuando responde a una petición, hace dos beneficencias: acoger la demanda y dar lo que se le pide (*Kašf*, n.º 77).
 
 ### Las letras
 
@@ -1229,9 +1234,9 @@ Según Ibn ʿAṭāʾ, la ب muestra la bondad (*birr*) de Dios con los profetas
 
 ## al-Tawwāb
 
-*Al-Tawwāb* es el que siempre vuelve. Para los exégetas, es el que se vuelve hacia los que se arrepienten, cada vez que ellos vuelven a Él; su forma intensiva dice la repetición (al-Tilimsānī). La palabra *tawba*, arrepentimiento, es de la misma raíz: volverse.
+*Al-Tawwāb*, el que siempre Vuelve, es el que se vuelve hacia los que se arrepienten cada vez que ellos vuelven a Él. Al-Tilimsānī lo deriva del verbo *tāba*, volverse, y explica la forma intensiva por la frecuencia de los que vuelven; en sentido esotérico, el volverse del siervo es el volverse de Dios. Para *Physicians*, llega con la comprensión de que el amado divino «siempre está volviéndose hacia ti» con perdón, y pide renunciar al apego a tener razón, abandonar la autocomplacencia y deponer el rencor. En el *Kašf*, el siervo que incesantemente retorna es el que en todo estado renuncia a sí mismo para volverse hacia su Señor (*Physicians*, n.º 79; al-Tilimsānī, §10; *Kašf*, n.º 78).
 
-*Physicians* lo lee como la comprensión de que el amado divino siempre se está volviendo hacia uno con perdón. Pide soltar el apego a tener razón, la autocomplacencia y el rencor, y volver el rostro hacia el otro con compasión; como *al-Wadūd*, usa lo más denso de una situación para volverse hacia Dios (*Physicians*, n.º 79; al-Tilimsānī, §10).
+En las *Futūḥāt*, el arrepentimiento es el retorno de la contravención a la conformidad. A Dios le corresponde la primera vuelta, la que concede al siervo volverse contrito; cuando el siervo vuelve, Dios vuelve a él con otra, la de la aceptación. Acepta el arrepentimiento y las obediencias, y no las desobediencias, y así solo contempla de sus siervos lo bello. Si el que se arrepiente es castigado, lo juzga *al-Ḥakīm*; si no, *al-Raḥīm*. Lo más alto es que el siervo se remita en su arrepentimiento al Generoso, que perdona por favor, sin que nada lo obligue (*Fut.* IV 301–302).
 
 ### Las letras
 
@@ -1246,9 +1251,9 @@ La ت es la letra que Sulamī da al arrepentimiento (*tawba*), la palabra de la 
 
 ## al-Muntaqim
 
-*Al-Muntaqim*, el que Restablece, castiga y restituye el equilibrio. Al-Tilimsānī lo cuenta entre los Nombres de majestad y explica cómo puede nacer de la misericordia: *al-Raḥmān* da a alguien fuerza, y esa fuerza lo mueve a combatir a los opresores o a imponer el orden.
+*Al-Muntaqim*, el que Restablece, es para *Physicians* una fuerza de equilibrio, fidedigna e intransigente: el principio de reciprocidad, por el que lo que se arroja al universo se vuelve contra quien lo arrojó, y que busca la armonía por caminos que pueden parecer trágicos o violentos. Su repetición es antídoto para quien está atrapado en el ciclo de la venganza, pero rara vez debe recitarse solo; su verdadero contrario es *al-ʿAfuww*, el que Borra, y juntos equilibran los impulsos y las emociones. El *Kašf* da al siervo la aplicación de las sanciones que prescribe la revelación, para creyentes e incrédulos (*Physicians*, n.º 80; *Kašf*, n.º 79).
 
-*Physicians* lo describe como una fuerza de equilibrio fiable e inflexible, el principio de reciprocidad: lo que se arroja al universo vuelve. Es antídoto para quien está atrapado en el ciclo de la venganza, pero rara vez debe recitarse solo: su contrario es *al-ʿAfuww* (*Physicians*, n.º 80; al-Tilimsānī, §39).
+Al-Tilimsānī lo cuenta entre los Nombres de la majestad, que pertenecen en esencia a *Allāh*; la misericordia lo excluye, y solo entra en *al-Raḥmān*, el Omnicompasivo, por accidente: el Omnicompasivo da a alguien, por misericordia, una fuerza que lo mueve a combatir a los opresores, a aplicar los castigos legales o a imponer el orden. Así se entienden las guerras entre ejércitos y los choques de las fuerzas de la existencia: las olas, los vientos, las fieras, los terremotos. Todo dolor viene de su venganza y todo goce de su benefacción; la venganza es de la majestad, la benefacción de la belleza, y gozar de ambas es de la perfección (al-Tilimsānī, §39).
 
 ### Las letras
 
@@ -1261,9 +1266,9 @@ La ق es en Sulamī también la del tumulto de la resurrección (*qiyāma*), el 
 
 ## al-ʿAfuww
 
-*Al-ʿAfuww*, el que Borra, es la perfección del perdón: ni siquiera advierte la falta. *Physicians* lo compara con el viento que borra las huellas en la arena del desierto como si nadie hubiera pasado, uno de los sentidos de la raíz.
+*Al-ʿAfuww*, el que Borra, es para *Physicians* «la perfección del perdón divino»: ni siquiera advierte la falta. Lo compara con el viento que borra las huellas en la arena del desierto como si nadie hubiera pasado, uno de los sentidos físicos de su raíz. Perdona sin dejar residuo en el corazón, y por eso pide borrar también el «yo» que dice «te perdono». Se recita como el último de una secuencia de sanación interior, tras *al-Gaffār*, el que Perdona sin cesar, *al-Gafūr*, el Perdonador, y *al-Tawwāb*; su opuesto es *al-Muntaqim*, el que Restablece (*Physicians*, n.º 81).
 
-Perdona sin dejar residuo: ningún rencor ni recuerdo que oscurezca el corazón. Por eso pide borrar también el «yo» que dice «te perdono». Se recita como el último de una secuencia de sanación, tras *al-Gaffār*, *al-Gafūr* y *al-Tawwāb*; su contrario es *al-Muntaqim* (*Physicians*, n.º 81).
+En las *Futūḥāt*, esta presencia se asemeja a la de la majestad porque reúne dos contrarios: en la lengua, *ʿafw* dice a la vez lo poco y lo mucho. Dios da lo que la necesidad exige y luego aumenta el don por pura gracia: ese es «el don verdadero». En la cuenta de los pecados, pide cuentas por lo poco: el dolor es breve en el tiempo o leve en el estado, como la picadura de la pulga frente a la mordedura de la serpiente. Es *ʿAfuww* por lo poco del tormento y por lo mucho del perdón, y no ató su perdón al arrepentimiento ni a la obra recta: «No desesperéis de la misericordia de Dios» (*Fut.* IV 302–303).
 
 ### Las letras
 
@@ -1275,9 +1280,9 @@ Huir de Dios hacia Dios (*al-firār minhu ilayhi*) es uno de los sentidos que Su
 
 ## al-Raʾūf
 
-*Al-Raʾūf*, el Benevolente, es un amor sosegado y dulce que llega hasta lo más hondo. Al-Tilimsānī recoge que una de sus variantes se dice de la misericordia intensa. «Dios es benévolo y misericordioso con los hombres».
+*Al-Raʾūf*, el Benevolente, es para *Physicians* «un amor sosegado, dulce e inmanente que penetra activamente hasta el lugar más recóndito y profundo». Contribuye a sanar la identificación del ego herido con la carencia y los efectos de no haber sido visto ni aceptado. Su calma, un reposar en Dios en medio de las pruebas, se templa como el acero de una espada: afronta la hostilidad y la calumnia con serenidad y alcanza el núcleo del aparente enemigo. Se recita con *al-Raḥīm*, el Misericordioso. Al-Tilimsānī recoge cuatro variantes de la palabra; una, *riʾf*, se dice de la misericordia intensa. Según el *Kašf*, el siervo es benévolo con su alma cuando la somete a las obras debidas, aunque le sean penosas (*Physicians*, n.º 82; al-Tilimsānī, §22; *Kašf*, n.º 81).
 
-*Physicians* lo propone para sanar la herida de quien se identifica con la carencia por no haber sido visto ni aceptado. Su calma es activa: se templa como el acero de una espada, afronta la hostilidad y la calumnia con serenidad y alcanza el corazón del aparente enemigo. Se recita con *al-Raḥīm* (*Physicians*, n.º 82; al-Tilimsānī, §22).
+En las *Futūḥāt* es la presencia de la ternura (*raʾfa*). Ibn ʿArabī lee la palabra por metátesis: *raʾafa* es *rafaʾa*, reparar y juntar, y la ternura es «la juntura de la misericordia con los siervos». Dios describió al Profeta como «con los creyentes tierno y misericordioso». Y la prohibió en la aplicación de la pena al fornicador, porque esa pena es purificación: cumplida en este mundo, encubre más que la deshonra ante los testigos en la otra vida (*Fut.* IV 303–304).
 
 ### Las letras
 
@@ -1289,9 +1294,9 @@ La ر es en Sulamī la de la compasión de Dios (*raʾfa*), la palabra de este N
 
 ## Mālik al-Mulk
 
-*Mālik al-Mulk*, el Dueño del Reino, es el rey del reino último, que es este mundo y el otro (al-Tilimsānī). «Di: Dios mío, Dueño del Reino». Sus dos palabras vienen de la raíz *m-l-k*, sostener en las manos.
+*Mālik al-Mulk*, el Dueño del Reino, expresa que todas las manifestaciones del universo dependen de ser sostenidas por Dios. *Physicians* lo lee como «la permanencia en medio del cambio»: las cosas del reino van y vienen, fuertes y débiles, y ninguna sale de las manos de Dios. Sus dos palabras vienen de una raíz que significa sostener en las manos, e invocarlo es «como hundir la mano en la corriente del tiempo y asir la esencia eterna en su majestad». Para al-Tilimsānī es el Rey del reino último, que abarca este mundo y el otro. Toda posesión es posesión de Dios y el reino de cada rey es reino suyo, y por eso quien lo sabe no protesta contra los reyes por lo que pasa en sus reinos (*Physicians*, n.º 83; al-Tilimsānī, §43).
 
-*Physicians* lo lee como la permanencia en medio del cambio: las cosas del reino (*mulk*) van y vienen, se fortalecen y se debilitan, pero ninguna sale de las manos de Dios. Invocarlo es como meter la mano en la corriente del tiempo y tocar la esencia eterna. Libera de la preocupación por parecer superior o inferior y ayuda a quien teme comprometerse con el mundo. Se recita con *al-Malik* (*Physicians*, n.º 83; al-Tilimsānī, §43).
+En el *Kašf*, el siervo es de verdad Dueño del Reino cuando tiene dominio de sí mismo por su Señor, y su alma no levanta argumento contra él ni se arroga autonomía en ningún momento (*Kašf*, n.º 82).
 
 ### Las letras
 
@@ -1304,9 +1309,9 @@ La م, que abre el Nombre y cierra cada una de sus palabras, es en Sulamī la de
 
 ## Ḏū l-Ŷalāl wa-l-Ikrām
 
-*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, une en un solo Nombre los dos rostros de Dios. *Ŷalāl* es la majestad, el poder que fluye hacia todo; *ikrām* es una forma intensiva de *al-Karīm*, la generosidad sin condiciones. *Physicians* relaciona su primera palabra con la esencia (*ḏāt*), fuente trascendente de todas las manifestaciones.
+*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, une la fuerza y la generosidad de Dios. *Physicians* relaciona su primera palabra con *ḏāt*, la esencia absoluta, fuente trascendente de las manifestaciones, de la que fluye la fuerza divina hacia todo. *Ikrām* es la generosidad incondicional y amorosa de Dios, una forma intensiva de *al-Karīm*, el Generoso. Juntas, las dos cualidades se armonizan, y por eso el Nombre equilibra: se recomienda a quien no sabe emplear bien la fuerza o no consigue fijar límites apropiados. Al-Tilimsānī comenta sus dos mitades por separado, con la misma aleya (Corán 55:27): la majestad es un tercio de los sentidos de los Nombres, frente a la belleza y la perfección; la honra es más amplia que la generosidad (*Physicians*, n.º 84; al-Tilimsānī, §§121–122).
 
-Juntos, la fuerza y la generosidad se armonizan, y por eso el Nombre equilibra: se recomienda a quien no sabe usar bien la fuerza o no consigue poner límites adecuados (*Physicians*, n.º 84).
+En el *Kašf*, la grandeza de Dios impide aprehender su realidad, y su generosidad se revela a sus siervos «de modo que éstos puedan verLe en Su teofanía como contemplan el sol en un mediodía despejado». El siervo adopta el Nombre cuando es majestuoso como conviene a su condición de siervo, pobre e indigente, y tiene la grandeza que le da su Señor, que lo ha hecho la finalidad de la creación (*Kašf*, n.º 83).
 
 ### Las letras
 
@@ -1318,9 +1323,9 @@ Sus dos rostros tienen letra en Sulamī. La ج de *ŷalāl* es la de la omnipote
 
 ## al-Muqsiṭ
 
-*Al-Muqsiṭ*, el Equitativo, hace que los dones se repartan con justicia, aunque muchas veces no lo parezca. Al-Tilimsānī define la equidad como balanza y equilibrio: «Dios ama a los equitativos», y ese amor es el amor de Dios por su propia cualidad, que recorre todos los grados de la creación.
+*Al-Muqsiṭ*, el Equitativo, es para *Physicians* la causa divina última de que todos los dones se repartan con justicia, aunque el reparto a menudo no lo parezca y se cumpla sin que lo sepamos; *qisṭ*, la forma nominal, alude a Dios que inclina y eleva los platillos de la balanza. Su repetición es antídoto contra el sentimiento de injusticia ante la vida, sobre todo en el reparto entre hermanos, y disipa la idea de que los ricos son más favorecidos por Dios que los pobres. El *Kašf* lo ve como el que pide justicia al que ha cometido una injusticia, a no ser que el perjudicado perdone (*Physicians*, n.º 85; *Kašf*, n.º 86).
 
-*Physicians* explica que la forma *qisṭ* alude a Dios inclinando y alzando los platillos de la balanza, y que reparte a cada uno su porción, escasa o abundante, según un propósito que puede estar oculto. Es antídoto contra el sentimiento de injusticia, por ejemplo en los repartos entre hermanos, y contra la idea de que los ricos son más favorecidos por Dios (*Physicians*, n.º 85; al-Tilimsānī, §42).
+Para al-Tilimsānī, que advierte que Ibn Barraŷān no lo cuenta entre los Nombres, la equidad es balanza. Dios ama a los equitativos, los que mantienen la balanza, porque solo ama su propia cualidad. Los inicuos, que se desvían del medio del camino, son leña del Fuego: lo que pierde el equilibrio tiene que limpiarse de su escoria para volver a él, y ese retorno forzado es el castigo. También a ellos los ama, desde *al-Muḥīṭ*, el Abarcador, porque todo movimiento, equilibrado o no, va hacia Él. Y el desequilibrio es una segunda clase de equidad, porque sostiene a las esencias desequilibradas (al-Tilimsānī, §42).
 
 ### Las letras
 
@@ -1333,9 +1338,9 @@ Sulamī pone también en la س la igualdad (*istiwāʾ*) con que se aplican los 
 
 ## al-Ŷāmiʿ
 
-*Al-Ŷāmiʿ*, el que Reúne, junta todas las partes en un todo. Los exégetas lo leen en el versículo «Señor nuestro, Tú reúnes a los hombres para un Día del que no hay duda» (al-Tilimsānī). *Physicians* lo describe como un volver a casa, al ser real, la unión de todas las uniones.
+*Al-Ŷāmiʿ*, el que Reúne, es para *Physicians* el que congrega todas las partes en un todo: volver al hogar, al ser real, «la unión de todas las uniones». Su opuesto es *al-Quddūs*, el Santo: uno purifica el ego (*nafs*) y el otro integra sus aspectos, la vía negativa y la positiva. Cuando esos aspectos empiezan a congregarse llega el éxtasis, y el ego se funde con el alma. Para los exégetas que recoge al-Tilimsānī, reúne a los hombres para el Día del que no hay duda; cuando el mundo pierda su equilibrio, los muertos, resucitados, no hallarán más refugio que Él (*Physicians*, n.º 86; al-Tilimsānī, §41).
 
-Su contrario es *al-Quddūs*: uno purifica el ego y el otro integra sus partes, la vía negativa y la positiva. Cuando las partes empiezan a reunirse llega el éxtasis, y el yo se funde con el alma. Se recomienda invocarlos juntos (*Physicians*, n.º 86; al-Tilimsānī, §41).
+En las *Futūḥāt*, Dios es reunidor en Sí mismo: su conocimiento del cosmos es su conocimiento de Sí, y el cosmos salió según su imagen. De esta presencia salen los géneros y las especies, cada reunión bajo otra, y sin ella no se manifestaría la multiplicidad de los Nombres; la unicidad acompaña a toda reunión. Dios está con el siervo dondequiera que esté, y esa compañía es reunión: el que lo busca está ya reunido con Él, y eso es «buscar en la entidad misma de la obtención». Al darle la existencia, Dios asoció consigo al cosmos, y de toda cosa creó una pareja (*Fut.* IV 305–307).
 
 ### Las letras
 
@@ -1355,9 +1360,9 @@ Ibn ʿArabī asocia la ج con «la esfera sin estrellas, la más elevada de las 
 
 ## al-Ganī
 
-*Al-Ganī*, el Rico, tiene abundancia y no necesita de nadie. Al-Tilimsānī reconoce en Dios los dos sentidos, y considera más claro el segundo: «Dios no necesita de los mundos». El Corán opone la necesidad de los hombres (*fuqarāʾ*) a la suficiencia de Dios.
+*Al-Ganī*, el Rico, es para *Physicians* la fuente de todo ser, que da el ser a lo que carece de él. Colma desde dentro la existencia que parece vacía de sentido, y los sufíes que se hicieron pobres siguieron a Jesús, que proclamó los tesoros que aguardan a los «pobres de espíritu». Es remedio contra la falta de alegría y el tedio. Al-Tilimsānī le reconoce dos sentidos, el que tiene abundancia y el que no necesita de nadie, y tiene por más claro el segundo, porque Dios no necesita de los mundos. Según el *Kašf*, el siervo es rico cuando el recuerdo de Dios no le deja pensamiento de necesidad alguna (*Physicians*, n.º 87; al-Tilimsānī, §37; *Kašf*, n.º 88).
 
-*Physicians* lo describe como el tesoro de toda la existencia, que da el ser a lo que no lo tiene y llena desde dentro la vida que parece vacía. Por eso los sufíes se hicieron pobres (*faqīr*) a imitación de Jesús y su bienaventuranza de los pobres de espíritu. Es remedio contra la obsesión por la riqueza y el éxito, contra el tedio y la falta de sentido; se recita con *al-Mugnī* (*Physicians*, n.º 87; al-Tilimsānī, §37).
+En las *Futūḥāt*, Ibn ʿArabī parte del hadiz «La riqueza no es la abundancia de bienes; la riqueza es la riqueza del alma». El hombre es pobre por esencia, porque es posible, y rico por accidente. Cuando es perfecto tiene dos caras: una de necesidad hacia Dios y otra de riqueza hacia el cosmos. El más rico de los ricos es quien se basta con Dios y prescinde de los ricos. En esta presencia hay un ardid oculto: el común venera la riqueza, y la élite solo mira a la pobreza (*Fut.* IV 307–309).
 
 ### Las letras
 
@@ -1369,9 +1374,9 @@ Para Ibn ʿArabī la غ es la letra de la distancia, porque «es la primera letr
 
 ## al-Mugnī
 
-*Al-Mugnī*, el que Enriquece, comunica a las criaturas la riqueza de *al-Ganī*: este es la fuente y *al-Mugnī* su manifestación. La raíz significa morar en un lugar y asentarse en él, y también ser constante en el amor; *Physicians* evoca un punto inmóvil en las aguas de la bendición, del que todo recibe existencia y movimiento.
+*Al-Mugnī*, el que Enriquece, comunica a las criaturas la riqueza de *al-Ganī*, el Rico: para *Physicians*, este es la fuente y causa primordial, y *al-Mugnī*, su manifestación. La raíz significa morar en un lugar y reposar firme en él, y también ser constante en el amor. Es remedio contra la dependencia del otro, y se recita con *al-Ganī*. Para al-Tilimsānī es inseparable del Rico, porque solo el que no necesita libera de la necesidad. En el *Kašf*, el siervo es enriquecedor cuando, con su cuidado y su aspiración, hace que otro adquiera la suficiencia que él tiene por su Señor (*Physicians*, n.º 88; al-Tilimsānī, §120; *Kašf*, n.os 88–89).
 
-Es remedio contra la dependencia y la necesidad del otro, y da contento, protección y guía. Se recita con *al-Ganī* (*Physicians*, n.º 88).
+En las *Futūḥāt*, a quien tiene la presencia de la riqueza y el enriquecimiento se le llama ʿAbd al-Ganī y ʿAbd al-Mugnī. Para Ibn ʿArabī, «el primer grado de la riqueza es el contento y el conformarse con lo que hay». El hombre es pobre por esencia y rico por accidente; cuando es perfecto tiene «una cara de necesidad hacia Dios y una cara de riqueza hacia el cosmos». Y añade: «Cuando te enriquece, te ha alejado en el colmo de la cercanía; y cuando te empobrece, te ha acercado en el colmo de la lejanía» (*Fut.* IV 307–308).
 
 ### Las letras
 
@@ -1381,9 +1386,9 @@ Cuando la luz entra en el corazón, dijo el Profeta según Sulamī, este se ensa
 
 ## al-Māniʿ
 
-*Al-Māniʿ*, el Defensor, es la protección que impide todo ataque: hace una fortaleza inexpugnable. Por dentro guarda de ceder a las dudas, a las debilidades y a las impresiones negativas de uno mismo, y da la capacidad de contenerse ante la venganza o la cólera.
+*Al-Māniʿ*, el Defensor, es la protección divina que previene contra todo ataque y hace inexpugnable una fortaleza. Por dentro, dice *Physicians*, guarda de ceder a las dudas y da la capacidad de contenerse ante la venganza y la cólera. Recitado con *al-Muʿṭī*, el que Concede, aporta «una suerte de estabilización entre la fortificación y la apertura». En el *Kašf*, el Defensor es el que retiene a los posibles en su estado y, más a menudo, el que impide la iniquidad; el siervo lo adopta cuando se guarda de lo que Dios no aprueba (*Physicians*, n.º 89; *Kašf*, n.º 90).
 
-Recitado con su contrario, *al-Muʿṭī*, equilibra la defensa y la apertura: *Physicians* lo propone para las pautas de agresión y debilidad que nacen de una vulnerabilidad honda (*Physicians*, n.º 89).
+En las *Futūḥāt*, *al-Māniʿ* comparte con *al-Muʿṭī* la presencia del don y la denegación, y a quien la tiene se le llama, en un aspecto, ʿAbd al-Māniʿ. Ibn ʿArabī enseña: «Sabe que la presencia de la denegación eres tú, pues la liberalidad divina es absoluta». La denegación es falta de recepción, porque lo dado no conviene a la complexión del que lo recibe. Dios retiene la lluvia para que el siervo la pida y quede establecido en la adoración que nace de la indigencia, y así su retener es un don. Al dar la blancura a un receptáculo le deniega los colores contrarios: la denegación acompaña al don (*Fut.* IV 309–311).
 
 ### Las letras
 
@@ -1395,9 +1400,9 @@ La ن es también, en Sulamī, la de declarar a Dios por encima de toda comprens
 
 ## al-Muʿṭī
 
-*Al-Muʿṭī*, el que Concede, es la causa de todas las causas: el don de Dios detrás de toda la cadena de los acontecimientos. Al-Tilimsānī cita el versículo «Él da a cada cosa su creación y luego la guía», y explica que el primer don es la capacidad de recibir, a la que siguen los dones que se reciben, entre ellos la existencia.
+*Al-Muʿṭī*, el que Concede, es para *Physicians* la causa de todas las causas: una forma de *ʿaṭāʾ Allāh*, el don de Dios, que está detrás de todos los acontecimientos. Su sentido interior es aceptar el don sin resistirse a él; su invocación libra de la preocupación por los frutos de las buenas obras y ayuda a quien cree que no podrá progresar, y se empareja con *al-Māniʿ*. Al-Tilimsānī lo lee en la aleya según la cual Dios da a cada cosa su creación y luego la guía: la receptividad es su primer don, y todo da algo, el espejo la forma, el fuego la luz, el cielo la lluvia (*Physicians*, n.º 90; al-Tilimsānī, §91).
 
-Implica aceptar el don sin resistirse a él. *Physicians* lo propone para no preocuparse por la recompensa de las buenas obras y para quien cree que sus condiciones no le dejan avanzar. Se recita con *al-Māniʿ* (*Physicians*, n.º 90; al-Tilimsānī, §91).
+En las *Futūḥāt* tiene dos presencias. En la del don y la concesión, Dios da la existencia al mundo como gracia y a cada cosa su constitución como obligación; de ella bajaron las leyes, cuyo dolor es misericordia, como el de los remedios amargos, y su dádiva alcanza al Jardín y al Fuego. En la del don y la denegación, cuyo siervo es también, en un aspecto, *ʿAbd al-Māniʿ*, la liberalidad divina es absoluta: «la presencia de la denegación eres tú», porque denegar es no recibir lo que no conviene a la complexión, y el retener de Dios es un don (*Fut.* IV 272–274, 309–311).
 
 ### Las letras
 
@@ -1409,9 +1414,9 @@ La ط es en Sulamī la de la purificación (*ṭahāra*), y lo purificado es lo 
 
 ## al-Ḍārr
 
-*Al-Ḍārr*, el que Daña, es la única fuente de lo que se percibe como perjuicio: la incapacidad de aprovechar un don o una ocasión. Al-Tilimsānī lo atribuye a los grados del ser: quien está en un grado que no recibe el bien que desea sufre daño, y puede venir también de un exceso de misericordia.
+*Al-Ḍārr*, el que Daña, es para *Physicians* «la única fuente de lo que percibimos como perjuicio»: la incapacidad de sacar provecho de los dones. Es la ceguera ante la intención divina, que nace de dejar que la densidad del ego more en el corazón; meditarlo ayuda a pedir visión para ver la propia ceguera. Se recita casi siempre con su opuesto, *al-Nāfiʿ*, el que Beneficia. Al-Tilimsānī atribuye el daño a los grados: quien está en un grado que no recibe el bien que necesita sufre un daño de privación; puede venir también de un exceso de misericordia. En el *Kašf*, el siervo que lo adopta se obliga a sí mismo o a otros a inclinarse hacia Dios (*Physicians*, n.º 91; al-Tilimsānī, §69; *Kašf*, n.º 91).
 
-*Physicians* lo lee como la ceguera ante la intención divina, que nace de dejar que el ego ocupe el corazón: cuando Dios ciega, ciega el corazón. Meditarlo ayuda a pedir visión para ver la propia ceguera. Casi siempre se recita con su contrario, *al-Nāfiʿ* (*Physicians*, n.º 91; al-Tilimsānī).
+En las *Futūḥāt*, Ibn ʿArabī lee el Nombre por su raíz: Dios y el Hombre perfecto son «dos coesposas (*ḍarratān*)», porque nadie le disputó su rango sino aquel a quien hizo existir sobre su forma. El primero que dañó fue Él, que se dañó a Sí mismo. Entre las dos formas el daño es inevitable: si el siervo niega, daña a su compañero, y si afirma, se daña a sí mismo. Todo daño en el cosmos consiste en impedir que el propósito se realice (*Fut.* IV 311).
 
 ### Las letras
 
@@ -1423,9 +1428,9 @@ El deseo, que Sulamī pone en la ر, hace una cosa u otra según hacia dónde mi
 
 ## al-Nāfiʿ
 
-*Al-Nāfiʿ*, el que Beneficia, es la única fuente de lo verdaderamente provechoso: la causa que permite aprovechar algo para un bien mayor. La raíz significa usar y beneficiarse, y también lavar los ojos con agua para limpiarlos.
+*Al-Nāfiʿ*, el que Beneficia, es para *Physicians* «la única fuente de lo verdaderamente provechoso y beneficioso». Su raíz significa a la vez utilizar y beneficiarse, y también lavar los ojos con agua para limpiarlos: el Nombre da una limpieza interior y exterior y ayuda a sanar el ojo del corazón, y cuando ese ojo se abre desaparece la separación de Dios. Su opuesto es *al-Ḍārr*, el que Daña. Para al-Tilimsānī el beneficio recorre todos los niveles de *Allāh* y de *al-Raḥmān*, las dos raíces de los Nombres, y está también en los de *al-Ḍārr*: todo daño es un beneficio, incluso la muerte, porque los cadáveres fertilizan la tierra, y así la muerte se hace vida (*Physicians*, n.º 92; al-Tilimsānī, §70).
 
-Por eso *Physicians* lo asocia a la purificación y a sanar el ojo del corazón: cuando ese ojo se abre, no hay separación de Dios. Se recita con *al-Ḍārr* (*Physicians*, n.º 92; al-Tilimsānī, §70).
+En las *Futūḥāt*, el beneficio puede ser solo la supresión del daño o algo añadido a ella. Ibn ʿArabī lo define por el propósito: hay beneficio cuando quien tiene un propósito lo logra, y el propósito se dirige siempre a lo que no existe, para suprimir lo que existe o para dar existencia a lo que no la tiene. Librarse de la perdición es un beneficio para el que teme, y después el receptáculo queda libre para hacer existir lo que le traiga provecho. «La presencia del beneficio es la presencia de la generosidad» (*Fut.* IV 311–312).
 
 ### Las letras
 
@@ -1435,9 +1440,9 @@ La ع, que en árabe es también el ojo (*ʿayn*), es en Sulamī la de la esenci
 
 ## al-Nūr
 
-*Al-Nūr*, la Luz: «Dios es la luz de los cielos y de la tierra». Los exégetas lo entienden como el que ilumina; al-Tilimsānī no niega que sea la Luz misma, y lo pone en relación con el que da la existencia, porque dar existencia hace manifiesto como la luz.
+*Al-Nūr*, la Luz, es para *Physicians* la luminosidad misma, la luz de cada alma y de cada poro del cuerpo. Adondequiera que uno se vuelva contempla su luz, e «incluso la oscuridad resplandece desde su interior»; todas las formas de sabiduría y de guía la expresan. El infierno, *nār*, comparte su raíz: es un calor abrasador sin luz, el de quien se llena de ira en lugar de misericordia. Los exégetas entienden el Nombre como el que ilumina; al-Tilimsānī no niega que Dios sea la Luz misma, y lo pone del lado del que da la existencia, porque dar existencia hace manifiesto como la luz. Todo lo que manifiesta algo es una luz (*Physicians*, n.º 93; al-Tilimsānī, §100).
 
-*Physicians* lo describe como la luz de cada alma y de cada poro del cuerpo; adondequiera que uno se vuelva ve su luz, y hasta la oscuridad brilla desde dentro. Todas las formas de sabiduría y de guía la expresan. Nota que el infierno (*nār*) comparte su raíz: es un calor abrasador sin luz, el del que se llena de ira en vez de misericordia (*Physicians*, n.º 93; al-Tilimsānī, §100).
+En las *Futūḥāt*, la luz es dos: la del conocimiento y la de quien da la existencia. «La luz de la existencia ahuyenta la tiniebla de la nada, y la luz del conocimiento ahuyenta la tiniebla de la ignorancia». Las luces, sensibles e inteligibles, tienen grados, y lo mismo que alumbran, queman. Al siervo de esta presencia Dios le pone una luz con la que camina entre las gentes por su Señor, sin que ellos lo adviertan. La «luz sobre luz» es la de la Ley puesta sobre la del intelecto (*Fut.* IV 312–313).
 
 ### Las letras
 
@@ -1453,9 +1458,9 @@ La ن es en Sulamī la llave de este Nombre: Dios ilumina los cielos y la tierra
 
 ## al-Hādī
 
-*Al-Hādī*, el Guía: «A quien Dios guía, ese va bien guiado». Al-Tilimsānī dice que el mensaje llega de Dios por la realidad del Guía, y que la guía se observa en cada grado de la comunidad: la sumisión, la fe, la excelencia y la serenidad.
+*Al-Hādī*, el Guía, es para *Physicians* el Nombre más general de la guía divina, la que se destina a la humanidad entera o a una comunidad. Se recomienda cuando el caminante está listo para poner en práctica lo que ha comprendido y entrar en una comunidad espiritual. Al-Tilimsānī dice que el mensaje llega de Dios por la realidad del Guía; hay también una guía que abarca a todo existente, porque todo camino lleva a Él. En el *Kašf*, el Guía distingue el camino de la dicha del de la desdicha, y el siervo que lo comunica a otros es su guía «por la lengua del Verdadero» (*Physicians*, n.º 94; al-Tilimsānī, §66; *Kašf*, n.º 94).
 
-*Physicians* lo considera el Nombre más general de la guía, la destinada a toda la humanidad o a una comunidad, la del libro sagrado y la religión. Se recomienda cuando el caminante está listo para llevar a la práctica lo que ha comprendido y entrar en una comunidad: aparta los velos del olvido y alumbra el camino recto. Forma familia con *al-Rašīd* y *al-Mulhim* (*Physicians*, n.º 94; al-Tilimsānī, §66).
+En las *Futūḥāt*, la guía de Dios es su explicación, la que trajeron los Enviados, que se da por el desvelamiento auténtico o por la noticia explícita, y no por la demostración del intelecto. Ibn ʿArabī distingue dos guías: la de explicación da siempre conocimiento y a veces la dicha; la de asistencia, que es seguir la guía de los profetas, da la dicha a quien está en ella. Como el cosmos se manifestó desde *al-Barr*, el Bondadoso, y *al-Raḥīm*, el Misericordioso, no conoce más que la bondad y la misericordia (*Fut.* IV 313–315).
 
 ### Las letras
 
@@ -1469,9 +1474,9 @@ La ه, dice Ibn ʿArabī, «se preserva a sí misma y a otras», más que la wā
 
 ## al-Badīʿ
 
-*Al-Badīʿ*, el Originador, da existencia a lo que no tiene precedente. Los que conocen por experiencia directa lo entienden también de Dios mismo: su existencia no fue precedida por nada (al-Tilimsānī). «Originador de los cielos y de la tierra».
+*Al-Badīʿ*, el Originador, manifiesta para *Physicians* «la maestría artística de Dios» al formar, juntando y desechando elementos como al esculpir. Al volver a la naturaleza original se halla la capacidad de descubrir y expresar lo real; su repetición remedia la necesidad del ego de imponer a otros su sentido de la verdad. Para al-Tilimsānī es el que da existencia a lo que no tiene precedente, y la mayor originación es hacer existir desde la nada; los que conocen por reconocimiento directo lo entienden también de Dios mismo, cuya existencia no fue precedida por nada (*Physicians*, n.º 95; al-Tilimsānī, §17).
 
-*Physicians* lo ve como la maestría artística de Dios, que forma juntando y quitando, como al esculpir, y que lleva al comienzo de la creación, a lo que no perece: volver a la naturaleza original permite descubrir y expresar lo real. Es remedio para el ego que quiere imponer su verdad a los demás (*Physicians*, n.º 95; al-Tilimsānī, §17).
+En las *Futūḥāt*, la originación es el aspecto particular que cada cosa tiene y por el que se distingue de las demás; se hace sin modelo existente, salvo el de la propia cosa, cuya entidad aparece en la existencia tal como estaba determinada en la inmutabilidad. De lo originado se exige que no tenga semejante para quien lo originó. Dios crea lo que no tiene semejante en ninguno de los cuatro grados de la existencia: la entidad, la mente, la escritura y la palabra. Todo lo que no es Dios es originado, y la semejanza es de lo que se contempla: el movimiento, que parece repetirse, es uno solo en todo lo que se mueve (*Fut.* IV 315–316).
 
 ### Las letras
 
@@ -1485,9 +1490,9 @@ La ب es en Sulamī también la del Eterno (*al-abadī*), para quien el pasado s
 
 ## al-Bāqī
 
-*Al-Bāqī*, el que Permanece, subsiste eternamente, sin principio y sin fin. Al-Tilimsānī lo identifica con el eón del hadiz: «No maldigáis al tiempo, porque Dios es el tiempo»; dentro del eón se mide el tiempo por las rotaciones de las esferas.
+*Al-Bāqī*, el que Permanece, es para *Physicians* «lo que subsiste eternamente», la duración continua e inmanente de lo real, que se revela en el proceso de *fanāʾ* y *baqāʾ*: se extingue lo que nunca fue y permanece lo que siempre fue, es y será. Un sentido físico de su raíz es permanecer en un lugar. Se añade, como Nombre integrador, a la invocación de *al-Azalī* y *al-Abadī*, lo eterno sin principio y sin fin, que *Physicians* propone a quien está estancado por las presiones del tiempo y del espacio. Para al-Tilimsānī, su permanencia no tiene principio ni fin, y es el eón del hadiz que prohíbe maldecir al eón porque Dios es el eón; el tiempo se mide dentro del eón por las rotaciones de las esferas, que no necesitan subsistir, porque solo perdura la existencia pura, que es del Real (*Physicians*, n.º 96; al-Tilimsānī, §90).
 
-*Physicians* lo enlaza con la pareja sufí de la extinción y la permanencia: se extingue lo que nunca fue y permanece lo que siempre es. Un sentido físico de la raíz es quedarse en un lugar. Se recita tras la pareja *al-Azalī*, *al-Abadī*, lo eterno sin principio y sin fin, para quien está estancado por las presiones del tiempo (*Physicians*, n.º 96; al-Tilimsānī, §90).
+En el *Kašf*, Ibn ʿArabī llama permanente, entre los siervos, a quien permanece siempre en su condición de siervo (*ʿubūdiyya*) con Dios, sin mezclarse con ningún aspecto del señorío (*rubūbiyya*): así como el Verdadero permanece en su señorío y no cabe tenerlo por siervo, conviene que el siervo sea constante en la plena asunción de su servidumbre (*Kašf*, n.º 96).
 
 ### Las letras
 
@@ -1501,9 +1506,9 @@ Por Él (*bihi*) todas las cosas vienen a la existencia y por Él perecen, lee S
 
 ## al-Wāriṯ
 
-*Al-Wāriṯ*, el Heredero, hereda todo: «Nosotros damos la vida y la muerte, y Nosotros somos los herederos». En el ser humano es despojarse del yo limitado, «morir antes de morir»: dejar lo pasajero e identificarse con lo que no muere.
+*Al-Wāriṯ*, el Heredero, es para *Physicians* el aspecto de Dios que hereda todo, porque todo vuelve a Él. En el ser humano es despojarse del yo limitado, «morir antes de morir»: desprenderse de lo transitorio (*fanāʾ*) e identificarse con lo que no muere (*baqāʾ*). El verbo de su raíz significa apagar un fuego revolviendo las cenizas; el calor desaparece y la luz prosigue, como la de una estrella extinta, y Dios hereda lo que de valor queda tras la muerte, «un legado de luz». Para al-Tilimsānī la herencia es metafórica, porque el reino es de Dios al principio y al final; para los conocedores, Dios hereda aun mientras las cosas subsisten (*Physicians*, n.º 97; al-Tilimsānī, §89).
 
-*Physicians* da el sentido físico del verbo: apagar un fuego removiendo las cenizas. El calor desaparece, pero la luz sigue, como la de una estrella extinta: Dios hereda lo que de valor queda tras la muerte, un legado de luz. Se recita con su contrario, *al-Bāʿiṯ* (*Physicians*, n.º 97; al-Tilimsānī, §89).
+En las *Futūḥāt*, Dios hereda la tierra y a quienes están sobre ella para darla en herencia a quien quiere de sus siervos; en eso es como el testador, y solo es heredero cuando mueren y se separan el poseedor y lo poseído. Creó la creación para la creación, y los beneficios revierten de unas criaturas sobre otras. Se calificó con los atributos en que estamos y luego se declaró incomparable respecto de ellos, y así la herencia corre en los dos sentidos: «Él nos hereda por la muerte, y nosotros lo heredamos por la declaración de incomparabilidad» (*Fut.* IV 316–317).
 
 ### Las letras
 
@@ -1516,9 +1521,9 @@ La ث final es en Sulamī la de la firmeza (*ṯubūt*) y la de limpiar las obra
 
 ## al-Rašīd
 
-*Al-Rašīd*, el que Encamina, es una guía infalible presente en todas las cosas. De su raíz viene *muršid*, el maestro que guía. *Physicians* lo describe como una conciencia asentada y lúcida que equilibra la experiencia interior y la vida en el mundo, capaz de dar a cada alma la sabiduría que necesita.
+*Al-Rašīd*, el que Encamina, es para *Physicians* «el estado de guía infalible que se manifiesta de forma infinita e ilimitada en todas y cada una de las cosas». Quien evoluciona para manifestarlo es el *muršid*, el maestro que guía. Aporta una conciencia asentada y lúcida que equilibra la experiencia interior y la vida en el mundo, y la claridad para discernir y comunicar a cada alma la sabiduría sanadora que necesita. Es el punto de equilibrio entre la inspiración interior (*ilhām*), que no tiene estructura, y la guía formal (*hudà*). Trae esperanza; su contrario, el extravío (*gayy*), lleva a la desesperanza. Por su claridad se recita con *al-Matīn*, el Firme, con *al-Hādī*, el Guía, y con *al-Mulhim* (*Physicians*, n.º 98).
 
-Es el punto de equilibrio entre la inspiración interior (*ilhām*), sin estructura, y la guía formal (*hudà*). Trae esperanza; su contrario, el extravío (*gayy*), lleva a la desesperanza. Forma familia con *al-Hādī* y *al-Mulhim* (*Physicians*, n.º 98).
+En el *Kašf*, Ibn ʿArabī llama orientador entre los siervos al que antes ha conocido las cuestiones elevadas y las ha realizado y verificado: por ese conocimiento hace lo que conviene hacer, cuando conviene y como conviene, y deja lo que conviene dejar del mismo modo. La nota de Beneito cita la aleya en que Dios dio a Abraham su rectitud (Corán 21:51; *Kašf*, n.º 98).
 
 ### Las letras
 
@@ -1533,9 +1538,9 @@ Los estados místicos son ambiguos (*iškāl*), dice Sulamī al explicar la ش: 
 
 ## al-Ṣabūr
 
-*Al-Ṣabūr*, el Paciente, es el poder que siempre lleva las cosas a término. Dicho de Dios, recuerda que no actúa con prisa: perdona o aplaza el juicio. En el ser humano es conservar la ecuanimidad en las pruebas y perseverar hasta el final; una variante de la raíz significa resistir y dejar de quejarse.
+*Al-Ṣabūr*, el Paciente, es para *Physicians* «el poder divino que siempre llevará las cosas a término». Dios no actúa con prisa: perdona o pospone el juicio. En el ser humano es conservar la ecuanimidad en las pruebas y perseverar hasta el final; una variante de la raíz significa resistir y dejar de quejarse. Según el relato de Jiḍr y Moisés, el *ṣabr* es indispensable para seguir la vía de la unión. Es remedio para quien no sabe aplazar el juicio o perdonar, y se recita con *al-Ḥalīm*, el Indulgente. El *Kašf* llama paciente al siervo que, ante la agresión de otros, se contiene y renuncia a la represalia y a desearles mal (*Physicians*, n.º 99; *Kašf*, n.º 99).
 
-*Physicians* lo describe como un gran recipiente que permite soportar el largo camino y aplicar cada detalle de la enseñanza. En el relato de Jiḍr y Moisés, la paciencia es la condición para seguir la vía de la unión. Es remedio para la impaciencia y para quien no sabe aplazar el juicio ni perdonar; se recita con *al-Ḥalīm* (*Physicians*, n.º 99).
+En las *Futūḥāt*, Dios se describe como ofendido, «*Ciertamente, quienes ofenden a Dios*», y no apresa en el momento a quien lo ofende: por eso es *al-Ṣabūr*. Lo da a conocer para que los creyentes aparten de Él la ofensa, y enseña con ello que quejarse ante Dios de una prueba no quita al siervo la paciencia. La tradición dice: «No hay nadie más paciente ante la ofensa que Dios». En realidad, dice Ibn ʿArabī, tuvo paciencia consigo mismo, con el dictamen de uno de sus Nombres, porque es Él quien hace hablar a toda cosa (*Fut.* IV 317–318).
 
 ### Las letras
 
@@ -1551,9 +1556,9 @@ La ص es la letra que Sulamī da a la paciencia (*ṣabr*), la palabra de este N
 
 ## Allāh
 
-*Allāh* es el Nombre de Dios mismo, y el único de la lista que lleva el artículo en la tablilla. Al-Tilimsānī recoge el debate sobre su origen: para unos deriva de *ilāh*, «el que es adorado»; para otros, de *walah*, el arrobo: «aquello por lo que los intelectos quedan extasiados». Quienes lo tienen por no derivado dicen que designa la Esencia y ninguna cualidad; la naturaleza de la Esencia no puede percibirse: la Esencia no necesita nombres, y se la nombra desde la fe, porque su contemplación borra todos los nombres.
+*Allāh* es el Nombre con que al-Tilimsānī abre su comentario. Recoge el desacuerdo sobre su origen: para unos deriva de *ilāh*, el que es adorado, o de *walah*, el arrobo de los intelectos; para quienes lo tienen por no derivado, designa solo la Esencia, a la que solo se nombra desde la fe, porque su contemplación borra todos los nombres. Solo Él se llama así. Todos los Nombres acaban en dos raíces, *Allāh*, su principio, y *al-Raḥmān*, el Omnicompasivo, un grado por debajo; a *Allāh* tocan los Nombres de rango, y a *al-Raḥmān*, los de la existencia (al-Tilimsānī, §1).
 
-Solo Él se llama *Allāh*, y su majestad impide que el Nombre se comparta. Todos los Nombres acaban en dos raíces: *Allāh*, su comienzo, y *al-Raḥmān*, un grado por debajo; «Invocad a *Allāh* o invocad a *al-Raḥmān*: de cualquier modo que lo invoquéis, suyos son los Nombres más bellos». A *Allāh* pertenecen en particular los Nombres de rango, los que tocan a lo que no existe por sí, como el que retiene o el que da la muerte; a *al-Raḥmān*, los Nombres de la existencia (al-Tilimsānī, §1).
+En las *Futūḥāt*, la Presencia divina es la de *Allāh*, la que reúne todas las presencias. En su potencia está todo Nombre divino, y por eso suple a cualquiera: quien lo invoca llama al Nombre propio del estado que lo movió a hacerlo. Los demás Nombres designan la Esencia y además un sentido derivado; este la designa sola, y Dios lo preservó «de que nadie sea llamado con él fuera de la Esencia del Real». Los estados más propios de esta presencia son la perplejidad, la adoración y la incomparabilidad, y las dos últimas llevan a la primera: la razón y la teofanía acaban en la perplejidad, «y no hay allí sino Dios» (*Fut.* IV 198–199).
 
 ### Las letras
 
@@ -1565,9 +1570,9 @@ Ibn ʿArabī llama a la ا «raíz subsistente por sí de las letras»: «todo d
 
 ## al-Rabb
 
-*Al-Rabb*, el Señor, deriva según al-Tilimsānī de una raíz que significa sanar, poner en buen estado, y está emparentado con la crianza (*tarbiya*): el que cría y nutre a cada ser. Aparece en la primera sura: «Alabado sea Dios, Señor de los mundos».
+*Al-Rabb*, el Señor, deriva según al-Tilimsānī de una palabra que significa poner en buen estado, y está emparentado con la crianza (*tarbiya*). Aparece en la primera sura, que alaba a Dios como Señor de los mundos. Es uno de los Nombres de la existencia que, por la crianza, pertenecen a *al-Raḥmān*, el Omnicompasivo: la crianza es un beneficio que llega al siervo, y *al-Raḥmān* en la etapa de la crianza es el Señor en la etapa del descenso. Esas perspectivas valen para los rangos de los Nombres; la Esencia que describen está donde ellos están y donde no están (al-Tilimsānī, §3).
 
-Es uno de los Nombres de la existencia que, por la crianza, pertenecen a *al-Raḥmān*: la crianza es un beneficio que llega al siervo, y *al-Raḥmān* en la etapa de la crianza es el Señor en la etapa del descenso (al-Tilimsānī, §3).
+La presencia señorial abre el capítulo 558 de las *Futūḥāt* y tiene cinco estatutos: «la firmeza en la mutación, la autoridad sobre quienes disputan acerca del Real, la atención a los intereses de los posibles, la servitud que no admite manumisión y la vinculación de la vida con las causas habituales». No hay aliento en el mundo sin mudanza, y el Señor es firme en ella; juzga por la Ley entre las doctrinas que el pensamiento divide, y da a cada posible su tiempo, su lugar y su rango. Del Nombre dice que «nunca lo hallas sino en anexión»: Señor de los mundos, tu Señor, Señor del oriente y del occidente (*Fut.* IV 199–201).
 
 ### Las letras
 
@@ -1579,9 +1584,9 @@ Al-Tilimsānī hace de la crianza un beneficio de *al-Raḥmān*, y la ر es en 
 
 ## al-Muḥīṭ
 
-*Al-Muḥīṭ*, el Abarcador, rodea todas las cosas: «Dios rodea a los incrédulos». De los tres autores de referencia, solo Ibn Barraŷān lo cuenta entre los Nombres, y figura en una de las listas transmitidas del hadiz.
+*Al-Muḥīṭ*, el Abarcador, sale en la sura de la Vaca, en la aleya que dice que Dios abarca a los incrédulos; de los tres grandes sabios, solo Ibn Barraŷān lo cuenta entre los Nombres, y figura en una de las listas del hadiz que transmite Abū Hurayra. Los sabios lo entienden como el que abarca todas las cosas con su conocimiento. Al-Tilimsānī objeta que la aleya no limita el abarcar al conocimiento: el de la Esencia es más amplio, y lo sigue el abarcar de todas las cosas por la subsistencia, porque todas subsisten por Él. Ese abarcar envuelve por completo lo abarcado, y quien lo contempla no encuentra para lo abarcado otra existencia que la del que abarca (al-Tilimsānī, §6).
 
-Los exégetas lo entienden como «el que abarca todas las cosas con su conocimiento». Al-Tilimsānī objeta que el versículo no dice que los rodee solo con el conocimiento, y lee en el Nombre algo más amplio: Dios envuelve a las cosas con su ser (al-Tilimsānī, §6).
+A los incrédulos los abarca por los dictámenes de *al-Muntaqim*, que está incluido en el Abarcador; cuando la venganza llega a su colmo se vuelve misericordia, conforme al dicho divino según el cual su misericordia vence a su ira. Ibn ʿArabī, en la presencia de *al-Muḥṣī*, el que Enumera, distingue los dos actos: el abarcamiento alcanza lo existente y lo inexistente, y la enumeración, solo lo existente (*Fut.* IV 287).
 
 ### Las letras
 
@@ -1591,9 +1596,9 @@ Lo que rodea por todas partes no se ve desde dentro. La ح es en Sulamī la del 
 
 ## al-Qadīr
 
-*Al-Qadīr*, el Todopoderoso, tiene dominio pleno para obrar o abstenerse respecto de todo lo que está bajo su poder. «Dios es poderoso sobre todas las cosas». Es el segundo Nombre que aparece en la sura de la Vaca, y al-Tilimsānī lo incluye en *al-Muḥīṭ*: su poder lo abarca todo.
+*Al-Qadīr*, el Todopoderoso, viene del poder, el dominio pleno para obrar o abstenerse respecto de todo objeto de poder. Es el segundo Nombre de la sura de la Vaca, en la aleya que dice que Dios es poderoso sobre todas las cosas. Al-Tilimsānī lo incluye en *al-Muḥīṭ*, el Abarcador, y a este en él, según se hable de las propiedades de uno o del otro. El *Kašf* sitúa su revestimiento en el siervo cuya mano es la mano del Real: su poder es entonces el dominio de sí, según la aleya «La mano de Dios está sobre sus manos» (al-Tilimsānī, §7; *Kašf*, n.º 69).
 
-El *Kašf* sitúa su revestimiento en el siervo cuya mano es la mano de Dios: entonces su poder es el dominio de sí mismo, según el versículo «La mano de Dios está sobre sus manos» (al-Tilimsānī, §7; *Kašf*, n.º 69).
+En las *Futūḥāt* comparte con *al-Qādir*, el Capaz, y *al-Muqtadir*, el que Cumple su designio, la presencia del ejercicio del poder, cuyo único efecto es dar la existencia a los posibles que el Real quiere. Dios les dice «¡Sé!» y con esa palabra vela su poder: el posible llega a ser sin saberlo y, a su juicio, oye y obedece. «Lo primero que hubo del posible fue oír y obedecer a Dios en su llegar a ser»; la desobediencia le sobreviene después, como la ira a la misericordia, que tiene la precedencia. Por eso todo posible al que alcanzó la desdicha acaba en la misericordia (*Fut.* IV 295–296).
 
 ### Las letras
 
@@ -1605,9 +1610,9 @@ Sulamī hace de la ق la llave de cuatro Nombres y dice con ellos el poder sobre
 
 ## al-Mufḍil
 
-*Al-Mufḍil*, el que Favorece, prefiere a unos sobre otros: «Os he favorecido sobre los mundos». Solo Ibn Barraŷān lo cuenta entre los Nombres.
+*Al-Mufḍil*, el que Favorece, sale en la sura de la Vaca, en la aleya en que Dios dice que ha favorecido a los suyos sobre los mundos, y según al-Tilimsānī solo Ibn Barraŷān lo cuenta entre los Nombres. Su realidad está en la disposición: los seres no están igualmente preparados, y cuando uno lo está más que otro, Dios, en su justicia, le da más. La puerta del merecimiento es la disposición, y la disposición la da el Real: la perfección de la de un ser es ya el favor que recibe. Dios no hace injusticia a nadie, y el que está preparado para la perfección se manifiesta perfecto (al-Tilimsānī, §11).
 
-Al-Tilimsānī explica su realidad por la disposición: los seres no están igualmente preparados, y cuando uno lo está más que otro, Dios, en su justicia, le da más. La puerta del merecimiento es la disposición, y la disposición misma la da Dios: la perfección de la de un ser es ya el favor que recibe (al-Tilimsānī, §11).
+Al-Tilimsānī pide reconocer el favor de Dios donde haya que venerar: el que es superior es el favorecido por el Real, y al siervo le toca adorar en la medida del señorío que se le manifiesta. Recuerda que Ibn ʿArabī escribió un libro sobre los siervos de Dios en el que da a cada conocedor un nombre según el Nombre divino que reconoce, aunque no sea el que le pusieron sus padres. Todo objeto de adoración es favorecido sobre quien lo adora, y así el dictamen de este Nombre circula por la presencia del señorío y por la de la servidumbre.
 
 ### Las letras
 
@@ -1617,9 +1622,9 @@ Favorecer a unos sobre otros es distinguir. Manda el fuego, con la م y la ف, y
 
 ## Ḏū l-Faḍl
 
-*Ḏū l-Faḍl*, el Dueño del Favor: «Dios es dueño de un favor inmenso». Solo al-Bayhaqī lo cuenta entre los Nombres, y cierra una de las listas transmitidas del hadiz.
+*Ḏū l-Faḍl*, el Dueño del Favor, es el Nombre del versículo que dice que Dios es dueño de un favor inmenso. Al-Tilimsānī dice que solo al-Bayhaqī lo cuenta entre los Nombres de Dios, por un hadiz transmitido de Abū Hurayra con una lista que empieza por *al-Raḥmān*, el Omnicompasivo, y *al-Raḥīm*, el Misericordioso, y termina con este Nombre. El favor es lo que excede la medida de lo debido: Dios da a sus siervos por encima de lo que necesitan, y ese exceso se mide por la necesidad de ellos, porque Él no necesita nada (al-Tilimsānī, §13).
 
-El favor (*faḍl*) es lo que excede la medida de lo debido: Dios da a sus siervos más de lo que necesitan, y ese exceso se mide por la necesidad de ellos, porque Él no necesita nada (al-Tilimsānī, §13).
+Para al-Tilimsānī, el Nombre acompaña al que crea sin cesar en cada existencia que da, y la desborda con un excedente. Su efecto aparece primero en el Cálamo Supremo: lo que existe después en la cadena de lo creado está ya en potencia en el Cálamo, como un favor que excede su propia realidad. Así baja grado a grado, como por una escalera, y no tiene fin: cada vez que se da la existencia a una criatura, el favor le añade algo más (al-Tilimsānī, §13).
 
 ### Las letras
 
@@ -1632,9 +1637,9 @@ El favor excede la medida de lo debido, y la ض es en Sulamī la del resplandor 
 
 ## al-Naṣīr
 
-*Al-Naṣīr*, el Auxiliador: «Fuera de Dios no tenéis amigo ni auxiliador». Solo al-Ġazālī lo cuenta entre los Nombres. El auxilio está dondequiera que haya ayuda: lo primero que hace es dar a lo invisible ventaja sobre lo visible, y llevar lo eterno a los grados del tiempo hasta el Sello de los Mensajeros.
+*Al-Naṣīr*, el Auxiliador, aparece por primera vez en la sura de la Vaca, en la aleya que dice que fuera de Dios el hombre no tiene protector ni auxiliador; según al-Tilimsānī, solo al-Gazālī lo cuenta entre los Nombres divinos. El auxiliador está dondequiera que haya ayuda. Lo primero que hace es dar a lo invisible ventaja sobre lo visible, llevando lo que no tiene principio a los grados del tiempo hasta el Sello de los Mensajeros. Si se sirve del Guía, obra en los niveles del Creador; si se sirve del Extraviador, llega hasta el Anticristo. En toda lucha de poder deja su huella, y cuando los Nombres chocan, uno vence por él (al-Tilimsānī, §15).
 
-Al-Tilimsānī le da un alcance inquietante: está en toda lucha de poder en que un bando domina a otro, y cuando los Nombres chocan, uno vence por él. Comparte raíz con *al-Nāṣir* (al-Tilimsānī, §15).
+La presencia del auxilio lleva su nombre en las *Futūḥāt*. En ella, *al-Walī*, el Amigo, es *al-Nāṣir*, el que Auxilia, y su siervo se llama ʿAbd al-Walī o ʿAbd al-Nāṣir. Los ídolos también auxilian a los suyos: no los dejan entrar en el Jardín, que les dañaría «como el aroma de las rosas daña al escarabajo». Dios se obliga a auxiliar a los creyentes, y cuando los creyentes en lo falso vencen a los creyentes en la verdad, vencen la fisura que el miedo a la muerte abrió en su fe: «esto se llama prevalencia, no auxilio» (*Fut.* IV 282–284).
 
 ### Las letras
 
@@ -1646,9 +1651,9 @@ El auxilio dado a cada uno tiene su letra en la ي, que Sulamī lee como Dios qu
 
 ## al-Mubtalī
 
-*Al-Mubtalī*, el que Pone a Prueba: «Cuando su Señor probó a Abraham con unas palabras». Solo Ibn Barraŷān lo cuenta entre los Nombres. Probar es examinar.
+*Al-Mubtalī*, el que Pone a Prueba, sale en la sura de la Vaca, en la aleya en que su Señor probó a Abraham con unas palabras (Corán 2:124), y según al-Tilimsānī solo Ibn Barraŷān lo cuenta entre los Nombres. Probar es examinar. Para la exégesis exterior, Dios prueba a sus siervos para establecer el argumento contra ellos. En la prueba hay además realidades demasiado finas para los intelectos velados: los que saben por gusto las ven como realidades, los de intelecto iluminado como metáforas, y los de intelecto velado como imposibles (al-Tilimsānī, §18).
 
-Para la exégesis exterior, Dios prueba a sus siervos para establecer el argumento contra ellos. Al-Tilimsānī añade que hay en la prueba realidades más finas: los que saben por experiencia las ven como realidades, los de intelecto iluminado como metáforas, y los de intelecto velado no alcanzan a verlas (al-Tilimsānī, §18).
+Al-Tilimsānī rechaza que Dios pruebe para saber, porque examinar nace de la ignorancia. Desde la unidad, la prueba es que la existencia manifieste lo que manifiesta para que se distingan las manifestaciones más perfectas: la Esencia se prueba a sí misma para manifestar en acto su perfección. La aleya en que Dios anuncia que probará a los creyentes hasta saber quiénes se esfuerzan significa que manifestará el mundo hasta manifestar en él al ser humano, y por el saber de este conocerá los particulares. Así, el dictamen de este Nombre lo penetra todo.
 
 ### Las letras
 
@@ -1658,9 +1663,9 @@ Abraham fue probado con unas palabras y las cumplió (Corán 2:124). La ب es en
 
 ## al-Kāfī
 
-*Al-Kāfī*, el Suficiente: «Dios te bastará frente a ellos». Significa el que basta a su creación o el que basta a quienes confían en Él. En el primer sentido, toda la creación, alta y baja, dice con su estado «Dios me basta».
+*Al-Kāfī*, el Suficiente, sale del versículo de la sura de la Vaca en que Dios basta al Profeta frente a sus adversarios; al-Gazālī no lo cuenta entre los Nombres. Para al-Tilimsānī significa el que basta a su creación o el que basta a quienes confían en Él. En el primer sentido, la creación entera, alta y baja, la parte y el todo, proclama con su estado que Dios le basta; y como solo Él hace manifiestas las cosas, sustancias o accidentes, basta para darles existencia, y en esto el Suficiente queda incluido en *al-Jāliq*, el Creador (al-Tilimsānī, §21).
 
-Al-Tilimsānī lo incluye en *al-Jāliq*, porque basta para dar existencia a las cosas, y en *al-Razzāq*, porque se encarga de la provisión de sus siervos, distinta según cada clase de alimento (al-Tilimsānī, §21).
+Queda incluido también en *al-Razzāq*, el que Provee, porque se encarga de la provisión de sus siervos, distinta según cada clase de alimento. En la presencia sin principio la provisión es luz, la tinta unida al Cálamo Supremo que se vuelve inscripción en la Tabla Preservada; Dios basta para que esa provisión continúe, se diferencie en la Tabla y alimente a los cuerpos según lo que cada uno recibe. En suma, Dios basta para manifestar los dictámenes de todos los Nombres, que son infinitos, y cuanto basta a otra cosa viene del Suficiente (al-Tilimsānī, §21).
 
 ### Las letras
 
@@ -1670,9 +1675,9 @@ Para algunos de los que cita Sulamī, la ك es la llave de este mismo Nombre: qu
 
 ## al-Ilāh al-Wāḥid
 
-*Al-Ilāh al-Wāḥid*, el Dios Único: «Vuestro Dios es un Dios único». *Ilāh* deriva de la adoración, y el Nombre significa el único que merece ser adorado por sus criaturas, con exclusión de cualquier otro al que se atribuya divinidad.
+*Al-Ilāh al-Wāḥid*, el Dios Único, sale de la aleya de la sura de la Vaca: «vuestro Dios es un Dios Único». Para al-Tilimsānī, *ilāh* deriva de la adoración, y el Nombre designa al único que merece ser adorado por sus criaturas, con exclusión de cualquier otro al que se atribuya divinidad. La adoración es la subordinación del adorador al Adorado, y se muestra en las formas que prescribe la Ley y en ritos interiores que se ajustan a ellas; dan fruto los que concuerdan con las formas legales (al-Tilimsānī, §23).
 
-La adoración es la subordinación del adorador al Adorado. Se manifiesta en las formas que prescribe la ley y en ritos interiores que les son análogos, ajustados a la disposición, el tiempo y el lugar de cada uno. Sus frutos cambian según el grado: el Paraíso para los devotos, la purificación del carácter para los sufíes, la dulzura del éxtasis para los amantes y el conocimiento directo para los que conocen (al-Tilimsānī, §23).
+Esos frutos cambian según el grado: para los devotos, el cumplimiento de la promesa del Jardín; para los sufíes, un alma purificada de los rasgos censurables y dispuesta para el conocimiento directo; para los amantes, la dulzura del éxtasis y el deleite de los estados, aunque sin contemplar al Real; y, por encima de todos, el fruto de los que conocen. Las formas se ajustan a la disposición de cada uno, a su tiempo y a su lugar, y lo que fue un acto obligado puede volverse una abstención obligada. Al-Tilimsānī extiende la adoración a los Nombres mismos, vueltos hacia el Nombrado, y a las cualidades, vueltas hacia lo que califican (al-Tilimsānī, §23).
 
 ### Las letras
 
@@ -1686,9 +1691,9 @@ La و vale seis, y para Ibn ʿArabī «Es el primer número perfecto»: su mitad
 
 ## al-Šadīd al-ʿAḏāb
 
-*Al-Šadīd al-ʿAḏāb*, el Severo en el Castigo: «Dios es severo en el castigo». Solo Ibn Barraŷān lo cuenta entre los Nombres. La severidad es la plenitud de la fuerza; el castigo es percibir lo desagradable, y la dicha percibir lo agradable.
+*Al-Šadīd al-ʿAḏāb*, el Severo en el Castigo, viene de la aleya de la sura de la Vaca que dice que Dios es severo en el castigo, y solo Ibn Barraŷān lo cuenta entre los Nombres divinos. Para al-Tilimsānī, la severidad es la plenitud de la fuerza, como en la edad en que se alcanza la madurez; el castigo es percibir lo desagradable, y la dicha, percibir lo agradable. Quienes saben por experiencia ven que la realidad del castigo es la realidad misma de la dicha, y que la diversidad de los recipientes la hace distinta: el flemático ama lo dulce y el bilioso lo aborrece, y la compañía que para uno es dicha es para otro tormento (al-Tilimsānī, §24).
 
-Al-Tilimsānī afirma que quienes saben por experiencia ven que la realidad del castigo es la realidad misma de la dicha, y que solo la diversidad de los recipientes la hace distinta, como lo dulce agrada a un temperamento flemático y desagrada a uno bilioso (al-Tilimsānī, §24).
+Al-Tilimsānī cita a al-Niffarī: los que contemplan ven que la fuente del castigo es la fuente de la dicha, y así el que da la dicha es el Severo en el Castigo. Este Nombre separa el oro de las cosas engendradas de su escoria, como el fuego separa lo incompatible y junta lo compatible. En el Nombre que todo lo reúne, donde coinciden *al-Nāfiʿ*, el que Beneficia, y *al-Ḍārr*, el que Daña, su propiedad queda anulada, incluida en la realidad del que otorga (al-Tilimsānī, §24).
 
 ### Las letras
 
@@ -1698,9 +1703,9 @@ La ش es en Sulamī también la del desvelamiento del estado de quien se aparta 
 
 ## al-Qarīb
 
-*Al-Qarīb*, el Cercano: «Cuando mis siervos te pregunten por Mí, Yo estoy cerca». Para los exégetas, su cercanía es que su conocimiento lo abarca todo. Para los sufíes, significa que Dios se vuelve el oído y la vista del que contempla, y todas sus facultades: lo hace desaparecer hasta volverse su identidad.
+*Al-Qarīb*, el Cercano, es el Nombre de la aleya de la sura de la Vaca que dice que, cuando los siervos preguntan por Dios, Él está cerca; al-Gazālī no lo cuenta entre los Nombres divinos. Para los exégetas, la cercanía de Dios es que su conocimiento lo abarca todo. Para los sufíes, que Dios se vuelve el oído y la vista del que contempla, y todas sus facultades, hasta hacerlo desaparecer y volverse su identidad; el Real no se vuelve la esencia del testigo mientras este no se ha extinguido. La puerta de la cercanía es la extinción, y su cercanía es también su distancia (al-Tilimsānī, §26).
 
-Al-Tilimsānī lo resume en una paradoja: la puerta de la cercanía es la extinción, y su cercanía es también su distancia (al-Tilimsānī, §26).
+En la presencia de la cercanía, que comparte con *al-Aqrab*, el Más Cercano, Dios es *al-Qarīb* por su descenso desde el Trono hasta el cielo más bajo, y está más cerca que la vena yugular, porque por Él oímos, vemos y queremos. Al crear al hombre según su forma lo hizo su semejante, y el semejante es a la vez lo más próximo y lo más lejano; por eso le prescribió las vías del acercamiento. Esas vías salen de esta presencia, y Ibn ʿArabī advierte: «Todos los acercamientos, para el inteligente conocedor, son fatiga», salvo para aquel a quien Dios concede contemplar al que actúa (*Fut.* IV 271–272).
 
 ### Las letras
 
@@ -1713,9 +1718,9 @@ La ي es la letra en que Sulamī lee que Dios acerca (*yudnīka*) a quien lo bus
 
 ## al-Sarīʿ al-Ḥisāb
 
-*Al-Sarīʿ al-Ḥisāb*, el Rápido en el Cómputo: «Dios es rápido en la cuenta». Para los exégetas, conoce el estado de sus siervos y por eso les toma cuenta enseguida.
+*Al-Sarīʿ al-Ḥisāb*, el Rápido en el Cómputo, viene de la aleya de la sura de la Vaca que dice que Dios es rápido en la cuenta; al-Gazālī no lo cuenta entre los Nombres. En su sentido común, significa que Dios conoce los estados de sus siervos, y por eso su cuenta es rápida. Al-Tilimsānī lo lee de otro modo: la cuenta sale de los siervos mismos. La realidad se distingue ante cada uno, y se le hace evidente si percibe lo real o está atrapado en lo falso; quien está atrapado ha de purificarse de su escoria para recibir otra configuración (al-Tilimsānī, §28).
 
-Al-Tilimsānī lo lee de otro modo: la cuenta sale de los siervos mismos. La realidad se distingue ante cada uno, y se le hace evidente si percibe lo real o está atrapado en lo falso. Quien está atrapado ha de purificarse, y ese castigo es también misericordia (al-Tilimsānī, §28).
+Lo real pertenece a *al-Hādī*, el Guía, o a *al-Muḍill*, el Extraviador, y los dos acaban en la dicha: la de los que siguen al primero empieza desde el principio, y la de los que siguen al segundo, tras la purificación que se llama castigo; por eso ese castigo es misericordia. Y como cada alma se toma cuenta a sí misma, la suma de esas cuentas es la cuenta de Dios, que por eso es rápida. Ibn ʿArabī lo dice en la presencia que reúne los Nombres: al pedir cuentas a nuestras almas, siendo Él *al-Sarīʿ al-Ḥisāb*, «competimos en rapidez con Él» (al-Tilimsānī, §28; *Fut.* IV 322).
 
 ### Las letras
 
@@ -1727,9 +1732,9 @@ Las dos lecturas del Nombre tienen letra. La ع es en Sulamī la del conocimient
 
 ## al-Nāṣir
 
-*Al-Nāṣir*, el que Auxilia: «Dios es vuestro patrono, y Él es el mejor de los auxiliadores». Solo al-Bayhaqī lo cuenta entre los Nombres. Al-Tilimsānī distingue dos auxilios: el de la existencia, que viene de *al-Raḥmān*, y el de rango, que viene de *Allāh*.
+*Al-Nāṣir*, el que Auxilia, es el Nombre de la aleya de la sura de la familia de ʿImrān que llama a Dios patrono y el mejor de los auxiliadores; según al-Tilimsānī, solo al-Bayhaqī lo cuenta entre los Nombres divinos. El auxilio divino es evidente para quien lo experimenta, y tiene dos consideraciones universales: la de la existencia, que viene de *al-Raḥmān*, el Omnicompasivo, y la del rango, que viene de *Allāh*. El auxilio de la existencia es la lluvia abundante sobre la tierra seca, el alimento para el cuerpo enflaquecido, el antídoto que quita la enfermedad, la lealtad que reemplaza a la traición, la unión a la separación, la existencia a la nada. El del rango es su contrario: auxiliar a la sequía es negar el fruto. Entre sus formas cuenta también el auxilio militar, gane quien gane (al-Tilimsānī, §47).
 
-El auxilio de la existencia es la lluvia abundante sobre la tierra seca, el alimento para el cuerpo débil, el remedio que quita la enfermedad, la lealtad que sustituye a la traición, la unión a la separación, el ascenso al descenso. El de rango es su contrario: el que auxilia a la sequía niega el fruto (al-Tilimsānī, §47).
+El capítulo 558 de las *Futūḥāt* no le da presencia propia; lo nombra en la del auxilio, la de *al-Naṣīr*, el Auxiliador: «*al-Walī* es *al-Nāṣir*; y, si quieres, di ʿAbd al-Nāṣir». Allí el creyente es el que no vuelve la espalda en el combate y se mantiene firme hasta vencer o morir, y por eso «jamás huyó derrotado un profeta, por la fuerza de su fe en la verdad» (*Fut.* IV 282–283).
 
 ### Las letras
 
@@ -1741,9 +1746,9 @@ Quien espera auxilio necesita saberse acompañado, y la ص es en Sulamī tambié
 
 ## al-Mursil
 
-*Al-Mursil*, el que Envía: «No enviamos ningún mensajero sino para que se le obedezca». Solo Ibn Barraŷān lo cuenta entre los Nombres.
+*Al-Mursil*, el que Envía, entra en la lista con al-Tilimsānī, que advierte que solo Ibn Barraŷān lo cuenta entre los Nombres. Lo toma de la aleya según la cual todo mensajero es enviado para que se le obedezca (Corán 4:64). El mensaje viene de Dios por la realidad de *al-Hādī*, el Guía, y los mensajeros se dirigen a los grados donde se manifiesta *al-Muḍill*, el Extraviador: entre las dos realidades, contrarias, hay una guerra suprasensible que nunca acaba, porque cada una debe mostrar sus propiedades en su grado, y también los extraviados reciben ayuda del Extraviador (al-Tilimsānī, §54).
 
-Al-Tilimsānī explica que el mensaje viene de Dios por la realidad del Guía, y que los mensajeros se dirigen a los grados donde se manifiesta el Extraviador: entre las dos realidades, contrarias, hay una guerra suprasensible, y cada una debe mostrar sus propiedades en su grado. La profecía es un istmo entre ambos mundos (al-Tilimsānī, §54).
+La diferencia entre los hombres da vida a los grados de los Nombres, salvo en aquellos de quienes el Señor tiene misericordia (Corán 11:118–119). Esa misericordia puede llegar desde la presencia del velo, y entonces se sigue a los mensajeros; desde la contemplación del conocedor, que sigue al Real sin intermediario; o desde la presencia del Polo, que viaja por lo oculto de la Esencia y puede descender a llamar a Dios con clarividencia. El que Envía pertenece al Guía. La misión está por encima de la profecía, y la profecía por encima de la amistad; según Ibn ʿArabī, la profecía es un istmo entre el amigo y el mensajero (al-Tilimsānī, §54).
 
 ### Las letras
 
@@ -1755,9 +1760,9 @@ La م es, según Ibn ʿAṭāʾ en Sulamī, la de los significados (*maʿānī*)
 
 ## al-Ṣādiq
 
-*Al-Ṣādiq*, el Veraz: «¿Quién es más veraz que Dios en su palabra?». Al-Bayhaqī e Ibn Barraŷān lo cuentan entre los Nombres.
+*Al-Ṣādiq*, el Veraz, viene de la aleya de la sura de las Mujeres que pregunta quién es más veraz que Dios en su palabra; lo cuentan al-Bayhaqī e Ibn Barraŷān, y al-Gazālī no. Para al-Tilimsānī, su propiedad lo penetra todo y ningún grado de la existencia carece de ella: su veracidad en boca de los mensajeros la atestiguan los milagros, y en boca de los demás, los sentidos y la inteligencia. Hasta el mentiroso dice verdad en algún aspecto, porque informa de algo que existe en su mente, formado por *al-Muṣawwir*, el Formador; el error es del oyente que lo toma por algo exterior (al-Tilimsānī, §56).
 
-Al-Tilimsānī dice que su propiedad lo penetra todo y que ningún grado del ser carece de ella: su veracidad en boca de los mensajeros la atestiguan los milagros, y en boca de los demás, los sentidos y la inteligencia. Hasta el mentiroso dice verdad en algún aspecto (al-Tilimsānī, §56).
+La falsedad, en cuanto existe, es verdad, y todo existente que habla dice la palabra de la existencia. Por eso el Veraz es la boca de la existencia, coextensivo con *al-Muḥīṭ*, el Abarcador, en todas sus manifestaciones. Su invocación da lengua veraz al pensador velado, corazón veraz al sufí y realización al conocedor (al-Tilimsānī, §56).
 
 ### Las letras
 
@@ -1770,9 +1775,9 @@ La ص es en Sulamī, antes que nada, la de la sinceridad (*ṣidq*), la palabra 
 
 ## al-Šākir
 
-*Al-Šākir*, el Agradecido: «Dios es agradecido, conocedor». Solo al-Bayhaqī lo cuenta entre los Nombres. Para los exégetas, significa que Dios agradece al siervo recto sus obras, es decir, que se las recompensa.
+*Al-Šākir*, el Agradecido, viene de la aleya de la sura de las Mujeres que dice que Dios es agradecido y sabedor, y solo al-Bayhaqī lo cuenta entre los Nombres divinos. Para los sabios, significa que Dios agradece al siervo recto sus obras, es decir, que se las recompensa. Al-Tilimsānī extiende su propiedad a todo lo que recibe una influencia y muestra en sí el fin de quien la ejerce: el crecimiento de las plantas es la gratitud de la tierra a la lluvia, y el fruto, la de las ramas a las raíces, y lo son también la receptividad de la Tabla al Cálamo y la sumisión de las esferas al giro. No hay existente sin gratitud, y hasta la ingratitud del ingrato lo es, porque muestra el efecto que se espera de él (al-Tilimsānī, §57).
 
-Al-Tilimsānī extiende la gratitud a todo lo que recibe una influencia y la manifiesta: el crecimiento de las plantas es la gratitud de la tierra a la lluvia, el fruto es la gratitud de las ramas a las raíces, y el giro de las esferas es su gratitud. Recibir y mostrar lo recibido es agradecer (al-Tilimsānī, §57).
+Su invocación da al sufí la estación del amor, al conocedor la de la detención, y a quien ha llegado a esta, la del polo; es una presencia de santidad envuelta en intimidad. En las *Futūḥāt* no encabeza ninguna presencia, pero su siervo está en la de la gratitud, la de *al-Šakūr*, el Muy Agradecido, donde se le llama «ʿAbd al-Šakūr y ʿAbd al-Šākir» (al-Tilimsānī, §57; *Fut.* IV 241).
 
 ### Las letras
 
@@ -1784,9 +1789,9 @@ Comparte con *al-Šakūr* la ش de la gratitud (*šukr*) y la ر de ver la graci
 
 ## al-Fāṭir
 
-*Al-Fāṭir*, el Originador: «Originador de los cielos y de la tierra». Solo Ibn Barraŷān lo cuenta entre los Nombres. Significa el Creador, y también el que hiende y separa: «Los cielos y la tierra eran una masa compacta, y los separamos».
+*Al-Fāṭir*, el Originador, es el Nombre del versículo que lo llama Originador de los cielos y de la tierra. Al-Tilimsānī dice que solo Ibn Barraŷān lo menciona. Significa el Creador, y también el que hiende y separa, como en el versículo de los cielos y la tierra que eran una masa cosida y que Dios separó. Hender los cielos y la tierra es abrir su forma propia en su materia, y por eso el Nombre procede también de *al-Jāliq*, el Creador, que trae la forma a la existencia. Ibn ʿArabī dice, por visión directa, que Dios tomó un trozo de su luz y abrió en él la forma del cosmos: la luz es la materia del cosmos (al-Tilimsānī, §59).
 
-Al-Tilimsānī explica que hender los cielos y la tierra es abrir su forma propia en su materia, y por eso el Nombre deriva también de *al-Jāliq* (al-Tilimsānī, §59).
+Para los pensadores del desvelamiento, el Originador es *al-Ẓāhir*, el Manifiesto: las cosas manifiestas pasan de lo oculto a lo visible y no son otra cosa que Él. Esa manifestación abarca lo sensible y también los sentidos suprasensibles, las formas del mundo imaginal y los primeros desvelamientos del corazón. Invocado en el retiro, deja contemplar al Creador, pero aparta de la unidad, y por eso no conviene a quien busca la unidad (al-Tilimsānī, §59).
 
 ### Las letras
 
@@ -1796,9 +1801,9 @@ Hender es abrir. La ف es en Sulamī también la de liberar el alma (*fakk al-na
 
 ## al-Qāhir
 
-*Al-Qāhir*, el Dominador: «Él es el dominador sobre sus siervos». Significa el que predomina y se enorgullece por su poder.
+*Al-Qāhir*, el Dominador, es el Nombre de la aleya de la sura del Ganado que dice que Dios domina sobre sus siervos. Significa el que predomina y se enorgullece por su poder. Al-Tilimsānī da varios sentidos de ese predominio. El primero, según el hadiz en que Dios dice que su misericordia triunfa sobre su ira, es el de la misericordia, cuyas propiedades retienen las de la ira y la venganza. Otros son su predominio sobre quienes le hacen la guerra, que es el castigo de sus pecados, el que ejerce por mano de su Mensajero y de los creyentes, el del ángel sobre Satán en el corazón y el de las virtudes sobre los vicios en el sufí (al-Tilimsānī, §60).
 
-Al-Tilimsānī reúne varios sentidos del predominio, el primero el de la misericordia sobre la ira: «Mi misericordia prevalece sobre mi ira». Las propiedades de la misericordia, al manifestarse, retienen las de la ira y la venganza; tal es su estado para con sus siervos (al-Tilimsānī, §60).
+En las *Futūḥāt*, su siervo está en la presencia del sojuzgamiento, junto al de *al-Qahhār*, el que Todo lo Vence: cuando la contienda abunda en el siervo se le llama ʿAbd al-Qahhār, y cuando es escasa, ʿAbd al-Qāhir. Entre las contiendas ocultas Ibn ʿArabī cuenta la complacencia y la entrega, porque *riḍā* viene de domar y solo se doma lo indócil. «La coerción divina se oculta al ocultarse la contienda y se manifiesta al manifestarse la contienda», y la regla de esta presencia es que el hombre examine lo oculto de sus conformidades (*Fut.* IV 216–217).
 
 ### Las letras
 
@@ -1810,9 +1815,7 @@ Sulamī dice de la ق que con ella Dios tuvo todas las cosas en su puño (*qab�
 
 ## al-Qāḍī
 
-*Al-Qāḍī*, el Juez: «Dios juzga con la verdad». Al-Bayhaqī e Ibn Barraŷān lo cuentan entre los Nombres. Significa aquel cuyo decreto se cumple.
-
-Los jueces veraces se apoyan en este Nombre, y el hadiz dice que de tres jueces uno va al Paraíso y dos al Fuego. Al-Tilimsānī lo hace derivar de *al-ʿAlīm* y de *al-Qāhir*: juzga entre sus siervos con conocimiento y con dominio (al-Tilimsānī, §62).
+*Al-Qāḍī*, el Juez, es el Nombre de dos aleyas, la de la sura del Ganado que dice que Dios juzga según la verdad y la de la sura de la Abeja que dice que juzga entre ellos. Al-Bayhaqī e Ibn Barraŷān lo tienen por Nombre divino, y al-Gazālī no lo cuenta. Significa aquel cuyo decreto se acata. En él se apoyan los jueces veraces, a los que se llama jueces del Jardín, y el Profeta dijo que hay tres clases de jueces, uno en el Jardín y dos en el Fuego. Para al-Tilimsānī procede de *al-ʿAlīm*, el que Sabe, y de *al-Qāhir*, el Dominador, porque juzga entre sus siervos. En este mundo su juicio lo penetra todo: los constituyentes naturales de los existentes, que juzga con su decreto que da la existencia; la constitución de los minerales, las plantas, los animales y los hombres, a cada uno de los cuales da lo que le corresponde al distinguir por dentro y por fuera las realidades de sus esencias; y los caracteres de las criaturas, porque retribuye a cada una según sus cualidades (al-Tilimsānī, §62).
 
 ### Las letras
 
@@ -1824,9 +1827,9 @@ Al-Qāḍī es aquel cuyo decreto se cumple, y la ق con que empieza es en Sulam
 
 ## al-Fāliq
 
-*Al-Fāliq*, el Hendidor: «El que hiende el grano y el hueso del dátil». Solo Ibn Barraŷān lo cuenta entre los Nombres. Hiende la semilla y el hueso con la planta que llevan dentro, y hiende el cielo en alba: la hendidura es la mañana.
+*Al-Fāliq*, el Hendidor, es el Nombre del versículo en que Dios hiende el grano y el hueso del dátil. Al-Tilimsānī dice que solo Ibn Barraŷān lo cuenta entre los Nombres divinos. Tiene muchos sentidos: hiende el cielo en alba, porque la hendidura es la mañana, y hiende la semilla y el hueso por la planta que llevan dentro. El versículo sigue diciendo que saca lo vivo de lo muerto y lo muerto de lo vivo, y por eso el Nombre está incluido en *al-Muḥyī*, el que da la Vida, y en *al-Mumīt*, el que da la Muerte. Toda procreación entra en su sentido, y quien conoce el secreto de Dios en la naturaleza le atribuye también la generación de los minerales. En el retiro, invocado con *al-Qayyūm*, el Subsistente, o con *al-Ḥayy*, el Viviente, apresura la apertura (al-Tilimsānī, §63).
 
-Al-Tilimsānī hace entrar en su sentido toda procreación. Con *al-Fātiq* nombra el corte que engendra (al-Tilimsānī, §63).
+Ibn ʿArabī lo pone como ejemplo de los Nombres que se forman como nombre de agente desde un verbo que el Corán dice de Dios: «entre lo especificado ha venido, por ejemplo, *al-Fāliq* y *al-Ŷāʿil*, mientras que no ha venido *al-Mustahziʾ* ni *al-Sājir*» (*Fut.* IV 319).
 
 ### Las letras
 
@@ -1840,9 +1843,7 @@ Lo que el Hendidor saca del grano estaba dentro. La ل es en Sulamī la de la bo
 
 ## al-Bādiʾ
 
-*Al-Bādiʾ*, el que Comienza: «Como os originó, así volveréis». Solo al-Bayhaqī lo cuenta entre los Nombres. Significa que da comienzo a la creación sin precedente, y por eso contiene el sentido de *al-Badīʿ*.
-
-Al-Tilimsānī advierte que el origen acompaña a cada existente, y que ellos son infinitos; el origen mismo no tiene origen, porque Dios crea siempre en acto, y no solo al principio (al-Tilimsānī, §65).
+*Al-Bādiʾ*, el que Comienza, es un Nombre que al-Tilimsānī solo encuentra como divino en al-Bayhaqī; lo toma de la sura de las Alturas, de la aleya que dice que volveréis como Él os comenzó. Significa que da comienzo a la creación sin precedente, y por eso contiene el sentido de *al-Badīʿ*, el Originador. El comienzo acompaña a cada existente, y los existentes son infinitos; el comienzo mismo no tiene comienzo, porque Dios no cesa de crear en acto. Cuando el Corán dice que Él os comenzó, alude a este mundo, nacido en el tiempo, porque los profetas hablan a los hombres según la medida de su intelecto, que no alcanza lo que no tiene principio ni fin. Contemplar este Nombre es ver la huella del Real en cada comienzo, e invocarlo, aprovechar el comienzo de las cosas cuando empiezan y atestiguar que ese comienzo es del que Comienza (al-Tilimsānī, §65).
 
 ### Las letras
 
@@ -1852,9 +1853,9 @@ Tustarī llama a la ا el origen de las letras, la más noble y elevada. Es lo q
 
 ## al-Muḍill
 
-*Al-Muḍill*, el Extraviador: «A quien Él extravía, esos son los perdedores». Solo al-Bayhaqī lo cuenta entre los Nombres. Es el contrario de *al-Hādī*, el Guía.
+*Al-Muḍill*, el Extraviador, es el último Nombre que al-Tilimsānī toma de la sura de las Alturas, de la aleya según la cual aquellos a quienes Él extravía son los perdedores; solo al-Bayhaqī lo cuenta entre los Nombres. La raíz del extravío es perder de vista la meta propia y no reconocerla. Para los que saben por gusto, es una desviación que se da en la cadena de la creación y ocurre en el mundo del mandato; por eso el Corán, que da a Dios la creación y el mandato, atribuye la excelencia a la creación al llamar a Dios el mejor de los creadores (al-Tilimsānī, §67).
 
-La raíz del extravío es perder de vista y no reconocer la meta propia. Al-Tilimsānī lo sitúa en la relación entre la creación y el mandato: la desviación del camino de ascenso de la creación ocurre en el mandato, y por eso el Corán atribuye la excelencia a la creación, «el mejor de los creadores». En otro lugar añade que el extravío también acaba en dicha, tras la purificación (al-Tilimsānī, §67).
+Al-Tilimsānī lo pone frente a *al-Hādī*, el Guía, en todo grado en que los dictámenes de este se manifiestan o pueden manifestarse; en nuestro universo, el enfrentamiento acaba en el Jardín eterno, y por los cosmos sin número sigue sin fin. Quienes pertenecen a los grados del extravío se hunden en él viéndolo como guía, y por eso cada comunidad se alegra con lo que tiene. Al caminante, el rostro de la Verdad le brilla desde todos los horizontes, y en él se juntan los contrarios. Solo invoca este Nombre en el retiro aquel a quien por él le brilla el rostro de la Realidad.
 
 ### Las letras
 
@@ -1864,9 +1865,9 @@ La م es en Sulamī la de la inclinación (*mayl*), y Sulamī recoge dos lectura
 
 ## al-Mugīṯ
 
-*Al-Mugīṯ*, el Socorredor: «Cuando pedíais socorro a vuestro Señor y os respondió». Solo al-Bayhaqī lo cuenta entre los Nombres. Al-Tilimsānī dice que envuelve su existencia y su misericordia, y que es sinónimo del Auxiliador y pariente del que Responde.
+*Al-Mugīṯ*, el Socorredor, envuelve, según al-Tilimsānī, la existencia y la misericordia de Dios. Sale en la sura del Botín, en la aleya que recuerda que los creyentes pidieron socorro a su Señor y Él les respondió; de los tres grandes sabios, solo al-Bayhaqī lo cuenta entre los Nombres. Es sinónimo del que auxilia, porque el auxilio solo viene de Dios, y pariente de *al-Muŷīb*, el que Responde. Se le invoca en la necesidad y la angustia. Quien grita pidiendo socorro pensando en una criatura se equivoca en su intención y acierta en los hechos, porque no hay socorro sino el de Dios, lo sepa o no (al-Tilimsānī, §68).
 
-Se le invoca en la necesidad y la angustia. Quien grita «¡socorro!» pensando en una criatura se equivoca en su intención y acierta en los hechos, porque no hay socorro sino el de Dios, lo sepa o no (al-Tilimsānī, §68).
+El socorro toma el sentido del Nombre que pide la necesidad: en el hambre, el del que provee; en la pobreza, el de *al-Mugnī*, el que Enriquece; en la crisis de la religión, el de *al-Hādī*, el Guía. Nadie pide socorro sin recibirlo, fuera o dentro, y si no lo recibe en este mundo se le compensa en el otro; el grado menor del socorro es el impulso mismo de pedirlo, que despierta al alma del sueño de la negligencia. Su invocación en el retiro quita la dispersión y la dureza del corazón.
 
 ### Las letras
 
@@ -1879,9 +1880,7 @@ La ث final es en Sulamī la de confiar en Dios (*ṯiqa*) en todas las palabras
 
 ## al-Alīm al-Ajḏ
 
-*Al-Alīm al-Ajḏ*, el de Doloroso Apresamiento: «Su castigo es doloroso, severo». Solo Ibn Barraŷān lo cuenta entre los Nombres. *Alīm* tiene aquí el sentido de «el que causa dolor», como *samīʿ* puede ser «el que hace oír».
-
-El apresamiento (*ajḏ*) viene de pedir cuentas por las faltas y también del cautiverio, contrario a la liberación (al-Tilimsānī, §75).
+*Al-Alīm al-Ajḏ*, el de Doloroso Apresamiento, es un Nombre que al-Tilimsānī solo encuentra como divino en Ibn Barraŷān. Lo toma de la sura de Hūd, donde el apresamiento de Dios se dice doloroso y severo. *Alīm* tiene allí el sentido de *muʾlim*, el que causa dolor, como *samīʿ*, el que oye, puede valer por *musmiʿ*, el que hace oír. El apresamiento (*ajḏ*) viene de pedir cuentas por las faltas y también del cautiverio (*asr*), contrario a la manumisión, porque el que es tomado en rescate es un cautivo; un hadiz dice que Dios da respiro al injusto, y cuando lo apresa ya no lo suelta. Lo que el Nombre quiere decir es *al-Šadīd al-ʿAḏāb*, el Severo en el Castigo. Rige sobre todo en los grados de *Allāh*, y solo se une a *al-Raḥmān* en cuanto este lo abarca todo (al-Tilimsānī, §75).
 
 ### Las letras
 
@@ -1891,9 +1890,9 @@ Sulamī pone en la خ el temor (*jawf*) a la ira de Dios, al castigo y a la just
 
 ## al-Faʿʿāl
 
-*Al-Faʿʿāl*, el que Actúa Plenamente: «Tu Señor hace plenamente lo que quiere». Solo al-Bayhaqī lo cuenta entre los Nombres.
+*Al-Faʿʿāl*, el que Actúa Plenamente, es el Nombre del versículo que dice que tu Señor hace plenamente lo que quiere. Al-Tilimsānī dice que solo al-Bayhaqī lo menciona. El Nombre se determina por el que Quiere: la voluntad es la inclinación hacia la manifestación de lo querido, y se manifiesta en la receptividad de la materia, que responde a lo que se quiere de ella; cuando cae el impedimento, el acto se vuelve necesario. *Al-Qādir*, el Capaz, está incluido en él como una cualidad suya, y todo esto nace de la luz, que es la existencia (al-Tilimsānī, §76).
 
-Al-Tilimsānī lo hace seguir a la voluntad: la voluntad es la inclinación hacia lo querido; se manifiesta en la receptividad de la materia que se presta a lo que se quiere de ella, y cuando se quita el impedimento, el acto se vuelve necesario. *Al-Qādir* está incluido en él como una cualidad suya, y todo esto nace de la luz, que es la existencia (al-Tilimsānī, §76).
+Al-Tilimsānī lo lee en tres planos. Unido a *al-Raḥmān*, el Omnicompasivo, obra en la existencia. Referido a los grados, pertenece a *Allāh*: es el que hace que los contrarios no se junten ni se separen. Referido a la Esencia, es su fuerza en Sí misma, y en esa presencia, la Presencia de las presencias, la receptividad precede al acto y hace del agente un agente. Su invocación aprovecha a quien desea producir efectos y prodigios (al-Tilimsānī, §76).
 
 ### Las letras
 
@@ -1903,9 +1902,9 @@ A quien hace plenamente lo que quiere, el siervo responde confiándole todos sus
 
 ## al-Ḥāfiẓ
 
-*Al-Ḥāfiẓ*, el Preservador: «Dios es el mejor guardián». Solo al-Bayhaqī lo cuenta entre los Nombres. Comparte raíz con *al-Ḥafīẓ*; la diferencia es la de la forma intensiva frente a la simple.
+*Al-Ḥāfiẓ*, el Preservador, sale de un versículo de la sura de José en que Dios es el mejor en preservar, donde la preservación puede leerse también como el Preservador. Al-Tilimsānī recuerda que solo al-Bayhaqī lo cuenta entre los Nombres divinos, y lo distingue de *al-Ḥafīẓ*, el Guardián, de su misma raíz, como se distinguen la forma intensiva y la simple del participio: el que guarda sin cesar y el que guarda (al-Tilimsānī, §77).
 
-Al-Tilimsānī sitúa uno de sus aspectos en la luz en que se formó el universo, la materia de la que y en la que las formas muestran sus accidentes: esa luz lo preserva todo (al-Tilimsānī, §77).
+Uno de los aspectos de su preservación pertenece a la luz en que se formó el universo, que para la escuela de al-Tilimsānī es el sustrato material en el que y del que las formas muestran sus accidentes. Cada vez que un existente se deshace y pierde su forma, otra, superior, semejante o inferior, ocupa su lugar en ese sustrato, que nunca se destruye ni vuelve a la nada y subsiste en las formas que perecen. El Preservador preside esa conservación, y hace que la acción de *al-Muṣawwir*, el Formador, traiga a la existencia una forma nueva (al-Tilimsānī, §77).
 
 ### Las letras
 
@@ -1917,9 +1916,9 @@ La ظ final es, para uno de los sufíes que cita Sulamī, la llave de *al-Ẓāh
 
 ## al-Mudabbir
 
-*Al-Mudabbir*, el Regulador: «Él regula el mandato y detalla los signos». Solo al-Bayhaqī lo cuenta entre los Nombres. Regular el mandato es presidirlo, y los signos son marcas de la unidad de Dios.
+*Al-Mudabbir*, el Regulador, sale en la aleya que dice que Dios regula el mandato y detalla los signos, y según al-Tilimsānī solo al-Bayhaqī lo cuenta entre los Nombres. Regular el mandato es presidirlo, y los signos son marcas de la unidad del Real, que se detallan cuando Él regula el mandato. La deliberación racional no cabe en quien sabe sin deliberar, y su gobierno es la aparición bien dispuesta de lo que existe. En el orden de este mundo concuerdan la creación y el mandato: el detalle de los signos se da en el mundo de la creación, y la regulación, en el del mandato (al-Tilimsānī, §79).
 
-Al-Tilimsānī advierte que no se trata de deliberación racional, impropia de quien sabe sin deliberar: su gobierno es la aparición bien dispuesta de lo que existe (al-Tilimsānī, §79).
+Los intelectos velados contemplan el mundo de la creación, y los desvelados, el del mandato. Al-Tilimsānī recuerda cómo describe Ibn ʿArabī la ascensión: el caminante que sigue la Ley se detiene en cada cielo ante un profeta, y el filósofo ante un astro, hasta que los dos llegan al Intelecto Primero; el filósofo se queda allí, y el caminante sigue hasta la presencia de su Señor. En la realidad del Regulador está incluido *al-Ḥakīm*, el Sabio, y por el detalle de los signos se manifiesta *al-Hādī*, el Guía. Su invocación conviene al caminante, salvo si el maestro teme que lo venza el éxtasis.
 
 ### Las letras
 
@@ -1932,9 +1931,9 @@ Regular el mandato es presidirlo de principio a fin, y la ب es en Sulamī la de
 
 ## al-Wāqī
 
-*Al-Wāqī*, el Defensor: «Dios los protegió del mal de aquel día». Solo al-Bayhaqī lo cuenta entre los Nombres, y su sentido toca al del Preservador.
+*Al-Wāqī*, el Defensor, es para al-Tilimsānī un Nombre que solo al-Bayhaqī cuenta entre los divinos. Lo encuentra en la aleya en que Dios protegió a los creyentes del mal de aquel día, y le da también el sentido de *al-Ḥāfiẓ*, el Preservador. Dios protege por medio de las cosas: las vestiduras que guardan del calor y de los golpes vienen de su generosidad, su fuerza es la de Dios y lo que repelen lo repelen por *al-Qahhār*. Protege del hambre por el que Provee, de la enfermedad por el Sanador y del Fuego por el que Da Seguridad; y como su misericordia precede a su ira, es el Defensor por precedencia. Es el Defensor de todo aquello de lo que uno se refugia en Él, y el Profeta se refugiaba en Él de Él (al-Tilimsānī, §83).
 
-Al-Tilimsānī lo ilustra con el versículo de las vestiduras que protegen del calor y de los golpes: es Dios quien protege a través de ellas, porque vienen de su generosidad, su fuerza es la de Dios y lo que repelen lo repelen por *al-Qahhār* (al-Tilimsānī, §83).
+Al-Tilimsānī cuenta que, camino de la tumba de Abraham, se sentó en la arena con el maestro Ŷamāl al-Dīn ibn al-Nuwayrī y los cubrieron unos insectos de picadura dolorosa. Él los espantaba invocando a *al-Wāqī*; el maestro soportaba el dolor para no mostrar su naturaleza humana. Al-Tilimsānī le explicó que había invocado al verdadero Defensor, y el maestro, reconocido su error, entró después en retiro bajo su guía. El Nombre no se invoca en el retiro, que exige entregar el alma libremente (al-Tilimsānī, §83).
 
 ### Las letras
 
@@ -1946,9 +1945,9 @@ El versículo de este Nombre habla del mal de «aquel día», y la ق es en Sula
 
 ## al-Mannān
 
-*Al-Mannān*, el Munífico: «Dios favorece a quien quiere de sus siervos». Solo Ibn Barraŷān lo cuenta entre los Nombres. El favor gratuito (*mann*) es dar una gracia, y por su forma intensiva este Nombre llega más lejos que *al-Munʿim*, el que agracia: todo acto de bondad gratuita de una persona generosa viene de él.
+*Al-Mannān*, el Munífico, sale en la sura de Abraham, en la aleya según la cual Dios favorece a quien quiere de sus siervos, y al-Tilimsānī anota que solo Ibn Barraŷān lo cuenta entre los Nombres. El favor gratuito (*mann*) es dar una gracia, y la forma intensiva de la palabra lleva este Nombre más lejos que *al-Munʿim*, el que agracia: todo acto de bondad gratuita de una persona generosa viene del Munífico. Su gracia lo abarca todo: dar las formas de la existencia, sostener lo que existe, unir la causa con el efecto y renovar sin cesar lo dado (al-Tilimsānī, §84).
 
-Al-Tilimsānī añade que, mirado desde la separación, la mano que da es más noble que la que recibe; mirado desde la unidad, no hay dos manos (al-Tilimsānī, §84).
+Al-Tilimsānī lo mira desde dos lados. Desde la separación, la mano que da es más noble que la que recibe; con el ojo de la unión, la limosna la recibe la mano del Real antes que la del mendigo. Cita a Ibn ʿArabī: si los dones no pasan de la mano, no hay dador ni don. Los que contemplan este Nombre solo reciben de Él y, cuando dan, lo ven a Él como el que da. Su invocación aprovecha en el retiro a quien ha renunciado al interés propio y daña a quien aún lo conserva.
 
 ### Las letras
 
@@ -1960,9 +1959,9 @@ La م es, según Ibn ʿAṭāʾ en Sulamī, la de las gracias (*minan*) que Dios
 
 ## al-Kafīl
 
-*Al-Kafīl*, el Garante: «Habéis puesto a Dios como garante sobre vosotros». Al-Bayhaqī e Ibn Barraŷān lo cuentan entre los Nombres. Garantiza a sus siervos su sustento por medio de *al-Razzāq*, los trae a la existencia por *al-Jāliq*, les da el amor que esperan por *al-Wadūd* y aparta los males que temen por *al-Wāqī*.
+*Al-Kafīl*, el Garante, sale del versículo de la sura de la Abeja que dice a los creyentes que han puesto a Dios como garante sobre sí; al-Bayhaqī e Ibn Barraŷān lo cuentan entre los Nombres, y al-Gazālī no. Para al-Tilimsānī, Dios garantiza a sus siervos el sustento por *al-Razzāq*, el que Provee; los trae a la existencia por *al-Jāliq*, el Creador; les da el amor que esperan por *al-Wadūd*, el Amoroso, y aparta los males que temen por *al-Wāqī*, el Defensor. *Kafīl* es también el fiador, y *kifl* significa doble: Dios da a quien quiere una porción doble de su misericordia (al-Tilimsānī, §85).
 
-*Kafīl* es también el fiador, y la palabra *kifl* significa «doble»: Dios da a quien quiere «una porción doble de su misericordia». La garantía de todas las cosas descansa en su existencia (al-Tilimsānī, §85).
+La garantía de todas las cosas descansa en su existencia. Como en la existencia nada se repite, Dios devuelve a cada cosa su semejante: garantiza que vuelva la noche y el día tras ella, la vigilia tras el sueño, el movimiento tras el reposo y el recuerdo de lo pasado. Sin esa garantía ningún alma esperaría nada; el que come espera saciarse porque la siente, aunque el intelecto velado no lo advierta. Cuanto más confía el alma en el Garante, más serena está ante el curso del destino, y al-Tilimsānī recomienda su invocación a quien quiere alcanzar la estación de la confianza en Dios (al-Tilimsānī, §85).
 
 ### Las letras
 
@@ -1972,9 +1971,9 @@ Al-Tilimsānī reparte su garantía entre cuatro Nombres: el sustento por *al-Ra
 
 ## al-Mukarrim
 
-*Al-Mukarrim*, el Ennoblecedor: «Hemos ennoblecido a los hijos de Adán». Solo al-Bayhaqī lo cuenta entre los Nombres. Aquí *karam* tiene el sentido de nobleza, distinto del de generosidad: una perfección propia de los hijos de Adán, que es haber sido creados a imagen de Dios.
+*Al-Mukarrim*, el Ennoblecedor, entra en la lista con al-Tilimsānī, que advierte que solo al-Bayhaqī lo cuenta entre los Nombres. Lo toma de la aleya en que Dios dice haber ennoblecido a los hijos de Adán (Corán 17:70). Allí *karam* tiene el sentido de nobleza, una perfección propia de los hijos de Adán: haber sido creados a imagen de Dios. Esa imagen la realiza de verdad quien alcanza el grado del Polo; la aleya nombra a todos porque esa perfección solo se encuentra en un ser humano, y el verdadero hijo de Adán es el que hereda su estación y es digno por ella de ser lugarteniente de Dios en la tierra (al-Tilimsānī, §86).
 
-Al-Tilimsānī precisa que esa imagen la realiza de verdad quien alcanza el grado del Polo; el versículo nombra a todos los hijos de Adán porque esa perfección solo se da en un ser humano (al-Tilimsānī, §86).
+Otro de sus honores es que Dios encarga al Enviado legislar según el tiempo, las circunstancias y la receptividad de aquellos a quienes se impone la Ley, porque el Mensaje es incondicionado; de ahí la abrogación de unas normas por otras y la sucesión de las religiones reveladas. Para al-Tilimsānī no hay nobleza mayor que la de quien instituye la Ley y la confía a un Enviado que no habla por capricho (Corán 53:3–4). El jeque manda invocarlo al discípulo que se tiene en menos y pierde por ello la intimidad con Dios (al-Tilimsānī, §86).
 
 ### Las letras
 
@@ -1984,9 +1983,9 @@ La ك es en Sulamī la de la perfección (*kamāl*): entre las criaturas solo es
 
 ## al-Ḥannān
 
-*Al-Ḥannān*, el Tierno: «Dimos a Juan, de niño, el juicio, y ternura de Nuestra parte, y pureza». Solo al-Bayhaqī lo cuenta entre los Nombres.
+*Al-Ḥannān*, el Tierno, sale de la aleya que dice que a Juan se le dio, de niño, el juicio, una ternura venida de Dios y pureza; solo al-Bayhaqī lo cuenta entre los Nombres divinos. Para al-Tilimsānī, que la ternura venga de parte de Dios no basta para remitirla a Él, pero el gusto directo de la unidad sí lo hace, porque quien lo tiene contempla la extinción de lo que no es Él en Su existencia. La ternura es misericordia, y por eso el Tierno designa al Misericordioso (al-Tilimsānī, §88).
 
-La ternura es misericordia, y por eso el Nombre designa al Misericordioso; sus grados son infinitos. Al-Tilimsānī advierte que, en la experiencia de la unidad, todo lo que viene «de Nuestra parte» remite a Él, porque quien contempla ve la extinción de lo que no es Él en su existencia (al-Tilimsānī, §88).
+Los grados de su ternura son infinitos. Al-Tilimsānī recuerda el relato según el cual Dios creó cien partes de misericordia, guardó noventa y nueve para la otra vida y puso una en este mundo, por la que las criaturas se compadecen unas de otras: esa compasión es obra Suya y misericordia verdadera, porque el vientre materno está íntimamente unido a *al-Raḥmān*, el Omnicompasivo. La raíz de la ternura es el Omnicompasivo, como la raíz de la añoranza es la ternura, y de la ternura nace el amor (al-Tilimsānī, §88).
 
 ### Las letras
 
@@ -2001,9 +2000,9 @@ La ا, que Sulamī da a la unicidad, es para Ibn ʿAṭāʾ la de la intimidad (
 
 ## al-Rātiq
 
-*Al-Rātiq*, el que Une, cose: «Los cielos y la tierra eran una masa cosida». Solo Ibn Barraŷān lo cuenta entre los Nombres. Dios los cosió, y así quedaron unidos.
+*Al-Rātiq*, el que Une, es el que cose. Solo Ibn Barraŷān lo cuenta entre los Nombres divinos, y viene de la aleya según la cual los cielos y la tierra eran una masa cosida (Corán 21:30). Para al-Tilimsānī, la masa cosida es la pureza de la luz blanca sin refractar; cuando las formas de los existentes se abren en ella, la luz se descose y se refracta en colores. Lo cosido es el origen, porque la unidad va primero, aunque solo en rango: la cualidad divina de crear sin cesar no tiene principio ni fin. Del hadiz según el cual Dios era y nada había con Él, este Nombre corresponde a la primera parte, y *al-Fātiq*, el que Separa, a la segunda, cuando hizo surgir la creación (al-Tilimsānī, §93).
 
-Al-Tilimsānī da una imagen: la masa cosida es la pureza de la luz blanca sin refractar; cuando las formas se abren en ella, la luz se descose en colores. Lo cosido es el origen, porque la unidad va primero, aunque solo en rango: la creación continua no tiene principio ni fin. Su pareja es *al-Fātiq* (al-Tilimsānī, §93).
+Sus propiedades se renuevan en cada instante, porque no pasa una unidad de tiempo sin que alguna forma del mundo deje de existir; *al-Mumīt*, el que da la Muerte, es un caso particular suyo. La calma del mar tras la tormenta, el sueño de los animales y la vuelta de la oscuridad tras el ocaso son costuras. Establecer la forma nueva es obra de *al-Fātiq*, y eliminar la anterior, de *al-Rātiq*. Un maestro puede prescribirlo a quien teme no estar preparado, porque le vela la manifestación divina (al-Tilimsānī, §§93–94).
 
 ### Las letras
 
@@ -2019,9 +2018,9 @@ Al-Tilimsānī ve en la masa cosida de los cielos y la tierra la luz blanca sin 
 
 ## al-Fātiq
 
-*Al-Fātiq*, el que Separa, descose: «Los cielos y la tierra eran una masa cosida y los descosimos, e hicimos del agua todo ser vivo». Solo Ibn Barraŷān lo cuenta entre los Nombres. El Corán une el descoser con el dar vida porque tienen el mismo sentido.
+*Al-Fātiq*, el que Separa, es el que descose, por el versículo de los cielos y la tierra que eran una masa cosida y que Dios descosió, e hizo del agua todo ser vivo. Al-Tilimsānī dice que solo Ibn Barraŷān lo cuenta entre los Nombres divinos, y que Dios une el descoser con el dar vida porque tienen el mismo sentido: por eso su dominio es más amplio que el de *al-Muḥyī*, el que da la Vida. Va a la par con *al-Rātiq*, el que Une: una forma solo se descose cuando desaparece la anterior de su materia, sea intelectual, anímica, imaginal o elemental. Establecer la forma nueva es obra del que Separa, y quitar la anterior, del que Une, de modo que descoser es coser y coser es descoser (al-Tilimsānī, §94).
 
-Por eso, dice al-Tilimsānī, su dominio es más amplio que el de *al-Muḥyī*. Va a la par con *al-Rātiq*: una forma solo se descose cuando desaparece la forma anterior de su materia, y *al-Fātiq* hace desaparecer una forma trayendo a la existencia la siguiente, sea intelectual, anímica, imaginal o elemental (al-Tilimsānī, §94).
+Como nada en la existencia está quieto un solo instante, las formas se descosen y se cosen sin cesar, en este mundo y en el otro: las alegrías de los dichosos y el castigo de los desdichados, los movimientos de las esferas, las estaciones, los pensamientos y los sueños. Los principiantes no lo invocan, porque su meta es coser; los que conocen pueden invocarlo (al-Tilimsānī, §94).
 
 ### Las letras
 
@@ -2034,9 +2033,9 @@ Lo que se separa no sale de Dios. La ف es en Sulamī la de huir de Dios hacia D
 
 ## al-Mawlā
 
-*Al-Mawlā*, el Patrono: «Sabed que Dios es vuestro patrono: ¡qué excelente patrono!». Solo Ibn Barraŷān lo cuenta entre los Nombres. Aquí significa el Auxiliador, el Vecino y el Señor.
+*Al-Mawlā*, el Patrono, sale en la aleya que dice a los creyentes que Dios es su patrono, y excelente patrono, y según al-Tilimsānī solo Ibn Barraŷān lo cuenta entre los Nombres. Significa allí el Auxiliador, el Vecino y el Señor. Las tres son metáforas, porque el Real está libre de toda comparación, pero metáforas bellas: es el patrono de quien lo invoca y es librado de la angustia; el vecino de quienes habitan junto a su casa sagrada; y el Señor, porque posee la existencia y lo existente, con un dominio sin dualidad. En el Patrono cabe también la amistad y la proximidad (*walāʾ*): Dios es el Amigo de los que lo temen (al-Tilimsānī, §97).
 
-Al-Tilimsānī advierte que son metáforas, porque Dios está libre de toda comparación, pero metáforas bellas: es el patrono de quien lo invoca y es librado de la angustia; es el vecino de quienes habitan junto a su casa sagrada, y es el Señor porque posee la existencia y lo existente, con un dominio sin dualidad (al-Tilimsānī, §97).
+Para al-Tilimsānī, Dios es el Patrono en acto, y los demás por metáfora: es el Vecino en el grado de todo vecino, el Señor en el de todo señor y el Auxiliador en el de todo auxiliador. De los que conocen es Vecino mientras queda en ellos una huella de sí, como el esclavo que se rescata sigue siéndolo mientras deba un solo dírham; cuando se extinguen en la unidad, el Vecino los deja y quedan libres. Lo invocan los adoradores, a quienes distingue; si lo invocan los que están por encima, es por el sentido de otro Nombre.
 
 ### Las letras
 
@@ -2048,9 +2047,9 @@ El Nombre significa aquí el Auxiliador, el Vecino y el Señor, y los tres senti
 
 ## al-Muzakkī
 
-*Al-Muzakkī*, el Purificador: «Dios purifica a quien quiere». Solo Ibn Barraŷān lo cuenta entre los Nombres, y una copia lee *al-Zakī*, el Alabado: «No os alabéis a vosotros mismos». Toda alabanza le pertenece a Él.
+*Al-Muzakkī*, el Purificador, tiene dos lecturas. Al-Tilimsānī anota que solo Ibn Barraŷān lo cuenta entre los Nombres divinos y que una copia lo lee *al-Zakī*. La primera forma concuerda con la aleya «Dios purifica a quien quiere»; la segunda, más conocida, significa el alabado, y de ella viene la expresión *zakā nafsahu*, alabarse a sí mismo, que el Corán prohíbe al hombre, porque Dios conoce mejor a quien le teme. Toda honra, loa y alabanza le pertenecen a Él (al-Tilimsānī, §98).
 
-La raíz *z-k-y* significa también crecer: si se entiende así, el Nombre es un aspecto de la creación continua, que aumenta siempre y nunca se detiene (al-Tilimsānī, §98).
+Si *zakāh* se entiende como aumento, el Nombre es uno de los aspectos del que crea sin cesar, porque la creación continua crece siempre y no se detiene. Si se entiende como el alabado, toda loa que se halla en cualquiera de los mundos infinitos se le debe en realidad a Él, y solo bajo el velo se atribuye a otro, por metáfora. De la misma raíz es el nombre que *Physicians* da a la séptima y última etapa del alma: *al-zakiyya*, «el alma purificada» (al-Tilimsānī, §98; *Physicians*, cap. 17).
 
 ### Las letras
 
@@ -2063,9 +2062,9 @@ La ز es en Sulamī la del aumento (*ziyāda*) en los estados del camino, el cre
 
 ## al-Wafī
 
-*Al-Wafī*, el Cumplidor: «Ese día Dios les cumplirá lo que les es debido». Solo al-Bayhaqī lo cuenta entre los Nombres.
+*Al-Wafī*, el Cumplidor, es para al-Tilimsānī un Nombre que solo al-Bayhaqī cuenta entre los divinos; lo toma de la sura de la Luz, donde Dios cumplirá a los hombres, ese Día, lo que les es debido. Lo lee primero en la existencia: cumple las posibilidades haciéndolas manifestarse por el que da la existencia, y como el detalle de esa manifestación no tiene fin, tampoco lo tienen los sentidos del Nombre. Cumple también la cuenta de cada uno y su recompensa (al-Tilimsānī, §99).
 
-Al-Tilimsānī lo lee primero en la existencia: cumple las posibilidades haciéndolas manifestarse, y sus sentidos no tienen fin. Cumple también la cuenta y la recompensa, y los siervos, a su vez, cumplen lo que Él quiso para ellos (al-Tilimsānī, §99).
+Al-Tilimsānī añade que Dios es el Cumplidor también por medio de los siervos. Ellos cumplen lo que Él quiso para ellos, y su cumplimiento hacia Él procede del de Él hacia ellos, porque de quien da la existencia recibieron también la de su propio cumplimiento: así es el Cumplidor en los dos sentidos. Invocado en el retiro, da la mayor disposición que se puede recibir, y es la invocación de los que están en las estaciones intermedias (al-Tilimsānī, §99).
 
 ### Las letras
 
@@ -2077,9 +2076,7 @@ Los siervos, dice al-Tilimsānī, cumplen a su vez lo que Él les pide, y la ي 
 
 ## al-Mubīn
 
-*Al-Mubīn*, el Clarificador: «Sabrán que Dios es la Verdad que aclara». Solo Ibn Barraŷān lo cuenta entre los Nombres.
-
-Al-Tilimsānī le da dos sentidos: aclara lo que estaba oscuro antes de recibir la existencia, junto con *al-Nūr*; y es la claridad de quien aclara sentidos con la palabra, la escritura o el gesto, que viene de la de su Señor. Se prescribe al discípulo cuya disposición está agitada (al-Tilimsānī, §101).
+*Al-Mubīn*, el Clarificador, sale en la sura de la Luz, en la aleya que anuncia que sabrán que Dios es la verdad que aclara, y según al-Tilimsānī solo Ibn Barraŷān lo cuenta entre los Nombres. Al-Tilimsānī le da dos consideraciones, de las que se diferencian realidades sin fin. La primera lo junta con el que da la existencia y con *al-Nūr*, la Luz: aclara lo que no estaba claro antes de recibir la existencia. La segunda, que se conoce por gusto directo, mira al ser humano que aclara sentidos con la palabra, la escritura o el gesto: su claridad es la misma de su Señor, y en ese grado llamado humano el Real es el Clarificador. Cuando el maestro advierte agitación en la disposición del discípulo, le prescribe este Nombre. Ibn Ḥaŷar, al revisar la lista de al-Tirmiḏī, lo propuso en lugar de *al-Muʿīd*, el que hace Volver, porque el Corán lo trae ya como nombre (al-Tilimsānī, §101; *Nomina Dei*, Excurso, §VI).
 
 ### Las letras
 
@@ -2093,9 +2090,9 @@ Entre las luces que Sulamī cuenta en la ن, la de la lengua es la de la explica
 
 ## al-Muqaddir
 
-*Al-Muqaddir*, el Determinador: «Lo determinó con precisión». Solo Ibn Barraŷān lo cuenta entre los Nombres. Se mezcla con *al-Ḥakīm* y recibe una cualidad de la voluntad; está bajo *al-Jāliq*, porque la medida pertenece a la creación.
+*Al-Muqaddir*, el Determinador, entra en la lista con al-Tilimsānī, que advierte que solo Ibn Barraŷān lo menciona. Lo toma de la sura del Criterio, de la aleya que dice que Dios lo determinó todo con precisión (Corán 25:2). Se mezcla con *al-Ḥakīm*, el Sabio, recibe una cualidad de la voluntad y queda bajo *al-Jāliq*, el Creador, porque la determinación se da en el mundo de la creación, y el del mandato no depende de ella. Su autoridad se ve en los geómetras y en los expertos de todos los oficios. La naturaleza es sabia mientras está bajo el Determinador; cuando la toman otros Nombres se aparta de la sabiduría, y eso se llama error en lo engendrado y extravío ante quien engendra: de ahí los errores de los médicos (al-Tilimsānī, §102).
 
-Al-Tilimsānī ve su autoridad en los geómetras y en los expertos de todos los oficios. La naturaleza es sabia mientras está bajo su control; lo que se le escapa es, en las cosas, un error (al-Tilimsānī, §102).
+El reparto del Determinador sigue lo que dicta el Sabio; el del destino puede contradecir su sabiduría y ajustarse a su voluntad, que es más amplia. El jeque da este Nombre a quien se opone a la sabiduría del Sabio, y lo hace volver a Él (al-Tilimsānī, §102). En el Aliento del Misericordioso de las *Futūḥāt* (cap. 198), es el Nombre de la esfera de las mansiones.
 
 ### Las letras
 
@@ -2107,9 +2104,9 @@ En árabe, el poder (*qudra*) y la medida (*qadar*) de este Nombre se dicen con 
 
 ## al-Šāfī
 
-*Al-Šāfī*, el Sanador: «Cuando enfermo, Él me sana». Solo al-Bayhaqī lo cuenta entre los Nombres.
+*Al-Šāfī*, el Sanador, viene de la palabra de Abraham: «*y cuando enfermo, Él me sana*». Solo al-Bayhaqī lo cuenta entre los Nombres divinos. Para al-Tilimsānī se opone al que hace enfermar, como la salud a la enfermedad. La enfermedad es la pérdida del equilibrio propio de cada existente, y la curación, su vuelta; por eso alcanzan a la naturaleza, a las formas, a las almas y a los intelectos, y hasta a las esferas, cuyos cuerpos también se desgastan. Donde se reconoce la enfermedad se reconoce el dominio del Sanador, que devuelve las cosas al equilibrio, y Dios es el que sana en cada caso (al-Tilimsānī, §103).
 
-Al-Tilimsānī define la enfermedad como la pérdida del equilibrio propio de cada cosa y la curación como su vuelta. Por eso salud y enfermedad no son solo del cuerpo: alcanzan a la naturaleza, a las formas, a las almas y a los intelectos, y hasta a las esferas (al-Tilimsānī, §103).
+En las *Futūḥāt*, *al-Šāfī* es quien disipa las enfermedades y concede los propósitos: hay enfermedad cuando un obstáculo se interpone entre el propósito y aquello a lo que se vincula, y alcanzarlo es la curación. Ibn ʿArabī compara la palabra de Abraham con la súplica del Profeta, «No hay curación sino tu curación»: Muḥammad devolvió a Dios la curación depositada en los remedios, y así afirmó las causas. Abū Bakr dijo: «El Médico me ha hecho enfermar»; su dicho es el más cierto, y el de Abraham, el de más cortesía (*Fut.* IV 274–275).
 
 ### Las letras
 
@@ -2124,9 +2121,9 @@ Tustarī da a la ي la facultad natural, con las fuerzas que la medicina antigua
 
 ## al-Muḥsin
 
-*Al-Muḥsin*, el Benevolente: «Haz el bien como Dios te lo ha hecho a ti». Solo Ibn Barraŷān lo cuenta entre los Nombres.
+*Al-Muḥsin*, el Benevolente, entra en la lista con al-Tilimsānī, que lo toma de la sura del Relato, donde se pide al hombre que haga el bien como Dios se lo ha hecho a él (Corán 28:77); solo Ibn Barraŷān lo contaba entre los Nombres. La benevolencia del Real no tiene límite: todo bien que procede de Él es creación suya, y todo supuesto daño encierra una gracia, perceptible o no, inmediata o por venir, porque Dios quiere para cada existente lo que más le conviene. Invocarlo da intimidad con Dios, apresura la apertura, sana al discípulo del espanto de la majestad y ayuda al creyente común a llegar a la confianza (al-Tilimsānī, §105).
 
-Para al-Tilimsānī su benevolencia no tiene límite: todo bien es creación suya, y todo supuesto daño encierra una gracia, perceptible o no, inmediata o futura. Quien reconoce que Dios quiere para cada ser lo que más le conviene ve que la benevolencia lo abarca todo. Invocarlo da intimidad con Dios y apresura la apertura (al-Tilimsānī, §105).
+En las *Futūḥāt* le corresponde la presencia de la beneficencia (*iḥsān*), bajo la forma *al-Miḥsān*. Parte de la respuesta del Profeta a Gabriel: «La beneficencia es que adores a Dios como si lo vieras». El siervo lo hace presente en su imaginación según lo que conoce de Él, y esa forma es hechura suya; su retribución es verlo en realidad, en la forma que exige la sede de su contemplación. El Real se muestra a cada siervo en la forma de su creencia y está más allá de todas. Por eso esta presencia «es visión y contemplación» (*Fut.* IV 264).
 
 ### Las letras
 
@@ -2136,9 +2133,7 @@ Para al-Tilimsānī todo supuesto daño encierra una gracia, perceptible o no. L
 
 ## al-Ṭāhir
 
-*Al-Ṭāhir*, el Puro: «Él os purifica por completo». Solo Ibn Barraŷān lo cuenta entre los Nombres. Pureza y santidad son lo mismo: *al-Ṭāhir* puede significar *al-Quddūs*, y su pureza es que no hay nada junto a Él.
-
-El maestro lo da a quien está obsesionado con los dogmas: el Nombre se le abre y lo devuelve a la confesión de la trascendencia (al-Tilimsānī, §108).
+*Al-Ṭāhir*, el Puro, viene de la aleya de la sura de los Partidos que dice que Él os purifica por completo, y solo Ibn Barraŷān lo cuenta entre los Nombres divinos. Para al-Tilimsānī, el Puro en su Esencia santa es el que purifica, y pureza y santidad son lo mismo: *al-Ṭāhir* puede significar *al-Quddūs*, el Santo, y su pureza consiste en que no hay nada junto a Él. El maestro da este Nombre a quien está obsesionado con los dogmas de la creencia: el Nombre se le abre y lo devuelve a la confesión de la trascendencia divina (al-Tilimsānī, §108).
 
 ### Las letras
 
@@ -2152,9 +2147,9 @@ La purificación (*ṭahāra*), la palabra de este Nombre, es lo primero que Sul
 
 ## al-ʿAllām
 
-*Al-ʿAllām*, el Conocedor Supremo: «Mi Señor lanza la verdad; Él conoce plenamente lo oculto». Solo al-Bayhaqī lo cuenta entre los Nombres. Significa *al-ʿAlīm*, el que Sabe, en forma intensiva.
+*Al-ʿAllām*, el Conocedor Supremo, es un Nombre que solo al-Bayhaqī menciona como divino, según al-Tilimsānī; aparece en la sura de Saba, en la aleya que lo llama conocedor de lo oculto. Significa *al-ʿAlīm*, el que Sabe, en el sentido del conocimiento divino: su conocimiento es su Esencia, y el saber de todo el que sabe es su saber en los grados donde se manifiesta. Todo existente tiene un conocimiento esencial, y la ignorancia pertenece a las relaciones: las propiedades de los minerales, las plantas y los animales son su manera de mostrarlo, con el lenguaje de su estado. Invocarlo despierta de la negligencia, hace presente el corazón ante el Señor y enseña la cortesía en el examen de sí (al-Tilimsānī, §110).
 
-Al-Tilimsānī dice que su conocimiento es su Esencia, y que el saber de todo el que sabe es su saber en los grados donde se manifiesta. Todo lo que existe tiene un conocimiento esencial: las propiedades de los minerales, las plantas y los animales, sus efectos beneficiosos o dañinos, son su manera de mostrarlo, con el lenguaje de su estado, como el hombre lo dice con palabras (al-Tilimsānī, §110).
+En las *Futūḥāt* comparte con *al-ʿAlīm* y *al-ʿĀlim* la presencia de la ciencia. Allí enseña Ibn ʿArabī que todo existente tiene un rostro particular hacia quien lo hizo existir, y que desde él Dios se le manifiesta y le da una ciencia de Él que solo ese existente tiene, lo sepa o no; la excelencia de la gente de Dios está en conocer ese rostro. Al cerrar el capítulo, llama a Dios *al-ʿAllām* «por lo oculto, pues es una vinculación especial»: lo oculto es infinito, y lo manifiesto, finito (*Fut.* IV 222; IV 323).
 
 ### Las letras
 
@@ -2166,9 +2161,9 @@ Este Nombre es la forma intensiva de *al-ʿAlīm*, y Sulamī hace de la ع la ll
 
 ## al-Gāfir
 
-*Al-Gāfir*, el que Perdona: «el que perdona el pecado». Al-Bayhaqī lo menciona. Comparte la raíz *g-f-r*, cubrir, con *al-Gafūr* y *al-Gaffār*: *gafr* es una cubierta.
+*Al-Gāfir*, el que Perdona, es el Nombre del versículo que llama a Dios el que perdona el pecado. Al-Tilimsānī dice que lo menciona al-Bayhaqī: *gafr* es una cubierta, y la cobertura más bella es que Dios cubra la percepción de su siervo para que no vea nada fuera de Él. Los maestros prescriben este Nombre solo a los creyentes comunes que temen el castigo por sus faltas, porque recordar las faltas aleja de la presencia a quienes están preparados para ella. Recordar las buenas obras daña todavía más, porque engendra una ligereza del alma que es como echarle en cara a Dios el servicio (al-Tilimsānī, §112).
 
-Al-Tilimsānī dice que la cobertura más bella es que Dios cubra la percepción de su siervo para que no vea nada fuera de Él. Los maestros lo prescriben solo a los creyentes comunes que temen el castigo por sus faltas, porque recordar las faltas aleja de la presencia a quienes están preparados para ella (al-Tilimsānī, §112).
+En las *Futūḥāt*, la presencia de dejar caer los velos distingue a dos clases de bienaventurados: el preservado, a quien se le vela la desobediencia, y el perdonado, a quien, tras desobedecer, se le vela el castigo. Entre los perdonados, el siervo de *al-Gāfir* es el menos velado. Entre los hombres vale lo mismo: cuando uno pasa por alto la falta de quien lo agravió, Dios pasa por alto la suya, y quien da plazo al insolvente recoge su fruto en la otra vida (*Fut.* IV 215). En otro pasaje, Ibn ʿArabī dice que se le llama *al-Gāfir* «por atribuírsele lo exiguo» (*Fut.* IV 322).
 
 ### Las letras
 
@@ -2182,9 +2177,7 @@ Ibn ʿArabī lee la غ como una ʿayn, «esencia» u «ojo», «velada por un pu
 
 ## Ḏū l-Ṭawl
 
-*Ḏū l-Ṭawl*, el Poseedor de la Gracia: «Severo en el castigo, Dueño de la abundancia». Solo Ibn Barraŷān lo cuenta entre los Nombres. La abundancia (*ṭawl*) es el favor que Dios da a quien quiere.
-
-Al-Tilimsānī enumera sus dones como una escala: la sumisión, la fe, la excelencia, la serenidad, la rectitud, el sufismo, el conocimiento, la detención, la realización de los grados del ser y la representación de Dios en la tierra. Invocarlo apresura la apertura espiritual (al-Tilimsānī, §113).
+*Ḏū l-Ṭawl*, el Poseedor de la Gracia, aparece en un versículo junto a *al-Šadīd al-ʿAḏāb*, el Severo en el Castigo. Al-Tilimsānī dice que solo Ibn Barraŷān lo cuenta entre los Nombres divinos. La abundancia (*ṭawl*) es el favor que Dios da a quien quiere, y lo que nos da de ella comprende la sumisión, la fe y luego la excelencia, la serenidad, la rectitud, el sufismo, el conocimiento, la detención, la realización de los grados del ser y la lugartenencia. Invocar este Nombre apresura la apertura espiritual. En el primer capítulo de su comentario, al-Tilimsānī lo cuenta entre los Nombres de la existencia, los que pertenecen en primer lugar a *al-Raḥmān*, el Omnicompasivo (al-Tilimsānī, §§1.8, 113).
 
 ### Las letras
 
@@ -2194,9 +2187,9 @@ Al-Tilimsānī enumera los dones de este Nombre como una escala, y la و, que es
 
 ## al-Rafīʿ
 
-*Al-Rafīʿ*, el Sublime: «el que eleva los grados». Solo Ibn Barraŷān lo cuenta entre los Nombres. Puede significar el que eleva, como *al-Qadīr* significa el que puede, y la elevación puede ser también dominio.
+*Al-Rafīʿ*, el Sublime, es el Nombre de la aleya que llama a Dios sublime en grados; según al-Tilimsānī, solo Ibn Barraŷān lo cuenta entre los Nombres divinos. Puede significar el que eleva, *al-Rāfiʿ*, y la elevación puede ser también dominio. Su sentido es el nivel suprasensible propio del señorío, frente al de la servidumbre, y cada presencia contiene un señorío. Que Dios se manifieste por las cualidades de sus siervos en sus Nombres da intimidad a los que conocen, que lo ven en sus presencias de descenso. El maestro puede prescribirlo a quien la proximidad divina tiene casi enloquecido de éxtasis (al-Tilimsānī, §114).
 
-Para al-Tilimsānī, la elevación es el grado propio del señorío, frente al de la servidumbre; cada presencia contiene un señorío y una servidumbre (al-Tilimsānī, §114).
+En las *Futūḥāt*, «La elevación pertenece a Él —glorificado sea— por esencia, y al siervo por accidente», y su presencia se opone a la del abajamiento. Es una de las presencias de la igualdad, los altos entre dos estaciones en que se detiene al siervo para enseñarle la cortesía de la estación a la que pasa. Los grados exigen que unos sirvan a otros, y a veces el más alto sirve al más bajo, como el rey que defiende a sus súbditos; por los grados, lo que el siervo pide a Dios se llama súplica, y lo que Dios pide al siervo, mandato (*Fut.* IV 227–228).
 
 ### Las letras
 
@@ -2206,9 +2199,7 @@ Para al-Tilimsānī la elevación es el grado del señorío, frente al de la ser
 
 ## Ḏū l-ʿArš
 
-*Ḏū l-ʿArš*, el Señor del Trono: «Señor del Trono, que envía el Espíritu». Solo Ibn Barraŷān lo cuenta entre los Nombres. El trono es el asiento del rey y aquí significa el poder: los árabes dicen que a alguien «se le ha debilitado el trono» cuando ha perdido su fuerza. Es el Poderoso cuyo poder no mengua.
-
-Al-Tilimsānī añade que a quien ve por desvelamiento le da una contemplación que suaviza la tiranía de los tiranos y le permite inclinarse ante los tronos de los reyes, justos o injustos, porque ve en todos los grados la manifestación de Dios (al-Tilimsānī, §115).
+*Ḏū l-ʿArš*, el Señor del Trono, es el Nombre del versículo en que el Señor del Trono envía el Espíritu. Al-Tilimsānī dice que solo Ibn Barraŷān lo cuenta entre los Nombres divinos. El trono es el asiento del rey y aquí significa el poder, porque los árabes dicen que a alguien se le ha debilitado el trono cuando ha perdido su fuerza: es el Poderoso cuyo poder no mengua. Entendido así, es una de las manifestaciones de *al-Ẓāhir*, el Manifiesto. A quien ve por desvelamiento le da una contemplación que le hace llevadera la tiranía de los tiranos y le permite inclinarse ante los tronos de los reyes, justos o injustos, porque tiene siempre presente la manifestación de Dios y lo contempla en todos los grados. El maestro puede mandar invocarlo a quien está dominado por la trascendencia divina, para devolverle el equilibrio de la mirada y darle intimidad con las manifestaciones exteriores (al-Tilimsānī, §115).
 
 ### Las letras
 
@@ -2221,9 +2212,7 @@ El versículo de este Nombre dice que el Señor del Trono envía el Espíritu, y
 
 ## al-Mumtaḥin
 
-*Al-Mumtaḥin*, el Examinador: «Dios ha probado sus corazones para la piedad». Solo Ibn Barraŷān lo cuenta entre los Nombres. Probar es examinar; cuando la prueba es desgracia, pertenece a *al-Muntaqim*.
-
-Al-Tilimsānī cuenta que los maestros usan su sentido para formar a los discípulos: prueban su disposición para saber por qué camino guiarlos hacia Dios. Solo mandan invocarlo en el retiro al que está afligido por una prueba, porque le recuerda a su Señor (al-Tilimsānī, §116).
+*Al-Mumtaḥin*, el Examinador, entra en la lista con al-Tilimsānī, que advierte que solo Ibn Barraŷān lo cuenta entre los Nombres. Lo toma de la sura de los Aposentos, de la aleya que habla de los corazones que Dios ha probado para la piedad (Corán 49:3). Poner a prueba es examinar; cuando la prueba se entiende como desgracia, pertenece a otro Nombre, *al-Muntaqim*, el que Restablece. Lo propio de este Nombre, dice al-Tilimsānī, es que los maestros usan su sentido para formar a sus discípulos: examinan su disposición para saber por qué camino guiarlos hacia Dios. Solo les mandan invocarlo en el retiro cuando los aflige una prueba, porque entonces les recuerda a su Señor. Casewit lo cuenta entre los Nombres que al-Tilimsānī reserva para situaciones particulares (al-Tilimsānī, §116).
 
 ### Las letras
 
@@ -2233,9 +2222,9 @@ Al-Tilimsānī cuenta que los maestros usan el sentido de este Nombre para proba
 
 ## al-Rāziq
 
-*Al-Rāziq*, el que Provee: «Dios es el mejor de los proveedores». Al-Bayhaqī e Ibn Barraŷān lo cuentan entre los Nombres. Al-Tilimsānī lo define en una palabra: el que da.
+*Al-Rāziq*, el que Provee, viene de la aleya de la sura del Viernes que dice que Dios es el mejor de los proveedores. Lo cuentan al-Bayhaqī e Ibn Barraŷān, y al-Gazālī no. Al-Tilimsānī lo define en una palabra: el que da. Es la forma simple de *al-Razzāq*, cuya forma (*faʿʿāl*) es, para al-Tilimsānī, enfática (al-Tilimsānī, §§117 y 136).
 
-Es la forma simple de *al-Razzāq*, cuya forma intensiva dice la provisión continua y sobreabundante (al-Tilimsānī, §136).
+En el capítulo 558 de las *Futūḥāt*, Ibn ʿArabī lo pone entre los Nombres que confieren los actos, con *al-Jāliq*, el Creador, *al-Bāriʾ*, el Hacedor, y *al-Muṣawwir*, el Formador. En la presencia de los sustentos, la de *al-Razzāq*, afirma las causas tal como Dios las estableció: quien crea una cosa es quien la provee de sustento, y el siervo provee a lo que se engendra de él como se afana por el sustento de su familia. Así, «todo proveedor es provisto» (*Fut.* IV 198, 219–220).
 
 ### Las letras
 
@@ -2247,7 +2236,7 @@ Al-Tilimsānī lo define en una palabra: el que da. La ز es en Sulamī también
 
 ## al-Ḏāriʾ
 
-*Al-Ḏāriʾ*, el Multiplicador: «Él es quien os multiplicó sobre la tierra». Solo Ibn Barraŷān lo cuenta entre los Nombres, y al-Tilimsānī no añade comentario al versículo: es el que esparce y hace crecer en número a las criaturas (al-Tilimsānī, §137).
+*Al-Ḏāriʾ*, el Multiplicador, es el Nombre de la aleya «Él es quien os multiplicó sobre la tierra»: Dios hace crecer en número a las criaturas. Al-Tilimsānī dice que solo Ibn Barraŷān lo cuenta entre los Nombres divinos, y cita el versículo sin comentarlo. En el primer capítulo de su comentario lo pone entre los Nombres de la existencia, los que pertenecen en primer lugar a *al-Raḥmān*, el Omnicompasivo, justo después de *al-Jāliq*, el Creador, *al-Bāriʾ*, el Hacedor, y *al-Muṣawwir*, el Formador, los tres cuyos efectos son los más visibles. Para al-Tilimsānī, la misericordia es la existencia de todo lo que aparece, y los Nombres de la existencia son más numerosos que los del rango porque la misericordia precede a la ira (al-Tilimsānī, §§1.8, 137).
 
 ### Las letras
 
@@ -2259,9 +2248,7 @@ Tustarī cuenta entre las fuerzas de la ي la que engendra: la de este Nombre, q
 
 ## Ḏū l-Maʿāriŷ
 
-*Ḏū l-Maʿāriŷ*, el Señor de las Vías de Ascensión: «Señor de las gradas por las que suben a Él los ángeles y el Espíritu». Solo Ibn Barraŷān lo cuenta entre los Nombres.
-
-Al-Tilimsānī explica que las gradas expresan una cercanía de propiedad, sin dirección en el espacio; y que la ascensión del Profeta fue como él mismo la describió (al-Tilimsānī, §138).
+*Ḏū l-Maʿāriŷ*, el Señor de las Vías de Ascensión, es el Nombre del versículo de las gradas «por las que ascienden los ángeles y el espíritu». Al-Tilimsānī dice que solo Ibn Barraŷān lo cuenta entre los Nombres divinos. Las vías de ascensión son peldaños de cercanía, que se miden por su propiedad y carecen de dirección en el espacio. La ascensión del Profeta, el *miʿrāŷ*, fue como él mismo la describió. En el primer capítulo de su comentario, al-Tilimsānī lo pone entre los Nombres de la existencia, los que pertenecen en primer lugar a *al-Raḥmān*, el Omnicompasivo, y que son más numerosos que los del rango porque la misericordia precede a la ira (al-Tilimsānī, §§1.8, 138).
 
 ### Las letras
 
@@ -2277,9 +2264,9 @@ Al-Tilimsānī explica que las gradas expresan una cercanía de propiedad, sin d
 
 ## al-ʿĀlim
 
-*Al-ʿĀlim*, el Conocedor: «Conocedor de lo oculto, no muestra su secreto a nadie». Solo al-Bayhaqī lo cuenta entre los Nombres. Es la forma simple de la raíz de *al-ʿAlīm* y *al-ʿAllām*.
+*Al-ʿĀlim*, el Conocedor, es la forma simple de la raíz del saber, la de *al-ʿAlīm*, el que Sabe, y *al-ʿAllām*, el Conocedor Supremo. Al-Tilimsānī recuerda que solo al-Bayhaqī lo menciona como Nombre divino, a partir de la aleya que llama a Dios conocedor de lo oculto, que no lo descubre a nadie. Lo cuenta entre las invocaciones de los devotos y lo tiene por adecuado para los que empiezan el camino, porque los mueve a examinarse a sí mismos e inspira el temor y la esperanza (al-Tilimsānī, §139).
 
-Al-Tilimsānī lo cuenta entre las invocaciones de los devotos y lo recomienda a los que empiezan el camino, porque mueve al examen de sí y despierta el temor y la esperanza (al-Tilimsānī, §139).
+En las *Futūḥāt* comparte con ellos la presencia de la ciencia. Ibn ʿArabī enseña allí que la ciencia es una relación que sobreviene al que sabe a partir de lo sabido: sigue a lo sabido y no tiene efecto en él, como quien sabe que lo imposible es imposible no influye en ello. Los posibles existen por el Dicho y el Poder divinos, y su manifestación es lo que da la ciencia, de modo que la presencia de la ciencia son las cosas sabidas, entre el que sabe y lo sabido. Al cerrar el capítulo distingue los tres Nombres de la raíz: Dios es *al-ʿĀlim* «por la unidad única de Sí mismo» (*Fut.* IV 222–223; IV 323).
 
 ### Las letras
 
@@ -2291,9 +2278,7 @@ Al-Tilimsānī recomienda este Nombre a los que empiezan el camino, porque mueve
 
 ## al-Šadīd al-Baṭš
 
-*Al-Šadīd al-Baṭš*, el Severo en la Acometida: «El ataque de tu Señor es severo». Solo Ibn Barraŷān lo cuenta entre los Nombres.
-
-Al-Tilimsānī dice que todos los Nombres de la venganza le pertenecen, porque dependen de *Allāh*, y que está emparentado de lejos con *al-Raḥmān* (al-Tilimsānī, §141).
+*Al-Šadīd al-Baṭš*, el Severo en la Acometida, viene de la aleya que dice que la acometida de tu Señor es severa. Solo Ibn Barraŷān lo cuenta entre los Nombres divinos, y al-Tilimsānī le dedica unas líneas: por depender de *Allāh*, le pertenecen todos los Nombres de la venganza, y está emparentado de lejos con *al-Raḥmān*, el Omnicompasivo. La severidad la había definido al comentar *al-Šadīd al-ʿAḏāb*, el Severo en el Castigo: es la plenitud de la fuerza, la misma palabra que se dice de quien alcanza la madurez (al-Tilimsānī, §§24 y 141).
 
 ### Las letras
 
@@ -2305,9 +2290,9 @@ La ط es, según al-Ḥallāj en Sulamī, la de las irrupciones imprevistas de D
 
 ## al-Māŷid
 
-*Al-Māŷid*, el Ilustre, no está en el Corán: viene de la lista de los Nombres que transmite al-Tirmiḏī. Comparte la raíz *m-ŷ-d*, la gloria y la nobleza, con *al-Maŷīd*. El *Kašf* lo traduce «el Ilustre, el Glorioso, el Honorable, el Excelso».
+*Al-Māŷid*, el Ilustre, viene de la lista de los Nombres que transmite al-Tirmiḏī; el Corán no lo trae, y *Physicians*, que sigue esa lista, pone en su lugar a *al-Muʿṭī*, el que Concede. Comparte la raíz *m-ŷ-d*, la de la gloria y la nobleza, con *al-Maŷīd*, el Glorioso. El *Kašf* lo traduce como el Ilustre, el Glorioso, el Honorable, el Excelso. Se necesita de Él para recibir una eminencia general, sin especificar; su realización es atribuirle toda eminencia en conjunto, sin diferenciar, y su adopción, atribuir así, en conjunto, la eminencia de las cualidades nobles que el siervo manifiesta (*Kašf*, n.º 66).
 
-Se necesita de Él para recibir una eminencia general, sin especificar. Su realización consiste en atribuirle a Él, en conjunto, toda eminencia; su adopción, en atribuir también así, sin distinguir, la eminencia de las cualidades nobles que el siervo manifiesta. *Al-Maŷīd*, forma intensiva, es esa misma eminencia vista en detalle. Beneito lo relaciona con la estación muḥammadí, la que está por encima de toda determinación: la morada de la no morada (*Kašf*, n.º 66).
+*Al-Maŷīd*, forma intensiva de la misma raíz, es esa eminencia vista en detalle: por él puede decirse de alguien que es eminente en tal o cual aspecto, con posibilidades sin fin. Beneito relaciona la eminencia sin determinar de *al-Māŷid* con la estación muḥammadí, que está por encima de toda determinación: la Morada de la No Morada, la de quienes han recorrido todas las moradas y los estados y los han dejado atrás.
 
 ### Las letras
 
@@ -2317,9 +2302,9 @@ Tustarī compara la naturaleza de la ا con la de la esfera, que ni sube ni baja
 
 ## al-Ḥayiyy
 
-*Al-Ḥayiyy*, el Pudoroso, viene de la tradición «que Dios es pudoroso»: en el hadiz de Salmān, el Señor es pudoroso y generoso, y siente pudor de devolver vacías las manos que el siervo alza hacia Él (Abū Dāwūd, n.º 1488). El Corán dice en cambio que Dios «no siente pudor de proponer como ejemplo cualquier cosa, aunque sea un mosquito», y de ahí concluye Ibn ʿArabī que el pudor tiene un ámbito propio.
+*Al-Ḥayiyy*, el Pudoroso, es uno de los doce Nombres que las presencias del capítulo 558 de las *Futūḥāt* añaden a la lista, y tiene la raíz de *al-Ḥayy*, el Viviente. Ibn ʿArabī lo toma de la tradición, en la que ha llegado «que Dios es pudoroso»; en el hadiz de Salmān, el Señor es pudoroso y generoso, y siente pudor de devolver vacías las manos que el siervo alza hacia Él (Abū Dāwūd, n.º 1488). El pudor tiene, con todo, un ámbito propio, porque el Corán dice que «Dios no siente pudor de proponer como ejemplo cualquier cosa, aunque sea un mosquito»: nada de lo que indica a Dios es vil ante Él (*Fut.* IV 262).
 
-Por su pudor, el Día de la Resurrección Dios interroga a un anciano por sus faltas; el anciano las niega todas, Dios le da crédito y lo lleva al Paraíso, y explica: «sentí pudor de desmentir sus canas». El pudor procede de la fe, y Dios es *al-Muʾmin*; y como «el pudor no trae sino bien», el bien que aquí trae es cubrir al siervo, no deshonrarlo y perdonarlo. Al que tiene esta presencia se le llama ʿAbd al-Ḥayiyy al-Mustaḥyī (*Futūḥāt*, cap. 558, §48).
+Desde esta presencia dijo el Profeta que «el pudor procede de la fe», y desde ella, como *al-Muʾmin*, el que Da Seguridad, Dios agradece a sus siervos lo que procede de Él mismo. Por pudor, el Día de la Resurrección da crédito a un anciano que niega todas sus faltas y lo lleva al Paraíso: «sentí pudor de desmentir sus canas». Y como «el pudor no trae sino bien», el bien que trae es cubrir al siervo, no deshonrarlo y perdonarlo. El siervo recibe de ella los mismos atributos, porque, hecho a la forma divina, tiene un rostro hacia el Real y otro hacia el siervo (*Fut.* IV 262).
 
 ### Las letras
 
@@ -2329,9 +2314,9 @@ La ح es en Sulamī la de la clemencia (*ḥilm*) y el perdón de Dios, y la del
 
 ## al-Sajī
 
-*Al-Sajī*, el Dadivoso, da a la medida de lo que necesita quien recibe. Ibn ʿArabī lo distingue de las otras presencias del dar: el don no pide nada a cambio, la largueza se adelanta a la petición, la generosidad viene tras ella, y «la dadivosidad es una dádiva en la medida de la necesidad». Cada una tiene su Nombre divino salvo la preferencia por el otro, dar lo que uno mismo necesita: Dios es *Wahhāb*, *Karīm*, *Ŷawād* y *Sajī*, pero no se le llama *Muʾṯir*.
+*Al-Sajī*, el Dadivoso, entra en la lista por el capítulo 558 de las *Futūḥāt*, donde tiene su presencia, la de la dadivosidad (*sajāʾ*). Ibn ʿArabī la define como «la dádiva en la medida de lo que necesita aquel a quien se da», sin exceso ni defecto. El poema que abre la presencia dice que la dadivosidad es de los atributos de las criaturas, y que solo se atribuye a Dios porque así lo traen los textos de la tradición. Es una de las presencias de la dádiva: el don no pide contrapartida, la largueza se adelanta a la petición, la generosidad viene tras ella y la preferencia por el otro da lo que uno mismo necesita. Cada dádiva tiene su Nombre divino salvo esta última: Dios es *Wahhāb*, *Karīm*, *Ŷawād* y *Sajī*, pero no se le llama *Muʾṯir* (*Fut.* IV 262–263).
 
-Sin petición no hay dadivosidad, y la petición puede ser de palabra o de estado. Dios dio a cada cosa su creación, y en esa completud no se pide nada; lo que se pide es la perfección, un grado más, y la aptitud para él es ya una petición. El capítulo no cita ningún hadiz y la raíz no está en el Corán; el poema de la presencia dice que la dadivosidad es atributo de las criaturas y que solo se la atribuyó a Dios por los textos de la tradición (*Futūḥāt*, cap. 558, §49).
+La dadivosidad responde siempre a una petición, de palabra o de estado. Dios dio a cada cosa su creación, y en esa completud no hay petición; se pide la perfección, que es un grado, y la aptitud para él es ya una petición con lengua de estado. Por eso esta presencia tiene «aromas de la presencia de la sabiduría»: Dios no rehúsa ni da sino por sabiduría (*Fut.* IV 263).
 
 ### Las letras
 
@@ -2341,9 +2326,9 @@ La خ es en Sulamī la de recibir la parte que Dios ha dispuesto para cada uno (
 
 ## al-Ṭayyib
 
-*Al-Ṭayyib*, el Bueno: «Por la bondad de *al-Ṭayyib* se hicieron buenas las cosas», empieza el poema de su presencia. El hadiz dice que Dios es bueno y no acepta sino lo bueno (Muslim, n.º 1015); el capítulo no lo cita, y razona desde la aleya «y las buenas son para los buenos, y los buenos para las buenas».
+*Al-Ṭayyib*, el Bueno, es uno de los Nombres que dan título a una presencia del capítulo 558 de las *Futūḥāt*; no está en *Physicians* ni en al-Tilimsānī. Lo bueno (*ṭayyib*) es también lo puro y lo grato al gusto, y el poema que abre la presencia dice que quien lo gusta, gusta en él el sabor de la miel: «Por la bondad de *al-Ṭayyib* se hicieron buenas las cosas». Un hadiz lo nombra: «Dios es bueno y no acepta sino lo bueno», e Ibn ʿArabī lo cita en la presencia de *al-Tawwāb* (Muslim, n.º 1015; *Fut.* IV 263 y 302).
 
-*Al-Ṭayyib* distingue lo malo de lo bueno y pone cada uno con su semejante: lo malo, amontonado, desciende sin cesar hacia el Infierno, y lo bueno asciende sin cesar hacia *ʿIlliyyūn*, y los dos buscan a su Señor, cada uno desde su dirección. Abū Yazīd, que no se restringía a ninguna, lo buscaba en las seis. Ibn ʿArabī cuenta a *al-Ṭayyib* entre los Nombres de restricción: el bueno busca a Dios en una dirección, la altura (*Futūḥāt*, cap. 558, §50).
+En la presencia, *al-Ṭayyib* distingue lo malo de lo bueno: por ser bueno dispone «*y las buenas son para los buenos, y los buenos para las buenas*», y por ser sabio, lo contrario. Amontona lo malo en el Infierno, cuya morada no cesa de descender, y da a los buenos *ʿIlliyyūn*, que no cesa de ascender. Los dos buscan a su Señor, cada uno desde la dirección que su temperamento exige. Abū Yazīd, que no se restringía a ninguna, lo buscaba en las seis, y el más perfecto de los hombres es aquel en quien ninguna domina sobre las otras. Por eso Ibn ʿArabī cuenta a *al-Ṭayyib* entre los Nombres de restricción (*Fut.* IV 263–264).
 
 ### Las letras
 
@@ -2353,9 +2338,9 @@ La ط es en Sulamī la de la purificación (*ṭahāra*) y, según al-Abharī, l
 
 ## al-Dahr
 
-*Al-Dahr*, el Tiempo: «No injuriéis a *al-Dahr*, pues Dios es Él mismo *al-Dahr*» (Muslim, n.º 2246). Con ese hadiz, dice Ibn ʿArabī, el Profeta hizo de *al-Dahr* la ipseidad de Dios. Los incrédulos que en el Corán dicen «y no nos hace perecer sino al-Dahr» acertaron en el Nombre y erraron en el sentido, porque con él querían decir el tiempo. *Physicians* lo trata fuera de los noventa y nueve, e Ibn Ḥazm ya lo contaba entre los Nombres.
+*Al-Dahr*, el Tiempo, entra en la lista por el hadiz en que el Profeta, al oír a alguien que injuriaba al tiempo porque no le había concedido sus deseos, dijo: «No injuriéis a *al-Dahr*, pues Dios es Él mismo *al-Dahr*». *Physicians* lo trata fuera de los noventa y nueve a partir de ese hadiz: la mayoría vive el tiempo como el mero paso de la manifestación, y el hadiz invita a ver a Dios en él. Ibn Ḥazm ya lo contaba entre los Nombres (*Physicians*, cap. 15; *Nomina Dei*, Excurso, §V).
 
-Para la mayoría, *al-Dahr* es lo que no tiene fin; para quien lo tiene por Dios, es a la vez la eternidad sin principio y la eternidad sin fin, y el presente entre ellas: un solo *dahr* que parece muchos tiempos. La noche y el día son sus servidores: se penetran y se cubren uno a otro, y de esa cópula nace el mundo (*Futūḥāt*, cap. 558, §52; *Nomina Dei*, cap. 11, §4.1, y Excurso, §V).
+Con ese hadiz, dice Ibn ʿArabī, el Profeta hizo de *al-Dahr* la ipseidad de Dios. Los que dijeron «y no nos hace perecer sino al-Dahr» acertaron al proferir el Nombre y erraron en el sentido, porque querían decir el tiempo. Para la mayoría, *al-Dahr* es lo que no tiene fin; para quien lo tiene por Dios, le pertenecen la eternidad sin principio y la eternidad sin fin, y el presente entre ellas es *al-Dahr* mismo: quien atiende a estas relaciones lo toma por muchos tiempos, «cuando es un *al-Dahr* único». La noche y el día son sus servidores: penetran uno en otro y copulan, y de esa cópula vino a la existencia el mundo (*Fut.* IV 264–266).
 
 ### Las letras
 
@@ -2367,9 +2352,9 @@ La د es en Sulamī la de la permanencia de Dios (*dawām*), que no tiene princi
 
 ## al-Ṣāḥib
 
-*Al-Ṣāḥib*, el Compañero, viene de la súplica del Profeta al salir de viaje: «Tú eres el Compañero en el viaje» (Muslim, n.º 1342). Ibn ʿArabī lo confirma con la aleya «Y Él está con vosotros dondequiera que estéis»: Dios es el Compañero en todo estado, con el siervo dondequiera que esté.
+*Al-Ṣāḥib*, el Compañero, entra en la lista por el capítulo 558 de las *Futūḥāt*. Viene de la súplica del Profeta al salir de viaje, «Tú eres el Compañero en el viaje» (Muslim, n.º 1342), e Ibn ʿArabī lo confirma con la aleya «*Y Él está con vosotros dondequiera que estéis*»: Dios es el Compañero en todo estado. El mundo no deja nunca de viajar, de estado en estado y de estación en estación, y Dios lo acompaña; sus asuntos («*Cada día Él está en un asunto*») son los estados de los viajeros, que renueva para ellos en cada tiempo. A *al-Rafīq*, el Amable, lo llama «hermano de *al-Ṣāḥib* en la significación» (*Fut.* IV 266 y 276).
 
-El mundo no deja de viajar, de estado en estado, y Dios lo acompaña: «Cada día Él está en un asunto», y sus asuntos son los estados de los viajeros. El hombre es una posada: cada estado llega a él con un Nombre divino por compañero y se va pronto, y en cada aliento debe cinco derechos, al que llega, al que parte, a los compañeros de los dos y a Dios, su compañero inseparable. Dios acompaña a todos, pero solo al que contempla esa compañía se le exigen sus derechos (*Futūḥāt*, cap. 558, §53).
+El hombre es una posada de la existencia: cada estado llega a él con un Nombre divino por compañero, recibe el agasajo de una sola noche y parte. Por eso en cada aliento le incumben cinco derechos: el del que llega y el de su compañero, el del que parte y el del suyo, y el de Dios, su compañero inseparable en el viaje. Dios es para las criaturas el compañero desconocido, y esos derechos solo se le exigen a quien contempla su compañía, por fe o por visión directa; por eso nadie tiene el corazón más fatigado que los conocedores (*Fut.* IV 266–267).
 
 ### Las letras
 
@@ -2381,9 +2366,9 @@ La ص es en Sulamī la de la firme creencia de estar cerca de Dios y contemplarl
 
 ## al-Jalīfa
 
-*Al-Jalīfa*, el Lugarteniente, sale de la misma súplica que *al-Ṣāḥib*: el Profeta, al partir, llamó a Dios Compañero en el viaje «y el Lugarteniente entre la familia» (Muslim, n.º 1342). Es lugarteniente del que se va y compañero de los que se quedan. En el Corán la palabra solo se dice de Adán y de David.
+*Al-Jalīfa*, el Lugarteniente, es uno de los doce Nombres que las presencias del capítulo 558 de las *Futūḥāt* añaden a la lista. Sale de la misma súplica que *al-Ṣāḥib*, el Compañero: el Profeta, al partir de viaje, llamó a Dios «el Compañero en el viaje» y «el Lugarteniente entre la familia» (Muslim, n.º 1342). Dios es así lugarteniente del que se va y compañero de los que se quedan, y lo es por designación Suya. El poema que abre la presencia lo extiende al ser humano: el lugarteniente del Real en los mundos es el que se manifestó con la forma del Real, aquel ante el que cayeron postrados los ángeles (*Fut.* IV 267–268).
 
-Ibn ʿArabī acota lo que cubre: lo que el viajero debe a su familia, el sustento, la guarda, la protección y el celo por ella, y Dios lo cumple mejor que él; lo que les da además viene de otras presencias, la del don o la de la generosidad. Quien sustituye mal a un ausente entre los suyos viola la inviolabilidad de *al-Jalīfa*. De esta presencia salen también los lugartenientes de la tierra, uno tras otro, porque no vale la autoridad de dos a la vez (*Futūḥāt*, cap. 558, §54).
+Ibn ʿArabī acota lo que cubre la lugartenencia: lo que el viajero debe a su familia, el sustento, la guarda, la protección y el celo por ella, y Dios lo cumple mejor que él; lo que les da además viene de otras presencias, como la del don o la de la generosidad. Quien sustituye mal a un ausente entre los suyos franquea una de las puertas de los pecados graves, porque viola la inviolabilidad de *al-Jalīfa*, y queda entre la esperanza y el temor. De esta presencia salen también los lugartenientes de la tierra, uno tras otro, porque no vale la autoridad de dos a la vez (*Fut.* IV 268).
 
 ### Las letras
 
@@ -2393,9 +2378,9 @@ La ف es en Sulamī la de confiar a Dios todos los asuntos (*tafwīḍ*): lo que
 
 ## al-Ŷamīl
 
-*Al-Ŷamīl*, el Bello: «En verdad, Dios es bello y ama la belleza», respondió el Profeta al que quería una sandalia y un vestido hermosos; lo recogió Muslim en el *Libro de la fe* (Muslim, n.º 91). Es el contrario de *al-Ŷalīl*, la belleza frente a la majestad. *Nomina Dei* recoge de Ibn ʿArabī que el amor divino dimana de dos Nombres: la Luz saca a las entidades de la oscuridad, y el Bello las enamora.
+*Al-Ŷamīl*, el Bello, entra en la lista por su presencia del capítulo 558 de las *Futūḥāt*. *Physicians* lo da como opuesto de *al-Ŷalīl*, el Majestuoso: la belleza divina que lo penetra todo. Lo nombra el hadiz en que, al hombre que quería una sandalia y un vestido hermosos, el Profeta respondió: «En verdad, Dios es bello y ama la belleza». Ibn ʿArabī enseña que el amor divino dimana de dos Nombres: la Luz saca a las entidades de la oscuridad, y el Bello las enamora (Muslim, n.º 91; *Physicians*, n.º 41; *Nomina Dei*, cap. 7, §4).
 
-Dios se amó a sí mismo, amó verse en otro y creó el mundo según la forma de su belleza: quien ama el mundo por su belleza solo ama a Dios. El adorno añadido a lo bello es «belleza sobre belleza», como «luz sobre luz», y por eso manda adornarse para Él en la oración. La belleza infunde temor reverencial, y en Dios ese lugar lo ocupa el pudor. El adorno del siervo es a veces su propia humildad e indigencia, y a veces los atributos de Dios: la generosidad, la clemencia, el perdón (*Futūḥāt*, cap. 558, §55; *Nomina Dei*, cap. 7, §4).
+En su presencia, Dios, el único bello, se amó a Sí mismo, amó verse en otro y creó el mundo según la forma de su belleza: quien ama al mundo por su belleza «en verdad solo a Dios ama». El adorno añadido a lo bello es belleza sobre belleza, como «luz sobre luz», y Dios manda tomarlo en cada mezquita. La belleza infunde temor reverencial, y en Dios ese lugar lo ocupa el pudor ante el siervo que se encuentra con Él. Ibn ʿArabī pide adornarse unas veces con la humildad y la indigencia del siervo, y otras con los atributos de Dios, como la generosidad y el perdón; entonces Dios lo ama por esa belleza (*Fut.* IV 268–269).
 
 ### Las letras
 
@@ -2408,9 +2393,9 @@ La ج es en Sulamī la del anhelo de estar cerca de Dios (*ŷiwār*) y la de ren
 
 ## al-Musaʿʿir
 
-*Al-Musaʿʿir*, el que Fija los Precios: cuando pidieron al Profeta que fijara los precios, respondió «Ciertamente, Dios es *al-Musaʿʿir*», y en el hadiz lo nombra junto al que contrae, al que extiende y al que provee (Abū Dāwūd, n.º 3451; Tirmiḏī, n.º 1314). Añadió que esperaba encontrarse con Dios sin que nadie tuviera una reclamación contra él.
+*Al-Musaʿʿir*, el que Fija los Precios, entra en la lista por el capítulo 558 de las *Futūḥāt*. Viene de un hadiz: cuando pidieron al Profeta que fijara los precios, respondió: «Ciertamente, Dios es *al-Musaʿʿir*», y en las colecciones lo nombra junto a *al-Qābiḍ*, *al-Bāsiṭ* y *al-Rāziq* (Abū Dāwūd, n.º 3451; Tirmiḏī, n.º 1314). Su presencia rige los sustentos que se compran y se venden y fija sus precios, que solo Dios conoce: la equivalencia entre dos cosas por su valor no se puede verificar, y al hombre le queda el mutuo acuerdo entre vendedor y comprador, atento al mercado, al tiempo y a los estados de la gente (*Fut.* IV 270).
 
-Su presencia rige los sustentos que se compran y se venden y fija la cuantía de sus precios, que solo Dios conoce: la equivalencia entre dos cosas por su valor no se puede verificar, y los precios cambian con los tiempos y con los estados de la gente. Al hombre le queda el acuerdo entre el vendedor y el comprador. Ibn ʿArabī lleva el Nombre a la aleya «En verdad, Dios ha comprado a los creyentes sus almas y sus bienes»: el precio es el Jardín, y el mercado, el campo de combate (*Futūḥāt*, cap. 558, §56).
+Ibn ʿArabī lleva el Nombre a la aleya «En verdad, Dios ha comprado a los creyentes sus almas y sus bienes». El creyente vende a Dios su alma racional por el Jardín, y el mercado es el campo de combate: el mártir vive junto a su Señor hasta cobrar el precio. Dios la compró porque era suya desde el origen, por el soplo de su espíritu; cobrado el precio, se la devolvió como pura gracia, y el creyente goza de los dos deleites. Así compró el Profeta a Ŷābir ibn ʿAbd Allāh su camello, y le devolvió con el precio el camello mismo (*Fut.* IV 270–271).
 
 ### Las letras
 
@@ -2422,9 +2407,9 @@ La ع es en Sulamī la del conocimiento inmediato (*ʿilm*) que Dios tiene de to
 
 ## al-Aqrab
 
-*Al-Aqrab*, el Más Cercano, es el superlativo de *al-Qarīb*, y el Corán lo dice de Dios: está más cerca del hombre que su vena yugular (50:16). Ibn ʿArabī lo pone en la misma presencia que *al-Qarīb* y los distingue: es *al-Qarīb* porque desciende del Trono al cielo más bajo, y es más cercano porque está con nosotros dondequiera que estemos.
+*Al-Aqrab*, el Más Cercano, es el superlativo de *al-Qarīb*, el Cercano, y entra en la lista desde el capítulo 558 de las *Futūḥāt*, donde los dos comparten la presencia de la cercanía. Ibn ʿArabī los distingue: Dios es *al-Qarīb* por su descenso desde el Trono hasta el cielo más bajo, y es más cercano porque está con nosotros dondequiera que estemos. Está más cerca de nosotros que la vena yugular, que forma parte de nosotros, y aún más que nosotros mismos, porque el vínculo es Él: «no hay vínculo sino por Él», y por Él oímos, vemos, queremos y determinamos (*Fut.* IV 271).
 
-Está más cerca que la vena yugular porque la vena forma parte de nosotros y Él es el vínculo mismo: «no hay vínculo sino por Él». La cercanía de la cercanía es el hadiz en que Dios se vuelve el oído, la vista y todas las facultades del siervo. Y como el hombre fue creado según su forma, es su semejante y, por eso, su contrario: está en el extremo de la proximidad y en el de la lejanía. El poema de la presencia la llama «la más alta de las presencias» (*Futūḥāt*, cap. 558, §57).
+Dios puso al hombre, creado según su forma, en el rango de los semejantes, y dos semejantes son contrarios: el siervo está en el extremo de la proximidad por la forma y en el de la lejanía por su humildad y su indigencia. Por eso Dios le prescribió los acercamientos, y la proximidad de la proximidad es la del hadiz en que Él es el oído, la vista y todas las facultades del siervo. El poema llama a esta presencia «la más alta de las presencias», y la prosa la da por fatiga: en los acercamientos solo descansa aquel a quien Dios agracia con la contemplación del que actúa (*Fut.* IV 271–272).
 
 ### Las letras
 
@@ -2436,9 +2421,9 @@ La ا, que este Nombre pone delante de la raíz de la cercanía, es en Sulamī l
 
 ## al-Fard
 
-*Al-Fard*, el Singular, comparte presencia con *al-Witr* y *al-Aḥad*, y al que la tiene se le llama ʿAbd al-Fard, ʿAbd al-Witr o ʿAbd al-Aḥad. El capítulo no cita ningún hadiz con este Nombre; en el Corán, *fard* es el hombre que llega solo ante Dios el Día de la Resurrección (19:95).
+*Al-Fard*, el Singular, entra en la lista desde el capítulo 558 de las *Futūḥāt*, donde comparte presencia con *al-Witr*, el Impar, y *al-Aḥad*, el Único; al que la tiene se le llama ʿAbd al-Fard, ʿAbd al-Witr o ʿAbd al-Aḥad. En el Corán, *fard* es el hombre que llega solo ante Dios el Día de la Resurrección (Corán 19:95).
 
-Ibn ʿArabī lo distingue de *al-Aḥad* por la comunidad: todo singular es impar, alcance la magnitud que alcance, y la singularidad y la imparidad se comparten; en la unicidad no hay comunidad alguna. La unidad de lo múltiple es siempre singular o impar, nunca *aḥad*, y *al-Aḥad* tiene la autoridad para volver par al singular. El poema de la presencia habla de una singularidad «por su triplicación» (*Futūḥāt*, cap. 558, §60).
+La presencia parte del hadiz «Dios es impar y ama lo impar» y de la oración impar del Profeta, que la hacía «con una, con tres, con cinco, con siete, con nueve y con once». Todo singular es impar, alcance la magnitud que alcance. Ibn ʿArabī distingue a *al-Fard* de *al-Aḥad* por la comunidad: la singularidad y la imparidad se comparten, y en la unicidad no hay comunidad alguna. Por eso la unidad de lo múltiple es siempre singular o impar, nunca la de *al-Aḥad*, y la autoridad para volver par al singular es de *al-Aḥad*. El poema que abre la presencia habla de una singularidad «por su triplicación», y el que la cierra aconseja al siervo ser singular e impar, y no ser uno en Él a ojos vistas (*Fut.* IV 275–276).
 
 ### Las letras
 
@@ -2450,9 +2435,9 @@ La ف es en Sulamī la de huir de Dios hacia Dios (*al-firār minhu ilayhi*) y l
 
 ## al-Witr
 
-*Al-Witr*, el Impar: «Dios es impar y ama lo impar», dice el hadiz, que en Muslim cierra el de los noventa y nueve Nombres (Muslim, n.º 2677). El Profeta hacía impar la oración con una, tres, cinco, siete, nueve u once, y el Corán jura por lo par y lo impar (89:3).
+*Al-Witr*, el Impar, es uno de los Nombres que Ibn ʿArabī trae en la presencia de los singulares del capítulo 558 de las *Futūḥāt*, junto a *al-Fard*, el Singular, y *al-Aḥad*, el Único; no está en *Physicians* ni en al-Tilimsānī. Lo da el hadiz «Dios es impar y ama lo impar», que en Muslim cierra el de los noventa y nueve Nombres. El Profeta hacía impar la oración «con una, con tres, con cinco, con siete, con nueve y con once», y el Corán jura por lo par y lo impar (Muslim, n.º 2677; Corán 89:3; *Fut.* IV 275).
 
-*Witr* es también, en la lengua, el que reclama venganza, e Ibn ʿArabī lo lee así: *al-Aḥad* se reservó la autoridad de volver par al singular, y *al-Fard* reclama su venganza por medio de *al-Witr*. En el hadiz de los noventa y nueve, el nueve hace impares los noventa y el uno se exceptúa de los cien; el impar se comparte, y el uno no. Cuando se disputó a Dios su divinidad, trajo a *al-Witr*, el vengador, para quedar solo con la unicidad de la Esencia (*Futūḥāt*, cap. 558, §60).
+Para Ibn ʿArabī, todo singular es impar, y lo que vuelve impar a un par es impar y singular. *Witr* es también, en la lengua, el que reclama venganza: la autoridad de volver par al singular pertenece a *al-Aḥad*, y *al-Fard* reclama de él su venganza por medio de *al-Witr*. El hadiz hace impares los noventa con el nueve y exceptúa el uno de los cien, porque «la comunidad se da en la singularidad y en la imparidad», y en la unicidad no la hay. Cuando se le disputó a Dios su divinidad, trajo a *al-Witr*, el que reclama la venganza, para quedar solo con la unicidad de la Esencia (*Fut.* IV 275–276).
 
 ### Las letras
 
@@ -2464,9 +2449,9 @@ La و es en Sulamī la de la unidad y la singularidad de Dios (*al-wāḥidiyya 
 
 ## al-Rafīq
 
-*Al-Rafīq*, el Amable, es para Ibn ʿArabī «hermano de *al-Ṣāḥib* en la significación»: el Nombre de la amabilidad (*rifq*) y de la compañía (*murāfaqa*). El hadiz dice que Dios es amable y ama la amabilidad (Muslim, n.º 2593), y las últimas palabras del Profeta, cuando se le dio a elegir al morir, fueron «*al-Rafīq* el Supremo».
+*Al-Rafīq*, el Amable, es el Nombre de la amabilidad (*rifq*) y de la compañía (*murāfaqa*). Entra en la lista por el capítulo 558 de las *Futūḥāt*, donde Ibn ʿArabī lo hace «hermano de *al-Ṣāḥib* en la significación». En él y en la compañía están la intimidad, la misericordia y sus hermanas. El hombre fue creado en la morada de la necesidad y la impotencia y busca de quién valerse, y el apoyo que hay en el mundo es, en verdad, el apoyo en el Real, en cuya mano están todos los auxilios. Dios está con nosotros dondequiera que estemos y es nuestro compañero en toda dirección, aunque estemos velados de Él (*Fut.* IV 276).
 
-Dios era su compañero en este mundo y, al despuntar el alba, volvía a su Trono desde el cielo más bajo; el Profeta no quiso separarse de Él y partió con su partida. El hombre, creado en la necesidad y la impotencia, busca en quién apoyarse, y el apoyo verdadero es *al-Rafīq*, que está con nosotros dondequiera que estemos aunque estemos velados de Él: la muerte, que se llama encuentro con Dios, es contemplar al Compañero de quien estaban apartadas las miradas. En *al-Rafīq* están la intimidad, la misericordia y sus hermanas (*Futūḥāt*, cap. 558, §61).
+Cuando al Profeta se le dio a elegir en el momento de la muerte, solo dijo «*al-Rafīq* el Supremo». Dios era su compañero en este mundo, y supo que al despuntar el alba volvería a su Trono desde el cielo más bajo; el Profeta no quiso separarse de Él y partió con su partida. La muerte, que se llama encuentro con Dios, es para Ibn ʿArabī la contemplación del Compañero de quien Dios apartó nuestras miradas: el velado no lo conoce como compañero hasta que lo encuentra. Entonces los creyentes se avergüenzan de cómo lo trataron, y los culpables lo temen (*Fut.* IV 276).
 
 ### Las letras
 

@@ -83,7 +83,7 @@ El Papa, sentado entre dos columnas, con la triple cruz y la mano que bendice, a
 
 Un joven entre dos mujeres, la que lo ase del hombro y la que apela a su corazón, y arriba un arquero alado a punto de disparar. La elección es entre la obediencia, la pobreza y la castidad, y el poder, la riqueza y la lujuria. El tema es la castidad, entendida como integridad en el amor que es fuerte como la muerte: solo es casto quien ama con todo su ser. Frente al egoísmo de «yo vivo, tú sombra», la carta busca «yo vivo, tú vivo»: ser es amar. Es también el arcano de la iniciación (*De Nominibus*, cap. 12).
 
-*Al-Wadūd*, el Amoroso, rige la carta: amar con la totalidad del ser. *Al-Rātiq*, el que Cose, reúne lo separado, como Adán y Eva, que siendo dos son uno; *al-Qarīb*, el Cercano, es el Dios más íntimo que uno mismo; *al-Laṭīf*, el Sutil, se revela sin poder ser conocido; *al-Fattāḥ* es la puerta que no se fuerza; *al-Mannān*, el Munífico, hace de la creación un acto de gracia, y *al-Muqīt* sustenta con toda palabra que sale de la boca de Dios. En el temple, *al-Muʾmin* corrige la duda y *al-Quddūs* la separación del todo.
+*Al-Wadūd*, el Amoroso, rige la carta: amar con la totalidad del ser. *Al-Rātiq*, el que Une, junta lo separado, como Adán y Eva, que siendo dos son uno; *al-Qarīb*, el Cercano, es el Dios más íntimo que uno mismo; *al-Laṭīf*, el Sutil, se revela sin poder ser conocido; *al-Fattāḥ* es la puerta que no se fuerza; *al-Mannān*, el Munífico, hace de la creación un acto de gracia, y *al-Muqīt* sustenta con toda palabra que sale de la boca de Dios. En el temple, *al-Muʾmin* corrige la duda y *al-Quddūs* la separación del todo.
 
 ## VII · El Carro
 

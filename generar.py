@@ -208,6 +208,11 @@ AWRAD_ES = llano_cita(' '.join(open(f, encoding='utf-8').read() for f in sorted(
     AQUI, '..', 'investigacion', 'siete_dias', 'fuente', 'es', '*.md')))))
 textos = {llano(t): c for t, c in apartados('nombres.md').items()}
 assert set(textos) == {llano(x['tr']) for x in nom}, 'nombres.md: un apartado por cada Nombre de la lista'
+# el significado: su glosa, las de los otros, las citas en el corpus, la página de su presencia del cap. 558, estilo y largo
+sys.path.insert(0, os.path.join(AQUI, '..', 'investigacion', 'significados', 'reescritura'))
+from comprobar import fallos as _fallos, significado as _significado
+_mal = {t: f for t, c in apartados('nombres.md').items() if (f := _fallos(t, _significado(c)))}
+assert not _mal, f'nombres.md: {_mal}'
 for x in datos['nombres']:
     k = llano(x['tr'])
     x['cartas'] = de_carta.get(k, [])
@@ -747,7 +752,8 @@ for o in SEM.AW['oraciones']:   # en qué oraciones de los Awrād está: [clave 
     for t in o['nombres']:
         TEXTOS[t].setdefault('awrad', []).append([o['id'], TIT_OR[o['id']]])
 # en qué presencia del capítulo 558 de las Futūḥāt está (investigacion/futuhat/cap558/presencias.json): la del Nombre del
-# encabezado o, si el encabezado no nombra ninguno de la lista, la de su siervo; su título, de la traducción, y su página
+# encabezado o, si el encabezado no nombra ninguno de la lista, la de su siervo, y la de los otros siervos que nombra
+# (`tambien`: los que no encabezan ninguna; cap. 8, §1); su título, de la traducción, y su página
 _PRES = json.load(open(os.path.join(AQUI, '..', 'investigacion', 'futuhat', 'cap558', 'presencias.json'), encoding='utf-8'))
 _ENC = re.findall(r'^## (\d+)\. (.+)$', open(os.path.join(AQUI, '..', 'investigacion', 'futuhat', 'fuente', 'es', 'cap558.md'),
                                              encoding='utf-8').read(), re.M)
@@ -756,7 +762,7 @@ _NTR = {x['n']: x['tr'] for x in D['nombres']}
 for p_, (_, enc) in zip(_PRES, _ENC):
     tit = re.search(r'la presencia[^(]*\([^)]*\)', enc, re.I)[0]
     tit = re.sub(r'\*(.+?)\*', r'<i>\1</i>', tit[0].upper() + tit[1:])
-    for n_ in p_['encabezado'] or [h['n'] for h in p_['tabula']]:
+    for n_ in (p_['encabezado'] or [h['n'] for h in p_['tabula']]) + p_['tambien']:
         TEXTOS[_NTR[n_]].setdefault('futuhat', []).append(f"{tit}, IV {p_['pagina']}")
 assert sum('futuhat' in v for v in TEXTOS.values()) >= 100, 'faltan presencias en las fichas'
 contra_tr = {por[a]['tr']: por[b]['tr'] for a, b in contrario.items()}
