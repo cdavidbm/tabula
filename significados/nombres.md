@@ -197,7 +197,7 @@ Sulamī lee en la ب que por Dios (*bihi*) las cosas vienen a la existencia y po
 
 ## al-Muṣawwir
 
-*Al-Muṣawwir*, el que da Forma, completa la obra de *al-Jāliq* y *al-Bāriʾ*: las piezas cortadas se cosen y toman volumen. De los tres Nombres de la creación es el más cercano a las cosas materiales, aunque todavía no a lo visible, que corresponde a *al-Ẓāhir*. En él lo infinito recibe una forma finita, como Adán creado a imagen de Dios.
+*Al-Muṣawwir*, el Formador, completa la obra de *al-Jāliq* y *al-Bāriʾ*: las piezas cortadas se cosen y toman volumen. De los tres Nombres de la creación es el más cercano a las cosas materiales, aunque todavía no a lo visible, que corresponde a *al-Ẓāhir*. En él lo infinito recibe una forma finita, como Adán creado a imagen de Dios.
 
 *Physicians* añade que modela sin cesar el corazón y no descuida lo que crea ni el espacio de un aliento (*Physicians*, n.º 13).
 
@@ -243,7 +243,7 @@ La ق trae el poder (*qudra*) y la fuerza (*quwwa*) con que Dios establece y end
 
 ## al-Wahhāb
 
-*Al-Wahhāb*, el Dador, da sin pedir nada a cambio, por pura bondad. Al-Tilimsānī lo distingue de *al-Muʿṭī*, el que Da, más amplio: *al-Wahhāb* es el don gratuito, y sus dones son la lluvia, los frutos que hace crecer, lo que dan los mares y todo lo que contienen la noche y el día.
+*Al-Wahhāb*, el Dador, da sin pedir nada a cambio, por pura bondad. Al-Tilimsānī lo distingue de *al-Muʿṭī*, el que Concede, más amplio: *al-Wahhāb* es el don gratuito, y sus dones son la lluvia, los frutos que hace crecer, lo que dan los mares y todo lo que contienen la noche y el día.
 
 *Physicians* lo lee con *al-Razzāq* y *al-Fattāḥ*, que tienen la misma forma árabe de acción continua: *al-Wahhāb* es la lluvia que cae sobre todos, *al-Razzāq* el agua que corre por las acequias y *al-Fattāḥ* el fruto que se cosecha. Una palabra de su raíz designa la nube que llueve copiosamente (*Physicians*, n.º 16; al-Tilimsānī, §40).
 
@@ -299,7 +299,7 @@ La ف es en Sulamī la de liberar el alma (*fakk al-nafs*) de las ataduras de la
 
 *Al-ʿAlīm*, el que Sabe, nombra el conocimiento de Dios, que abarca lo interior (*al-Jabīr*) y lo exterior (*al-Šahīd*), lo invisible y lo visible. Con todas sus formas, es el atributo que el Corán menciona más veces. La raíz da también *ʿālamīn*, los mundos, en la primera sura, y *ʿalāma*, un manantial al pie de un monte (*Physicians*).
 
-Al-Tilimsānī advierte que su forma intensiva no indica un saber que aumente: el conocimiento de Dios abarca todo lo cognoscible en cada instante y sin división. El Corán lo junta a menudo con *al-Wāsiʿ*, el Vasto: omnisciente y presente en todo (*Physicians*, n.º 19; al-Tilimsānī, §8).
+Al-Tilimsānī advierte que su forma intensiva no indica un saber que aumente: el conocimiento de Dios abarca todo lo cognoscible en cada instante y sin división. El Corán lo junta a menudo con *al-Wāsiʿ*, el Inmenso: omnisciente y presente en todo (*Physicians*, n.º 19; al-Tilimsānī, §8).
 
 ### Las letras
 
@@ -690,7 +690,7 @@ La ي es la letra en que Sulamī lee que Dios acerca a quien lo busca a lo que e
 
 ## al-Wāsiʿ
 
-*Al-Wāsiʿ*, el Vasto, es la presencia de Dios que lo abarca todo: «Adondequiera que os volváis, allí está la faz de Dios». Envuelve sin contener ni estrechar. Al-Tilimsānī lo considera el Nombre que más se ajusta al nivel humano, el que reúne lo invisible y lo visible: por él se manifiesta la Esencia de la manera más completa.
+*Al-Wāsiʿ*, el Inmenso, es la presencia de Dios que lo abarca todo: «Adondequiera que os volváis, allí está la faz de Dios». Envuelve sin contener ni estrechar. Al-Tilimsānī lo considera el Nombre que más se ajusta al nivel humano, el que reúne lo invisible y lo visible: por él se manifiesta la Esencia de la manera más completa.
 
 *Physicians* lo enlaza con la misericordia que abarca todas las cosas y con el dicho sagrado: «Ni mis cielos ni mi tierra me contienen, pero me contiene el corazón de mi siervo creyente». Disuelve los límites viejos; es remedio para quien vive encerrado en fronteras rígidas (*Physicians*, n.º 45; al-Tilimsānī, §16).
 

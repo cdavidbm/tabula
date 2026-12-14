@@ -189,7 +189,9 @@ function enTablillas(x) {
     `<span class="nota">${t === 'n' ? ` · n.º ${i}` : ' · no cabe'}</span></a>`).join('') + '</div>';
 }
 // las letras del Nombre con su elemento (al-Būnī, capítulo 8) y lo que sus cualidades dicen del Nombre
-const CUALIDADES = {fuego: 'cálido y seco', aire: 'cálido y húmedo', agua: 'frío y húmedo', tierra: 'frío y seco'};
+// concuerdan con el elemento: el agua y la tierra son femeninos
+const CUALIDADES = {fuego: 'cálido y seco', aire: 'cálido y húmedo', agua: 'fría y húmeda', tierra: 'fría y seca'};
+const EL = {fuego: 'el fuego', aire: 'el aire', agua: 'el agua', tierra: 'la tierra'};
 function lasLetras(x) {
   if (!x.letras_txt) return '';
   const c = {};
@@ -197,9 +199,9 @@ function lasLetras(x) {
   const cuenta = Object.keys(CUALIDADES).filter(e => c[e]).map(e => `${e} ${c[e]}`).join(' · ');
   return `<h3>Las letras</h3><p class="elems" lang="ar" dir="rtl">` +
     x.elementos.map(([l, e]) => `<span class="elem"><b>${l}</b><small lang="es" dir="ltr">${e}</small></span>`).join('') + '</p>' +
-    `<p class="datos">${cuenta}: ${x.predomina ? `predomina el ${x.predomina}, ${CUALIDADES[x.predomina]}` :
-      `ninguno predomina; ${x.escalon === 'cualidades' ? 'por las cualidades de sus letras' : 'por su sentido'}, es del ` +
-      `${x.elemento}, ${CUALIDADES[x.elemento]}${x.razon_elemento ? `: ${x.razon_elemento}` : ''}`}</p>` +
+    `<p class="datos">${cuenta}: ${x.predomina ? `predomina ${EL[x.predomina]}, ${CUALIDADES[x.predomina]}` :
+      `ninguno predomina; ${x.escalon === 'cualidades' ? 'por las cualidades de sus letras' : 'por su sentido'}, es ` +
+      `${DEL[x.elemento]}, ${CUALIDADES[x.elemento]}${x.razon_elemento ? `: ${x.razon_elemento}` : ''}`}</p>` +
     `<div class="significado">${x.letras_txt}</div>`;
 }
 const sentido = x => (x.significado ? `<div class="significado">${x.significado}</div>` : '') + lasLetras(x) +
@@ -495,7 +497,7 @@ function rellenar(v) {
     const x = porN[ns[0]];
     ficha.innerHTML = `<div class="cab">${sello(x, 56)}<h2>${x.tr}</h2>` +
       `<span class="grande" lang="ar" dir="rtl">${x.ar}</span></div><p>${x.glosa}</p>` + sentido(x) +
-      `<h3>En la tablilla${x.elemento ? ` ${DEL[x.elemento]}` : ''}</h3><p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
+      `<h3>En la tablilla</h3<p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
       `${coord(x.camino.at(-1))}</p>` +
       `<p class="datos">${figura(x.familia)} Sello: ${UNA[x.familia]}, ` + (x.grupo
         ? `del <button type="button" class="enlace" data-grupo="${x.grupo}">grupo ${x.grupo}</button> de semejantes` +
