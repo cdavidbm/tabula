@@ -69,6 +69,7 @@ Predomina el agua, fría y húmeda: la ق abre el Nombre y la س lo cierra. El a
 
 Sulamī cuenta a *al-Quddūs* entre los Nombres cuya llave es la ق: Dios estableció las cosas con su poder y «se santificó a Sí mismo». La letra con que empieza el Nombre es la que él le asigna. La و, la de la llegada (*wurūd*) de las iluminaciones al interior de los místicos, corresponde al lado del camino que lee al-Tilimsānī: los desvelamientos que purifican. (Sulamī, en Böwering, pp. 362 y 364)
 
+- **Venus:** Es la santidad que purifica a Venus de su exceso, la concupiscencia y la molicie; al-Būnī lo invoca en la conjuración de su esfera.
 - **VI · El Enamorado:** Corrige la separación del todo: la santidad como integridad.
 - **XI · La Fuerza:** Es el Santo del Trisagio que repiten las criaturas, el coro de la religión natural.
 - **XIII · La Muerte:** Corrige la inmortalidad por cristalización, la que promete la serpiente.
@@ -507,6 +508,8 @@ Predomina la tierra, con la ح y la ل, y el reparto es el de *al-ʿAlīm*: camb
 
 La ح es la letra de la clemencia (*ḥilm*) en Sulamī, que la junta con el perdón: la palabra misma de la raíz del Nombre. Es también la del velo (*ḥiŷāb*) que oculta a Dios y que Él levanta para sus amigos. La indulgencia también vela: retiene el castigo y deja tiempo. (Sulamī, en Böwering, p. 358)
 
+- **Saturno:** Con *al-Ṣabūr*, es la paciencia saturnina que contiene la fuerza: el que no se apresura a castigar da a Marte su medida.
+
 ## al-ʿAẓīm
 
 *Al-ʿAẓīm*, el Magnífico, nombra la grandeza que sobrecoge. *Physicians* relaciona su raíz con los huesos (*ʿaẓm*): sentir la presencia divina en lo hondo del alma, hasta los huesos, y encarnarla de un modo pleno y físico.
@@ -573,6 +576,7 @@ Dos de sus cuatro letras, la ب y la ي, son de aire, el elemento que se dilata 
 
 La ب dice que todas las cosas vienen por Él (*bihi*) y por Él perecen: la grandeza que se atribuye a cualquier cosa grande es suya, como dice al-Tilimsānī, porque lo grande existe por Él. La ك, la del mandato «¡Sé!» (*kun*), da la medida de esa grandeza: el universo entero sale de una palabra suya. (Sulamī, en Böwering, pp. 357 y 362)
 
+- **Sol:** Es la grandeza que el Sol significa, la de la gloria y el rango; también tempera su exceso, la soberbia, porque ningún astro, ni siquiera el Sol, es la medida de lo divino.
 - **V · El Papa:** Corrige el afán de grandeza del que bendice.
 
 ## al-Ḥafīẓ
@@ -587,6 +591,7 @@ Uno de cada elemento. Preservar tiene que ver sobre todo con dos: con la tierra,
 
 La ف es en Sulamī la de confiar a Dios todos los asuntos (*tafwīḍ*): lo que se le confía queda guardado. La ي, la de Dios que fortalece al creyente (*yuqawwimuka*) y lo ayuda a cumplir lo que le pide, es la custodia vista desde dentro. Y la ظ final pide pensar bien de Dios (*ḥusn al-ẓann*): quien se sabe guardado piensa bien de quien lo guarda. (Sulamī, en Böwering, pp. 361, 362 y 364–365)
 
+- **Júpiter:** Es la custodia en Júpiter, que tiene su gozo en la casa del Buen Daimon: los ángeles custodios son ramas de este Nombre.
 - **II · La Papisa:** Es la memoria que sube y baja, la que guarda el libro.
 - **XIV · La Templanza:** Es el ángel que guarda la memoria del protegido.
 - **XVI · La Torre:** Enseña a cultivar y guardar, frente a construir.
@@ -619,6 +624,7 @@ Llevar cuentas es anotar lo que pasa de una mano a otra, y el intercambio es cos
 
 La ح es, entre los sentidos que reúne Sulamī, la del celo (*ḥaṯṯ*) con que los siervos buscan lo lícito (*ḥalāl*) y evitan lo prohibido (*ḥarām*): la cuenta de los propios actos llevada día a día, que es lo que este Nombre pide al ser humano. La ب recuerda por quién existe lo que se cuenta: por Él (*bihi*) vienen todas las cosas. (Sulamī, en Böwering, pp. 357–358)
 
+- **Mercurio:** Con *al-Muḥṣī*, es la cuenta en Mercurio, el planeta del número: asentar con exactitud cada operación en el libro.
 - **XX · El Juicio:** Forma con *al-ʿAfuww* la polaridad de la carta: los libros de cuentas frente a la memoria que olvida lo perdonado.
 
 ## al-Ŷalīl
@@ -633,6 +639,8 @@ Predomina la tierra, con las dos ل, y tres de sus cuatro letras son frías: la 
 
 La ج es en Sulamī la de obrar según la omnipotencia de Dios (*ŷabbāriyya*) y la de renunciar a toda alegría en lo pasajero: ante la majestad, lo pasajero pierde su peso. Las dos ل ponen al otro lado la bondad (*luṭf*) del Benévolo: en el Nombre de la majestad entra la suavidad que la tradición pone del lado de la belleza. (Sulamī, en Böwering, pp. 358 y 362)
 
+- **Sol:** Es la Majestad que el Sol significa, la luz que no puede mirarse de frente; es la primera mitad de *Ḏū l-Ŷalāl wa-l-Ikrām*, el Nombre del sol al mediodía.
+
 ## al-Karīm
 
 *Al-Karīm*, el Generoso, es la generosidad que llega a todo y no se agota, como un arroyo que mana de un pozo sin fondo. La raíz *k-r-m* significa dar sin condiciones desde la intención del amor; en lo físico, designa la tierra fértil, y expresa también dignidad e integridad. Su forma intensiva, *ikrām*, está en *Ḏū l-Ŷalāl wa-l-Ikrām*.
@@ -645,6 +653,7 @@ Los cuatro elementos, uno por letra. La raíz designa, en lo físico, la tierra 
 
 La ر es en Sulamī la de contemplar la gracia (*faḍl*) de Dios, el favor dado sin deberlo: la generosidad vista desde quien la recibe. (Sulamī, en Böwering, p. 359)
 
+- **Venus:** Es la generosidad de Venus llevada a su altura, el paso del placer que toma al placer que da; también tempera su exceso, la concupiscencia.
 - **XIII · La Muerte:** Es el Dios infinitamente noble y generoso, cuya fe en el hombre resucita lo muerto.
 - **XV · El Diablo:** Con *al-Walī* y *al-Ḥannān*, es el amigo demasiado noble y generoso para poner a prueba a los suyos.
 
@@ -757,6 +766,7 @@ Los cuatro elementos, uno por letra. Resucitar es devolver la vida entera al cue
 
 La raíz *b-ʿ-ṯ* nombra también al enviado, y la ث final es en Sulamī la de la firmeza (*ṯubūt*) en seguir la costumbre del Profeta. La ب que abre el Nombre es la de que por Él (*bihi*) vienen las cosas a la existencia y por Él perecen: el que resucita es aquel por quien todo vino. (Sulamī, en Böwering, pp. 357–358)
 
+- **Sol:** Es el despertar que trae el Sol: al final de la noche, cuando se acerca al horizonte, los constituyentes de la naturaleza lo sienten y se ponen en movimiento.
 - **X · La Rueda de la Fortuna:** Es la salvación por etapas del que sube por la rueda.
 - **XIII · La Muerte:** Es el grito «¡Lázaro, ven afuera!»: el amor que devuelve a la vida lo muerto.
 - **XX · El Juicio:** Rige la carta: el sonido de la trompeta, que despierta, vivifica y resucita.
@@ -788,6 +798,7 @@ Solo dos letras, la ح de tierra y la ق de agua, una de cada elemento. Las dos 
 
 Sulamī, cuando explica las letras, nombra a Dios a menudo *al-Ḥaqq*: la permanencia de la Verdad (*dawām al-ḥaqq*), su perfección, su amor, su impenetrabilidad. De las dos letras de este Nombre, la ح es la del velo (*ḥiŷāb*) que oculta a Dios y se levanta para sus amigos, y la ق, la llave de *al-Qayyūm*, el que subsiste por Sí. La Verdad está velada a la mirada que la busca y subsiste por sí misma. (Sulamī, en Böwering, pp. 358–364)
 
+- **Sol:** Es la verdad como la luz del sol que sale y hace visible todo, llevándolo de lo oculto a lo manifiesto.
 - **IV · El Emperador:** Es lo único real, fuente de la autoridad del Emperador.
 - **V · El Papa:** Es la verdad de los hechos frente a la misericordia del ideal (*al-Raḥīm*): el conflicto que hiere el corazón del Papa.
 - **IX · El Ermitaño:** Es la verdad como síntesis y paz.
@@ -840,6 +851,8 @@ Da la fuerza para perseverar día tras día, para afrontar el éxito y el fracas
 Tres letras de aire, la ت, la ي y la ن, y la م de fuego: ninguna de tierra, aunque *Physicians* compara a quien recibe este Nombre con una roca o una montaña. La firmeza que ese libro le reconoce está en el ritmo, el del universo y el de la vida diaria, y el ritmo pertenece al aire, que lleva el pulso y el sonido. Es la constancia de lo que se mueve siempre igual.
 
 La ت es en Sulamī la de la confianza que se entrega (*tawakkul*, *tafwīḍ*, *taslīm*) y la de la verdadera profesión de su unicidad (*taṣḥīḥ al-tawḥīd*): la firmeza del que se apoya en Dios. La ن del final, la de la luz que Dios pone en el corazón, da otra imagen de esa firmeza: un corazón en que la luz del espíritu ha vencido la oscuridad del cuerpo. (Sulamī, en Böwering, pp. 357–358 y 363)
+
+- **Saturno:** Es la firmeza de Saturno, la roca y el ritmo que dan forma: suple el defecto saturnino, la falta de forma, y en el siervo es no dejarse influir por las pasiones.
 
 ## al-Walī
 
@@ -932,6 +945,7 @@ Las dos ي, de aire, llevan la mitad del Nombre. En el *Horologium* la niñez, l
 
 Tustarī da a la ي la facultad natural, la vegetativa, y le atribuye las fuerzas de la vida orgánica: la que respira, la que retiene, la que forma y la que engendra. En este Nombre está dos veces. Sulamī la lee como la del Dios que fortalece y consuela, el que lleva de la tristeza a la alegría de su cercanía: la vida dada al cuerpo y la dada al corazón. (Tustarī, en Garrido, p. 97; Sulamī, en Böwering, pp. 364–365)
 
+- **Sol:** Es la vida que el Sol comunica con su calor, que procede del Vivificador; frente a *al-Mumīt*, de Saturno, le pertenecen la sangre y la bilis amarilla.
 - **III · La Emperatriz:** Es el árbol de la vida, que la magia sagrada hace crecer.
 - **XI · La Fuerza:** Es la vida vivificante que viene de lo alto, la que mueve a la virgen.
 - **XIII · La Muerte:** Forma con *al-Mumīt* la polaridad de la carta: el amor que resucita frente a la muerte.
@@ -985,6 +999,7 @@ Sulamī pone a *al-Qayyūm* el primero entre los Nombres cuya llave es la ق: Di
 
 La ا del artículo es la que Ibn ʿArabī llama «raíz subsistente por sí de las letras» (*qayyūm al-ḥurūf*), con la palabra de este Nombre: «todo depende de ella, mientras que ella no depende de nada». En los *Awrād*, *al-Qayyūm* se invoca la víspera del lunes, una de cuyas dos letras es la و. (Ibn ʿArabī, en Beneito y Hirtenstein, apéndice D)
 
+- **Luna:** Es el eje que falta a la Luna inconstante, como el hilo que ensarta las perlas de un collar; tempera su exceso, la inconstancia y el miedo.
 - **XII · El Colgado:** Es el sol que se sostiene a sí mismo y sostiene a los demás, el centro que atrae al Colgado.
 
 ## al-Wāŷid
@@ -1072,6 +1087,7 @@ Conserva tres letras de *al-Qādir*, la ق, la د y la ر, y la tierra sigue man
 
 A la ق del poder (*qudra*), que comparte con *al-Qādir*, este Nombre añade la ت, que Sulamī da al éxito que Dios concede (*tawfīq*) y a la entrega confiada (*taslīm*). El poder llevado a efecto en la vida de cada uno es un camino que se recorre paso a paso, con ayuda; *Physicians* dice que en la situación de cada alma nada es un error, y aceptarlo es esa entrega. (Sulamī, en Böwering, pp. 357–358 y 362)
 
+- **Marte:** Con *al-Qādir* y *al-Qadīr*, con quienes comparte presencia, es el poder de Marte llevado a efecto.
 - **XX · El Juicio:** Es la unión de las dos voluntades, la divina y la humana, que obra la resurrección.
 
 ## al-Muqaddim
@@ -1389,6 +1405,8 @@ Tiene la misma complexión que su contrario, *al-Māniʿ*: dos letras de fuego, 
 
 La ط es en Sulamī la de la purificación (*ṭahāra*), y lo purificado es lo que puede recibir: el primer don, dice al-Tilimsānī, es la capacidad de recibir. La ي es la de Dios que educa, fortalece y ayuda (*yuʿīnuka*) a cumplir sus mandatos: los dones que siguen, uno tras otro. (Sulamī, en Böwering, pp. 361 y 364–365)
 
+- **Júpiter:** Es el don en Júpiter, el planeta de la generosidad y el otorgar: el primero de sus dones es la capacidad de recibir.
+
 ## al-Ḍārr
 
 *Al-Ḍārr*, el que Daña, es la única fuente de lo que se percibe como perjuicio: la incapacidad de aprovechar un don o una ocasión. Al-Tilimsānī lo atribuye a los grados del ser: quien está en un grado que no recibe el bien que desea sufre daño, y puede venir también de un exceso de misericordia.
@@ -1400,6 +1418,8 @@ La ط es en Sulamī la de la purificación (*ṭahāra*), y lo purificado es lo 
 Tres letras y tres elementos, sin agua: la ض de aire, la ا de fuego, la ر de tierra. Ninguno predomina. Para al-Tilimsānī el daño viene de estar en un grado que no recibe el bien que desea, y puede venir de un exceso de misericordia. El *Horologium* lo dice de las cualidades: en su medida, generan; en exceso, aniquilan.
 
 El deseo, que Sulamī pone en la ر, hace una cosa u otra según hacia dónde mira: por interés propio aleja de Dios; por el Paraíso trae su recompensa; por Dios hace de la persona un faro. Un mismo don daña o aprovecha según el grado de quien lo recibe, que es como al-Tilimsānī explica este Nombre. (Sulamī, en Böwering, p. 359)
+
+- **Saturno:** Es el daño que significa el maléfico mayor, devuelto a su único origen; en el *Šams* se graba en una tablilla de plomo en la primera hora del sábado.
 
 ## al-Nāfiʿ
 
@@ -1506,6 +1526,7 @@ Predomina la tierra, con la ر y la د que abren y cierran el Nombre, y *Physici
 
 Los estados místicos son ambiguos (*iškāl*), dice Sulamī al explicar la ش: sus comienzos se parecen a sus finales, y quien los vive no sabe en cuál está. Por eso hace falta el *muršid*, el maestro que guía, de la raíz de este Nombre, y la conciencia lúcida que *Physicians* le reconoce. (Sulamī, en Böwering, p. 360)
 
+- **Mercurio:** Es la recta guía de Mercurio, que une el saber exterior del Sol con el interior de la Luna; también tempera su exceso, la mentira y la veleidad.
 - **IX · El Ermitaño:** Da dirección y estilo al camino del Ermitaño.
 - **XVIII · La Luna:** Es la alianza de la intuición de la fe con la inteligencia.
 - **XXI · El Loco:** Corrige la locura sin más y la doble conciencia.
@@ -1759,6 +1780,8 @@ Comparte la raíz con *al-Šakūr*; donde aquel tiene la *wāw* de aire, este ti
 
 Comparte con *al-Šakūr* la ش de la gratitud (*šukr*) y la ر de ver la gracia de Dios (*ruʾyat al-faḍl*), donde empieza todo agradecimiento. Sulamī añade, en la ش, que nada puede devolvérsele a Dios con la gratitud. Cuando el que agradece es Dios, la cuenta se invierte: Él recompensa las obras del siervo, y la deuda queda del lado del que da. (Sulamī, en Böwering, pp. 359–360)
 
+- **Júpiter:** Con *al-Šakūr*, con quien comparte presencia, es la gratitud de Júpiter: la receptividad al influjo, como la de las esferas sometidas al movimiento circular.
+
 ## al-Fāṭir
 
 *Al-Fāṭir*, el Originador: «Originador de los cielos y de la tierra». Solo Ibn Barraŷān lo cuenta entre los Nombres. Significa el Creador, y también el que hiende y separa: «Los cielos y la tierra eran una masa compacta, y los separamos».
@@ -1796,6 +1819,8 @@ Los jueces veraces se apoyan en este Nombre, y el hadiz dice que de tres jueces 
 El juicio se pronuncia, y la palabra es del aire, que predomina con la ض y la ي: el decreto que se dice y se cumple. Al-Tilimsānī deriva este Nombre de *al-ʿAlīm* y de *al-Qāhir*, y de este último conserva las dos primeras letras, la ق de agua y la ا de fuego. *Al-Ḥakam*, el otro Juez, no tenía ninguna letra de aire.
 
 Al-Qāḍī es aquel cuyo decreto se cumple, y la ق con que empieza es en Sulamī la del cumplimiento (*qiyām*) de los mandatos de Dios. Es también la del tumulto de la resurrección (*qiyāma*), el día en que se juzga. La ض, la de guardar fielmente el depósito (*ḍamān*), recuerda lo que el hadiz de los tres jueces dice de este oficio: juzgar es una custodia. (Sulamī, en Böwering, pp. 361–362)
+
+- **Júpiter:** Con *al-Ḥakam*, es el juez en Júpiter, el planeta de los peritos en leyes: aquel cuyo decreto se cumple.
 
 ## al-Fāliq
 
@@ -1887,6 +1912,8 @@ Al-Tilimsānī sitúa uno de sus aspectos en la luz en que se formó el universo
 Comparte la raíz con *al-Ḥafīẓ*; donde aquel tiene la *yāʾ* de aire, este tiene una ا de fuego, y el fuego predomina con ella y la ف. Al-Tilimsānī sitúa uno de sus aspectos en la luz en que se formó el universo, que lo preserva todo, y el fuego es el elemento de la luz. Siguen abriendo y cerrando el Nombre la ح de tierra y la ظ de agua, las que retienen y recuerdan.
 
 La ظ final es, para uno de los sufíes que cita Sulamī, la llave de *al-Ẓāhir*, el Manifiesto. Al-Tilimsānī pone uno de los aspectos de este Nombre en la luz en que se formó el universo, en la que las formas muestran sus accidentes: la luz que hace manifiestas las cosas es la que las preserva. (Sulamī, en Böwering, p. 361)
+
+- **Júpiter:** Con *al-Ḥafīẓ*, de su raíz, es la preservación en Júpiter, el planeta del ángel custodio.
 
 ## al-Mudabbir
 
@@ -2017,6 +2044,8 @@ Tiene las tres letras de *al-Walī*, de su misma raíz, con la م delante, de fu
 
 El Nombre significa aquí el Auxiliador, el Vecino y el Señor, y los tres sentidos caben en la ي de Sulamī: es la de Dios que te ayuda (*yuʿīnuka*), la del que te acerca (*yudnīka*) a lo que esperas y la del que te educa (*yuʾaddibuka*). (Sulamī, en Böwering, pp. 364–365)
 
+- **Júpiter:** Con *al-Walī*, de su raíz, es el patrono en Júpiter: el auxiliador y el señor que protege a los suyos.
+
 ## al-Muzakkī
 
 *Al-Muzakkī*, el Purificador: «Dios purifica a quien quiere». Solo Ibn Barraŷān lo cuenta entre los Nombres, y una copia lee *al-Zakī*, el Alabado: «No os alabéis a vosotros mismos». Toda alabanza le pertenece a Él.
@@ -2117,6 +2146,7 @@ Tres letras de fuego, la ط, la ا y la ه, y la ر de tierra. El fuego purifica
 
 La purificación (*ṭahāra*), la palabra de este Nombre, es lo primero que Sulamī lee en la ط. Al-Abharī la extiende a la bondad de los corazones de los que aman (*ṭīb qulūb al-muḥibbīn*) ante su Amado. La ه, la del final de las alusiones, cuya realidad es Dios mismo, dice en qué consiste su pureza según al-Tilimsānī: en que no hay nada junto a Él. (Sulamī, en Böwering, pp. 361 y 364)
 
+- **Venus:** Con *al-Quddūs*, cuyo sentido comparte, es la pureza en Venus, el planeta de la limpieza y de los oficios puros.
 - **V · El Papa:** Es la pureza de la voluntad que llena el vacío de las llagas.
 - **XI · La Fuerza:** Es la virginidad, el alma de la naturaleza no caída.
 
@@ -2131,6 +2161,8 @@ Al-Tilimsānī dice que su conocimiento es su Esencia, y que el saber de todo el
 Es la forma intensiva de *al-ʿAlīm*; donde aquel tenía la *yāʾ* de aire, este tiene una ا de fuego, y quedan fuego y tierra igualados, todo seco. Al-Tilimsānī dice que todo lo que existe tiene un conocimiento esencial, y lo muestra en las propiedades de los minerales, de las plantas y de los animales: un saber que está en la forma misma de cada cosa, que es lo que lo seco conserva.
 
 Este Nombre es la forma intensiva de *al-ʿAlīm*, y Sulamī hace de la ع la llave de ese Nombre y la letra del conocimiento inmediato (*ʿilm*) que Dios tiene de todas las cosas. Sulamī pone en ella también las ciencias de las criaturas, con su fuente, y al-Tilimsānī dice lo mismo desde arriba: el saber de todo el que sabe es el saber de Dios en los grados donde se manifiesta. (Sulamī, en Böwering, p. 361)
+
+- **Júpiter:** Con *al-ʿAlīm* y *al-ʿĀlim*, con quienes comparte presencia, es la ciencia de Júpiter en su forma intensiva: el que conoce plenamente lo oculto.
 
 ## al-Gāfir
 
@@ -2199,34 +2231,6 @@ Fuego y aire, dos letras cada uno, y la ح de tierra. La prueba se hace al fuego
 
 Al-Tilimsānī cuenta que los maestros usan el sentido de este Nombre para probar la disposición de sus discípulos y saber por qué camino guiarlos. La ح es en Sulamī la de que los amigos de Dios son su prueba (*ḥuŷŷa*) para sus siervos, y quien es «la prueba» entre ellos es el guía de la amistad divina (*imām ahl al-wilāya*). La ت es la de la vigilancia (*tayaqquẓ*) de quien es examinado. (Sulamī, en Böwering, pp. 357–358)
 
-## Ḏū l-Ŷalāl
-
-*Ḏū l-Ŷalāl*, el Poseedor de la Majestad: «Solo permanece la faz de tu Señor, Dueño de la Majestad y la Honra». Los tres autores de referencia lo cuentan entre los Nombres. Significa el magnífico por su augustez y su poder abrumador.
-
-Al-Tilimsānī dice que equivale a un tercio de los sentidos de todos los Nombres, porque el reino de la majestad se opone al de la belleza, y a ambos les sigue el de la perfección. Conviene en el retiro a quien está vencido por la negligencia (al-Tilimsānī, §121).
-
-### Las letras
-
-Ocho letras, con el fuego y la tierra igualados, tres y tres, y una de aire y otra de agua. Están los cuatro elementos, y pesan más los secos: la majestad es el lado del rigor, el que delimita. Al-Tilimsānī dice que este Nombre vale un tercio de los sentidos de todos los Nombres, porque el reino de la majestad se opone al de la belleza, y a los dos les sigue el de la perfección.
-
-El versículo de este Nombre dice que todo pasa y solo permanece la faz de tu Señor. La ج es en Sulamī la de la máxima «da este mundo y el otro por Dios», y la de renunciar (*muŷāwaza*) a toda alegría en lo pasajero: la majestad vista por quien ya sabe qué es lo que permanece. (Sulamī, en Böwering, p. 358)
-
-- **Sol:** Es la primera mitad de *Ḏū l-Ŷalāl wa-l-Ikrām*, el Nombre que *Nomina Dei* da a la combustión y al *cazimi*: la Majestad que no puede mirarse de frente, que el *Kašf* hace corresponder a la incomparabilidad, la de *al-Bāṭin*.
-
-## Ḏū l-Ikrām
-
-*Ḏū l-Ikrām*, el Poseedor de la Munificencia, es la otra mitad del mismo versículo: «Dueño de la Majestad y la Honra». Honrar es conceder honor, y es más amplio que la generosidad.
-
-Si la honra se entiende como dignidad y nobleza, pertenece a *al-Jāliq*; si no, a *al-Razzāq*. Al-Tilimsānī dice que invocarlo en el retiro da intimidad y hace más lenta la apertura espiritual (al-Tilimsānī, §122).
-
-### Las letras
-
-Es la otra mitad del versículo, y en ella el fuego toma la delantera: cinco de sus nueve letras. Honrar es dar honor, y el fuego es lo que se comunica y calienta a quien se acerca, como la intimidad que, según al-Tilimsānī, da este Nombre en el retiro. Comparte con *al-Karīm* tres letras de la raíz, la ك, la ر y la م.
-
-Si la honra es dignidad y nobleza, dice al-Tilimsānī, pertenece a *al-Jāliq*, y la ك es en Sulamī la del mandato «¡Sé!» (*kun*): la dignidad se da con el ser. Invocar este Nombre en el retiro, añade, da intimidad, y la ا es para Ibn ʿAṭāʾ la de la intimidad (*ulfa*) de los místicos con Dios. (Sulamī, en Böwering, pp. 357 y 362)
-
-- **Sol:** Es la segunda mitad de *Ḏū l-Ŷalāl wa-l-Ikrām*, el Nombre de la combustión y el *cazimi*: la Generosidad que se deja ver como el sol en un mediodía despejado, que el *Kašf* hace corresponder a la similitud, la de *al-Ẓāhir*.
-
 ## al-Rāziq
 
 *Al-Rāziq*, el que Provee: «Dios es el mejor de los proveedores». Al-Bayhaqī e Ibn Barraŷān lo cuentan entre los Nombres. Al-Tilimsānī lo define en una palabra: el que da.
@@ -2238,6 +2242,8 @@ Es la forma simple de *al-Razzāq*, cuya forma intensiva dice la provisión cont
 Tiene las mismas letras que *al-Razzāq*, con la ا y la ز en otro orden, y la misma complexión: predomina el agua, con la ز y la ق. Es su forma simple, y al-Tilimsānī la define en una palabra: el que da. Lo que en *al-Razzāq* era la provisión continua y sobreabundante es aquí el solo gesto de dar, el agua que se reparte.
 
 Al-Tilimsānī lo define en una palabra: el que da. La ز es en Sulamī también la del desapego (*zuhd*), que empequeñece este mundo y el otro: quien sabe que el que da es Él no se aferra a lo dado. La ق, la del cumplimiento (*qiyām*) de sus mandatos, es lo que el siervo da a su vez. (Sulamī, en Böwering, pp. 359 y 362)
+
+- **Júpiter:** Con *al-Razzāq*, de su raíz, es la provisión del benéfico mayor: el que da.
 
 ## al-Ḏāriʾ
 
@@ -2281,6 +2287,8 @@ Tiene las mismas letras que *al-ʿAllām*, en otro orden: la ع y la ل de tierr
 
 Al-Tilimsānī recomienda este Nombre a los que empiezan el camino, porque mueve al examen de sí, y la ل es en Sulamī la del reproche (*malāma*) que los novicios se hacen porque saben que no cumplen del todo: lo que siente quien se sabe conocido por el Conocedor de lo oculto. La ع es también la del ojo (*ʿayn*): el que conoce es el que mira. (Sulamī, en Böwering, pp. 361–362)
 
+- **Júpiter:** Con *al-ʿAlīm* y *al-ʿAllām*, con quienes comparte presencia, es la ciencia de Júpiter en su forma simple: el que conoce lo oculto.
+
 ## al-Šadīd al-Baṭš
 
 *Al-Šadīd al-Baṭš*, el Severo en la Acometida: «El ataque de tu Señor es severo». Solo Ibn Barraŷān lo cuenta entre los Nombres.
@@ -2293,6 +2301,8 @@ Comparte la primera palabra con *al-Šadīd al-ʿAḏāb* y casi su complexión:
 
 La ط es, según al-Ḥallāj en Sulamī, la de las irrupciones imprevistas de Dios (*ṭawāliʿ al-ḥaqq*), que se apoderan del interior de sus amigos más selectos y los barren de todo lo que no es el Todopoderoso: la acometida de Dios vivida por dentro. Al-Tilimsānī emparienta este Nombre, de lejos, con *al-Raḥmān*. (Sulamī, en Böwering, p. 361)
 
+- **Marte:** Es la acometida severa, la del planeta de la guerra y de lo que sobreviene de repente.
+
 ## al-Māŷid
 
 *Al-Māŷid*, el Ilustre, no está en el Corán: viene de la lista de los Nombres que transmite al-Tirmiḏī. Comparte la raíz *m-ŷ-d*, la gloria y la nobleza, con *al-Maŷīd*. El *Kašf* lo traduce «el Ilustre, el Glorioso, el Honorable, el Excelso».
@@ -2304,3 +2314,162 @@ Se necesita de Él para recibir una eminencia general, sin especificar. Su reali
 Comparte la raíz con *al-Maŷīd*; donde aquel tiene la *yāʾ* de aire, este tiene una ا de fuego, y el fuego predomina. El *Kašf* hace de *al-Māŷid* la eminencia en conjunto, sin diferenciar, y de *al-Maŷīd* esa misma eminencia vista en detalle. En *al-Maŷīd* cada elemento tenía su letra; aquí una cualidad pasa delante de las demás y las reúne.
 
 Tustarī compara la naturaleza de la ا con la de la esfera, que ni sube ni baja, y la asocia con la vocal *a*, la más equilibrada: una letra sin dirección, como la estación muḥammadí con que Beneito relaciona este Nombre, la morada de la no morada, por encima de toda determinación. (Tustarī, en Garrido, p. 96)
+
+## al-Ḥayiyy
+
+*Al-Ḥayiyy*, el Pudoroso, viene de la tradición «que Dios es pudoroso»: en el hadiz de Salmān, el Señor es pudoroso y generoso, y siente pudor de devolver vacías las manos que el siervo alza hacia Él (Abū Dāwūd, n.º 1488). El Corán dice en cambio que Dios «no siente pudor de proponer como ejemplo cualquier cosa, aunque sea un mosquito», y de ahí concluye Ibn ʿArabī que el pudor tiene un ámbito propio.
+
+Por su pudor, el Día de la Resurrección Dios interroga a un anciano por sus faltas; el anciano las niega todas, Dios le da crédito y lo lleva al Paraíso, y explica: «sentí pudor de desmentir sus canas». El pudor procede de la fe, y Dios es *al-Muʾmin*; y como «el pudor no trae sino bien», el bien que aquí trae es cubrir al siervo, no deshonrarlo y perdonarlo. Al que tiene esta presencia se le llama ʿAbd al-Ḥayiyy al-Mustaḥyī (*Futūḥāt*, cap. 558, §48).
+
+### Las letras
+
+Tiene la raíz y las letras de *al-Ḥayy*, el Viviente, con la ي doblada: la ح de tierra y dos de aire, y predomina el aire. En *al-Ḥayy* la tierra y el aire estaban igualados; aquí pasa delante lo húmedo, que cede y se repliega ante lo que toca sin herirlo. El pudor es esa retirada: Dios deja de pedir cuentas al anciano antes que desmentirlo.
+
+La ح es en Sulamī la de la clemencia (*ḥilm*) y el perdón de Dios, y la del velo (*ḥiŷāb*): el pudor de Dios es un velo sobre las faltas del siervo, el que, dice Ibn ʿArabī, lo cubre y no lo deshonra. Las dos ي son la letra en que Dios educa al siervo (*yuʾaddibuka*) y lo acerca a lo que espera (*yudnīka*). (Sulamī, en Böwering, pp. 358 y 364–365)
+
+## al-Sajī
+
+*Al-Sajī*, el Dadivoso, da a la medida de lo que necesita quien recibe. Ibn ʿArabī lo distingue de las otras presencias del dar: el don no pide nada a cambio, la largueza se adelanta a la petición, la generosidad viene tras ella, y «la dadivosidad es una dádiva en la medida de la necesidad». Cada una tiene su Nombre divino salvo la preferencia por el otro, dar lo que uno mismo necesita: Dios es *Wahhāb*, *Karīm*, *Ŷawād* y *Sajī*, pero no se le llama *Muʾṯir*.
+
+Sin petición no hay dadivosidad, y la petición puede ser de palabra o de estado. Dios dio a cada cosa su creación, y en esa completud no se pide nada; lo que se pide es la perfección, un grado más, y la aptitud para él es ya una petición. El capítulo no cita ningún hadiz y la raíz no está en el Corán; el poema de la presencia dice que la dadivosidad es atributo de las criaturas y que solo se la atribuyó a Dios por los textos de la tradición (*Futūḥāt*, cap. 558, §49).
+
+### Las letras
+
+Tres letras de tres elementos: la س de agua, la خ de tierra y la ي de aire. Ninguno predomina; entre las cualidades, dos letras son frías y dos húmedas, y frío y húmedo es el agua, el elemento que le toca. El agua toma la forma del recipiente y llena lo que encuentra vacío, sin exceso ni defecto: así da el dadivoso, a la medida de la necesidad.
+
+La خ es en Sulamī la de recibir la parte que Dios ha dispuesto para cada uno (*al-ajḏ bi-ḥaẓẓika*) y contentarse con ella: la dádiva medida, vista desde quien la recibe. La س, la de la entrega (*istislām*), es la del que se pone en manos de Dios y pide con su estado, sin palabras. (Sulamī, en Böwering, pp. 358 y 360)
+
+## al-Ṭayyib
+
+*Al-Ṭayyib*, el Bueno: «Por la bondad de *al-Ṭayyib* se hicieron buenas las cosas», empieza el poema de su presencia. El hadiz dice que Dios es bueno y no acepta sino lo bueno (Muslim, n.º 1015); el capítulo no lo cita, y razona desde la aleya «y las buenas son para los buenos, y los buenos para las buenas».
+
+*Al-Ṭayyib* distingue lo malo de lo bueno y pone cada uno con su semejante: lo malo, amontonado, desciende sin cesar hacia el Infierno, y lo bueno asciende sin cesar hacia *ʿIlliyyūn*, y los dos buscan a su Señor, cada uno desde su dirección. Abū Yazīd, que no se restringía a ninguna, lo buscaba en las seis. Ibn ʿArabī cuenta a *al-Ṭayyib* entre los Nombres de restricción: el bueno busca a Dios en una dirección, la altura (*Futūḥāt*, cap. 558, §50).
+
+### Las letras
+
+Dos letras de aire, la ي y la ب, tras la ط de fuego: predomina el aire, y las tres son cálidas. Lo cálido sube, y en la presencia de este Nombre lo bueno asciende sin cesar mientras lo malo desciende. No hay en él ninguna letra fría, nada que se contraiga o pese.
+
+La ط es en Sulamī la de la purificación (*ṭahāra*) y, según al-Abharī, la de la bondad de los corazones de los amantes ante su Amado (*ṭīb qulūb al-muḥibbīn*), con una palabra de la raíz de este Nombre. La ب es la letra por la que (*bihi*) las cosas son traídas a la existencia: por Él, dice el poema, se hicieron buenas. (Sulamī, en Böwering, pp. 357 y 361)
+
+## al-Dahr
+
+*Al-Dahr*, el Tiempo: «No injuriéis a *al-Dahr*, pues Dios es Él mismo *al-Dahr*» (Muslim, n.º 2246). Con ese hadiz, dice Ibn ʿArabī, el Profeta hizo de *al-Dahr* la ipseidad de Dios. Los incrédulos que en el Corán dicen «y no nos hace perecer sino al-Dahr» acertaron en el Nombre y erraron en el sentido, porque con él querían decir el tiempo. *Physicians* lo trata fuera de los noventa y nueve, e Ibn Ḥazm ya lo contaba entre los Nombres.
+
+Para la mayoría, *al-Dahr* es lo que no tiene fin; para quien lo tiene por Dios, es a la vez la eternidad sin principio y la eternidad sin fin, y el presente entre ellas: un solo *dahr* que parece muchos tiempos. La noche y el día son sus servidores: se penetran y se cubren uno a otro, y de esa cópula nace el mundo (*Futūḥāt*, cap. 558, §52; *Nomina Dei*, cap. 11, §4.1, y Excurso, §V).
+
+### Las letras
+
+Dos letras de tierra, la د y la ر, a los lados de la ه de fuego: predomina la tierra, fría y seca como Saturno, el planeta del tiempo. La ه, la única cálida, queda entre las dos como el presente entre los dos extremos que Ibn ʿArabī da a *al-Dahr*, la eternidad sin principio y la eternidad sin fin.
+
+La د es en Sulamī la de la permanencia de Dios (*dawām*), que no tiene principio ni fin. La ه, según al-Jarrāz, alude a la ipseidad de Dios (*huwiyyat al-ḥaqq*), y el hadiz, dice Ibn ʿArabī, hizo de *al-Dahr* esa misma ipseidad. (Sulamī, en Böwering, pp. 358–359 y 364)
+
+- **Saturno:** Es el tiempo, el dominio de Saturno, dicho como Nombre de Dios: lo que el planeta mide al pasar es, en el hadiz, Dios mismo.
+
+## al-Ṣāḥib
+
+*Al-Ṣāḥib*, el Compañero, viene de la súplica del Profeta al salir de viaje: «Tú eres el Compañero en el viaje» (Muslim, n.º 1342). Ibn ʿArabī lo confirma con la aleya «Y Él está con vosotros dondequiera que estéis»: Dios es el Compañero en todo estado, con el siervo dondequiera que esté.
+
+El mundo no deja de viajar, de estado en estado, y Dios lo acompaña: «Cada día Él está en un asunto», y sus asuntos son los estados de los viajeros. El hombre es una posada: cada estado llega a él con un Nombre divino por compañero y se va pronto, y en cada aliento debe cinco derechos, al que llega, al que parte, a los compañeros de los dos y a Dios, su compañero inseparable. Dios acompaña a todos, pero solo al que contempla esa compañía se le exigen sus derechos (*Futūḥāt*, cap. 558, §53).
+
+### Las letras
+
+Dos letras de aire, la ص y la ب, con la ا de fuego y la ح de tierra entre ellas: predomina el aire. Lo húmedo se une a lo que toca y va con ello sin estorbarlo, como el Compañero va con el viajero de estado en estado.
+
+La ص es en Sulamī la de la firme creencia de estar cerca de Dios y contemplarlo. La ح es la del velo (*ḥiŷāb*) que lo oculta y que Él levanta para sus amigos: Dios acompaña a todas las criaturas, y la mayoría no ve esa compañía. (Sulamī, en Böwering, pp. 358 y 360–361)
+
+- **Luna:** Es el compañero en el viaje que la Luna significa: Dios acompaña al siervo dondequiera que esté.
+
+## al-Jalīfa
+
+*Al-Jalīfa*, el Lugarteniente, sale de la misma súplica que *al-Ṣāḥib*: el Profeta, al partir, llamó a Dios Compañero en el viaje «y el Lugarteniente entre la familia» (Muslim, n.º 1342). Es lugarteniente del que se va y compañero de los que se quedan. En el Corán la palabra solo se dice de Adán y de David.
+
+Ibn ʿArabī acota lo que cubre: lo que el viajero debe a su familia, el sustento, la guarda, la protección y el celo por ella, y Dios lo cumple mejor que él; lo que les da además viene de otras presencias, la del don o la de la generosidad. Quien sustituye mal a un ausente entre los suyos viola la inviolabilidad de *al-Jalīfa*. De esta presencia salen también los lugartenientes de la tierra, uno tras otro, porque no vale la autoridad de dos a la vez (*Futūḥāt*, cap. 558, §54).
+
+### Las letras
+
+Dos letras de tierra al principio, la خ y la ل, y dos de fuego al final, la ف y la ه, con la ي de aire en medio. Empatan, y deciden las cualidades: cuatro letras secas y tres cálidas, y cálido y seco es el fuego, el elemento que le toca. La tierra guarda y el fuego vela: la lugartenencia es, para Ibn ʿArabī, guarda, protección y celo.
+
+La ف es en Sulamī la de confiar a Dios todos los asuntos (*tafwīḍ*): lo que hace el viajero que deja a Dios como lugarteniente entre los suyos. La خ, la del temor (*jawf*) a la justicia de Dios, es la del que viola la inviolabilidad de *al-Jalīfa*, a quien Ibn ʿArabī deja entre la esperanza y el temor. (Sulamī, en Böwering, pp. 358 y 362)
+
+## al-Ŷamīl
+
+*Al-Ŷamīl*, el Bello: «En verdad, Dios es bello y ama la belleza», respondió el Profeta al que quería una sandalia y un vestido hermosos; lo recogió Muslim en el *Libro de la fe* (Muslim, n.º 91). Es el contrario de *al-Ŷalīl*, la belleza frente a la majestad. *Nomina Dei* recoge de Ibn ʿArabī que el amor divino dimana de dos Nombres: la Luz saca a las entidades de la oscuridad, y el Bello las enamora.
+
+Dios se amó a sí mismo, amó verse en otro y creó el mundo según la forma de su belleza: quien ama el mundo por su belleza solo ama a Dios. El adorno añadido a lo bello es «belleza sobre belleza», como «luz sobre luz», y por eso manda adornarse para Él en la oración. La belleza infunde temor reverencial, y en Dios ese lugar lo ocupa el pudor. El adorno del siervo es a veces su propia humildad e indigencia, y a veces los atributos de Dios: la generosidad, la clemencia, el perdón (*Futūḥāt*, cap. 558, §55; *Nomina Dei*, cap. 7, §4).
+
+### Las letras
+
+Comparte con *al-Ŷalīl*, su contrario, tres letras, la ج, la ي y la ل. Donde la majestad pone una segunda ل de tierra, la belleza pone la م de fuego, y queda un elemento por letra: la ج de agua, la م de fuego, la ي de aire y la ل de tierra. La majestad pesa y recoge; la belleza es proporción, y ninguna cualidad quita su parte a las demás. Por el sentido le toca el aire, lo que une: el Bello enamora.
+
+La ج es en Sulamī la del anhelo de estar cerca de Dios (*ŷiwār*) y la de renunciar a toda alegría en lo pasajero, y es una de las tres que comparte con *al-Ŷalīl*. La م es la de las gracias (*minan*) que Dios concede: el adorno con que el siervo se embellece, dice Ibn ʿArabī, le viene por la misericordia de Dios. (Sulamī, en Böwering, pp. 358 y 363)
+
+- **Venus:** Es la Belleza misma, lo que el amor de Venus adora; con *al-Nūr*, regente del Sol, reproduce el vínculo entre los dos astros: la Luz saca a la existencia y el Bello enamora.
+- **XXII · El Mundo:** En la corte de la carta es lo bello inseparable de lo bueno: el mundo como obra de arte divina.
+
+## al-Musaʿʿir
+
+*Al-Musaʿʿir*, el que Fija los Precios: cuando pidieron al Profeta que fijara los precios, respondió «Ciertamente, Dios es *al-Musaʿʿir*», y en el hadiz lo nombra junto al que contrae, al que extiende y al que provee (Abū Dāwūd, n.º 3451; Tirmiḏī, n.º 1314). Añadió que esperaba encontrarse con Dios sin que nadie tuviera una reclamación contra él.
+
+Su presencia rige los sustentos que se compran y se venden y fija la cuantía de sus precios, que solo Dios conoce: la equivalencia entre dos cosas por su valor no se puede verificar, y los precios cambian con los tiempos y con los estados de la gente. Al hombre le queda el acuerdo entre el vendedor y el comprador. Ibn ʿArabī lleva el Nombre a la aleya «En verdad, Dios ha comprado a los creyentes sus almas y sus bienes»: el precio es el Jardín, y el mercado, el campo de combate (*Futūḥāt*, cap. 558, §56).
+
+### Las letras
+
+Dos letras de tierra al final, la ع y la ر, tras la م de fuego y la س de agua: predomina la tierra. Es el elemento de lo que se pesa y se mide, la mercancía que se compra y se vende; lo seco da a cada cosa su término, como el precio a lo que se vende.
+
+La ع es en Sulamī la del conocimiento inmediato (*ʿilm*) que Dios tiene de todas las cosas: nadie conoce la medida de los precios, dice Ibn ʿArabī, sino Dios, y el Nombre informa de que Él es el conocedor de los precios. La س, la de la entrega (*istislām*), es la del creyente que vende a Dios su alma por el Jardín. (Sulamī, en Böwering, pp. 360–361)
+
+- **Mercurio:** Es el precio de las cosas en manos de Dios, en Mercurio, el planeta de los mercados y el comercio.
+
+## al-Aqrab
+
+*Al-Aqrab*, el Más Cercano, es el superlativo de *al-Qarīb*, y el Corán lo dice de Dios: está más cerca del hombre que su vena yugular (50:16). Ibn ʿArabī lo pone en la misma presencia que *al-Qarīb* y los distingue: es *al-Qarīb* porque desciende del Trono al cielo más bajo, y es más cercano porque está con nosotros dondequiera que estemos.
+
+Está más cerca que la vena yugular porque la vena forma parte de nosotros y Él es el vínculo mismo: «no hay vínculo sino por Él». La cercanía de la cercanía es el hadiz en que Dios se vuelve el oído, la vista y todas las facultades del siervo. Y como el hombre fue creado según su forma, es su semejante y, por eso, su contrario: está en el extremo de la proximidad y en el de la lejanía. El poema de la presencia la llama «la más alta de las presencias» (*Futūḥāt*, cap. 558, §57).
+
+### Las letras
+
+Tiene la raíz de *al-Qarīb*, la ق, la ر y la ب; donde aquel pone la *yāʾ* de aire, este pone delante la ا de fuego, y queda un elemento por letra: la ا de fuego, la ق de agua, la ر de tierra y la ب de aire. Por el sentido le toca el aire, el mismo elemento de *al-Qarīb*: lo que une, porque no hay vínculo sino por Él.
+
+La ا, que este Nombre pone delante de la raíz de la cercanía, es en Sulamī la letra erguida y separada de todas las demás, como Dios es uno sin asociado: lo más cercano está también aparte. Ibn ʿAṭāʾ la lee como la intimidad (*ulfa*) de los que conocen a Dios. (Sulamī, en Böwering, p. 357)
+
+- **Sol:** Con *al-Qarīb*, con quien comparte presencia, lleva al superlativo la cercanía de una luz que viene de lejos: Dios está más cerca del hombre que su vena yugular.
+
+## al-Fard
+
+*Al-Fard*, el Singular, comparte presencia con *al-Witr* y *al-Aḥad*, y al que la tiene se le llama ʿAbd al-Fard, ʿAbd al-Witr o ʿAbd al-Aḥad. El capítulo no cita ningún hadiz con este Nombre; en el Corán, *fard* es el hombre que llega solo ante Dios el Día de la Resurrección (19:95).
+
+Ibn ʿArabī lo distingue de *al-Aḥad* por la comunidad: todo singular es impar, alcance la magnitud que alcance, y la singularidad y la imparidad se comparten; en la unicidad no hay comunidad alguna. La unidad de lo múltiple es siempre singular o impar, nunca *aḥad*, y *al-Aḥad* tiene la autoridad para volver par al singular. El poema de la presencia habla de una singularidad «por su triplicación» (*Futūḥāt*, cap. 558, §60).
+
+### Las letras
+
+La misma complexión que *al-Aḥad*: una letra de fuego, la ف, y dos de tierra, la ر y la د, las tres secas; predomina la tierra, y los dos terminan en la د. Lo seco guarda su término y no se mezcla: el singular está aparte. Lo que separa a los dos Nombres, dice Ibn ʿArabī, es la comunidad, que el singular admite y el Único no.
+
+La ف es en Sulamī la de huir de Dios hacia Dios (*al-firār minhu ilayhi*) y la de liberar el alma (*fakk al-nafs*) de las cadenas de la naturaleza física al volverse a Dios. La د, la de la permanencia (*dawām*), es la que comparte con *al-Aḥad*. (Sulamī, en Böwering, pp. 358–359 y 362)
+
+- **Saturno:** Con *al-Aḥad* y *al-Witr*, es la unicidad de Saturno, el planeta del aislamiento: lo singular, sin par ni semejante.
+
+## al-Witr
+
+*Al-Witr*, el Impar: «Dios es impar y ama lo impar», dice el hadiz, que en Muslim cierra el de los noventa y nueve Nombres (Muslim, n.º 2677). El Profeta hacía impar la oración con una, tres, cinco, siete, nueve u once, y el Corán jura por lo par y lo impar (89:3).
+
+*Witr* es también, en la lengua, el que reclama venganza, e Ibn ʿArabī lo lee así: *al-Aḥad* se reservó la autoridad de volver par al singular, y *al-Fard* reclama su venganza por medio de *al-Witr*. En el hadiz de los noventa y nueve, el nueve hace impares los noventa y el uno se exceptúa de los cien; el impar se comparte, y el uno no. Cuando se disputó a Dios su divinidad, trajo a *al-Witr*, el vengador, para quedar solo con la unicidad de la Esencia (*Futūḥāt*, cap. 558, §60).
+
+### Las letras
+
+Dos letras de aire, la و y la ت, y la ر de tierra: predomina el aire. Lo húmedo se une a lo que toca, y la imparidad, dice Ibn ʿArabī, se comparte: tres, cinco o siete son impares, y el uno de *al-Aḥad* no admite compañía. Comparte la ر con *al-Fard*, el Singular, con quien tiene su presencia.
+
+La و es en Sulamī la de la unidad y la singularidad de Dios (*al-wāḥidiyya wa-l-waḥdāniyya*), y la ت, la de la verdadera profesión de su unicidad (*taṣḥīḥ al-tawḥīd*): dos letras de la confesión del uno en el Nombre del impar, que Dios trae, dice Ibn ʿArabī, para quedar solo con la unicidad de la Esencia. (Sulamī, en Böwering, pp. 357–358 y 364)
+
+- **Saturno:** Con *al-Aḥad* y *al-Fard*, es la unidad impar que Saturno confiesa: Dios es impar y ama lo impar.
+
+## al-Rafīq
+
+*Al-Rafīq*, el Amable, es para Ibn ʿArabī «hermano de *al-Ṣāḥib* en la significación»: el Nombre de la amabilidad (*rifq*) y de la compañía (*murāfaqa*). El hadiz dice que Dios es amable y ama la amabilidad (Muslim, n.º 2593), y las últimas palabras del Profeta, cuando se le dio a elegir al morir, fueron «*al-Rafīq* el Supremo».
+
+Dios era su compañero en este mundo y, al despuntar el alba, volvía a su Trono desde el cielo más bajo; el Profeta no quiso separarse de Él y partió con su partida. El hombre, creado en la necesidad y la impotencia, busca en quién apoyarse, y el apoyo verdadero es *al-Rafīq*, que está con nosotros dondequiera que estemos aunque estemos velados de Él: la muerte, que se llama encuentro con Dios, es contemplar al Compañero de quien estaban apartadas las miradas. En *al-Rafīq* están la intimidad, la misericordia y sus hermanas (*Futūḥāt*, cap. 558, §61).
+
+### Las letras
+
+Tiene las letras de *al-Rafīʿ*, el Sublime, salvo la última: donde aquel pone la *ʿayn* de tierra, este pone la ق de agua, y queda un elemento por letra: la ر de tierra, la ف de fuego, la ي de aire y la ق de agua. La amabilidad no fuerza ninguna cualidad. Por el sentido le toca el aire, el mismo elemento de *al-Ṣāḥib*, su hermano: lo que acompaña y une.
+
+La ي es en Sulamī la de Dios que fortalece al siervo y lo ayuda (*yuʿīnuka*) a cumplir sus mandatos: el apoyo que el hombre, creado en la impotencia, busca en *al-Rafīq*. La ق es la de los corazones que permanecen en su presencia (*qarār*): el Profeta, al morir, no quiso separarse de su Compañero. (Sulamī, en Böwering, pp. 362 y 364–365)

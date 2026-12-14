@@ -189,17 +189,17 @@ testigo_maneras = [{'real': real[k], 'media': round(sum(m[k] for m in maneras) /
 
 # las comprobaciones (las cifras de la fase 2, medir.txt, y el testigo de estimar.txt)
 todas = [l for x in raices for l in x['lec']]
-assert len(raices) == 912, len(raices)
-assert sum(l[3] == 'd' for l in todas) == 410 and sum(l[3] == 'e' for l in todas) == 2058
-assert sum(l[4] for l in todas if l[3] == 'd') == 45 and sum(l[4] for l in todas if l[3] == 'e') == 310
+assert len(raices) == 948, len(raices)
+assert sum(l[3] == 'd' for l in todas) == 453 and sum(l[3] == 'e' for l in todas) == 2081
+assert sum(l[4] for l in todas if l[3] == 'd') == 54 and sum(l[4] for l in todas if l[3] == 'e') == 304
 for x in raices:
     for i1, i2, i3, *_ in x['lec']:
         assert ''.join(G[i // L][i % L] for i in (i1, i2, i3)) == x['l'], x['r']
         assert len({i1, i2, i3}) == 3 and all(max(abs(a // L - b // L), abs(a % L - b % L)) == 1 for a, b in ((i1, i2), (i2, i3)))
-assert sum(any(l[3] == 'd' for l in x['lec']) for x in raices) == 912 - 638
-assert leibles(G) == 912 and (testigo['media'], testigo['mayores']) == (836, 2), testigo
-# las maneras 1 y 2 (las cifras de investigacion/raices_capa/: 1102 y 1411, que el azar no iguala)
-assert real == [912, 912 + sum(x['m'] == 1 for x in mas), 912 + len(mas)] == [912, 1102, 1411], real
+assert sum(any(l[3] == 'd' for l in x['lec']) for x in raices) == 296
+assert leibles(G) == 948 and (testigo['media'], testigo['mayores']) == (843, 0), testigo
+# las maneras 1 y 2 (con la principal de 166: 1132 y 1433; la 1, una barajada de 200 la iguala)
+assert real == [948, 948 + sum(x['m'] == 1 for x in mas), 948 + len(mas)] == [948, 1132, 1433], real
 for x in mas:
     vs = variantes(next(y for y in R if y['raiz'] == x['r']))
     for ix, tipo, recta, ns, voc in x['lec']:
@@ -207,7 +207,7 @@ for x in mas:
         assert len(set(ix)) == len(ix) and all(max(abs(a[0] - b[0]), abs(a[1] - b[1])) == 1 for a, b in zip(cam, cam[1:]))
         assert (x['m'] == 1) == (not voc) and all(G[cam[k][0]][cam[k][1]] in MATRES for k in voc)
         assert ''.join(G[r][c] for k, (r, c) in enumerate(cam) if k not in voc) in vs, x['r']
-assert [(t['media'], t['max'], t['mayores']) for t in testigo_maneras] == [(835.5, 920, 2), (1040.2, 1129, 2), (1339.1, 1398, 0)], testigo_maneras
+assert [(t['media'], t['max'], t['mayores']) for t in testigo_maneras] == [(843.0, 929, 0), (1051.4, 1135, 1), (1337.2, 1402, 0)], testigo_maneras
 
 with open(os.path.join(AQUI, 'raices.js'), 'w', encoding='utf-8') as f:
     f.write('const RAICES = ' + json.dumps({'lado': L, 'tablilla': G, 'raices': raices, 'mas': mas, 'total': len(R),

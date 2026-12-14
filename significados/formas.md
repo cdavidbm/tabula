@@ -42,14 +42,14 @@ El participio activo de la forma VIII del verbo, que mete una *t* tras la primer
 
 Las tres letras de la raíz con dos *a* breves. El Corpus Árabe Coránico da los tres como sustantivos; ni el Excurso de *Nomina Dei* ni las lecciones del sitio de estudio del Corán dicen nada propio de este molde.
 
-## ifʿāl · El maṣdar de la cuarta
+## afʿal · El grado más alto
 
-El *maṣdar* de la forma IV del verbo, regular como todos los de las formas derivadas: *islām*, la entrega, de *aslama* (lecciones del sitio de estudio del Corán, el nombre verbal). Aquí, *ikrām*, el honrar: los dos Nombres que lo llevan son compuestos con *Ḏū*, el poseedor de. El Corpus Árabe Coránico lo da como nombre verbal de la forma IV.
+El molde del comparativo y del superlativo. *Al-Aqrab*, el Más Cercano, es *qarīb*, cercano, llevado a su grado más alto; el Corpus Árabe Coránico da el lema *aqrab* diecinueve veces, entre ellas la aleya en que Dios dice estar más cerca del hombre que su vena yugular (50:16). *Al-Awwal*, el Primero, tiene el mismo molde, con la segunda radical fundida en la doble.
 
 ## otros · Moldes de un solo Nombre
 
-Doce moldes los lleva un solo Nombre de la lista. *Faʿlān*, el de *al-Raḥmān*, es para el Excurso de *Nomina Dei* el desbordamiento (§XII). *Mutafaʿʿil*, el de *al-Mutakabbir*, es el participio de la forma V, la II vuelta sobre uno mismo; *mutafāʿil*, el de *al-Mutaʿālī*, el de la VI, que suele decir lo mutuo; y las lecciones del sitio de estudio del Corán advierten que el matiz de la forma es una tendencia que no se traduce a ciegas. *Mufayʿil*, el de *al-Muhaymin*, es un participio con una *y* entre sus letras. Los demás, *afʿal*, *fiʿāl*, *faʿil*, *mafʿal*, *fuʿl*, *fayʿūl*, *fuʿʿūl* y *faʿāl*, los da el Corpus Árabe Coránico como sustantivos o adjetivos, y lo que dicen es lo de cada Nombre.
+Quince moldes los lleva un solo Nombre de la lista. *Faʿlān*, el de *al-Raḥmān*, es para el Excurso de *Nomina Dei* el desbordamiento (§XII). *Mutafaʿʿil*, el de *al-Mutakabbir*, es el participio de la forma V, la II vuelta sobre uno mismo; *mutafāʿil*, el de *al-Mutaʿālī*, el de la VI, que suele decir lo mutuo; y las lecciones del sitio de estudio del Corán advierten que el matiz de la forma es una tendencia que no se traduce a ciegas. *Mufayʿil*, el de *al-Muhaymin*, es un participio con una *y* entre sus letras. *Fayʿil*, el de *al-Ṭayyib*, es el de las raíces de segunda débil, con la *y* del molde fundida en la de la raíz, como en *sayyid*. *Ifʿāl*, el de *ikrām*, el honrar, en *Ḏū l-Ŷalāl wa-l-Ikrām*, es el *maṣdar* de la forma IV del verbo, regular como todos los de las formas derivadas: *islām*, la entrega, de *aslama* (lecciones del sitio de estudio del Corán, el nombre verbal). Los demás, *fiʿāl*, *faʿil*, *mafʿal*, *fuʿl*, *fayʿūl*, *fuʿʿūl*, *faʿāl*, *faʿīla* y *fiʿl*, los da el Corpus Árabe Coránico como sustantivos o adjetivos, y lo que dicen es lo de cada Nombre.
 
 ## sin · Sin molde
 
-*Allāh*, que el Corpus Árabe Coránico da como nombre propio, y los tres compuestos que no tienen raíz.
+*Allāh*, que el Corpus Árabe Coránico da como nombre propio, y los dos compuestos que no tienen raíz.

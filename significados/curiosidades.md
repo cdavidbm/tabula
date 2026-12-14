@@ -15,7 +15,7 @@ El Nombre de menor valor es *al-Aḥad*, el Único: <bdi lang="ar">ا ح د</bdi
 
 ## suma · Todos juntos
 
-Los valores de los 156 Nombres suman 61 290.
+Los valores de los 166 Nombres suman 63 280.
 
 ## uno · El Uno vale diecinueve
 
@@ -25,9 +25,9 @@ Los valores de los 156 Nombres suman 61 290.
 
 *Allāh* vale 66, y en toda la lista solo otro Nombre vale lo mismo: *al-Wakīl*, aquel a quien se confía todo asunto.
 
-## cuenta · Los que valen lo que la lista
+## cuenta · La lista vale lo que el Único
 
-La lista tiene 156 Nombres, y dos de ellos valen exactamente 156: *al-ʿAfuww*, el que Borra, y *al-Qayyūm*, el Subsistente. El que borra la falta y el que permanece a través de todo cambio llevan en su valor la cuenta entera. Y 156 es 12 por 13, el producto de dos números seguidos.
+La lista tiene 166 Nombres, y ninguno vale 166. Las cifras de 166 suman 13, el valor de *al-Aḥad*, el Único, que es el menor de la lista, con 13: la cuenta entera, despojada de sus decenas y centenas, vale lo que el Único.
 
 ## luz · La Luz, un cuadrado
 
@@ -35,7 +35,7 @@ De los 156 valores, uno solo es un cuadrado perfecto: el de *al-Nūr*, la Luz, q
 
 ## diecinueve · Los múltiplos de diecinueve
 
-Seis Nombres valen un múltiplo de diecinueve: *al-Wāḥid* (19), *al-Maŷīd* (57, tres veces 19), *al-Ŷāmiʿ* (114, seis veces), *al-Muqsiṭ* (209, once veces), *al-Mutaʿālī* (551, veintinueve veces) y *al-Mufḍil* (950, cincuenta veces).
+Siete Nombres valen un múltiplo de diecinueve: *al-Wāḥid* (19), *al-Maŷīd* (57, tres veces 19), *al-Ŷāmiʿ* (114, seis veces), *al-Dahr* y *al-Muqsiṭ* (209, once veces), *al-Mutaʿālī* (551, veintinueve veces) y *al-Mufḍil* (950, cincuenta veces).
 
 ## suras · El que Reúne y las suras
 
@@ -51,7 +51,7 @@ Seis parejas de Nombres se escriben con las mismas letras en otro orden, y por e
 
 ## dentro · Un Nombre dentro de otro
 
-Algunos Nombres están escritos, letra por letra, dentro de otros. *Al-Aḥad* está dentro de *al-Wāḥid*, y los dos dentro de *al-Ilāh al-Wāḥid*: el Único dentro del Uno, y el Uno dentro del Dios Único. *Al-ʿAlī*, el Altísimo, está dentro de *al-ʿAlīm*, el que Sabe; *al-Ganī*, el Rico, dentro de *al-Mugnī*, el que Enriquece; *al-Walī*, el Amigo, dentro de *al-Mawlā*, el Patrono; *al-Malik* dentro de *Mālik al-Mulk*, y *Ḏū l-Ŷalāl* dentro de *Ḏū l-Ŷalāl wa-l-Ikrām*.
+Algunos Nombres están escritos, letra por letra, dentro de otros. *Al-Aḥad* está dentro de *al-Wāḥid*, y los dos dentro de *al-Ilāh al-Wāḥid*: el Único dentro del Uno, y el Uno dentro del Dios Único. *Al-ʿAlī*, el Altísimo, está dentro de *al-ʿAlīm*, el que Sabe; *al-Ganī*, el Rico, dentro de *al-Mugnī*, el que Enriquece; *al-Walī*, el Amigo, dentro de *al-Mawlā*, el Patrono; *al-Malik* dentro de *Mālik al-Mulk*, y *al-Ḥayiyy*, el Pudoroso, dentro de *al-Muḥyī*, el que da la Vida: el pudor y la vida se escriben con las mismas tres letras, ح ي ي.
 
 ## dobles · El doble
 
@@ -63,7 +63,7 @@ Algunos Nombres están escritos, letra por letra, dentro de otros. *Al-Aḥad* e
 
 ## primos · Los primos
 
-Veintiún Nombres valen un número primo (21 de 156), el primero de ellos *al-Aḥad*, el Único, con 13. Y la lista entera se escribe con 673 letras, otro número primo.
+Veintitrés Nombres valen un número primo (23 de 166), el primero de ellos *al-Aḥad*, el Único, con 13. La lista entera se escribe con 699 letras, tres veces el primo 233.
 
 ## basmala · La basmala
 
@@ -77,30 +77,30 @@ En la primera casilla, la 1·1, arriba a la derecha, hay una <bdi lang="ar">ح</
 
 En la casilla del centro, la 10·10, hay una <bdi lang="ar">س</bdi>, y solo pasa por ella *al-Samīʿ*, el que Oye.
 
-## seis · Los dos nudos de seis
+## seis · Los nudos de siete y de seis
 
-Por dos casillas pasan seis Nombres. En la 11·9, una <bdi lang="ar">ن</bdi>: *al-Muʾmin*, *al-Muhaymin*, *al-Mannān*, *al-Ḥannān*, *al-Māniʿ* y *al-Matīn*, los que dan seguridad, custodian, dan, se enternecen, defienden y dan firmeza. En la 8·3: *al-Ḥakīm*, *al-Ḥamīd*, *al-Mubdiʾ*, *al-Muḥīṭ*, *al-Wakīl* y *al-Wālī*.
+Por una casilla pasan siete Nombres: la 7·4, una <bdi lang="ar">م</bdi>, con *al-Ḥakīm*, *al-Ḥalīm*, *al-Ḥamīd*, *al-Maŷīd*, *al-Muḥīṭ*, *al-Muḥyī* y *al-Muŷīb*. Por otras dos pasan seis. En la 12·11, una <bdi lang="ar">ن</bdi>: *al-Bāṭin*, *al-Ḥannān*, *al-Mannān*, *al-Matīn*, *al-Mugnī* y *al-Muḥsin*. En la 6·4, una <bdi lang="ar">ي</bdi> junto a la de siete: *al-Ḥasīb*, *al-Ḥayiyy*, *al-Muḥīṭ*, *al-Muḥyī*, *al-Muŷīb* y *al-Sajī*.
 
 ## mitad · La mitad de los pasos
 
-Los 156 Nombres dan 517 pasos de casilla en casilla, y 255 van a una vecina que ya tenía su letra: casi la mitad de los pasos son cruces. Por eso caben 673 letras en 361 casillas. La regla 3 manda buscar primero la letra ya escrita; solo 133 pasos siguen la dirección que da el valor de su letra, y 129 giran.
+Los 166 Nombres dan 533 pasos de casilla en casilla, y 268 van a una vecina que ya tenía su letra: algo más de la mitad de los pasos son cruces. Por eso caben 699 letras en 361 casillas. La regla 3 manda buscar primero la letra ya escrita; solo 135 pasos siguen la dirección que da el valor de su letra, y 130 giran.
 
 ## escritura · La flecha de la escritura
 
-De los 517 pasos, la flecha más frecuente es ←, 90 veces: la dirección en que se escribe el árabe, de derecha a izquierda. La que menos, ↖, 41.
+De los 533 pasos, la flecha más frecuente es ←, 88 veces: la dirección en que se escribe el árabe, de derecha a izquierda. La que menos, ↖, 43.
 
 ## solos · Los que no tocan a nadie
 
-Cinco Nombres recorren la tablilla sin compartir una sola casilla con otro: *al-Ganī*, el Rico; *al-Ḥayy*, el Viviente; *al-Karīm*, el Generoso; *al-Mursil*, el que Envía; y *al-Rafīʿ*, el Sublime. El Rico, que no necesita de nadie, va solo.
+Tres Nombres recorren la tablilla sin compartir una sola casilla con otro: *al-Ḥaqq*, la Verdad; *al-Mursil*, el que Envía; y *al-Rafīq*, el Amable. La Verdad se sostiene sola, y el que acompaña va sin compañía.
 
-## majestad · El que más toca
+## majestad · Los que más tocan
 
-*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, es el Nombre más largo de la lista, con 16 letras, y el que más Nombres toca: comparte casilla con 11. El segundo, *al-Mubdiʾ*, el que Inicia, toca a 10 con solo 4 letras.
+*Al-Ḥamīd*, el Alabado, y *al-Muŷīb*, el que Responde, son los Nombres que más tocan: cada uno comparte casilla con 12, con solo 4 letras. Los dos se cruzan en la 7·4, la casilla por la que más Nombres pasan: el que es alabado y el que responde a quien lo invoca.
 
 ## hadiz · Los que vienen del hadiz
 
-De los 156, 53 no salen tal cual en el Corán, y tres ni siquiera con otra palabra de su raíz dicha de Dios: *al-Jāfiḍ*, el que Rebaja; *al-Rašīd*, el que Encamina; y *al-Ṣabūr*, el Paciente. Vienen de la lista del hadiz. En el otro extremo, *al-Rabb*, el Señor, está tal cual en 856 aleyas, y la palabra *Allāh*, en 1821.
+De los 154 que tiene también el sitio de estudio del Corán (los otros doce son del capítulo 558 de las *Futūḥāt*), 52 no salen tal cual en el Corán, y tres ni siquiera con otra palabra de su raíz dicha de Dios: *al-Jāfiḍ*, el que Rebaja; *al-Rašīd*, el que Encamina; y *al-Ṣabūr*, el Paciente. Vienen de la lista del hadiz. En el otro extremo, *al-Rabb*, el Señor, está tal cual en 856 aleyas, y la palabra *Allāh*, en 1821.
 
 ## raices · El Corán en la tablilla
 
-Además de los Nombres, en la tablilla se leen, de casilla en casilla como en una sopa de letras, 912 de las 1608 raíces de tres letras del Corán. Si se leen como escriben sus palabras los Nombres (la letra doble con una sola, la hamza en su soporte), son 1102; y si se admite además una vocal larga entre los radicales, como en *raḥīm*, 1411, casi nueve de cada diez, que juntas suman el 93 % de las veces que aparece una raíz en el libro. Parecería que el Corán entero cupiera en 361 letras. La combinatoria lo explica casi todo: hay unos veinte mil caminos de tres casillas para poco más de mil seiscientas raíces, y 200 tablillas con las mismas letras barajadas leen, letra a letra, 836 de media; solo 2 llegan a 912. Con las tres maneras, la barajada que más lee se queda en 1398. Lo que sobra viene de que la tablilla está hecha de Nombres, que son palabras del Corán. <a href="../tablilla.html?t=raices">La capa de raíces</a> deja recorrerlas una por una.
+Además de los Nombres, en la tablilla se leen, de casilla en casilla como en una sopa de letras, 948 de las 1608 raíces de tres letras del Corán. Si se leen como escriben sus palabras los Nombres (la letra doble con una sola, la hamza en su soporte), son 1132; y si se admite además una vocal larga entre los radicales, como en *raḥīm*, 1433, casi nueve de cada diez, que juntas suman el 95 % de las veces que aparece una raíz en el libro. Parecería que el Corán entero cupiera en 361 letras. La combinatoria lo explica casi todo: hay unos veinte mil caminos de tres casillas para poco más de mil seiscientas raíces, y 200 tablillas con las mismas letras barajadas leen, letra a letra, 843 de media; ninguna llega a 948. Con las tres maneras, la barajada que más lee se queda en 1402. Lo que sobra viene de que la tablilla está hecha de Nombres, que son palabras del Corán. <a href="../tablilla.html?t=raices">La capa de raíces</a> deja recorrerlas una por una.

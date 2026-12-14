@@ -35,7 +35,7 @@ entrada: Una casilla por la que pasan seis Nombres no se parte en seis: cada uno
 ## 08
 
 gigante: ن
-entrada: La escuela de Ibn al-ʿArabī habla de las «presencias» (ḥaḍarāt) de los Nombres: los grados en que cada uno se hace presente.
+entrada: La escuela de Ibn ʿArabī habla de las «presencias» (ḥaḍarāt) de los Nombres, y el capítulo 558 de las Futūḥāt al-makkiyya es el libro de esas presencias: las recorre una por una, cien y una más.
 
 ## 09
 

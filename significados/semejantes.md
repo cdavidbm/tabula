@@ -57,6 +57,12 @@ Ninguno de los dos se apresura. *Al-Ḥalīm* no se apresura a castigar: al-Tili
 
 Tres Nombres de la cercanía. *Al-Walī* es el Amigo, el más cercano; al-Tilimsānī distingue grados en la *wilāya*: el auxilio, la tutela y, por encima, la amistad (TIL §14). *Al-Wālī* acentúa el lado protector de esa cercanía (PH n.º 76). *Al-Mawlā* es el Patrono: el que ayuda, el vecino y el señor, metáforas, dice al-Tilimsānī, pero bellas (TIL §97).
 
+## La cercanía
+
+*al-Qarīb* · *al-Aqrab*
+
+*Al-Qarīb* es el Cercano, y al-Tilimsānī dice que la puerta de su cercanía es la extinción y que su cercanía es también su distancia (TIL §26). *Al-Aqrab* es el superlativo, y comparte con él presencia en las *Futūḥāt*: Dios es *al-Qarīb* por su descenso desde el Trono hasta el cielo más bajo, y más cercano porque está con nosotros dondequiera que estemos, más cerca que la vena yugular (*Futūḥāt*, cap. 558, §57).
+
 ## La custodia
 
 *al-Ḥafīẓ* · *al-Ḥāfiẓ* · *al-Muhaymin* · *al-Wāqī* · *al-Māniʿ*
@@ -74,6 +80,12 @@ Tres Nombres de la cercanía. *Al-Walī* es el Amigo, el más cercano; al-Tilims
 *al-Aḥad* · *al-Wāḥid* · *al-Ilāh al-Wāḥid* · *al-Ṣamad*
 
 *Al-Aḥad* es la unicidad absoluta, sin segundo: su uno no se suma a sí mismo; *Physicians* lo llama el centro de un círculo sin circunferencia (PH n.º 66). *Al-Wāḥid* es el uno presente en lo múltiple, la singularidad de Dios reflejada en cada cosa (PH n.º 65). *Al-Ṣamad* es, para *Physicians*, la relación entre los dos: el círculo infinito que se extiende desde el punto (PH n.º 67). *Al-Ilāh al-Wāḥid* añade la adoración: es el único que merece ser adorado (TIL §23).
+
+## Lo singular y lo impar
+
+*al-Fard* · *al-Witr*
+
+Los dos comparten presencia con *al-Aḥad* en las *Futūḥāt*, y se distinguen de él por la comunidad: todo singular es impar, y la singularidad y la imparidad se comparten; en la unicidad no hay comunidad alguna. *Al-Fard* es el Singular. *Al-Witr*, el Impar, es también en la lengua el que reclama venganza: por él se venga *al-Fard* de *al-Aḥad*, que tiene la autoridad para volverlo par (*Futūḥāt*, cap. 558, §60).
 
 ## La creación
 
@@ -123,9 +135,9 @@ Tres Nombres de la cercanía. *Al-Walī* es el Amigo, el más cercano; al-Tilims
 
 ## La provisión
 
-*al-Razzāq* · *al-Rāziq* · *al-Muqīt*
+*al-Razzāq* · *al-Rāziq* · *al-Muqīt* · *al-Musaʿʿir*
 
-*Al-Razzāq*, en forma enfática, da a cada ser su sustento de cada día, y al-Tilimsānī lo hace depender de *al-Raḥmān* (TIL §117). *Al-Rāziq*, la forma simple, es el que da (TIL §136). *Al-Muqīt* sustenta con medida: su raíz es la de dar con regularidad la ración de grano que evita el hambre (PH n.º 39; TIL §55).
+*Al-Razzāq*, en forma enfática, da a cada ser su sustento de cada día, y al-Tilimsānī lo hace depender de *al-Raḥmān* (TIL §117). *Al-Rāziq*, la forma simple, es el que da (TIL §136). *Al-Muqīt* sustenta con medida: su raíz es la de dar con regularidad la ración de grano que evita el hambre (PH n.º 39; TIL §55). *Al-Musaʿʿir* fija el precio de los sustentos que se compran y se venden, una medida que solo Dios conoce (*Futūḥāt*, cap. 558, §56).
 
 ## El auxilio
 
@@ -147,9 +159,11 @@ Tres Nombres de la cercanía. *Al-Walī* es el Amigo, el más cercano; al-Tilims
 
 ## La generosidad y la nobleza
 
-*al-Karīm* · *al-Mukarrim* · *Ḏū l-Ikrām*
+*al-Karīm* · *al-Mukarrim* · *al-Sajī*
 
-*Al-Karīm* es la generosidad que no se agota, un arroyo que mana de un pozo sin fondo (PH n.º 42). *Al-Mukarrim* toma la misma raíz en otro sentido, advierte al-Tilimsānī: la nobleza de los hijos de Adán, creados a imagen de Dios (TIL §86). *Ḏū l-Ikrām* es el que honra, y honrar es más amplio que dar (TIL §122).
+*Al-Karīm* es la generosidad que no se agota, un arroyo que mana de un pozo sin fondo (PH n.º 42). *Al-Mukarrim* toma la misma raíz en otro sentido, advierte al-Tilimsānī: la nobleza de los hijos de Adán, creados a imagen de Dios (TIL §86).
+
+Ibn ʿArabī separa a *al-Karīm* de *al-Sajī* por la medida: la generosidad es «una dádiva tras una petición», y la dadivosidad, «una dádiva en la medida de la necesidad» (*Futūḥāt*, cap. 558, §49).
 
 ## El favor
 
@@ -165,9 +179,9 @@ Tres Nombres de la cercanía. *Al-Walī* es el Amigo, el más cercano; al-Tilims
 
 ## La majestad
 
-*Ḏū l-Ŷalāl* · *Ḏū l-Ŷalāl wa-l-Ikrām* · *al-Ŷalīl*
+*Ḏū l-Ŷalāl wa-l-Ikrām* · *al-Ŷalīl*
 
-*Physicians* explica la diferencia por la forma: el Nombre compuesto dice *ŷalāl* y no *ŷalīl* para aludir a la única fuente del poder (PH, cap. 18). *Al-Ŷalīl* es la majestad que se manifiesta en todas las cosas, y su contrario es la belleza (PH n.º 41). *Ḏū l-Ŷalāl* es el Poseedor de esa majestad (TIL §121), y *Ḏū l-Ŷalāl wa-l-Ikrām* une en un solo Nombre los dos rostros, la majestad y la honra (PH n.º 84).
+*Physicians* explica la diferencia por la forma: el Nombre compuesto dice *ŷalāl* y no *ŷalīl* para aludir a la única fuente del poder (PH, cap. 18). *Al-Ŷalīl* es la majestad que se manifiesta en todas las cosas, y su contrario es la belleza (PH n.º 41). *Ḏū l-Ŷalāl wa-l-Ikrām* une en un solo Nombre los dos rostros, la majestad y la honra (PH n.º 84).
 
 ## La severidad
 
@@ -195,9 +209,11 @@ Tres Nombres de la cercanía. *Al-Walī* es el Amigo, el más cercano; al-Tilims
 
 ## Lo que permanece
 
-*al-Bāqī* · *al-Wāriṯ*
+*al-Bāqī* · *al-Wāriṯ* · *al-Dahr*
 
 *Al-Bāqī* subsiste sin principio ni fin, y al-Tilimsānī lo identifica con el eón (TIL §90). *Al-Wāriṯ* hereda todo cuando todo pasa, y *Physicians* dice que conduce a un estado más perdurable, *ʿabqā* (PH, cap. 21).
+
+*Al-Dahr*, el Tiempo, es el eón mismo del hadiz: Ibn ʿArabī le da a la vez la eternidad sin principio y la eternidad sin fin, y el presente entre las dos (*Futūḥāt*, cap. 558, §52).
 
 ## El orden del tiempo
 
@@ -243,9 +259,9 @@ Al-Tilimsānī distingue a *al-Wahhāb* de *al-Muʿṭī*: el primero es el don 
 
 ## La bondad
 
-*al-Barr* · *al-Muḥsin*
+*al-Barr* · *al-Muḥsin* · *al-Ṭayyib*
 
-*Al-Barr* es el amor incondicional, sin distinción entre lo interior y lo exterior, dulce de parte a parte (PH n.º 78). *Al-Muḥsin* es la benevolencia sin límite: todo bien es creación suya, y todo daño aparente encierra una gracia (TIL §105).
+*Al-Barr* es el amor incondicional, sin distinción entre lo interior y lo exterior, dulce de parte a parte (PH n.º 78). *Al-Muḥsin* es la benevolencia sin límite: todo bien es creación suya, y todo daño aparente encierra una gracia (TIL §105). *Al-Ṭayyib* es el Bueno: «Por la bondad de *al-Ṭayyib* se hicieron buenas las cosas», y en sus Nombres no hay mal alguno (*Futūḥāt*, cap. 558, §50).
 
 ## La gloria que se da
 
@@ -270,3 +286,9 @@ Al-Tilimsānī distingue a *al-Wahhāb* de *al-Muʿṭī*: el primero es el don 
 *al-Muḥīṭ* · *al-Wāsiʿ*
 
 *Al-Muḥīṭ* rodea todas las cosas (TIL §6). *Al-Wāsiʿ* es la presencia que lo abarca todo sin contener ni estrechar, y al-Tilimsānī lo tiene por el Nombre que más se ajusta al nivel humano (TIL §16).
+
+## La compañía
+
+*al-Ṣāḥib* · *al-Jalīfa* · *al-Rafīq*
+
+*Al-Ṣāḥib* y *al-Jalīfa* salen de la misma súplica del viaje: Dios es el Compañero del viajero y el Lugarteniente entre su familia, lugarteniente del que se va y compañero de los que se quedan (*Futūḥāt*, cap. 558, §§53–54). *Al-Rafīq* es «hermano de *al-Ṣāḥib* en la significación», el Nombre de la amabilidad y la compañía, y el que dijo el Profeta al morir: «*al-Rafīq* el Supremo» (*Futūḥāt*, cap. 558, §61).

@@ -188,13 +188,15 @@ def lamina_viva(nombre):
     if nombre in ('lamina_todos', 'lamina_nudos'):
         return {'tipo': nombre[7:]}, {'principal'}
     if nombre == 'lamina_elemental':
+        if 'elemental' not in T:   # shortcut: sin la elemental de 166 (generar.py), su lámina va como la imagen del PDF
+            return None
         return {'tipo': 'elemental'}, {'elemental'}
     if nombre == 'lamina_trazado':   # al-Muhaymin con el número de cada letra; al-Mannān, que comparte sus dos últimas, a trazos
         return {'tipo': 'trazado', 'n': nombre_de('principal', 'al-Muhaymin')['n'], 'otro': nombre_de('principal', 'al-Mannān')['n']}, {'principal'}
     if nombre == 'lamina_parejas':   # las doce parejas (build/lecturas.json), con su distancia
         L_ = json.load(open(os.path.join(PROY, 'build', 'lecturas.json'), encoding='utf-8'))
         pares = [[q['a'], q['b'], q['dist']] for q in L_['parejas']['lista']]
-        assert len(pares) == 12 and all(str(n) in datos_tablilla('principal')['nombres'] for p in pares for n in p[:2])
+        assert len(pares) == 13 and all(str(n) in datos_tablilla('principal')['nombres'] for p in pares for n in p[:2])
         return {'tipo': 'parejas', 'pares': pares}, {'principal'}
     if nombre == 'lamina_sellos':   # por familias; dentro, los semejantes juntos y al final los únicos (como dibujar.py)
         fam = [[f, [n for g in P['grupos'] if g['familia'] == f for n in g['nombres']] +
@@ -213,6 +215,8 @@ def laminas(h, n_lam, usadas):
     """Las figuras del libro (../diagramas/X.png) → la lámina viva (lamina_viva), o, si no la tiene, el SVG del PDF en línea."""
     def fig(m):
         nombre = m[1]
+        if nombre == 'lamina_elemental' and 'elemental' not in T:   # shortcut: la elemental de 156 ya no vale; vuelve con la de 166
+            return ''
         viva = lamina_viva(nombre)
         if viva:
             d, tabs = viva
@@ -277,6 +281,10 @@ def escena(m, pag, texto_plano, usadas):
                 f'</footer></blockquote></section>')
     if not ps:
         raise SystemExit(f'libro: {donde}: sin párrafos')
+    # shortcut: la elemental aún no se ha rehecho con la lista de 166 (generar.py la deja fuera); sus escenas van como texto
+    if 'elemental' not in T and 'elemental' in (a.get('tablilla', ''), *grupos_de(a.get('ids', ''))):
+        print(f'AVISO libro: {donde}: sin la tablilla elemental, va como texto')
+        return cuerpo
     tab = a.get('tablilla', 'principal')
     if tab not in T:
         raise SystemExit(f'libro: {donde}: no hay tablilla «{tab}»')
@@ -556,7 +564,7 @@ def fichas():
         if t.get('awrad'):
             h += '<h4>En los <i>Awrād</i> de Ibn ʿArabī</h4><p class="rel">' + ' · '.join(tit for _, tit in t['awrad']) + '</p>'
         out[x['tr']] = {'c': x['camino'], 'k': x['color'], 'h': h}
-    assert len(out) == 156 and all(v['h'] for v in out.values())
+    assert len(out) == len(PRINCIPAL) and all(v['h'] for v in out.values())
     return out
 
 

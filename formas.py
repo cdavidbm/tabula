@@ -29,9 +29,11 @@ SUPERFICIE = {
     'aʿal': 'faʿal',       # aḥad (al-Aḥad)
     'iʿāl': 'fiʿāl',       # ilāh (al-Ilāh al-Wāḥid)
     'aʿʿal': 'afʿal',      # awwal, el comparativo afʿal, con la segunda fundida en la doble (al-Awwal)
+    'faʿʿil': 'fayʿil',    # la segunda débil, asimilada a la y del molde: ṭayyib, como sayyid y mayyit (al-Ṭayyib)
 }
 CONOCIDOS = {'fāʿil', 'faʿīl', 'faʿʿāl', 'faʿūl', 'faʿlān', 'faʿl', 'faʿal', 'faʿil', 'fuʿl', 'fiʿāl', 'faʿāl', 'fuʿʿūl',
-             'fayʿūl', 'afʿal', 'mafʿal', 'ifʿāl', 'mufʿil', 'mufaʿʿil', 'muftaʿil', 'mutafaʿʿil', 'mutafāʿil', 'mufayʿil'}
+             'fayʿūl', 'afʿal', 'mafʿal', 'ifʿāl', 'mufʿil', 'mufaʿʿil', 'muftaʿil', 'mutafaʿʿil', 'mutafāʿil', 'mufayʿil',
+             'fayʿil', 'faʿīla', 'fiʿl'}
 ESPECIALES = {'al-Muhaymin': 'mufayʿil'}   # la h por la hamza de ʾ-m-n (Apéndice G); con h-m-n (el sitio), el mismo molde
 
 
@@ -77,7 +79,8 @@ if __name__ == '__main__':
     PRUEBA = {('al-Raḥīm', 'ر ح م'): 'faʿīl', ('al-Gaffār', 'غ ف ر'): 'faʿʿāl', ('al-Wālī', 'و ل ي'): 'fāʿil',
               ('al-Walī', 'و ل ي'): 'faʿīl', ('al-Mugnī', 'غ ن ي'): 'mufʿil', ('al-Mubīn', 'ب ي ن'): 'mufʿil',
               ('al-Qayyūm', 'ق و م'): 'fayʿūl', ('al-Nūr', 'ن و ر'): 'fuʿl', ('al-ʿAfuww', 'ع ف و'): 'faʿūl',
-              ('al-Muʿizz', 'ع ز ز'): 'mufʿil', ('al-Mutaʿālī', 'ع ل و'): 'mutafāʿil', ('al-Ḥayy', 'ح ي ي'): 'faʿl',
+              ('al-Muʿizz', 'ع ز ز'): 'mufʿil', ('al-Ṭayyib', 'ط ي ب'): 'fayʿil', ('al-Aqrab', 'ق ر ب'): 'afʿal',
+              ('al-Jalīfa', 'خ ل ف'): 'faʿīla', ('al-Witr', 'و ت ر'): 'fiʿl', ('al-Sajī', 'س خ و'): 'faʿīl', ('al-Ḥayiyy', 'ح ي ي'): 'faʿīl', ('al-Mutaʿālī', 'ع ل و'): 'mutafāʿil', ('al-Ḥayy', 'ح ي ي'): 'faʿl',
               ('al-Rabb', 'ر ب ب'): 'faʿl', ('al-Mawlā', 'و ل ي'): 'mafʿal', ('al-Ājir', 'أ خ ر'): 'fāʿil',
               ('al-Aḥad', 'أ ح د'): 'faʿal', ('al-Quddūs', 'ق د س'): 'fuʿʿūl', ('Ḏū l-Ŷalāl wa-l-Ikrām', 'ك ر م'): 'ifʿāl',
               ('al-Muhaymin', 'أ م ن'): 'mufayʿil', ('Allāh', 'أ ل ه'): None, ('al-Ḥannān', 'ح ن ن'): 'faʿʿāl',

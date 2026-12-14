@@ -14,16 +14,18 @@ const APARTADOS = [['letras', 'Las letras'], ['nombres', 'Los Nombres en la tabl
 // en la principal, las lecturas acaban con cinco agrupaciones de los Nombres que hace lista.py (lista.js); se leen solo aquí,
 // no en nombres.html:
 // por el valor, por el número de letras, los semejantes y las familias de Physicians, cada grupo con sus Nombres
-if (ID === 'principal' && typeof LISTA !== 'undefined') {
+if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // la principal y la de los 99, con solo sus Nombres
+  const suyos = new Set(TABULA.nombres.map(x => x.n));
   const titulos = {valor: 'Por el valor', letras_n: 'Por el número de letras', semejantes: 'Los semejantes',
                    familias: 'Las familias de <i>Physicians</i>', elemento: 'Por el elemento', raiz: 'Por la raíz',
                    forma: 'Por la forma'};
   for (const id of Object.keys(titulos)) {
     const sis = LISTA.sistemas.find(s => s.id === id);
     if (!sis) continue;
+    const grupos = sis.grupos.map(g => ({...g, nombres: g.nombres.filter(m => suyos.has(m.n))})).filter(g => g.nombres.length);
     TABULA.lecturas.push({titulo: titulos[id], grupo: 'lista',
       texto: sis.nota,
-      items: sis.grupos.map(g => ({titulo: g.titulo, ns: g.nombres.map(m => m.n),
+      items: grupos.map(g => ({titulo: g.titulo, ns: g.nombres.map(m => m.n),
         nota: `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`,
         // los del elemento, con el enlace a su tablilla, donde están trazados juntos
         largo: g.texto || (id === 'elemento' && TABLILLAS[g.titulo.toLowerCase()] ? `<p><a class="enlace" href="?t=` +
@@ -389,7 +391,7 @@ document.querySelector('[data-modo=lecturas]').hidden = !TABULA.lecturas;
     ['Los 99', [['noventa']]],
     ['El cielo', ['saturno', 'jupiter', 'marte', 'sol', 'venus', 'mercurio', 'luna'].map(k => [k])],
     ['Los elementos', [['fuego'], ['aire'], ['agua'], ['tierra'], ['elemental']]],
-  ];
+  ].map(([f, ks]) => [f, ks.filter(([k]) => k === 'raices' || TABLILLAS[k])]);   // solo las que generar.py trae
   const actual = CAPA_RAICES ? 'raices' : ID;
   const url = k => k === 'principal' ? '?' : `?t=${k}`;
   const corto = (k, r) => r || TABLILLAS[k].corto;

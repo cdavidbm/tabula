@@ -22,6 +22,7 @@ Para *Physicians*, todas las cualidades divinas nacieron del amor, y en ese sent
 - *al-Mannān*: el que da el bien por pura gracia, sin que se le deba (TIL §84).
 - *al-Muḥsin*: el Benevolente, cuya benevolencia no tiene límite: hasta el daño aparente encierra una gracia sutil (TIL §105).
 - *al-Rabb*: el Señor que cría y cuida; al-Tilimsānī lo deriva de una palabra que significa hacer sano y lo acerca a la crianza, *tarbiya* (TIL §3).
+- *al-Rafīq*: el Amable; Ibn ʿArabī pone en él «la intimidad, la misericordia y sus hermanas» (*Futūḥāt*, cap. 558, §61).
 
 ## 7 · Las cualidades opuestas de Allah
 
@@ -59,6 +60,7 @@ Cuatro emanaciones del perdón, que *Physicians* lee como remedio para el odio a
 - PH *al-ʿAzīz*
 - PH *al-Muntaqim*
 - *al-Gāfir*: el que cubre, el tercer Nombre de la raíz del perdón: *gafr* es una cubierta (TIL §112).
+- *al-Ḥayiyy*: el Pudoroso; por su pudor cubre al siervo, no lo deshonra y le perdona su culpa (*Futūḥāt*, cap. 558, §48).
 
 ## 9 · Modalidades de la omnipotencia
 
@@ -76,7 +78,6 @@ Los Nombres del poder y la fuerza. Todos podrían traducirse por «omnipotencia�
 - *al-Muqaddir*: el que lo determinó todo con precisión, de la misma raíz del poder que *al-Qādir* (TIL §102).
 - *al-Qāhir*: el que domina sobre sus siervos, de la raíz de *al-Qahhār* (TIL §60).
 - *al-Faʿʿāl*: el que hace plenamente lo que quiere (TIL §76).
-- *Ḏū l-Ŷalāl*: el Poseedor de la Majestad, la mitad del Nombre compuesto que esta familia ya tiene (TIL §121).
 - *al-Ŷalīl*: el Majestuoso, para *Physicians* «el poder y la fuerza divina omnipotente» que se manifiesta en todo (PH n.º 41).
 - *al-Šadīd al-ʿAḏāb*: el Severo en el Castigo; la severidad es la plenitud de la fuerza (TIL §24).
 - *al-Šadīd al-Baṭš*: el Severo en la Acometida; al-Tilimsānī le hace depender todos los Nombres de la venganza (TIL §141).
@@ -98,6 +99,8 @@ Los Nombres de la omnipresencia: sendas complementarias para realizar la presenc
 - *al-Rafīʿ*: el Sublime, de la altura de *al-ʿAlī* y *al-Mutaʿālī* (TIL §114).
 - *Ḏū l-ʿArš*: el Señor del Trono (TIL §115).
 - *al-Mawlā*: el Patrono, de la raíz de *al-Walī*; al-Tilimsānī lo explica como el que ayuda, el vecino y el señor (TIL §97).
+- *al-Ṣāḥib*: el Compañero, con el siervo en todo estado: «Y Él está con vosotros dondequiera que estéis» (*Futūḥāt*, cap. 558, §53).
+- *al-Aqrab*: el Más Cercano, más cerca que la vena yugular porque está con nosotros dondequiera que estemos (*Futūḥāt*, cap. 558, §57).
 
 ## 11 · La matriz de la protección divina
 
@@ -120,6 +123,7 @@ La protección divina como una matriz: en su centro está *al-Muhaymin*, que con
 - *al-Mugīṯ*: el que socorre; nadie le pide socorro sin recibirlo (TIL §68).
 - *al-Mawlā*: el Patrono, que libra de la angustia al que lo invoca (TIL §97).
 - *al-Salām*: la Paz; Beneito lo traduce también por la Salvación y la Salud (*Kašf* n.º 6; TIL §128).
+- *al-Jalīfa*: el Lugarteniente, que queda en lugar del viajero con los suyos: el sustento, la guarda, la protección y el celo por ellos (*Futūḥāt*, cap. 558, §54).
 
 ## 12 · El secreto del éxtasis
 
@@ -187,9 +191,11 @@ Los Nombres del tiempo y de la eternidad, que hablan de varias clases de eternid
 - PH *al-Ṣamad*
 - PH *al-Aḥad*
 - PH *al-Bāqī*
+- PH *al-Dahr*
 - *al-Wāḥid*: el Uno presente en lo múltiple; *Physicians* recomienda invocarlo con *al-Aḥad* en este mismo capítulo (PH n.º 65; cap. 15).
 - *al-Ilāh al-Wāḥid*: el Dios Único, que contiene letra por letra a *al-Wāḥid* (TIL §23).
-- fuera: *al-Dahr*
+- *al-Fard*: el Singular; Ibn ʿArabī lo distingue de *al-Aḥad*: la singularidad se comparte y la unicidad no (*Futūḥāt*, cap. 558, §60).
+- *al-Witr*: el Impar, de la misma presencia que *al-Fard* y *al-Aḥad*: «Dios es impar y ama lo impar» (*Futūḥāt*, cap. 558, §60).
 - fuera: *al-Azalī*
 - fuera: *al-Abadī*
 - fuera: *al-Dāʾim*
@@ -213,11 +219,11 @@ La abundancia divina aplicada a toda la gama de las condiciones humanas: la gene
 - PH *al-Muŷīb*
 - PH *al-Maŷīd*
 - PH *al-Ŷalīl*
-- *Ḏū l-Ikrām*: el Poseedor de la Munificencia, la otra mitad del Nombre compuesto (TIL §122).
+- PH *al-Ŷamīl*
 - *Ḏū l-Faḍl*: el Dueño del Favor, magníficamente generoso (TIL §13).
 - *al-Mufḍil*: el que favorece (TIL §11).
+- *al-Sajī*: el Dadivoso, que da a la medida de la necesidad; Ibn ʿArabī lo nombra con *al-Karīm* entre los Nombres de la dádiva (*Futūḥāt*, cap. 558, §49).
 - *al-Māŷid*: el Ilustre, al que *Physicians* cambió por *al-Muʿṭī* en su lista (*Nomina Dei*, Excurso, §VIII); su glosa lo acerca a *al-Maŷīd*.
-- fuera: *al-Ŷamīl*
 
 ## 19 · Completar la familia de la abundancia divina
 
@@ -233,6 +239,7 @@ La abundancia mirada en su totalidad, como clave para quienes padecen el sentimi
 - *Ḏū l-Ṭawl*: el Poseedor de la Gracia, la abundancia que Dios concede a quien quiere (TIL §113).
 - *al-Muzakkī*: el que purifica y acrecienta, de la palabra *zakāh* (TIL §98).
 - *al-Wafī*: el que cumple a cada uno lo que le corresponde (TIL §99).
+- *al-Musaʿʿir*: el que Fija los Precios; su presencia rige los sustentos que se compran y se venden (*Futūḥāt*, cap. 558, §56).
 
 ## 20 · En busca de la sabiduría
 
@@ -275,6 +282,7 @@ Dos Nombres que dicen cómo el conocimiento parcial llega a la unidad: una metod
 - *al-Ṣādiq*: el Veraz, cuya veracidad lo penetra todo (TIL §56).
 - *al-Qāḍī*: el Juez, que juzga según la verdad (TIL §62).
 - *al-Mudabbir*: el que dispone el mandato y distingue los signos (TIL §79).
+- *al-Ṭayyib*: el Bueno, que distingue lo malo de lo bueno y pone cada uno con su semejante (*Futūḥāt*, cap. 558, §50).
 
 ## 24 · Los Nombres de la guía
 
