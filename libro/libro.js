@@ -587,12 +587,6 @@ const VIVAS = {
     fig.svg.classList.add('sin-letras');
     caja.appendChild(fig.svg);
   },
-  elemental(caja) {   // las cuatro piezas, teñidas; solo las letras
-    const fig = dibujar('elemental', {tinte: true});
-    fig.svg.classList.add('solo-letras');
-    caja.appendChild(fig.svg);
-    caja.insertAdjacentHTML('beforeend', leyenda(['fuego', 'aire', 'agua', 'tierra'].map(e => `<span><i class="sw t-${e}"></i>${e}</span>`)));
-  },
   nudos(caja) {   // cada casilla compartida, más intensa cuantos más Nombres pasan; en las de cuatro o más, el número
     const fig = dibujar('principal'), cuenta = {};
     fig.svg.classList.add('solo-letras');

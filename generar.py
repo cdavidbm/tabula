@@ -1,11 +1,10 @@
-# Datos de la visualización (tablilla.html): lee ../build/tabula.json (la principal), ../build/noventa.json (la de los 99 de
-# la tradición), ../build/septenario.json (las siete
-# planetarias) y ../build/elementos.json (las cuatro de los elementos). Da a cada Nombre un color de modo que dos Nombres
+# Datos de la visualización (tablilla.html): lee ../build/tabula.json (la principal) y ../build/noventa.json (la de los 99
+# de la tradición). Da a cada Nombre un color de modo que dos Nombres
 # que comparten casilla nunca coincidan y dos que se tocan (casillas vecinas) coincidan lo menos posible, le añade lo que
 # se lee en él (sello, ecos, contrario, planeta, cartas) y arma las «lecturas» de la principal. Escribe datos.js:
 # TABLILLAS, cada una con sus caminos y sus textos, y TEXTOS, lo que se lee de cada Nombre (una vez) y en qué tablillas
 # está. Cada Nombre lleva su número (nombres.numero, el orden alfabético); las parejas de Physicians se dicen por su número
-# en la lista (`lista`). Uso: python3 generar.py (tras scripts/tabula.py, septenario.py y elementos.py).
+# en la lista (`lista`). Uso: python3 generar.py (tras scripts/tabula.py y noventa.py).
 import glob, itertools, json, os, random, re, sys, unicodedata
 from collections import Counter, defaultdict
 
@@ -879,124 +878,21 @@ def lecturas_de(T, info):
 
 
 TABLILLAS['noventa']['lecturas'] = lecturas_de(TABLILLAS['noventa'], NOV)
-SEPT = json.load(open(os.path.join(BUILD, 'septenario.json'), encoding='utf-8'))['tablillas']
-for t in SEPT:
-    L, n = t['lado'], t['nombre']
-    ns, grupos = caminos_de(t['nombres'], t['tablilla'])
-    assert len({tuple(p) for x in ns for p in x['camino']}) + len(t['relleno']) == L * L
-    de_, a_ = {'Sol': ('del Sol', 'al Sol'), 'Luna': ('de la Luna', 'a la Luna')}.get(n, (f'de {n}', f'a {n}'))
-    k, r, num, le = L // t['numero'], len(t['relleno']), t['numero'], t['letra']
-    TABLILLAS[t['id']] = {
-        'lado': L, 'basmala': [], 'tablilla': t['tablilla'], 'alfabeto': t['relleno'], 'sombra': [p for p, _ in t['relleno']],
-        'reticula': k if k > 1 else 0,
-        'nombres': ns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': grupos, 'clave': n,
-        'corto': f"{t['simbolo']} {n}", 'titulo': f'La tablilla {de_}',
-        'sub': f"{len(ns)} Nombres en las {L * L} casillas de {L} × {L}: {t['letras']} letras, "
-               f"{t['cruces']} casillas compartidas" + (f" y {r} con la letra {de_}, {le}" if r else ', sin que sobre ninguna'),
-        'vacia': f'Ningún Nombre pasa por ella: lleva la letra {de_}, <span lang="ar">{le}</span>, que vale {num}, el lado '
-                 f'de su cuadrado en al-Būnī.' if r else 'Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.',
-        'intro': f"<p>Los {len(ns)} Nombres que <i>Nomina Dei</i> da {a_} en sus cuadros de síntesis, trazados con las "
-                 f"reglas de la principal. Al-Būnī da {a_} la letra <span lang=\"ar\">{le}</span>, el número {num} y el "
-                 f"cuadrado de {num} × {num}; la tablilla toma ese lado o, si sus Nombres no caben en él, el menor múltiplo "
-                 f"en que caben todos: {L} × {L}" + (f", que las líneas fuertes dividen en el cuadrado de {num} × {num}" if k > 1 else '') +
-                 f". {t['en_su_casilla']} parten de la casilla exacta de su valor." +
-                 (f" Las {r} casillas que ningún Nombre ocupa, sombreadas, llevan la letra {de_}." if r else '') + "</p>",
-        'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + REGLAS_PIE + LETRAS_PIE}
-
-E = json.load(open(os.path.join(BUILD, 'elementos.json'), encoding='utf-8'))
-DEL = {'fuego': 'del fuego', 'aire': 'del aire', 'agua': 'del agua', 'tierra': 'de la tierra'}
-EL = {'fuego': 'el fuego', 'aire': 'el aire', 'agua': 'el agua', 'tierra': 'la tierra'}
-for e, t in E['tablillas'].items():
-    L = t['lado']
-    ns, grupos = caminos_de(t['nombres'], t['tablilla'])
-    for x in ns:
-        x['elemento'] = e
-    r = len(t['relleno'])
-    esc_ = {e: {k: sum(1 for x in t['nombres'] if E['escalon'][x['tr']] == k) for k in ('letras', 'cualidades', 'sentido')}}
-    TABLILLAS[e] = {
-        'lado': L, 'basmala': [], 'tablilla': t['tablilla'], 'alfabeto': t['relleno'], 'sombra': [p for p, _ in t['relleno']],
-        'reticula': L // 4 if L > 4 else 0,
-        'nombres': ns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': grupos, 'clave': None,
-        'corto': e.capitalize(), 'titulo': f'La tablilla {DEL[e]}',
-        'sub': f"{len(ns)} Nombres en {L} × {L} casillas: {t['letras']} letras, " +
-               (f"{t['cruces']} casilla{'s' * (t['cruces'] != 1)} compartida{'s' * (t['cruces'] != 1)}" if t['cruces'] else 'ninguna casilla compartida') +
-               (f' y {r} con las letras {DEL[e]}' if r else ', sin que sobre ninguna'),
-        'vacia': f'Ningún Nombre pasa por ella: su letra es una de las siete {DEL[e]}, puestas en orden abŷad y una tras otra.',
-        'intro': f"<p>Los {len(ns)} Nombres {DEL[e]}, elemento {CUALIDADES[e]}: {esc_[e]['letras']} porque {EL[e]} predomina en "
-                 f"sus letras, según el reparto de las veintiocho letras de al-Būnī; {esc_[e]['cualidades']} porque, si sus "
-                 f"letras empatan, sus cualidades lo dan; y {esc_[e]['sentido']} por su sentido, cuando también las cualidades "
-                 f"empatan. Trazados con las reglas de la principal. La tablilla tiene cuatro casillas "
-                 f"de lado, el número de los elementos, o el menor múltiplo de cuatro en que caben todos: {L} × {L}" +
-                 (f", que las líneas fuertes dividen en cuatro por cuatro" if L > 4 else '') + ". "
-                 f"{t['en_su_casilla']} parten de la casilla exacta de su valor.</p><p>" +
-                 (f"Quedan {r} casillas sin Nombre, sombreadas: reciben las siete letras {DEL[e]}, "
-                  f"<span lang=\"ar\">{' '.join(FILAS[e])}</span>, en orden abŷad y una tras otra, en el orden en que la "
-                  "regla 2 cuenta las casillas." if r else 'Sus letras llenan las casillas sin que sobre ninguna.') +
-                 "</p>",
-        'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + REGLAS_PIE + LETRAS_PIE}
-assert sum(len(t['nombres']) for t in E['tablillas'].values()) == len(nom)                # cada Nombre, en una
-
-# la tablilla elemental: una propuesta aparte de las cuatro (no las reemplaza): todos los Nombres en un 19 × 19 partido en
-# cuatro piezas de forma libre, una por elemento (scripts/esferas.py)
-S = json.load(open(os.path.join(BUILD, 'esferas.json'), encoding='utf-8'))
-# shortcut: si esferas.json es de otra lista (la búsqueda de sus piezas con la de 166 está pendiente), la web va sin ella
-ELEMENTAL = sorted(x['tr'] for x in S['nombres']) == sorted(x['tr'] for x in nom)
-if not ELEMENTAL:
-    print('AVISO: build/esferas.json no tiene los Nombres de la lista actual; la tablilla elemental queda fuera')
-if ELEMENTAL:
-    L = S['lado']
-    ns, grupos = caminos_de(S['nombres'], S['tablilla'])
-    el_de = {x['n']: x['elemento'] for x in S['nombres']}
-    for x in ns:
-        x['elemento'] = el_de[x['n']]
-    assert len({tuple(p) for x in ns for p in x['camino']}) == L * L
-    pe = S['por_elemento']
-    TABLILLAS['elemental'] = {
-        'lado': L, 'basmala': datos['basmala'], 'tablilla': S['tablilla'], 'alfabeto': [], 'sombra': [],
-        'regiones': S['piezas'], 'nombres': ns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': grupos,
-        'clave': None, 'corto': 'Elemental', 'titulo': 'La tablilla elemental',
-        'sub': f"Propuesta: los {len(ns)} Nombres en las {L * L} casillas de {L} × {L}, en cuatro piezas, una por elemento, "
-               f"sin que sobre ninguna: {S['letras']} letras, {S['cruces']} casillas compartidas",
-        'vacia': 'Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.',
-        'intro': f"<p>Una propuesta, aparte de las cuatro tablillas de los elementos, que siguen como están: los {len(ns)} en un solo "
-                 f"cuadrado de {L} × {L}, como la principal y con la basmala alrededor, partido en cuatro piezas de forma libre, "
-                 "una por elemento, cada una con los Nombres de su elemento. Las piezas siguen los lugares naturales de los "
-                 f"elementos: la tierra en el centro ({pe['tierra']['nombres']} Nombres en {pe['tierra']['casillas']} casillas), "
-                 f"el agua sobre ella ({pe['agua']['nombres']} en {pe['agua']['casillas']}), el aire alrededor "
-                 f"({pe['aire']['nombres']} en {pe['aire']['casillas']}) y el fuego por fuera "
-                 f"({pe['fuego']['nombres']} en {pe['fuego']['casillas']}), junto a la basmala.</p>"
-                 "<p>Cada pieza se traza como una tablilla aparte, con las reglas de la principal: la regla 2 cuenta solo sus "
-                 "casillas, en el orden de siempre, y ningún camino sale de su pieza. Las cuatro quedan llenas, sin una casilla "
-                 f"vacía; {S['en_su_casilla']} Nombres parten de la casilla exacta de su valor. La forma de las piezas y el orden "
-                 "de trazado los dio una búsqueda.</p>",
-        'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + REGLAS_PIE + LETRAS_PIE}
-
+# el 786 de la basmala en la de los 99 (libro, cap. 12, §7.6): la nota de la casilla que señala
+_T99, _p99 = TABLILLAS['noventa'], senala_l(VB, TABLILLAS['noventa']['lado'])
+_emp99 = [x['tr'] for x in _T99['nombres'] if x['camino'][0] == list(_p99)]
+assert _emp99 == ['al-Jāfiḍ'] and any(x['tr'] == 'al-Ājir' and list(_p99) in x['camino'] for x in _T99['nombres'])
+_T99.setdefault('notas', {})[coord(_p99, _T99['lado'])] = (
+    f"<b>La casilla del 786.</b> La basmala vale 786; en esta tablilla, de {_T99['lado']} de lado, señala esta casilla. Aquí "
+    f"empieza {i_('al-Jāfiḍ')}, el que Rebaja, y pasa {i_('al-Ājir')}, el Último: la fórmula con que se empieza cae en el "
+    "Nombre del final.")
+# las tablillas de los planetas, de los elementos y la elemental se archivaron el 2026-12-13 (decisión del usuario:
+# la web se basta con la principal y la de los 99; ../investigacion/tablillas_archivadas/); sus repartos siguen en las
+# lecturas («El cielo», «Por el elemento»)
 for ident, T in TABLILLAS.items():
     for x in T['nombres']:
         TEXTOS[x['tr']].setdefault('en', []).append([ident, 'n', x['n']])
-PLANETARIAS, CUATRO = [t['id'] for t in SEPT], list(E['tablillas'])
 assert all(sum(e[0] == 'principal' for e in v['en']) == 1 for v in TEXTOS.values())          # todos, en la principal
-assert all(sum(e[0] in PLANETARIAS for e in v['en']) == bool(v['planeta']) for v in TEXTOS.values())   # con su planeta
-assert all(sum(e[0] in CUATRO for e in v['en']) == 1 for v in TEXTOS.values())                       # y su elemento
-
-# el 786 de la basmala en las otras tablillas (libro, cap. 12, §7.6): la nota de la casilla que señala
-for ident, txt in (('jupiter', f"Aquí empieza {i_('al-Ḥayy')}, el Viviente, que vale 18, lo mismo que deja el 786 en las tablillas de "
-                               "ocho por ocho."),
-                   ('tierra', f"Pasa por ella {i_('al-Raḥīm')}, la última palabra de la basmala."),
-                   ('aire', f"En doce por doce, el 786 deja 66, el valor de {i_('Allāh')}, y aquí empieza {i_('al-Wakīl')}, el "
-                            f"Fiduciario, que vale lo mismo que {i_('Allāh')}: la fórmula que pone un acto en manos de Dios cae "
-                            "en aquel en cuyas manos se pone.")):
-    T_ = TABLILLAS[ident]
-    p_ = senala_l(VB, T_['lado'])
-    quien = {x['tr'] for x in T_['nombres'] if list(p_) in x['camino']}
-    empieza = {x['tr'] for x in T_['nombres'] if x['camino'][0] == list(p_)}
-    # shortcut: las menores son provisionales (investigacion/mejor_cuadrado/l166/provisionales.py); si la casilla del 786 ya no
-    # dice lo que dice el texto, la nota solo da quién pasa. Volver al assert cuando estén las de menores.py
-    if not {'jupiter': 'al-Ḥayy' in empieza, 'tierra': 'al-Raḥīm' in quien, 'aire': empieza == {'al-Wakīl'}}[ident]:
-        print(f'AVISO: la casilla del 786 en {ident} ya no dice lo del libro (cap. 12, §7.6)')
-        txt = 'Pasan por ella ' + ', '.join(i_(t) for t in sorted(quien)) + '.' if quien else ''
-    T_.setdefault('notas', {})[coord(p_, T_['lado'])] = (f"<b>La casilla del 786.</b> La basmala vale 786; en esta tablilla, de "
-                                                         f"{T_['lado']} de lado, señala esta casilla. " + txt)
 
 # dónde dice el Corán cada Nombre, del sitio de estudio del Corán (../datos/coran_nombres.json, de scripts/coran_nombres.py):
 # por transliteración, su número en el sitio (para enlazar su cuadrado mágico y su cúfico), las aleyas que lo escriben tal
@@ -1012,7 +908,7 @@ assert EN_TABLILLA - set(CORAN['nombres']) <= FUT558, f"coran_nombres.json no da
 assert len(CN['nombres']['Allāh']['tal']) > 1800 and CN['nombres']['al-Baṣīr']['tal'][:2] == ['2:96', '2:110']
 
 with open(os.path.join(AQUI, 'datos.js'), 'w', encoding='utf-8') as f:
-    f.write('// Generado por generar.py a partir de ../build/tabula.json, noventa.json, septenario.json, elementos.json y esferas.json: '
+    f.write('// Generado por generar.py a partir de ../build/tabula.json y noventa.json: '
             'no se edita a mano.\n')
     f.write('const TABLILLAS = ' + json.dumps(TABLILLAS, ensure_ascii=False) + ';\n')
     f.write('const TEXTOS = ' + json.dumps(TEXTOS, ensure_ascii=False) + ';\n')

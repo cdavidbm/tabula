@@ -172,8 +172,6 @@ def notas(h):
                      '<aside class="notas" id="notas"><h2>Notas</h2>')
 
 
-PLANETAS_ID = ['saturno', 'jupiter', 'marte', 'sol', 'venus', 'mercurio', 'luna']   # el orden caldeo, como la lámina 8
-ELEMENTOS_ID = ['fuego', 'aire', 'agua', 'tierra']
 FAMILIAS = ['rectas', 'quiebres', 'zigzags', 'ganchos', 'compuestas']   # como scripts/sellos.py
 
 
@@ -181,16 +179,11 @@ def lamina_viva(nombre):
     """La lámina del PDF (diagramas/<nombre>, de scripts/dibujar.py) dibujada en la página desde los datos, con el estilo
     del libro: (lo que necesita libro.js, las tablillas que usa), o None si aún no tiene versión viva."""
     P = T['principal']
-    if nombre in ('lamina_tablilla', 'lamina_noventa', 'lamina_planetarias', 'lamina_elementos'):
-        ids = {'lamina_tablilla': ['principal'], 'lamina_noventa': ['noventa'], 'lamina_planetarias': PLANETAS_ID,
-               'lamina_elementos': ELEMENTOS_ID}[nombre]
+    if nombre in ('lamina_tablilla', 'lamina_noventa'):
+        ids = {'lamina_tablilla': ['principal'], 'lamina_noventa': ['noventa']}[nombre]
         return {'tipo': 'tablillas', 'ids': ids}, set(ids)
     if nombre in ('lamina_todos', 'lamina_nudos'):
         return {'tipo': nombre[7:]}, {'principal'}
-    if nombre == 'lamina_elemental':
-        if 'elemental' not in T:   # shortcut: sin la elemental de 166 (generar.py), su lámina va como la imagen del PDF
-            return None
-        return {'tipo': 'elemental'}, {'elemental'}
     if nombre == 'lamina_trazado':   # al-Muhaymin con el número de cada letra; al-Mannān, que comparte sus dos últimas, a trazos
         return {'tipo': 'trazado', 'n': nombre_de('principal', 'al-Muhaymin')['n'], 'otro': nombre_de('principal', 'al-Mannān')['n']}, {'principal'}
     if nombre == 'lamina_parejas':   # las doce parejas (build/lecturas.json), con su distancia
@@ -215,8 +208,6 @@ def laminas(h, n_lam, usadas):
     """Las figuras del libro (../diagramas/X.png) → la lámina viva (lamina_viva), o, si no la tiene, el SVG del PDF en línea."""
     def fig(m):
         nombre = m[1]
-        if nombre == 'lamina_elemental' and 'elemental' not in T:   # shortcut: la elemental de 156 ya no vale; vuelve con la de 166
-            return ''
         viva = lamina_viva(nombre)
         if viva:
             d, tabs = viva
@@ -281,10 +272,6 @@ def escena(m, pag, texto_plano, usadas):
                 f'</footer></blockquote></section>')
     if not ps:
         raise SystemExit(f'libro: {donde}: sin párrafos')
-    # shortcut: la elemental aún no se ha rehecho con la lista de 166 (generar.py la deja fuera); sus escenas van como texto
-    if 'elemental' not in T and 'elemental' in (a.get('tablilla', ''), *grupos_de(a.get('ids', ''))):
-        print(f'AVISO libro: {donde}: sin la tablilla elemental, va como texto')
-        return cuerpo
     tab = a.get('tablilla', 'principal')
     if tab not in T:
         raise SystemExit(f'libro: {donde}: no hay tablilla «{tab}»')

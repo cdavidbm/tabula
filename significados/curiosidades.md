@@ -31,7 +31,7 @@ La lista tiene 166 Nombres, y ninguno vale 166. Las cifras de 166 suman 13, el v
 
 ## luz · La Luz, un cuadrado
 
-De los 156 valores, uno solo es un cuadrado perfecto: el de *al-Nūr*, la Luz, que vale 256, 16 por 16.
+De los valores de los 166 Nombres, uno solo es un cuadrado perfecto: el de *al-Nūr*, la Luz, que vale 256, 16 por 16.
 
 ## diecinueve · Los múltiplos de diecinueve
 

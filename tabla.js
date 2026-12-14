@@ -1,5 +1,5 @@
-// Una tablilla con el camino de cada Nombre: la principal, de 19 × 19, o, con ?t=, una de las otras (las siete planetarias,
-// ?t=saturno…, y las cuatro de los elementos, ?t=fuego…). Lee TABLILLAS y TEXTOS (datos.js, lo escribe generar.py).
+// Una tablilla con el camino de cada Nombre: la principal, de 19 × 19, o, con ?t=noventa, la de los 99 (una ?t= que no
+// está, como las de los planetas, ya archivadas, abre la principal). Lee TABLILLAS y TEXTOS (datos.js, de generar.py).
 // ?n= y ?l= dejan fijo, al abrir, un Nombre o una lectura de la principal.
 const Q = new URLSearchParams(location.search);
 const ID = Q.get('t') in TABLILLAS ? Q.get('t') : 'principal';
@@ -27,9 +27,7 @@ if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // la principal y la de
       texto: sis.nota,
       items: grupos.map(g => ({titulo: g.titulo, ns: g.nombres.map(m => m.n),
         nota: `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`,
-        // los del elemento, con el enlace a su tablilla, donde están trazados juntos
-        largo: g.texto || (id === 'elemento' && TABLILLAS[g.titulo.toLowerCase()] ? `<p><a class="enlace" href="?t=` +
-          `${g.titulo.toLowerCase()}">La tablilla ${DEL[g.titulo.toLowerCase()]}</a>: sus ${g.nombres.length} Nombres trazados juntos.</p>` : ''),
+        largo: g.texto || '',
         papel: Object.fromEntries(g.nombres.filter(m => m.propuesta || m.nota)
           .map(m => [m.n, (m.propuesta ? 'lo añade este cuaderno' : '') + (m.propuesta && m.nota ? ': ' : '') + (m.nota || '')]))}))});
   }
@@ -84,39 +82,13 @@ const marco = (p, clase, padre = svg) =>
 for (const p of PIEZAS) marco(p, 'campo');
 // sombreadas: las que llenan las letras del elemento en las de los elementos
 for (const [r, c] of TABULA.sombra || []) el('rect', {x: X0 + c * T, y: X0 + r * T, width: T, height: T, class: 'sombra'}, svg);
-// en la elemental, cada pieza teñida del color de su elemento
-const COLOR_EL = {fuego: 1, aire: 4, agua: 0, tierra: 2};
-const regionDe = {};
-for (const [e, cs] of Object.entries(TABULA.regiones || {})) for (const p of cs) {
-  regionDe[p] = e;
-  el('rect', {x: X0 + p[1] * T, y: X0 + p[0] * T, width: T, height: T, class: 'region', style: `--c: var(--c${COLOR_EL[e]})`}, svg);
-}
 const rejilla = el('g', {class: 'rejilla'}, svg);
 for (const p of PIEZAS) for (let i = 1; i < p.lado; i++) {
   const x0 = X0 + p.c * T, y0 = X0 + p.r * T, fin = p.lado * T;
   el('line', {x1: x0 + i * T, y1: y0, x2: x0 + i * T, y2: y0 + fin}, rejilla);
   el('line', {x1: x0, y1: y0 + i * T, x2: x0 + fin, y2: y0 + i * T}, rejilla);
 }
-// la retícula tradicional: cuando el lado es un múltiplo del número del planeta (o del cuatro de los elementos), cada
-// `reticula` casillas una línea más fuerte, que dibuja el cuadrado de al-Būnī
-if (TABULA.reticula > 1) {
-  const g = el('g', {class: 'reticula'}, svg), fin = NC * T;
-  for (let i = TABULA.reticula; i < NC; i += TABULA.reticula) {
-    el('line', {x1: X0 + i * T, y1: X0, x2: X0 + i * T, y2: X0 + fin}, g);
-    el('line', {x1: X0, y1: X0 + i * T, x2: X0 + fin, y2: X0 + i * T}, g);
-  }
-}
 for (const p of PIEZAS) marco(p, 'borde');
-// y una línea fuerte donde una pieza linda con otra
-if (TABULA.regiones) {
-  const g = el('g', {class: 'fronteras'}, svg);
-  for (let r = 0; r < NF; r++) for (let c = 0; c < NC; c++) {
-    if (c + 1 < NC && regionDe[[r, c]] !== regionDe[[r, c + 1]])
-      el('line', {x1: X0 + (c + 1) * T, y1: X0 + r * T, x2: X0 + (c + 1) * T, y2: X0 + (r + 1) * T}, g);
-    if (r + 1 < NF && regionDe[[r, c]] !== regionDe[[r + 1, c]])
-      el('line', {x1: X0 + c * T, y1: X0 + (r + 1) * T, x2: X0 + (c + 1) * T, y2: X0 + (r + 1) * T}, g);
-  }
-}
 // en la Gran Tabla, el nombre de cada tablilla encima, con el enlace a ella sola
 if (TABULA.piezas) {
   const g = el('g', {class: 'piezas'}, svg);
@@ -217,17 +189,17 @@ const filaFuera = (i, nota, x = TABULA.fuera[i]) => `<button type="button" class
 // la lectura de cada planeta y de cada carta, por su clave ('Sol', 'II'); son de la principal
 const lecturaDe = {};
 PRINCIPAL.lecturas.forEach((s, i) => s.items.forEach((it, j) => { if (it.clave) lecturaDe[it.clave] = `${i}.${j}`; }));
-const tablillaDe = Object.fromEntries(Object.entries(TABLILLAS).filter(([, t]) => t.clave).map(([k, t]) => [t.clave, k]));
 // en la de 19 × 19 la lectura se abre en la ficha; desde las otras, allí
 const aLectura = (k, texto) => ID === 'principal' ? `<button type="button" class="enlace" data-lectura="${k}">${texto}</button>`
   : `<a class="enlace" href="?l=${k}">${texto}</a>`;
 // el significado de un Nombre y lo que aporta a su planeta y a cada una de sus cartas
 const vinculo = (x, k, titulo, rol) => `<p class="rel">${aLectura(lecturaDe[k], titulo)}` +
   `${rol ? ` <span class="nota">(${rol})</span>` : ''}${x.rel?.[k] ? `. ${x.rel[k]}` : ''}</p>`;
-// dónde más está un Nombre: su número en cada una de las otras tablillas, o que no cabe en ella
+// dónde más está un Nombre: su número en la otra tablilla (los 99 no tienen a todos)
 function enTablillas(x) {
   const otras = (x.en || []).filter(([k]) => k !== ID);
-  return `<h3>En las otras tablillas</h3><div class="cruces">` + otras.map(([k, t, i]) =>
+  if (!otras.length) return '';
+  return `<h3>En la otra tablilla</h3><div class="cruces">` + otras.map(([k, t, i]) =>
     `<a class="cruce" href="?${k === 'principal' ? '' : `t=${k}&`}${t}=${i}">${TABLILLAS[k].corto}` +
     `<span class="nota">${t === 'n' ? ` · n.º ${i}` : ' · no cabe'}</span></a>`).join('') + '</div>';
 }
@@ -388,9 +360,7 @@ document.querySelector('[data-modo=lecturas]').hidden = !TABULA.lecturas;
 {
   const FAMILIAS = [
     ['Principal', [['principal', 'Los Nombres'], ['raices', 'Las raíces del Corán']]],
-    ['Los 99', [['noventa']]],
-    ['El cielo', ['saturno', 'jupiter', 'marte', 'sol', 'venus', 'mercurio', 'luna'].map(k => [k])],
-    ['Los elementos', [['fuego'], ['aire'], ['agua'], ['tierra'], ['elemental']]],
+    ['Los 99', [['noventa']]],   // las de los planetas y los elementos, archivadas (2026-12-13)
   ].map(([f, ks]) => [f, ks.filter(([k]) => k === 'raices' || TABLILLAS[k])]);   // solo las que generar.py trae
   const actual = CAPA_RAICES ? 'raices' : ID;
   const url = k => k === 'principal' ? '?' : `?t=${k}`;
@@ -514,8 +484,6 @@ function rellenar(v) {
     const [s, it] = lectura(v.lectura);
     ficha.innerHTML = `<div class="cab"><h2 class="recto">${it.titulo}</h2></div>` +
       (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.nota ? `<p>${it.nota}</p>` : '') +
-      (tablillaDe[it.clave] ? `<p class="datos"><a class="enlace" href="?t=${tablillaDe[it.clave]}">La tablilla de ` +
-        `${it.clave}</a>: sus ${TABLILLAS[tablillaDe[it.clave]].nombres.length} Nombres trazados juntos.</p>` : '') +
       `<p class="datos">${s.texto}${s.cap ? ` (capítulo ${s.cap})` : ''}</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
       (it.fuera ? `<p class="datos">No caben en la tablilla:</p>` +
         it.fuera.map(i => filaFuera(i, it.papel?.[`f${i}`])).join('') : '') +
@@ -523,7 +491,7 @@ function rellenar(v) {
         it.otros.map(([t, r]) => `<i>${t}</i> (${r})`).join(', ') + '.</p>' : '');
   } else if (casilla) {
     const [r, c] = casilla;
-    ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}${regionDe[casilla] ? ` · ${regionDe[casilla]}` : ''}</h2>` +
+    ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}</h2>` +
       `<span class="grande" lang="ar">${TABULA.tablilla[r][c]}</span></div>` + notaCasilla(casilla) +
       (LETRAS[TABULA.tablilla[r][c]] ? `<p class="datos">${LETRAS[TABULA.tablilla[r][c]]}</p>` : '') + (ns.length
         ? `<p class="datos">${ns.length === 1 ? 'La escribe un Nombre' : `La comparten ${ns.length} Nombres`}:</p>` +

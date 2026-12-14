@@ -19,8 +19,8 @@ entrada: Cada Nombre se escribe sobre lo que dejaron los anteriores, así que el
 
 ## 05
 
-gigante: ٧
-entrada: Todas se trazan con las reglas del capítulo 4.
+gigante: ٩٩
+entrada: El libro traza dos tablillas: la principal, con los 166, y la de los noventa y nueve de la tradición, con las mismas reglas (§3).
 
 ## 06
 
@@ -104,18 +104,18 @@ entrada: Las casillas se cuentan como en las láminas: la fila de arriba abajo, 
 
 ## b
 
-gigante: ١٥٦
+gigante: ١٦٦
 entrada: Con él y con las reglas del capítulo 4, la tablilla se rehace a mano.
 
 ## c
 
-gigante: ١٩١
+gigante: ١٩٥
 entrada: Los Nombres de cada casilla van en el orden en que se trazaron: el primero escribió la letra y los demás pasaron por ella.
 
 ## d
 
-gigante: ٧
-entrada: Las reglas son las de la principal, sin la basmala (salvo en la elemental).
+gigante: ٩٩
+entrada: Las reglas son las de la principal, sin la basmala.
 
 ## e
 
