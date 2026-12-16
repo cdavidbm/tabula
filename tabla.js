@@ -17,7 +17,7 @@ const APARTADOS = [['letras', 'Las letras'], ['nombres', 'Los Nombres en la tabl
 if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // la principal y la de los 99, con solo sus Nombres
   const suyos = new Set(TABULA.nombres.map(x => x.n));
   const titulos = {valor: 'Por el valor', letras_n: 'Por el número de letras', semejantes: 'Los semejantes',
-                   familias: 'Las familias de <i>Physicians</i>', elemento: 'Por el elemento', raiz: 'Por la raíz',
+                   familias: 'Las familias de Meyer et al.', elemento: 'Por el elemento', raiz: 'Por la raíz',
                    forma: 'Por la forma'};
   for (const id of Object.keys(titulos)) {
     const sis = LISTA.sistemas.find(s => s.id === id);
@@ -205,8 +205,8 @@ function lasLetras(x) {
     `<div class="significado">${x.letras_txt}</div>`;
 }
 const sentido = x => (x.significado ? `<div class="significado">${x.significado}</div>` : '') + lasLetras(x) +
-  (x.planeta ? `<h3>En el cielo de <i>Nomina Dei</i></h3>` + vinculo(x, x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
-  (x.cartas.length ? `<h3>En las cartas de <i>De Nominibus</i></h3>` +
+  (x.planeta ? `<h3>En el cielo</h3>` + vinculo(x, x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
+  (x.cartas.length ? `<h3>En los arcanos</h3>` +
     x.cartas.map(([num, carta, rol]) => vinculo(x, num, `${num} · ${carta}`, rol)).join('') : '') +
   (x.awrad?.length ? `<h3>En los <i>Awrād</i> de Ibn ʿArabī</h3><p class="rel">` +
     x.awrad.map(([k, t]) => aLectura(lecturaDe[k], t)).join(' · ') + '</p>' : '') +

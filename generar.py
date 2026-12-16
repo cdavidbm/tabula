@@ -269,8 +269,8 @@ datos['lecturas'] = [
               ([item('Los que caben sin ocupar sitio', sin_nueva, 'se trazan enteros sobre letras ya escritas')]
                if sin_nueva else [])},
     {'titulo': 'Las parejas',
-     'texto': 'Los contrarios que la lista de <i>Physicians</i> pone uno tras otro, y <i>al-Raḥmān</i> y <i>al-Raḥīm</i>, de '
-              'una misma raíz. Donde <i>Physicians</i> da un Nombre que reúne a los dos, va con ellos.',
+     'texto': 'Los contrarios que la lista de Meyer et al. pone uno tras otro, y <i>al-Raḥmān</i> y <i>al-Raḥīm</i>, de '
+              'una misma raíz. Donde Meyer et al. dan un Nombre que reúne a los dos, va con ellos.',
      'items': [pareja(a, b) for a, b in PAREJAS] +
               [item('Las cuatro esquinas del Trono', trono, '«Él es el Primero y el Último, el Manifiesto y el Oculto» '
                     f"(Corán 57:3); los más alejados, a {max(dist(a, b) for a, b in itertools.combinations(trono, 2))} pasos")]},
@@ -285,13 +285,14 @@ datos['lecturas'] = [
      'items': [item(f"<i>{x['tr']}</i>", [x['n']], f"{len(x['ecos'])} ecos") for x in mas_ecos] +
               ([item('Sin ecos', sin_ecos, 'solo se leen en su propio camino')] if sin_ecos else [])},
     {'titulo': 'El cielo',
-     'texto': 'Los Nombres a los que <i>Nomina Dei</i> da un planeta, cada planeta con los suyos, y al final los que no tienen ninguno.',
+     'texto': 'Los Nombres a los que este libro da un planeta (capítulo 5, §1), cada planeta con los suyos, y al final los que no tienen ninguno.',
      'items': [item(f'{s} {p}', d, f'{len(d)} Nombres') | {'clave': p, 'largo': largo.get(p, '')}
                for p, s, _ in PLANETAS for d in [[x['n'] for x in datos['nombres'] if x['planeta'] and x['planeta'][0] == p]]] +
-              [item('Sin planeta', sin_planeta, f'{len(sin_planeta)} Nombres: <i>Nomina Dei</i> no les da ninguna esfera')]},
+              [item('Sin planeta', sin_planeta, f'{len(sin_planeta)} Nombres: el reparto no les da ninguna esfera')]},
     {'titulo': 'Los arcanos',
-     'texto': 'Las veintidós cartas de <i>De Nominibus</i> con sus Nombres (su Apéndice A): el regente, la polaridad y su '
-              'trascendente, la corte y el temple. Al final de cada una, los que no están en la lista.',
+     'texto': 'Las veintidós cartas con los Nombres que este libro da a cada una (capítulo 8, §6): el regente, la polaridad y su '
+              'trascendente, la corte y el temple; al final de cada una, los que no están en la lista. '
+              'Cada carta se lee con las <i>Meditaciones sobre los 22 arcanos mayores del tarot</i>, de autor anónimo.',
      'items': [arcano(*a) for a in arcanos]},
 ]
 
@@ -349,7 +350,7 @@ assert pasan_por(esq['10·10']) == [ntr['al-Samīʿ']] and cuenta(esq['10·10'])
 ESQ = [('1·1', 'La primera que se lee', f"La ح de {i_('al-Ḥayy')}, el Viviente, que vale 18 y está en la casilla 18. "
         f"Al-Tilimsānī da al Viviente el Cálamo: la escritura empieza por la vida."),
        ('19·1', 'La casilla cero', f"Donde empieza la cuenta de la regla 2: la última letra de {i_('al-Wadūd')}, el Amoroso. "
-        f"<i>Physicians</i> da a su raíz el sentido de la estaca que sostiene la tienda."),
+        f"Meyer et al. dan a su raíz el sentido de la estaca que sostiene la tienda."),
        ('1·19', 'La última casilla de la cuenta', f"La 360, y en ella {i_('al-Rafīʿ')}, el Sublime, que vale exactamente 360: "
         f"lo más alto cierra el círculo."),
        ('19·19', 'La última que se lee', f"La comparten {i_('al-Qādir')}, el Capaz, y {i_('al-Muqaddir')}, el Determinador: el poder y la medida: "
@@ -400,7 +401,7 @@ rimas = {'titulo': 'Las rimas del número', 'cap': 11,
                             ', '.join(f"{por[n]['valor']}" for n in m19)),
                    it_libro('Los primos', primos, f'{len(primos)} Nombres de valor indivisible, entre ellos el Único (13), el Uno (19) y el Primero (37)'),
                    it_libro('La Luz, un cuadrado', cuad, '256 = 16 × 16: el único valor que se dibuja como una tablilla llena'),
-                   it_libro('La tabla de Júpiter', [ntr['al-Muʾmin']], '136, la suma del cuadrado de Júpiter (1 a 16); de Júpiter también en <i>Nomina Dei</i>'),
+                   it_libro('La tabla de Júpiter', [ntr['al-Muʾmin']], '136, la suma del cuadrado de Júpiter (1 a 16); de Júpiter también en el reparto de los planetas'),
                    it_libro('Los extremos', [ntr[mn], ntr[mx]], f'el menor, {i_(mn)}, {V[mn]}; el mayor, {i_(mx)}, {V[mx]}')]}
 
 # el 786 de la basmala
@@ -541,8 +542,8 @@ def it_oracion(o):
         pl = SEM.PLANETA[d]
         de_su = pl_[4][d]
         del_ = {'Sol': 'del Sol', 'Luna': 'de la Luna'}.get(pl, f'de {pl}')
-        nota = (f'{SEM.PROFETA[d]}, {SIMB[pl]} {pl}; ' + (f'{del_} en <i>Nomina Dei</i>: ' + ', '.join(i_(t) for t in de_su)
-                                                         if de_su else f'ninguno es {del_} en <i>Nomina Dei</i>'))
+        nota = (f'{SEM.PROFETA[d]}, {SIMB[pl]} {pl}; ' + (f'{del_} en el reparto de base: ' + ', '.join(i_(t) for t in de_su)
+                                                         if de_su else f'ninguno es {del_} en el reparto de base'))
         tit = f'Mañana del {d}'
     return it_libro(tit, ns, nota) | {'clave': o['id']}
 
@@ -553,7 +554,7 @@ semana_lect = {'titulo': 'La semana', 'cap': 8,
                          f'de los {len(nom)} Nombres. Cada víspera llama con dos letras del abŷad, las de la columna de su día, y '
                          f'{v_[0]} de sus {v_[1]} Nombres llevan una de ellas; con las letras repartidas al azar entre las '
                          f'noches, {coma1(v_[2])} de media. Los días son de los profetas, y sus Nombres no siguen al planeta '
-                         f'que <i>Nomina Dei</i> da a cada uno: {pl_[0]}, frente a {coma1(pl_[1])} al azar.'),
+                         f'que les da el reparto de base (el del capítulo 5, §1, sin la ampliación): {pl_[0]}, frente a {coma1(pl_[1])} al azar.'),
                'items': [it_oracion(SEM.ORACION[k]) for k in ['apertura'] + [f'{m}-{d}' for d in SEM.DIAS for m in ('vispera', 'manana')]]}
 assert len(semana_lect['items']) == 15 and (v_[0], v_[1], pl_[0]) == (22, 49, 7)
 
@@ -734,9 +735,8 @@ for x in datos['lecturas']:
 datos['notas'] = NOTAS
 datos['basmala_lectura'] = 'La basmala, 786'
 
-LETRAS_PIE = ('Las letras de cada Nombre se reparten entre los cuatro elementos como en al-Būnī; sus cualidades se leen con '
-              'el Horologium Sapientiae (capítulos 10 a 12), la Tetractys Causarum (libro V) y la Gramática sencilla (técnica '
-              '1). Lo propio de cada letra viene de la ciencia de las letras: Sulamī, en Böwering (2012); Tustarī, en Garrido '
+LETRAS_PIE = ('Las letras de cada Nombre se reparten entre los cuatro elementos como en al-Būnī, y se leen por las '
+              'cualidades de su elemento. Lo propio de cada letra viene de la ciencia de las letras: Sulamī, en Böwering (2012); Tustarī, en Garrido '
               '(2006); al-Būnī, en Coullaut (2009), y, en algunos, Ibn ʿArabī, en Beneito y Hirtenstein (2000).')
 CAMINO_PIE = 'Cada Nombre es un camino de casilla en casilla; el banderín marca la letra por la que empieza, y sus ecos, a trazos, '
 COLOR_PIE = 'Dos Nombres que comparten casilla nunca llevan el mismo color. '
@@ -798,7 +798,7 @@ TABLILLAS['noventa'] = {
            f"{NOV['letras']} letras, {NOV['cruces']} casillas compartidas",
     'vacia': 'Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.',
     'intro': "<p>Los noventa y nueve Nombres de la lista más difundida, la de al-Tirmiḏī completada con <i>al-Aḥad</i> "
-             "(la de <i>Physicians of the Heart</i> con <i>al-Māŷid</i> en lugar de <i>al-Muʿṭī</i>), en su orden en la lista, trazados con las "
+             "(la de Meyer et al. con <i>al-Māŷid</i> en lugar de <i>al-Muʿṭī</i>), en su orden en la lista, trazados con las "
              f"reglas de la principal en la tablilla más pequeña en que caben todos sin que sobre ninguna casilla: {L} × {L}. "
              f"{NOV['en_su_casilla']} parten de la casilla exacta de su valor. Alrededor, en lugar de la basmala, las catorce "
              "letras solares, arriba y abajo, y las catorce lunares, a los lados.</p>",
@@ -871,8 +871,8 @@ def lecturas_de(T, info):
                   f'sus casillas encendidas. Son {len(alf_)} de las veintiocho.', 'items': alf_},
         encuentros,
         {'titulo': 'Las parejas',
-         'texto': 'Los contrarios que la lista de <i>Physicians</i> pone uno tras otro, y <i>al-Raḥmān</i> y <i>al-Raḥīm</i>, de '
-                  'una misma raíz, con su distancia en esta tablilla. Donde <i>Physicians</i> da un Nombre que reúne a los dos, va con ellos.',
+         'texto': 'Los contrarios que la lista de Meyer et al. pone uno tras otro, y <i>al-Raḥmān</i> y <i>al-Raḥīm</i>, de '
+                  'una misma raíz, con su distancia en esta tablilla. Donde Meyer et al. dan un Nombre que reúne a los dos, va con ellos.',
          'items': par_},
         {'titulo': 'Los parientes por el número',
          'texto': 'Nombres del mismo valor abŷad. La regla 2 les da la misma casilla de partida, y por eso suelen quedar cerca.',
@@ -884,12 +884,13 @@ def lecturas_de(T, info):
          'items': [item(i_(x['tr']), [x['n']], f"{len(x['ecos'])} ecos") for x in mas_] +
                   ([item('Sin ecos', sin_e, 'solo se leen en su propio camino')] if sin_e else [])},
         {'titulo': 'El cielo',
-         'texto': 'Los Nombres de esta tablilla a los que <i>Nomina Dei</i> da un planeta, cada planeta con los suyos, y al final los que no tienen ninguno.',
+         'texto': 'Los Nombres de esta tablilla a los que este libro da un planeta (capítulo 5, §1), cada planeta con los suyos, y al final los que no tienen ninguno.',
          'items': [item(f'{s_} {p_}', d, f'{len(d)} Nombres') | {'clave': p_, 'largo': largo.get(p_, '')}
                    for p_, s_, _ in PLANETAS if (d := con_pl(p_))] +
-                  ([item('Sin planeta', sin_pl, f'{len(sin_pl)} Nombres: <i>Nomina Dei</i> no les da ninguna esfera')] if sin_pl else [])},
+                  ([item('Sin planeta', sin_pl, f'{len(sin_pl)} Nombres: el reparto no les da ninguna esfera')] if sin_pl else [])},
         {'titulo': 'Los arcanos',
-         'texto': 'Las cartas de <i>De Nominibus</i> que tienen algún Nombre de esta tablilla (su Apéndice A), cada una con los suyos.',
+         'texto': 'Las cartas que tienen algún Nombre de esta tablilla (capítulo 8, §6), cada una con los suyos. '
+                  'Cada carta se lee con las <i>Meditaciones sobre los 22 arcanos mayores del tarot</i>, de autor anónimo.',
          'items': arc_},
     ]
     for x in out:

@@ -549,9 +549,9 @@ def fichas():
         rel = t.get('rel') or {}
         if t.get('planeta'):
             pl, sim = t['planeta']
-            h += f'<h4>En el cielo de <i>Nomina Dei</i></h4><p class="rel"><b>{sim} {pl}</b>' + (f'. {rel[pl]}' if rel.get(pl) else '') + '</p>'
+            h += f'<h4>En el cielo</h4><p class="rel"><b>{sim} {pl}</b>' + (f'. {rel[pl]}' if rel.get(pl) else '') + '</p>'
         if t.get('cartas'):
-            h += '<h4>En las cartas de <i>De Nominibus</i></h4>' + ''.join(
+            h += '<h4>En los arcanos</h4>' + ''.join(
                 f'<p class="rel"><b>{num} · {carta}</b>' + (f' <span class="papel">({papel})</span>' if papel else '') +
                 (f'. {rel[num]}' if rel.get(num) else '') + '</p>' for num, carta, papel in t['cartas'])
         if t.get('awrad'):

@@ -59,7 +59,7 @@ Algunos Nombres están escritos, letra por letra, dentro de otros. *Al-Aḥad* e
 
 ## jupiter · La tabla de Júpiter
 
-*Al-Muʾmin* vale 136, y 136 es la suma de los números del 1 al 16, los del cuadrado mágico de 4 × 4 que la tradición latina da a Júpiter: «4 en cualquier línea o diámetro, constituyendo 34, pero la suma entera es 136» (Agrippa, *Filosofía oculta*, II, 22). Al-Būnī da a *al-Muʾmin* un cuadrado de 4 × 4 que se compone en la exaltación de Júpiter, con líneas de 136, y ese cuadrado es la tabla de Agrippa con cada número *k* cambiado por 2*k* + 17 (Coullaut, 2009, p. 879). *Nomina Dei* cuenta a *al-Muʾmin* entre los Nombres de Júpiter, el planeta de la fe.
+*Al-Muʾmin* vale 136, y 136 es la suma de los números del 1 al 16, los del cuadrado mágico de 4 × 4 que la tradición latina da a Júpiter: «4 en cualquier línea o diámetro, constituyendo 34, pero la suma entera es 136» (Agrippa, *Filosofía oculta*, II, 22). Al-Būnī da a *al-Muʾmin* un cuadrado de 4 × 4 que se compone en la exaltación de Júpiter, con líneas de 136, y ese cuadrado es la tabla de Agrippa con cada número *k* cambiado por 2*k* + 17 (Coullaut, 2009, p. 879). El reparto de los planetas cuenta a *al-Muʾmin* entre los Nombres de Júpiter, el planeta de la fe.
 
 ## primos · Los primos
 

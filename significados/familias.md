@@ -4,11 +4,11 @@
      «- PH *tr*» (Physicians lo trata en ese capítulo con encabezado o con un pasaje propio),
      «- *tr*: razón (fuente)» (lo añade este cuaderno: propuesta),
      «- fuera: *Nombre*» (Physicians lo trata ahí y no está en la lista de la tablilla).
-     Fuentes: PH = Physicians (n.º de su capítulo 5, o cap.); TIL = al-Tilimsānī (§); Kašf = Ibn al-ʿArabī (n.º). -->
+     Fuentes: Meyer et al. = Physicians of the Heart (n.º de su capítulo 5, o cap.); TIL = al-Tilimsānī (§); Kašf = Ibn al-ʿArabī (n.º). -->
 
 ## 6 · Los misterios del amor
 
-Para *Physicians*, todas las cualidades divinas nacieron del amor, y en ese sentido todos los Nombres son de esta familia. Los que reúne aquí subrayan el amor de un modo particular y muestran la variedad con que se manifiesta.
+Para Meyer et al., todas las cualidades divinas nacieron del amor, y en ese sentido todos los Nombres son de esta familia. Los que reúnen aquí subrayan el amor de un modo particular y muestran la variedad con que se manifiesta.
 
 - PH *Allāh*
 - PH *al-Raḥmān*
@@ -51,7 +51,7 @@ Los Nombres existen como relaciones dentro de Dios. Esta familia junta a los que
 
 ## 8 · La familia del perdón divino
 
-Cuatro emanaciones del perdón, que *Physicians* lee como remedio para el odio a uno mismo, la culpa y la vergüenza; y, al final, los dos Nombres de poder y de restitución que lo enmarcan.
+Cuatro emanaciones del perdón, que Meyer et al. leen como remedio para el odio a uno mismo, la culpa y la vergüenza; y, al final, los dos Nombres de poder y de restitución que lo enmarcan.
 
 - PH *al-Gaffār*
 - PH *al-Gafūr*
@@ -64,7 +64,7 @@ Cuatro emanaciones del perdón, que *Physicians* lee como remedio para el odio a
 
 ## 9 · Modalidades de la omnipotencia
 
-Los Nombres del poder y la fuerza. Todos podrían traducirse por «omnipotencia», y por eso *Physicians* busca lo propio de cada uno en su raíz.
+Los Nombres del poder y la fuerza. Todos podrían traducirse por «omnipotencia», y por eso Meyer et al. buscan lo propio de cada uno en su raíz.
 
 - PH *al-ʿAzīz*
 - PH *al-Qahhār*
@@ -78,7 +78,7 @@ Los Nombres del poder y la fuerza. Todos podrían traducirse por «omnipotencia�
 - *al-Muqaddir*: el que lo determinó todo con precisión, de la misma raíz del poder que *al-Qādir* (TIL §102).
 - *al-Qāhir*: el que domina sobre sus siervos, de la raíz de *al-Qahhār* (TIL §60).
 - *al-Faʿʿāl*: el que hace plenamente lo que quiere (TIL §76).
-- *al-Ŷalīl*: el Majestuoso, para *Physicians* «el poder y la fuerza divina omnipotente» que se manifiesta en todo (PH n.º 41).
+- *al-Ŷalīl*: el Majestuoso, para Meyer et al. «el poder y la fuerza divina omnipotente» que se manifiesta en todo (Meyer et al., 2011, n.º 41).
 - *al-Šadīd al-ʿAḏāb*: el Severo en el Castigo; la severidad es la plenitud de la fuerza (TIL §24).
 - *al-Šadīd al-Baṭš*: el Severo en la Acometida; al-Tilimsānī le hace depender todos los Nombres de la venganza (TIL §141).
 - *al-Alīm al-Ajḏ*: el de Doloroso Apresamiento, el que causa dolor (TIL §75).
@@ -127,7 +127,7 @@ La protección divina como una matriz: en su centro está *al-Muhaymin*, que con
 
 ## 12 · El secreto del éxtasis
 
-El éxtasis de todo lo que existe. *Physicians* lo encuentra en la raíz misma del Nombre *Allāh*, y lo sigue en los Nombres que contraen y expanden, bajan y elevan, y en el hallazgo y la riqueza.
+El éxtasis de todo lo que existe. Meyer et al. lo encuentran en la raíz misma del Nombre *Allāh*, y lo siguen en los Nombres que contraen y expanden, bajan y elevan, y en el hallazgo y la riqueza.
 
 - PH *al-Qābiḍ*
 - PH *al-Bāsiṭ*
@@ -170,7 +170,7 @@ Qué quiere decir llamar a Dios Creador: cómo se hace finito lo infinito y se d
 - PH *al-Jāliq*
 - PH *al-Bāriʾ*
 - PH *al-Muṣawwir*
-- *al-Badīʿ*: el que da existencia a lo que no tiene precedente; *Physicians* ve en él la maestría artística de Dios en la formación (PH n.º 95; TIL §17).
+- *al-Badīʿ*: el que da existencia a lo que no tiene precedente; Meyer et al. ven en él la maestría artística de Dios en la formación (Meyer et al., 2011, n.º 95; TIL §17).
 - *al-Fāṭir*: el que hiende los cielos y la tierra; al-Tilimsānī dice que significa el Creador (TIL §59).
 - *al-Fāliq*: el que hiende el grano y el hueso del dátil, y el alba (TIL §63).
 - *al-Ḏāriʾ*: el que os multiplicó sobre la tierra (TIL §137).
@@ -180,7 +180,7 @@ Qué quiere decir llamar a Dios Creador: cómo se hace finito lo infinito y se d
 
 ## 15 · Los aspectos temporales y eternos de la naturaleza divina
 
-Los Nombres del tiempo y de la eternidad, que hablan de varias clases de eternidad. *Physicians* advierte que algunos no figuran en las listas de los 99, y los cuenta igualmente como Nombres de Dios.
+Los Nombres del tiempo y de la eternidad, que hablan de varias clases de eternidad. Meyer et al. advierten que algunos no figuran en las listas de los 99, y los cuentan igualmente como Nombres de Dios.
 
 - PH *al-Awwal*
 - PH *al-Ājir*
@@ -192,7 +192,7 @@ Los Nombres del tiempo y de la eternidad, que hablan de varias clases de eternid
 - PH *al-Aḥad*
 - PH *al-Bāqī*
 - PH *al-Dahr*
-- *al-Wāḥid*: el Uno presente en lo múltiple; *Physicians* recomienda invocarlo con *al-Aḥad* en este mismo capítulo (PH n.º 65; cap. 15).
+- *al-Wāḥid*: el Uno presente en lo múltiple; Meyer et al. recomiendan invocarlo con *al-Aḥad* en este mismo capítulo (Meyer et al., 2011, n.º 65; cap. 15).
 - *al-Ilāh al-Wāḥid*: el Dios Único, que contiene letra por letra a *al-Wāḥid* (TIL §23).
 - *al-Fard*: el Singular; Ibn ʿArabī lo distingue de *al-Aḥad*: la singularidad se comparte y la unicidad no (*Futūḥāt*, cap. 558, §60).
 - *al-Witr*: el Impar, de la misma presencia que *al-Fard* y *al-Aḥad*: «Dios es impar y ama lo impar» (*Futūḥāt*, cap. 558, §60).
@@ -202,7 +202,7 @@ Los Nombres del tiempo y de la eternidad, que hablan de varias clases de eternid
 
 ## 16 · Los Nombres de la gratitud y los dones de Dios
 
-La gratitud, la bendición y los dones: el primero de los cuatro capítulos en que *Physicians* reparte la gran familia de la abundancia.
+La gratitud, la bendición y los dones: el primero de los cuatro capítulos en que Meyer et al. reparten la gran familia de la abundancia.
 
 - PH *al-Ḥamīd*
 - PH *al-Šakūr*
@@ -223,7 +223,7 @@ La abundancia divina aplicada a toda la gama de las condiciones humanas: la gene
 - *Ḏū l-Faḍl*: el Dueño del Favor, magníficamente generoso (TIL §13).
 - *al-Mufḍil*: el que favorece (TIL §11).
 - *al-Sajī*: el Dadivoso, que da a la medida de la necesidad; Ibn ʿArabī lo nombra con *al-Karīm* entre los Nombres de la dádiva (*Futūḥāt*, cap. 558, §49).
-- *al-Māŷid*: el Ilustre, al que *Physicians* cambió por *al-Muʿṭī* en su lista (*Nomina Dei*, Excurso, §VIII); su glosa lo acerca a *al-Maŷīd*.
+- *al-Māŷid*: el Ilustre, de la lista de al-Tirmiḏī, que Meyer et al. cambian en la suya por *al-Muʿṭī*; su glosa lo acerca a *al-Maŷīd*.
 
 ## 19 · Completar la familia de la abundancia divina
 
@@ -243,12 +243,12 @@ La abundancia mirada en su totalidad, como clave para quienes padecen el sentimi
 
 ## 20 · En busca de la sabiduría
 
-El conocimiento interior y exterior: el comienzo de la gran familia del conocimiento, la guía, la sabiduría y la verdad, en la que *Physicians* encuentra siempre la sabiduría.
+El conocimiento interior y exterior: el comienzo de la gran familia del conocimiento, la guía, la sabiduría y la verdad, en la que Meyer et al. encuentran siempre la sabiduría.
 
 - PH *al-Šahīd*
 - PH *al-Jabīr*
-- *al-Samīʿ*: el oído divino, que oye todo, en el detalle y en la totalidad (PH n.º 26).
-- *al-Baṣīr*: la visión entera, el ojo del corazón (PH n.º 27); el *Kašf* lo comenta junto a *al-Samīʿ* (*Kašf* n.º 27).
+- *al-Samīʿ*: el oído divino, que oye todo, en el detalle y en la totalidad (Meyer et al., 2011, n.º 26).
+- *al-Baṣīr*: la visión entera, el ojo del corazón (Meyer et al., 2011, n.º 27); el *Kašf* lo comenta junto a *al-Samīʿ* (*Kašf* n.º 27).
 - *al-Mubīn*: el que aclara lo que no era claro (TIL §101).
 
 ## 21 · Morir a la falsa idea del yo y actualizar el conocimiento de la unidad
@@ -290,7 +290,7 @@ Las vías por las que la sabiduría divina llega a la humanidad: desde *al-Hād�
 
 - PH *al-Hādī*
 - PH *al-Rašīd*
-- *al-Nūr*: la Luz; *Physicians* cita en este capítulo la aleya «Allah es la luz de los cielos y de la tierra… Allah guía hacia Su luz a quien Él quiere» (PH, cap. 24; TIL §100).
+- *al-Nūr*: la Luz; Meyer et al. citan en este capítulo la aleya «Allah es la luz de los cielos y de la tierra… Allah guía hacia Su luz a quien Él quiere» (Meyer et al., 2011, cap. 24; TIL §100).
 - *al-Mursil*: el que envía a los mensajeros; el mensaje viene de la realidad del Guía (TIL §54).
 - *al-Mubīn*: el que aclara (TIL §101).
 - *al-Muḍill*: el que extravía, el contrario del Guía (TIL §67).

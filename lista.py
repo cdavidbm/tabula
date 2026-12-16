@@ -95,12 +95,12 @@ def familias(P):
                 miembros.append({'n': porTr[m.group(1)], 'propuesta': True, 'nota': html(m.group(2))[3:-4]})
             else:
                 raise ValueError(f'familias.md, línea que no se entiende: {l}')
-        aparte = [f"<i>Physicians</i> trata también aquí a {', '.join(f'<i>{f}</i>' for f in fuera)}, que no "
+        aparte = [f"Meyer et al. tratan también aquí a {', '.join(f'<i>{f}</i>' for f in fuera)}, que no "
                   f"{'está' if len(fuera) == 1 else 'están'} en la lista de la tablilla."] if fuera else []
-        grupos.append({'titulo': titulo, 'cap': int(cap), 'texto': html(texto + f' (*Physicians*, cap. {cap}.)'),
+        grupos.append({'titulo': titulo, 'cap': int(cap), 'texto': html(texto + f' (Meyer et al., 2011, cap. {cap}.)'),
                        'nombres': sorted(miembros, key=lambda m: m['n']), 'aparte': aparte})
-    return {'id': 'familias', 'titulo': 'Familias de Physicians',
-            'nota': 'Las familias de Nombres de <i>Physicians of the Heart</i> (caps. 6–24). Los que el capítulo trata '
+    return {'id': 'familias', 'titulo': 'Familias de Meyer et al.',
+            'nota': 'Las familias de Nombres de Meyer, Hyde, Muqaddam y Kahn (<i>Physicians of the Heart</i>, caps. 6–24). Los que el capítulo trata '
                     'van con borde entero; los que añade este cuaderno, con borde a trazos y su razón.', 'grupos': grupos}
 
 
@@ -302,10 +302,10 @@ def las_cifras(P, T):
     extremo = lambda k: [art(p) for p in PLANETAS if pl[p] == k]
     pmax, pmin = extremo(pl[po[0]]), extremo(pl[po[-1]])
     out.append({'id': 'grupos', 'titulo': 'El cielo, los elementos y los arcanos', 'texto':
-        f"<p>En el reparto de <i>Nomina Dei</i>, {y(pmax)} {'es el planeta' if len(pmax) == 1 else 'son los planetas'} que "
+        f"<p>En el reparto de los planetas, {y(pmax)} {'es el planeta' if len(pmax) == 1 else 'son los planetas'} que "
         f"más Nombres reúne{'' if len(pmax) == 1 else 'n'} ({pl[po[0]]}) y {y(pmin)} {'el' if len(pmin) == 1 else 'los'} que "
         f"menos ({pl[po[-1]]}); {pl[None]} no tienen planeta. Por el elemento: "
-        + y([f"{e} {el[e]}" for e in sorted(ELEMENTOS, key=lambda e: -el[e])]) + ". En los arcanos de <i>De Nominibus</i>, "
+        + y([f"{e} {el[e]}" for e in sorted(ELEMENTOS, key=lambda e: -el[e])]) + ". En los arcanos, "
         f"{len(N) - sin_carta} tienen al menos una carta y {varias}, más de una; " + (f"la carta con más Nombres es {rom[cos[0]]} · {cos[0]} ({cmax})" if len(cos) == 1 else
         f"las cartas con más Nombres son {y([f'{rom[c]} · {c}' for c in cos])}, con {cmax} cada una") + ".</p>",
         'barras': [barra('Nombres por planeta', [[p, pl[p]] for p in PLANETAS] + [['sin planeta', pl[None]]], len(N)),
@@ -320,8 +320,8 @@ def las_cifras(P, T):
     tops = [r for r in cr if cr[r] == max(cr.values())]
     m = [len(RZ['raices'])] + [sum(1 for x in RZ['mas'] if x['m'] == k) for k in (1, 2)]
     out.append({'id': 'raices', 'titulo': 'Las raíces', 'texto':
-        f"<p>La raíz de cada Nombre es la del Apéndice G de <i>Nomina Dei</i> y, donde la deja en blanco, la del sitio de "
-        f"estudio del Corán; la de los del capítulo 558 la fija este cuaderno. {sum(1 for k in cr.values() if k == 1)} raíces dan un solo Nombre y "
+        f"<p>La raíz de cada Nombre es la que da este cuaderno, completada donde faltaba con la del sitio de "
+        f"estudio del Corán. {sum(1 for k in cr.values() if k == 1)} raíces dan un solo Nombre y "
         f"{sum(1 for k in cr.values() if k > 1)} las comparten dos o más; "
         + (f"las que más, con {cr[tops[0]]} cada una, " if len(tops) > 1 else f"la que más, con {cr[tops[0]]}, ")
         + y([f"<bdi lang=\"ar\">{r}</bdi> ({y([nom(x) for x in N if R[x['n']] == r])})" for r in tops])
@@ -351,7 +351,7 @@ def construir(P, T):
             m['nota'] = ('raíz del sitio de estudio del Corán' if m['n'] in del_sitio else
                          'raíz fijada por el cuaderno (capítulo 558)' if m['n'] in FU else '')
     raiz += [grupo('Raíces de un solo Nombre', solos, nota={n: R[n] + marca(n) for n in solos}),
-             grupo('Raíz pendiente', rz.get(None, []), 'Compuestos a los que ni el Apéndice G de <i>Nomina Dei</i> ni el '
+             grupo('Raíz pendiente', rz.get(None, []), 'Compuestos a los que ni el cuaderno ni el '
                    'sitio de estudio del Corán dan raíz.')]
     pl = por(lambda x: (T[x['tr']]['planeta'] or [None])[0])
     el = por(lambda x: T[x['tr']]['elemento'])
@@ -367,18 +367,18 @@ def construir(P, T):
             {'id': 'alfabetico', 'titulo': 'Alfabético', 'nota': '', 'grupos': [grupo('', [x['n'] for x in N])]},
             familias(P),
             semejantes(P),
-            {'id': 'raiz', 'titulo': 'Raíz', 'nota': 'Las raíces del Apéndice G de <i>Nomina Dei</i>; las que deja en blanco, '
-             'del sitio de estudio del Corán (Corpus Árabe Coránico), marcadas; las de los doce del capítulo 558, del cuaderno, '
-             'también marcadas. En <i>al-Muhaymin</i> el apéndice dice '
-             '<span lang="ar">أ م ن</span> y el sitio, <span lang="ar">ه م ن</span>: se sigue al apéndice.', 'grupos': raiz},
+            {'id': 'raiz', 'titulo': 'Raíz', 'nota': 'La raíz de cada Nombre. Las que vienen del sitio de estudio del Corán '
+             '(Corpus Árabe Coránico) van marcadas, y también las de los doce del capítulo 558, que fija el cuaderno. '
+             'En <i>al-Muhaymin</i> el sitio dice <span lang="ar">ه م ن</span>; aquí se sigue '
+             '<span lang="ar">أ م ن</span>.', 'grupos': raiz},
             forma(P, R)[0],
-            {'id': 'planeta', 'titulo': 'Planeta', 'nota': 'El reparto de <i>Nomina Dei</i> (capítulo 5, §1, del libro).',
+            {'id': 'planeta', 'titulo': 'Planeta', 'nota': 'El reparto de los planetas (capítulo 5, §1, del libro).',
              'grupos': [grupo(p, pl[p]) for p in PLANETAS] + [grupo('Sin planeta', pl.get(None, []))]},
             {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento de cada Nombre (capítulo 5, §2, del libro): el que '
              'predomina en sus letras, según el reparto de al-Būnī; si empatan, el de sus cualidades; y si también empatan, '
              'el de su sentido.',
              'grupos': [grupo(e.capitalize(), el[e]) for e in ELEMENTOS]},
-            {'id': 'carta', 'titulo': 'Carta', 'nota': 'Las cartas de <i>De Nominibus</i>, con el papel de cada Nombre.',
+            {'id': 'carta', 'titulo': 'Carta', 'nota': 'Los arcanos, con el papel de cada Nombre en su carta (capítulo 8, §6, del libro).',
              'grupos': [grupo(t, v, nota=v) for (_, t), v in sorted(cartas.items())] + [grupo('Sin carta', sin_carta)]},
             {'id': 'valor', 'titulo': 'Valor', 'nota': 'De menor a mayor valor en el <i>abŷad</i>.',
              'grupos': [dict(grupo(t, []), nombres=[{'n': n, 'propuesta': False, 'nota': ''} for n in
@@ -528,7 +528,7 @@ def comprobar(L, P):
         assert all(m['nota'] for m in g['nombres'] if m['propuesta']), g['titulo']
     assert {m['n'] for g in F['grupos'] for m in g['nombres']} == ns, ns - {m['n'] for g in F['grupos'] for m in g['nombres']}
     G = S['semejantes']   # los semejantes y sus diferencias (semejantes.md)
-    FUENTE = re.compile(r'TIL §|PH n\.|PH, cap|Physicians|Kašf|Nomina Dei|De Nominibus|al-Tilimsānī|Futūḥāt')
+    FUENTE = re.compile(r'TIL §|Meyer et al\.|Kašf|al-Tilimsānī|Futūḥāt')
     vistos = []
     for g in G['grupos'][:-1]:
         assert 2 <= len(g['nombres']) <= 5, g['titulo']
@@ -547,7 +547,7 @@ def comprobar(L, P):
     Fo = S['forma']   # la forma de la palabra: cada Nombre en un grupo; cada molde con su texto y su fuente; y el Corpus de acuerdo
     vistos = [m['n'] for g in Fo['grupos'] for m in g['nombres']]
     assert sorted(vistos) == sorted(ns), 'forma: cada Nombre, una vez'
-    assert all(re.search(r'Nomina Dei|sitio de estudio|Corpus', g['texto']) for g in Fo['grupos']), 'forma: un texto sin fuente'
+    assert all(re.search(r'sitio de estudio|Corpus', g['texto']) for g in Fo['grupos']), 'forma: un texto sin fuente'
     otros = next(g for g in Fo['grupos'] if g['titulo'].startswith('Moldes de un solo'))
     assert all(f"<i>{L['forma'][str(m['n'])]}</i>".lower() in otros['texto'].lower() for m in otros['nombres']), 'forma: molde sin nombrar'
     assert len(otros['nombres']) == 15 and len(Fo['grupos'][-1]['nombres']) == 3   # formas.md dice «Quince moldes» y «los dos compuestos» (más Allāh)
