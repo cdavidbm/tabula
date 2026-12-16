@@ -362,7 +362,7 @@ def construir(P, T):
     sin_carta = [x['n'] for x in N if not T[x['tr']]['cartas']]
     cifras = por(lambda x: len(str(x['valor'])))
     nl = por(lambda x: len(letras(x['ar'])))
-    return {
+    out = {
         'sistemas': [
             {'id': 'alfabetico', 'titulo': 'Alfabético', 'nota': '', 'grupos': [grupo('', [x['n'] for x in N])]},
             familias(P),
@@ -390,6 +390,34 @@ def construir(P, T):
         'raiz': {str(n): r for n, r in R.items()}, 'raiz_sitio': del_sitio, 'forma': forma(P, R)[1],
         'letras': cuentas(P, T), 'cifras': las_cifras(P, T), 'curiosidades': curiosidades()[1], 'entrada_curiosidades': curiosidades()[0],
     }
+    explicar(out['sistemas'])
+    return out
+
+
+# la explicación de cada grupo de cuatro agrupaciones (petición del usuario, 2026-12-16): a mano en
+# significados/lecturas.md, «## Por el valor · Decenas», con el título que tabla.js da a la lectura; los grupos de una
+# raíz, si no lo tienen a mano, con el sentido y la explicación que les da el sitio de estudio del Corán
+TITULO_L = {'valor': 'Por el valor', 'letras_n': 'Por el número de letras', 'elemento': 'Por el elemento', 'raiz': 'Por la raíz'}
+
+
+def explicar(sistemas):
+    ex = {re.sub(r'\s+', ' ', t.strip()): c for t, c in secciones('lecturas.md') if t.startswith('Por ')}
+    rc = {r['raiz']: r for r in json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_coranicas.json'), encoding='utf-8'))['raices']}
+    usadas = set()
+    for s in sistemas:
+        if s['id'] not in TITULO_L:
+            continue
+        for g in s['grupos']:
+            k = f"{TITULO_L[s['id']]} · {g['titulo']}"
+            r = rc.get(g['titulo'].replace(' ', '').replace('ء', 'أ'))
+            if k in ex:
+                usadas.add(k)
+                g['texto'] = html(ex[k])
+            elif s['id'] == 'raiz' and r:
+                g['texto'] = html(f"**{r['sentido'][0].upper() + r['sentido'][1:]}.** {r['explicacion']} "
+                                  f"(sitio de estudio del Corán)")
+            assert g['texto'], f'lecturas.md: falta «## {k}»'
+    assert usadas == set(ex), f'lecturas.md: apartados sin grupo: {sorted(set(ex) - usadas)}'
 
 
 def citas_sin_fuente(*archivos):
@@ -539,7 +567,7 @@ def comprobar(L, P):
     assert len(vistos) == len(set(vistos)), [n for n in vistos if vistos.count(n) > 1]   # cada Nombre, en un grupo
     assert G['grupos'][-1]['titulo'] == 'Sin semejante cercano'
     assert set(vistos) | {m['n'] for m in G['grupos'][-1]['nombres']} == ns
-    assert not (f := citas_sin_fuente('familias.md', 'semejantes.md', 'curiosidades.md')), f
+    assert not (f := citas_sin_fuente('familias.md', 'semejantes.md', 'curiosidades.md', 'lecturas.md')), f
     Le = L['letras']   # las letras de la tablilla y de los Nombres
     assert len(Le['orden']) == 28 and set(Le['tablilla']) <= set(Le['orden']) and set(Le['nombres']) <= set(Le['orden'])
     assert sum(Le['tablilla'].values()) == 361 and sum(Le['nombres'].values()) == sum(len(x['camino']) for x in P['nombres'])

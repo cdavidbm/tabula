@@ -597,7 +597,7 @@ it_elem = []
 for e in FILAS:
     ls = [l for l in ORD_AB + 'ء' if mayor_fu(l) == e]
     cs = celdas_si(lambda l: mayor_fu(l) == e)
-    it_elem.append(it_libro(f'El {e}', [], f'{ar_(ls)}: {len(cs)} casillas; con al-Būnī, '
+    it_elem.append(it_libro(f"{'La' if e == 'tierra' else 'El'} {e}", [], f'{ar_(ls)}: {len(cs)} casillas; con al-Būnī, '
                             f'{sum(DE[l] == e for r_ in G for l in r_)}') | {'celdas': cs})
 sin_el = celdas_si(lambda l: mayor_fu(l) is None)
 coinc = celdas_si(lambda l: mayor_fu(l) == DE[l])
@@ -713,6 +713,69 @@ def ficha_letra(l):
 
 LETRAS = {l: ficha_letra(l) for l in ORD_AB}
 
+# ---- la explicación propia de cada entrada de las lecturas (petición del usuario, 2026-12-16: «la explicación es genérica
+# para todos los miembros de una categoría»): a mano, en significados/lecturas.md, «## Lectura · entrada» (la entrada como
+# se lee, sin marcas); en la de los 99, «## Los 99 · Lectura · entrada» si difiere. Las letras del alfabeto toman su entrada
+# del capítulo 2, §9. Quedan sin ella las lecturas cuya nota ya es la explicación de cada entrada (EXENTAS), y el planeta y
+# la carta la tienen de grupos.md. Las agrupaciones de la lista («Por el valor · …») las lee lista.py.
+EXPL = {re.sub(r'\s+', ' ', t): c for t, c in apartados('lecturas.md').items()}
+DE_SU_TABLILLA = {'Los encuentros', 'Los parientes por el número', 'Los ecos'}
+EXENTAS = {'Las esquinas y el centro', 'La Tabla y el Cálamo', 'El registro claro', 'Las rimas del número', 'La basmala, 786'}
+sin_marcas = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s)).strip()
+from comprobar import esta as _esta, VICIOS as _VICIOS
+
+
+def _entrada_cap2():
+    """Las entradas de «Letra por letra» (capítulo 2, §9), por su letra: «**La alif** (ا, I 65). …»."""
+    cap = open(os.path.join(AQUI, '..', 'libro', '02_Las_letras.md'), encoding='utf-8').read()
+    sec = cap.split('## 9. Letra por letra', 1)[1].split('\n## ', 1)[0]
+    out = {}
+    for p in re.split(r'\n\s*\n', sec):
+        m = re.match(r'\*\*La [^*]+\*\* \((\S)', p.strip())
+        if m:
+            p = re.sub(r'\s*\*\*\[[EDPOX]\]\*\*|\[\^[^\]]+\]', '', p.strip())
+            out[m[1]] = html(re.sub(r'\*\*([^*\n]+)\*\*', r'<b>\1</b>', p))
+    return out
+
+
+CAP2 = _entrada_cap2()
+assert len(CAP2) == 29, f'capítulo 2, §9: {len(CAP2)} entradas'
+USADAS = set()
+
+
+def explicar(lecturas, prefijo=''):
+    for s in lecturas:
+        for it in s['items']:
+            if s['titulo'] == 'El alfabeto':
+                it['largo'] = CAP2[re.search(r'lang="ar">(.)<', it['titulo'])[1]]
+                continue
+            k = f"{s['titulo']} · {sin_marcas(it['titulo'])}"
+            # en la de los 99, los encuentros, los parientes y los ecos son otros: siempre con su prefijo
+            k = prefijo + k if prefijo and (prefijo + k in EXPL or s['titulo'] in DE_SU_TABLILLA) else k
+            if k in EXPL:
+                USADAS.add(k)
+                t = EXPL[k]
+                for c in citas_l(t):
+                    assert len(c) < 12 or _esta(c), f'lecturas.md, {k}: cita que no está en el corpus: «{c[:100]}»'
+                for v in _VICIOS:
+                    assert not re.search(v, t, re.I), f'lecturas.md, {k}: estilo: {re.search(v, t, re.I)[0]}'
+                assert 15 <= len(re.findall(r'\w+', t)) <= 220, f'lecturas.md, {k}: largo'
+                it['largo'] = html(t) + it.get('largo', '')
+            assert it.get('largo') or s['titulo'] in EXENTAS, f'lecturas.md: falta «## {k}»'
+
+
+def citas_l(t):
+    out, nivel, ini = [], 0, 0
+    for i, c in enumerate(t):
+        if c == '«':
+            ini, nivel = (i + 1 if nivel == 0 else ini), nivel + 1
+        elif c == '»' and nivel:
+            nivel -= 1
+            if not nivel:
+                out.append(t[ini:i])
+    return out
+
+
 CAPS = {'Los encuentros': 15, 'Las parejas': 16, 'Los parientes por el número': 11, 'Los ecos': 11, 'El cielo': 8, 'Los arcanos': 8}
 for s in datos['lecturas']:
     s['cap'] = CAPS[s['titulo']]
@@ -732,6 +795,7 @@ DE_LETRAS = {'El alfabeto', 'Los mundos y las clases', 'Las letras en las Futū�
 assert DE_LETRAS <= {x['titulo'] for x in datos['lecturas']}
 for x in datos['lecturas']:
     x['grupo'] = 'letras' if x['titulo'] in DE_LETRAS else 'nombres'
+explicar(datos['lecturas'])
 datos['notas'] = NOTAS
 datos['basmala_lectura'] = 'La basmala, 786'
 
@@ -899,6 +963,9 @@ def lecturas_de(T, info):
 
 
 TABLILLAS['noventa']['lecturas'] = lecturas_de(TABLILLAS['noventa'], NOV)
+explicar(TABLILLAS['noventa']['lecturas'], 'Los 99 · ')
+_sobran = {k for k in EXPL if not k.startswith('Por ')} - USADAS
+assert not _sobran, f'lecturas.md: apartados sin entrada: {sorted(_sobran)[:5]}'
 # el 786 de la basmala en la de los 99 (libro, cap. 11, §7.6): la nota de la casilla que señala
 _T99, _p99 = TABLILLAS['noventa'], senala_l(VB, TABLILLAS['noventa']['lado'])
 _emp99 = [x['tr'] for x in _T99['nombres'] if x['camino'][0] == list(_p99)]
