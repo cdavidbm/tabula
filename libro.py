@@ -78,6 +78,10 @@ def paginas():
     return out
 
 
+# «Algunos datos» (datos.html, que no sale de un .md) es el apéndice G del libro web (decisión del usuario, 2026-12-16)
+DATOS = ('datos', None, 'G', 'Algunos datos', 'apendice')
+
+
 def portadas():
     """arte/significados/portadas.md: «## 03» y, debajo, «gigante: …» y «entrada: …» (una frase del capítulo)."""
     s = open(os.path.join(AQUI, 'significados', 'portadas.md'), encoding='utf-8').read()
@@ -513,7 +517,7 @@ def portada_libro(pags, por):
     return (cabeza('El libro') + '<body class="pagina-libro portada-libro">\n' + barra('Tabula Nominum') +
             f'<header class="portada tapa-libro">{escena_}<div class="titulos"><p class="num">Tabula Nominum</p><h1>La tabla de los Nombres de Dios</h1>'
             f'<div class="filete"></div><p class="entr">Cuaderno de estudio</p><p class="botones"><a class="destacado" href="../tablilla.html">La tablilla</a>'
-            f'<a class="a-tablilla" href="datos.html">Algunos datos</a></p></div><p class="baja" aria-hidden="true">Desliza</p></header>'
+            f'</p></div><p class="baja" aria-hidden="true">Desliza</p></header>'
             f'<main class="texto indice-libro" id="texto">{"".join(cuerpo)}</main>\n' + comun(pags, None, datos) + '</body>\n</html>\n')
 
 
@@ -562,22 +566,22 @@ def fichas():
 def pagina_datos(pags):
     """Algunos datos: las cifras (con las letras) y las curiosidades, que pinta datos.js con ../lista.js (de lista.py)."""
     return (cabeza('Algunos datos').replace('</head>', '<link rel="stylesheet" href="datos.css">\n</head>') +
-            '<body class="pagina-libro pagina-datos">\n' + barra('Algunos datos') +
-            '<main><header class="cab-datos"><p class="rub">Tabula Nominum</p><h1>Algunos datos</h1><div class="filete"></div>'
+            '<body class="pagina-libro pagina-datos">\n' + barra('Apéndice G · Algunos datos') +
+            '<main><header class="cab-datos"><p class="rub">Apéndice G</p><h1>Algunos datos</h1><div class="filete"></div>'
             '<p class="entr">Las cifras de la tablilla, sus letras y algunas curiosidades.</p>'
             '<nav class="vistas" id="vistas" aria-label="Los datos"></nav></header><div class="listado" id="listado" aria-live="polite"></div></main>\n' +
-            comun(pags, None, {'tablillas': {}, 'nombres': {}}) + '<script src="../lista.js"></script>\n<script src="datos.js"></script>\n</body>\n</html>\n')
+            comun(pags, 'datos', {'tablillas': {}, 'nombres': {}}) + '<script src="../lista.js"></script>\n<script src="datos.js"></script>\n</body>\n</html>\n')
 
 
 def main():
     os.makedirs(SAL, exist_ok=True)
     json.dump(fichas(), open(os.path.join(SAL, 'fichas.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    pags, por = paginas(), portadas()
-    faltan = [p[0] for p in pags if p[0] not in por]
+    pags, por = paginas() + [DATOS], portadas()
+    faltan = [p[0] for p in pags if p[0] not in por and p is not DATOS]
     if faltan:
         raise SystemExit(f'libro: faltan portadas en arte/significados/portadas.md: {faltan}')
     hechas = []
-    for p in pags:
+    for p in pags[:-1]:   # el último, DATOS, lo hace pagina_datos
         usados_nombres.clear()
         open(os.path.join(SAL, p[0] + '.html'), 'w', encoding='utf-8').write(pagina(p, pags, por))
         hechas.append(p[0])

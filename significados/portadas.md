@@ -22,27 +22,27 @@ entrada: Cada Nombre se escribe sobre lo que dejaron los anteriores, así que el
 gigante: ٩٩
 entrada: El libro traza dos tablillas: la principal, con los 166, y la de los noventa y nueve de la tradición, con las mismas reglas (§3).
 
-## 06
+## 13
 
 gigante: ٩٩
 entrada: La revelación dio un número y dejó el hueco.
 
-## 07
+## 14
 
 gigante: ا ل ل ه
 entrada: Una casilla por la que pasan seis Nombres no se parte en seis: cada uno la tiene entera.
 
-## 08
+## 15
 
 gigante: ن
 entrada: La escuela de Ibn ʿArabī habla de las «presencias» (ḥaḍarāt) de los Nombres, y el capítulo 558 de las Futūḥāt al-makkiyya es el libro de esas presencias: las recorre una por una, cien y una más.
 
-## 09
+## 16
 
 gigante: جمال
 entrada: Si la tablilla supiera algo de los contrarios, los pondría juntos.
 
-## 10
+## 17
 
 gigante: ب
 entrada: El Libro entero se recoge, por grados, en un punto.
@@ -52,37 +52,37 @@ entrada: El Libro entero se recoge, por grados, en un punto.
 gigante: حروف
 entrada: Están las veintiocho letras, todas, y ninguna lleva vocal.
 
-## 11
+## 10
 
 gigante: ١٩
 entrada: Leer en la figura es leer signos; que el signo esté puesto con intención o no, es la pregunta que el que lee no puede resolver desde la figura.
 
-## 12
+## 11
 
 gigante: ٧٨٦
 entrada: En árabe, como en hebreo y en griego, las letras fueron números antes de que hubiera cifras.
 
-## 13
+## 12
 
 gigante: ٢٣١
 entrada: La tablilla pertenece a una familia antigua: la de las máquinas de combinar letras para pensar lo divino.
 
-## 14
+## 06
 
 gigante: ا
 entrada: El arte islámico hizo de la escritura su forma mayor.
 
-## 15
+## 07
 
 gigante: ٢٠
 entrada: Ninguna mano les dio intención, y el ojo los llena.
 
-## 16
+## 08
 
 gigante: ٧
 entrada: La tablilla, en cambio, los escribe a todos
 
-## 17
+## 09
 
 gigante: ٤
 entrada: Los Nombres de Dios no son de ningún elemento.
@@ -91,11 +91,6 @@ entrada: Los Nombres de Dios no son de ningún elemento.
 
 gigante: ٢
 entrada: La tablilla está llena, y deja fuera lo que no se cuenta.
-
-## 19
-
-gigante: ١٥٦
-entrada: El hadiz promete el Jardín a quien aḥṣā los Nombres.
 
 ## a
 

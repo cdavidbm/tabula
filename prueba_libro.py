@@ -133,7 +133,7 @@ f.addEventListener('load', async () => {
     const abre = sel => { const b = D.querySelector(sel); if (!b) return 'sin'; b.click(); const h = D.getElementById('hoja');
       const ok = !h.hidden && h.textContent.trim().length > 8; h.querySelector('.cerrar').click(); return ok ? 'bien' : 'MAL'; };
     out.push(`nota=${abre('button.nota')} marca=${abre('button.marca')} nombre=${abre('button.nombre')} indice=${abre('button.ind')}`);
-    // el índice con secciones: los 19 capítulos con su flecha; en el ☰, el capítulo de la página desplegado; otro se
+    // el índice con secciones: los 18 capítulos con su flecha; en el ☰, el capítulo de la página desplegado; otro se
     // despliega y su primera sección lleva a NN.html#s1; en la portada, la lista de capítulos también
     {
       const pag = W.location.pathname.split('/').pop().replace('.html', ''), bi = D.querySelector('button.ind');
@@ -146,7 +146,7 @@ f.addEventListener('load', async () => {
         otro?.click();
         const ol = otro?.closest('li').querySelector('ol.secciones');
         const otroOk = !!ol && !ol.hidden && otro.getAttribute('aria-expanded') === 'true' && /\d\d\.html#s1$/.test(ol.querySelector('a')?.getAttribute('href') || '');
-        ok = bs.length === 19 && actOk && otroOk;
+        ok = bs.length === 18 && actOk && otroOk;
         h.querySelector('.cerrar').click();
         // al abrir el ☰, el capítulo de la página queda a la vista (en la mitad de arriba de la hoja); tocar una de sus
         // secciones, que está en la misma página, cierra la hoja
@@ -161,7 +161,7 @@ f.addEventListener('load', async () => {
           if (!visto || !cierra) out.push(`indice_actual=MAL (visto=${visto} cierra=${cierra})`);
         }
       }
-      if (pag === 'index') ok = ok && D.querySelectorAll('main ol.capitulos button.desplegar').length === 19;
+      if (pag === 'index') ok = ok && D.querySelectorAll('main ol.capitulos button.desplegar').length === 18;
       out.push(`secciones=${ok ? 'bien' : 'MAL'}`);
       // la portada del libro: sin «Empezar a leer»; la tablilla, el botón destacado; abajo, «Desliza»
       if (pag === 'index') {

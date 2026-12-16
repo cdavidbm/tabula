@@ -188,7 +188,7 @@ function enTablillas(x) {
     `<a class="cruce" href="?${k === 'principal' ? '' : `t=${k}&`}${t}=${i}">${TABLILLAS[k].corto}` +
     `<span class="nota">${t === 'n' ? ` · n.º ${i}` : ' · no cabe'}</span></a>`).join('') + '</div>';
 }
-// las letras del Nombre con su elemento (al-Būnī, capítulo 8) y lo que sus cualidades dicen del Nombre
+// las letras del Nombre con su elemento (al-Būnī, capítulo 9) y lo que sus cualidades dicen del Nombre
 // concuerdan con el elemento: el agua y la tierra son femeninos
 const CUALIDADES = {fuego: 'cálido y seco', aire: 'cálido y húmedo', agua: 'fría y húmeda', tierra: 'fría y seca'};
 const EL = {fuego: 'el fuego', aire: 'el aire', agua: 'el agua', tierra: 'la tierra'};

@@ -295,8 +295,8 @@ datos['lecturas'] = [
      'items': [arcano(*a) for a in arcanos]},
 ]
 
-# ---- lecturas del libro (2026-12-10): las esquinas y el centro (cap. 8), la Tabla y el Cálamo (cap. 10), las rimas del
-# número y el 786 de la basmala (cap. 12), figuras de los sellos (cap. 15). Todo se calcula aquí; los asserts guardan que
+# ---- lecturas del libro (2026-12-10): las esquinas y el centro (cap. 15), la Tabla y el Cálamo (cap. 17), las rimas del
+# número y el 786 de la basmala (cap. 11), figuras de los sellos (cap. 7). Todo se calcula aquí; los asserts guardan que
 # los textos digan lo que dan los datos (las mismas cifras las comprueba scripts/verificar.py para el libro).
 LADO = D['lado']
 G = D['tablilla']
@@ -358,7 +358,7 @@ ESQ = [('1·1', 'La primera que se lee', f"La ح de {i_('al-Ḥayy')}, el Vivien
         f"En el centro de la figura, el oído.")]
 for f, t, txt in ESQ:
     NOTAS[f] = f'<b>{t}.</b> {txt}'
-esquinas = {'titulo': 'Las esquinas y el centro', 'cap': 8,
+esquinas = {'titulo': 'Las esquinas y el centro', 'cap': 15,
             'texto': 'Las cuatro esquinas y la casilla del medio: dónde empieza y acaba la lectura, y dónde la cuenta.',
             'items': [it_libro(f'{f} · {t}', pasan_por(esq[f]), txt, esq[f]) for f, t, txt in ESQ]}
 
@@ -374,7 +374,7 @@ NOTAS['3·9'] = (f"<b>El cálamo y el saber.</b> Por esta ل y la م de la 4·8 
                 f"cálamo, y la de <i>ʿilm</i>, saber, dentro de {i_('al-ʿAlīm')}, el Nombre que al-Tilimsānī da a la Tabla.")
 raiz = lambda r, t: f'<a class="enlace" href="?t=raices&r={r}">{t}</a>'
 nombres_de = lambda cam: sorted({n for p in cam for n in duenos[p]}, key=lambda n: por[n]['tr'])
-tabla_calamo = {'titulo': 'La Tabla y el Cálamo', 'cap': 10,
+tabla_calamo = {'titulo': 'La Tabla y el Cálamo', 'cap': 17,
                 'texto': 'La Tabla Preservada y el Cálamo, que escribe en ella lo decretado, leídos en las letras de la tablilla.',
                 'items': [it_libro('<i>qalam</i>, el cálamo', nombres_de(q_alim[0]), f'seis veces, todas entre Nombres; una acaba en la ل '
                                    f"de la 3·9 y la م de la 4·8, que son de {i_('al-ʿAlīm')}", traza=q_alim[0],
@@ -393,7 +393,7 @@ assert len(m19) == 7 and len(primos) == 23 and [por[n]['tr'] for n in cuad] == [
 cifras = sum(map(int, str(len(nom))))   # 1 + 6 + 6
 assert len(nom) not in V.values() and V['al-Aḥad'] == cifras == min(V.values())
 mn, mx = min(V, key=V.get), max(V, key=V.get)
-rimas = {'titulo': 'Las rimas del número', 'cap': 12,
+rimas = {'titulo': 'Las rimas del número', 'cap': 11,
          'texto': 'Lo que el valor abŷad de cada Nombre rima con su sentido: una segunda lengua, hecha de sumas.',
          'items': [it_libro('La lista vale aḥad', porv(lambda v: v == cifras), f'ninguno vale {len(nom)}, los Nombres de la lista; sus cifras suman {cifras}, el valor del Único, el menor de todos'),
                    it_libro('Múltiplos de diecinueve', m19, '19 son las letras de la basmala y el lado de la tablilla; ' +
@@ -421,7 +421,7 @@ NOTAS['12·4'] = (f"<b>La casilla del 786.</b> La basmala vale 786, y 786 señal
                  f"la س y la م de una de las dos lecturas de <i>bism</i>.")
 NOTAS['12·6'] = "<b>La ب de <i>bism</i>.</b> Aquí empieza una de las dos lecturas de «en el nombre»: 12·6, 13·5, 13·4, junto a la casilla del 786."
 bism_ns = sorted({n for p in b786 for n in duenos[p]}, key=lambda n: por[n]['tr'])
-basmala = {'titulo': 'La basmala, 786', 'cap': 12,
+basmala = {'titulo': 'La basmala, 786', 'cap': 11,
            'texto': (f'La basmala vale {VB}: <i>bism</i> {vb("بسم")}, <i>Allāh</i> {vb("الله")}, <i>al-raḥmān</i> '
                      f'{vb("الرحمن")}, <i>al-raḥīm</i> {vb("الرحيم")}. Lo que ese número da en la lista y en la tablilla.'),
            'items': [it_libro('Los tres Nombres de la basmala', [ntr['Allāh'], ntr['al-Raḥmān'], ntr['al-Raḥīm']],
@@ -452,7 +452,7 @@ assert [por[n]['tr'] for n in cruzados] == sorted(['al-Ilāh al-Wāḥid', 'al-K
 assert len(set(fl['al-Nūr'])) == 1 and all(len(set(fl[t])) == 1 and fl[t][0] == (-fl['al-Nūr'][0][0], 0) for t in ('al-ʿAfuww', 'al-Ganī'))
 assert por[ntr['al-Barr']]['camino'] == por[ntr['al-Rabb']]['camino'][::-1] and fl['al-Ḥayy'] == fl['al-Rabb']
 assert fl['al-Ḥāfiẓ'] == fl['al-Wāḥid'] and fl['al-Qarīb'] == fl['al-Rafīq'] and fl['al-Ṣāḥib'] == fl['al-Bāriʾ'] == fl['al-Muqaddim']
-# las X del Dios Único y de al-Muqtadir (cap. 15, §4): sus cuatro casillas son las letras de Allāh y de al-Muqaddir
+# las X del Dios Único y de al-Muqtadir (cap. 7, §4): sus cuatro casillas son las letras de Allāh y de al-Muqaddir
 def cuadro_x(x):
     c = [tuple(p) for p in x['camino']]
     for i in range(len(c) - 1):
@@ -466,7 +466,7 @@ allah_x = [l_ for l_ in leer_en('الله') if set(map(tuple, l_)) == xw and [tu
 muqaddir_x = [l_ for l_ in leer_en(''.join(por[ntr['al-Muqaddir']]['letras'])) if set(map(tuple, l_)) == xm]
 assert sorted(G[r][c] for r, c in xw) == sorted('الله') and len(xw & set(cam_allah)) == 3 and len(allah_x) == 1 and len(muqaddir_x) == 1
 assert [por[n]['tr'] for n in por[ntr['al-Rafīʿ']]['toca']] == ['al-Fātiq'] and len(por[ntr['al-Rabb']]['toca']) == 4
-sellos_lect = {'titulo': 'Figuras de los sellos', 'cap': 15,
+sellos_lect = {'titulo': 'Figuras de los sellos', 'cap': 7,
                'texto': 'El sello es el camino visto solo: el lugar del Nombre, hecho figura. Algunos dibujan figuras, y algunos se repiten.',
                'items': [it_libro('La Luz sube', [ntr['al-Nūr']], 'la única recta vertical que sube'),
                          it_libro('Los que bajan', [ntr['al-ʿAfuww'], ntr['al-Ganī']], 'el que Borra y el Rico, gemelos: '
@@ -516,7 +516,7 @@ kun_lect = {'titulo': 'Kun, kawn y huwa', 'cap': 2,
                      [it_libro(f'<i>huwa</i> · {i + 1}', de_cam(l), f'{coord(l[0])} y {coord(l[1])}' +
                                (f'; desde la ه de {i_("Allāh")}' if l in h_allah else ''), traza=l) for i, l in enumerate(huwa)]}
 
-# la semana de los Awrād (cap. 16, §5; scripts/semana.py, de datos/awrad.json): cada oración con los Nombres de la lista que
+# la semana de los Awrād (cap. 8, §5; scripts/semana.py, de datos/awrad.json): cada oración con los Nombres de la lista que
 # invoca; las vísperas con sus dos letras, las mañanas con su profeta y su planeta
 import semana as SEM
 let_tr = {x['tr']: set(x['letras']) for x in nom}
@@ -547,7 +547,7 @@ def it_oracion(o):
     return it_libro(tit, ns, nota) | {'clave': o['id']}
 
 
-semana_lect = {'titulo': 'La semana', 'cap': 16,
+semana_lect = {'titulo': 'La semana', 'cap': 8,
                'texto': (f'Las oraciones de Ibn ʿArabī para las noches y los días de la semana, los <i>Awrād</i>: una para la '
                          f'víspera y otra para la mañana de cada día, y una de apertura. Invocan {len({t for o in SEM.AW["oraciones"] for t in o["nombres"]})} '
                          f'de los {len(nom)} Nombres. Cada víspera llama con dos letras del abŷad, las de la columna de su día, y '
@@ -557,7 +557,7 @@ semana_lect = {'titulo': 'La semana', 'cap': 16,
                'items': [it_oracion(SEM.ORACION[k]) for k in ['apertura'] + [f'{m}-{d}' for d in SEM.DIAS for m in ('vispera', 'manana')]]}
 assert len(semana_lect['items']) == 15 and (v_[0], v_[1], pl_[0]) == (22, 49, 7)
 
-# las Futūḥāt de Ibn ʿArabī (caps. 10, §7; 2, §4; 17, §7): las letras del capítulo 2 (datos/letras_futuhat.json, de
+# las Futūḥāt de Ibn ʿArabī (caps. 17, §7; 2, §4; 9, §§4–5): las letras del capítulo 2 (datos/letras_futuhat.json, de
 # investigacion/futuhat/letras.py) y el registro claro del 22. Un ítem con `celdas` enciende esas casillas, sin Nombres.
 FU = json.load(open(os.path.join(AQUI, '..', 'datos', 'letras_futuhat.json'), encoding='utf-8'))['letras']
 mayor_fu = lambda l: (FU[l]['elementos'] or [None])[0]
@@ -610,7 +610,7 @@ def pred_(ls, el):
 conserva = sorted((ntr[x['tr']] for x in nom if pred_(x['letras'], DE.get) and pred_(x['letras'], DE.get) == pred_(x['letras'], mayor_fu)),
                   key=lambda n: por[n]['tr'])
 assert (len(sin_el), len(coinc), len(conserva)) == (40, 59, 16)
-elem_fut = {'titulo': 'Los elementos en las Futūḥāt', 'cap': 17,
+elem_fut = {'titulo': 'Los elementos en las Futūḥāt', 'cap': 9,
             'texto': ('El reparto de las letras entre los elementos que da Ibn ʿArabī en el capítulo 2 de las <i>Futūḥāt</i>, '
                       'por el elemento mayor de cada letra, sobre las casillas de la principal. No cuenta el abŷad de cuatro en '
                       'cuatro, como al-Būnī, cuyo reparto sigue el libro: los dos coinciden en cinco letras de veintisiete, '
@@ -620,7 +620,7 @@ elem_fut = {'titulo': 'Los elementos en las Futūḥāt', 'cap': 17,
                 it_libro('Donde coinciden', [], f'{len(coinc)} casillas tienen el mismo elemento en los dos repartos') | {'celdas': coinc},
                 it_libro('Los que conservan su elemento', conserva, 'el elemento que predomina en sus letras es el mismo en '
                          'los dos repartos')]}
-registro = {'titulo': 'El registro claro', 'cap': 10,
+registro = {'titulo': 'El registro claro', 'cap': 17,
             'texto': ('En el capítulo 22 de las <i>Futūḥāt</i>, Ibn ʿArabī ordena las ciencias del mundo creado en diecinueve '
                       'moradas, y pone las letras de la basmala, que ciñen la tablilla, entre sus correspondencias, con los '
                       'diecinueve guardianes del Fuego y los doce signos y los siete astros. La morada que las reúne «es la que '
@@ -712,7 +712,7 @@ def ficha_letra(l):
 
 LETRAS = {l: ficha_letra(l) for l in ORD_AB}
 
-CAPS = {'Los encuentros': 8, 'Las parejas': 9, 'Los parientes por el número': 12, 'Los ecos': 12, 'El cielo': 16, 'Los arcanos': 16}
+CAPS = {'Los encuentros': 15, 'Las parejas': 16, 'Los parientes por el número': 11, 'Los ecos': 11, 'El cielo': 8, 'Los arcanos': 8}
 for s in datos['lecturas']:
     s['cap'] = CAPS[s['titulo']]
 por_titulo = {s['titulo']: s for s in datos['lecturas'] + [esquinas, tabla_calamo, rimas, basmala, sellos_lect, kun_lect, semana_lect,
@@ -753,7 +753,7 @@ for o in SEM.AW['oraciones']:   # en qué oraciones de los Awrād está: [clave 
         TEXTOS[t].setdefault('awrad', []).append([o['id'], TIT_OR[o['id']]])
 # en qué presencia del capítulo 558 de las Futūḥāt está (investigacion/futuhat/cap558/presencias.json): la del Nombre del
 # encabezado o, si el encabezado no nombra ninguno de la lista, la de su siervo, y la de los otros siervos que nombra
-# (`tambien`: los que no encabezan ninguna; cap. 8, §1); su título, de la traducción, y su página
+# (`tambien`: los que no encabezan ninguna; cap. 15, §1); su título, de la traducción, y su página
 _PRES = json.load(open(os.path.join(AQUI, '..', 'investigacion', 'futuhat', 'cap558', 'presencias.json'), encoding='utf-8'))
 _ENC = re.findall(r'^## (\d+)\. (.+)$', open(os.path.join(AQUI, '..', 'investigacion', 'futuhat', 'fuente', 'es', 'cap558.md'),
                                              encoding='utf-8').read(), re.M)
@@ -898,7 +898,7 @@ def lecturas_de(T, info):
 
 
 TABLILLAS['noventa']['lecturas'] = lecturas_de(TABLILLAS['noventa'], NOV)
-# el 786 de la basmala en la de los 99 (libro, cap. 12, §7.6): la nota de la casilla que señala
+# el 786 de la basmala en la de los 99 (libro, cap. 11, §7.6): la nota de la casilla que señala
 _T99, _p99 = TABLILLAS['noventa'], senala_l(VB, TABLILLAS['noventa']['lado'])
 _emp99 = [x['tr'] for x in _T99['nombres'] if x['camino'][0] == list(_p99)]
 assert _emp99 == ['al-Jāfiḍ'] and any(x['tr'] == 'al-Ājir' and list(_p99) in x['camino'] for x in _T99['nombres'])
