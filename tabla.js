@@ -29,7 +29,7 @@ if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // la principal y la de
         nota: `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`,
         largo: g.texto || '',
         papel: Object.fromEntries(g.nombres.filter(m => m.propuesta || m.nota)
-          .map(m => [m.n, (m.propuesta ? 'lo añade este cuaderno' : '') + (m.propuesta && m.nota ? ': ' : '') + (m.nota || '')]))}))});
+          .map(m => [m.n, (m.propuesta ? 'lo añade este libro' : '') + (m.propuesta && m.nota ? ': ' : '') + (m.nota || '')]))}))});
   }
 }
 const N = TABULA.lado, nombres = CAPA_RAICES ? [] : TABULA.nombres;

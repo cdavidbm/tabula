@@ -101,7 +101,7 @@ def familias(P):
                        'nombres': sorted(miembros, key=lambda m: m['n']), 'aparte': aparte})
     return {'id': 'familias', 'titulo': 'Familias de Meyer et al.',
             'nota': 'Las familias de Nombres de Meyer, Hyde, Muqaddam y Kahn (<i>Physicians of the Heart</i>, caps. 6–24). Los que el capítulo trata '
-                    'van con borde entero; los que añade este cuaderno, con borde a trazos y su razón.', 'grupos': grupos}
+                    'van con borde entero; los que añade este libro, con borde a trazos y su razón.', 'grupos': grupos}
 
 
 def semejantes(P):
@@ -320,7 +320,7 @@ def las_cifras(P, T):
     tops = [r for r in cr if cr[r] == max(cr.values())]
     m = [len(RZ['raices'])] + [sum(1 for x in RZ['mas'] if x['m'] == k) for k in (1, 2)]
     out.append({'id': 'raices', 'titulo': 'Las raíces', 'texto':
-        f"<p>La raíz de cada Nombre es la que da este cuaderno, completada donde faltaba con la del sitio de "
+        f"<p>La raíz de cada Nombre es la que da este libro, completada donde faltaba con la del sitio de "
         f"estudio del Corán. {sum(1 for k in cr.values() if k == 1)} raíces dan un solo Nombre y "
         f"{sum(1 for k in cr.values() if k > 1)} las comparten dos o más; "
         + (f"las que más, con {cr[tops[0]]} cada una, " if len(tops) > 1 else f"la que más, con {cr[tops[0]]}, ")
@@ -345,13 +345,13 @@ def construir(P, T):
     rz = por(lambda x: R[x['n']])
     solos = [v[0] for k, v in rz.items() if k and len(v) == 1]
     raiz = [grupo(k, v) for k, v in sorted(rz.items(), key=lambda kv: kv[0] or '') if k and len(v) > 1]
-    marca = lambda n: ' (del sitio)' if n in del_sitio else ' (del cuaderno)' if n in FU else ''
+    marca = lambda n: ' (del sitio)' if n in del_sitio else ' (de este libro)' if n in FU else ''
     for g in raiz:
         for m in g['nombres']:
             m['nota'] = ('raíz del sitio de estudio del Corán' if m['n'] in del_sitio else
-                         'raíz fijada por el cuaderno (capítulo 558)' if m['n'] in FU else '')
+                         'raíz fijada por este libro (capítulo 558)' if m['n'] in FU else '')
     raiz += [grupo('Raíces de un solo Nombre', solos, nota={n: R[n] + marca(n) for n in solos}),
-             grupo('Raíz pendiente', rz.get(None, []), 'Compuestos a los que ni el cuaderno ni el '
+             grupo('Raíz pendiente', rz.get(None, []), 'Compuestos a los que ni este libro ni el '
                    'sitio de estudio del Corán dan raíz.')]
     pl = por(lambda x: (T[x['tr']]['planeta'] or [None])[0])
     el = por(lambda x: T[x['tr']]['elemento'])
@@ -368,7 +368,7 @@ def construir(P, T):
             familias(P),
             semejantes(P),
             {'id': 'raiz', 'titulo': 'Raíz', 'nota': 'La raíz de cada Nombre. Las que vienen del sitio de estudio del Corán '
-             '(Corpus Árabe Coránico) van marcadas, y también las de los doce del capítulo 558, que fija el cuaderno. '
+             '(Corpus Árabe Coránico) van marcadas, y también las de los doce del capítulo 558, que fija este libro. '
              'En <i>al-Muhaymin</i> el sitio dice <span lang="ar">ه م ن</span>; aquí se sigue '
              '<span lang="ar">أ م ن</span>.', 'grupos': raiz},
             forma(P, R)[0],
