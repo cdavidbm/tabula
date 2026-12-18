@@ -521,11 +521,6 @@ def portada_libro(pags, por):
             f'<main class="texto indice-libro" id="texto">{"".join(cuerpo)}</main>\n' + comun(pags, None, datos) + '</body>\n</html>\n')
 
 
-# concuerdan con el elemento: el agua y la tierra son femeninos
-CUALIDADES = {'fuego': 'cálido y seco', 'aire': 'cálido y húmedo', 'agua': 'fría y húmeda', 'tierra': 'fría y seca'}
-EL = {'fuego': 'el fuego', 'aire': 'el aire', 'agua': 'el agua', 'tierra': 'la tierra'}
-DEL = {'fuego': 'del fuego', 'aire': 'del aire', 'agua': 'del agua', 'tierra': 'de la tierra'}
-
 
 def fichas():
     """La ficha de cada Nombre, como la de la tablilla (tabla.js: sentido y lasLetras): su sello (camino y color) y el
@@ -536,16 +531,9 @@ def fichas():
         t = TEXTOS[x['tr']]
         h = t.get('significado', '')
         if t.get('letras_txt'):
-            c = {}
-            for _, e in t['elementos']:
-                c[e] = c.get(e, 0) + 1
-            cuenta = ' · '.join(f'{e} {c[e]}' for e in CUALIDADES if e in c)
-            pre = (f'predomina {EL[t["predomina"]]}, {CUALIDADES[t["predomina"]]}' if t.get('predomina') else
-                   f'ninguno predomina; {"por las cualidades de sus letras" if t["escalon"] == "cualidades" else "por su sentido"}, '
-                   f'es {DEL[t["elemento"]]}, {CUALIDADES[t["elemento"]]}' + (f': {t["razon_elemento"]}' if t.get('razon_elemento') else ''))
-            h += ('<h4>Las letras</h4><p class="elems" lang="ar" dir="rtl">' +
+            h += ('<h4>Las letras</h4<p class="elems" lang="ar" dir="rtl">' +
                   ''.join(f'<span class="elem"><b>{l}</b><small lang="es" dir="ltr">{e}</small></span>' for l, e in t['elementos']) +
-                  f'</p><p class="datos">{cuenta}: {pre}</p>{t["letras_txt"]}')
+                  f'</p><p class="datos">{t["letras_datos"]}</p>{t["letras_txt"]}')
         rel = t.get('rel') or {}
         if t.get('planeta'):
             pl, sim = t['planeta']

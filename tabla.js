@@ -188,21 +188,12 @@ function enTablillas(x) {
     `<a class="cruce" href="?${k === 'principal' ? '' : `t=${k}&`}${t}=${i}">${TABLILLAS[k].corto}` +
     `<span class="nota">${t === 'n' ? ` · n.º ${i}` : ' · no cabe'}</span></a>`).join('') + '</div>';
 }
-// las letras del Nombre con su elemento (al-Būnī, capítulo 9) y lo que sus cualidades dicen del Nombre
-// concuerdan con el elemento: el agua y la tierra son femeninos
-const CUALIDADES = {fuego: 'cálido y seco', aire: 'cálido y húmedo', agua: 'fría y húmeda', tierra: 'fría y seca'};
-const EL = {fuego: 'el fuego', aire: 'el aire', agua: 'el agua', tierra: 'la tierra'};
+// las letras del Nombre con su elemento en Ibn ʿArabī (capítulo 2) y la línea que da el del Nombre (generar.py, datos_letras)
 function lasLetras(x) {
   if (!x.letras_txt) return '';
-  const c = {};
-  x.elementos.forEach(([, e]) => { c[e] = (c[e] || 0) + 1; });
-  const cuenta = Object.keys(CUALIDADES).filter(e => c[e]).map(e => `${e} ${c[e]}`).join(' · ');
   return `<h3>Las letras</h3><p class="elems" lang="ar" dir="rtl">` +
     x.elementos.map(([l, e]) => `<span class="elem"><b>${l}</b><small lang="es" dir="ltr">${e}</small></span>`).join('') + '</p>' +
-    `<p class="datos">${cuenta}: ${x.predomina ? `predomina ${EL[x.predomina]}, ${CUALIDADES[x.predomina]}` :
-      `ninguno predomina; ${x.escalon === 'cualidades' ? 'por las cualidades de sus letras' : 'por su sentido'}, es ` +
-      `${DEL[x.elemento]}, ${CUALIDADES[x.elemento]}${x.razon_elemento ? `: ${x.razon_elemento}` : ''}`}</p>` +
-    `<div class="significado">${x.letras_txt}</div>`;
+    `<p class="datos">${x.letras_datos}</p><div class="significado">${x.letras_txt}</div>`;
 }
 const sentido = x => (x.significado ? `<div class="significado">${x.significado}</div>` : '') + lasLetras(x) +
   (x.planeta ? `<h3>En el cielo</h3>` + vinculo(x, x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +

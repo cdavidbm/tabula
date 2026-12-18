@@ -122,12 +122,13 @@ def semejantes(P):
 
 def cuentas(P, T):
     """Las letras: cuántas veces sale cada una en las casillas de la tablilla y en los Nombres (con su repetición), en
-    orden abjad, con su valor y el elemento que les da al-Būnī (el de las fichas, TEXTOS[*].elementos)."""
+    orden abjad, con su valor y los elementos con que cuenta en Ibn ʿArabī (el mayor; la qāf, los dos; la alif, ninguno)."""
     from collections import Counter
-    elemento = {l: e for t in T.values() for l, e in t.get('elementos') or []}
+    from elementos import mayores
+    elemento = {l: mayores(l) for l in ALFABETO}
     return {'orden': list(ALFABETO), 'tablilla': dict(Counter(c for f in P['tablilla'] for c in f)),
             'nombres': dict(Counter(l for x in P['nombres'] for l in letras(x['ar']))),
-            'valor': {l: ABJAD[l] for l in ALFABETO}, 'elemento': {l: elemento.get(l) for l in ALFABETO}}
+            'valor': {l: ABJAD[l] for l in ALFABETO}, 'elemento': elemento}
 
 
 def curiosidades():
@@ -375,8 +376,8 @@ def construir(P, T):
             {'id': 'planeta', 'titulo': 'Planeta', 'nota': 'El reparto de los planetas (capítulo 5, §1, del libro).',
              'grupos': [grupo(p, pl[p]) for p in PLANETAS] + [grupo('Sin planeta', pl.get(None, []))]},
             {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento de cada Nombre (capítulo 5, §2, del libro): el que '
-             'predomina en sus letras, según el reparto de al-Būnī; si empatan, el de sus cualidades; y si también empatan, '
-             'el de su sentido.',
+             'predomina en sus letras, con el elemento mayor de cada una en Ibn ʿArabī; si empatan, el menor; luego, el reparto '
+             'de al-Būnī, y, si también empatan, el de su sentido.',
              'grupos': [grupo(e.capitalize(), el[e]) for e in ELEMENTOS]},
             {'id': 'carta', 'titulo': 'Carta', 'nota': 'Los arcanos, con el papel de cada Nombre en su carta (capítulo 8, §6, del libro).',
              'grupos': [grupo(t, v, nota=v) for (_, t), v in sorted(cartas.items())] + [grupo('Sin carta', sin_carta)]},
@@ -571,7 +572,7 @@ def comprobar(L, P):
     Le = L['letras']   # las letras de la tablilla y de los Nombres
     assert len(Le['orden']) == 28 and set(Le['tablilla']) <= set(Le['orden']) and set(Le['nombres']) <= set(Le['orden'])
     assert sum(Le['tablilla'].values()) == 361 and sum(Le['nombres'].values()) == sum(len(x['camino']) for x in P['nombres'])
-    assert all(Le['valor'][l] and Le['elemento'][l] for l in Le['orden'])
+    assert all(Le['valor'][l] and (Le['elemento'][l] or l == 'ا') for l in Le['orden'])
     Fo = S['forma']   # la forma de la palabra: cada Nombre en un grupo; cada molde con su texto y su fuente; y el Corpus de acuerdo
     vistos = [m['n'] for g in Fo['grupos'] for m in g['nombres']]
     assert sorted(vistos) == sorted(ns), 'forma: cada Nombre, una vez'

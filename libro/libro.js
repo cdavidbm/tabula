@@ -51,7 +51,7 @@ if (!quieto && 'IntersectionObserver' in window) {
 /* ── La hoja que sube desde abajo ── */
 const hoja = $('#hoja'), cuerpo = $('.cuerpo', hoja);
 const MARCAS = {E: 'La fuente lo dice.', D: 'Se deriva de los datos o de dos fuentes.', P: 'Lo propone este libro.',
-  O: 'Viene de una fuente operativa (al-Būnī) y se usa como base declarada.', X: 'Viene de fuera de las fuentes del libro.'};
+  O: 'Viene de una fuente operativa (al-Būnī) y se usa como regla declarada.', X: 'Viene de fuera de las fuentes del libro.'};
 let quienAbrio = null;
 function abrir(html, desde) {
   cuerpo.innerHTML = html; cuerpo.dataset.tr = ''; hoja.hidden = false; hoja.scrollTop = 0; quienAbrio = desde || null;

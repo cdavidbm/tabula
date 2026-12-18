@@ -22,24 +22,27 @@ const porCuenta = c => Object.keys(c).sort((a, b) => c[b] - c[a] || LISTA.letras
 
 function letras() {
   const Le = LISTA.letras, T = Le.tablilla, N = Le.nombres;
+  const tn = Object.values(N).reduce((a, k) => a + k, 0), nn = Object.keys(LISTA.raiz).length;   // letras y Nombres de la lista
   const por = c => Object.keys(c).sort((a, b) => c[b] - c[a]);
   const [t, n] = [por(T), por(N)];
   const menos = c => { const o = por(c), m = c[o[o.length - 1]]; return o.filter(l => c[l] === m); };
   const y = ls => ls.map(l => `la <bdi lang="ar">${l}</bdi>`).join(' y la ');   // bdi: la letra no arrastra el paréntesis
   const faltan = Le.orden.filter(l => !T[l]);
   const resumen = `<p class="nota-sistema">En las 361 casillas de la tablilla, la letra que más sale es ${y([t[0]])} (${T[t[0]]} veces), ` +
-    `y las que menos, ${y(menos(T))} (${T[menos(T)[0]]}). En las 673 letras de los 156 Nombres, la que más es ${y([n[0]])} ` +
+    `y las que menos, ${y(menos(T))} (${T[menos(T)[0]]}). En las ${tn} letras de los ${nn} Nombres, la que más es ${y([n[0]])} ` +
     `(${N[n[0]]}), y la que menos, ${y(menos(N))} (${N[menos(N)[0]]}). ` +
     `${faltan.length ? 'Faltan en la tablilla ' + y(faltan) + '.' : 'Las veintiocho letras están en la tablilla.'}</p>`;
-  // la tabla, por elementos (el reparto de al-Būnī: siete letras cada uno, en orden abjad), con lo que pesa cada uno
+  // la tabla, por elementos: el mayor de cada letra en Ibn ʿArabī (la qāf, con los dos, va en ambos; la alif, en ninguno),
+  // en orden abjad, con lo que pesa cada uno
   const pc = (k, t) => (100 * k / t).toLocaleString('es', {maximumFractionDigits: 1}) + ' %';
-  const tabla = `<table class="tabla-letras"><caption>La carga de cada elemento: sus siete letras, en la tablilla y en los ` +
-    `Nombres</caption><thead><tr><th>Letra</th><th>Valor</th><th>En la tablilla</th><th>En los Nombres</th></tr></thead>` +
-    ['fuego', 'aire', 'agua', 'tierra'].map(e => {
-      const ls = Le.orden.filter(l => Le.elemento[l] === e);
+  const tabla = `<table class="tabla-letras"><caption>La carga de cada elemento según Ibn ʿArabī: las letras cuyo elemento ` +
+    `mayor es ese, en la tablilla y en los Nombres (la qāf, de dos elementos iguales, va en los dos; la alif no tiene ` +
+    `elemento)</caption><thead><tr><th>Letra</th><th>Valor</th><th>En la tablilla</th><th>En los Nombres</th></tr></thead>` +
+    ['fuego', 'aire', 'agua', 'tierra', ''].map(e => {
+      const ls = Le.orden.filter(l => e ? Le.elemento[l].includes(e) : !Le.elemento[l].length);
       const st = ls.reduce((a, l) => a + (T[l] || 0), 0), sn = ls.reduce((a, l) => a + (N[l] || 0), 0);
-      return `<tbody><tr class="subtotal"><th scope="rowgroup">${e[0].toUpperCase() + e.slice(1)}</th><td></td>` +
-        `<td>${st} <span class="pc">${pc(st, 361)}</span></td><td>${sn} <span class="pc">${pc(sn, 673)}</span></td></tr>` +
+      return `<tbody><tr class="subtotal"><th scope="rowgroup">${e ? e[0].toUpperCase() + e.slice(1) : 'Sin elemento'}</th><td></td>` +
+        `<td>${st} <span class="pc">${pc(st, 361)}</span></td><td>${sn} <span class="pc">${pc(sn, tn)}</span></td></tr>` +
         ls.map(l => `<tr><td lang="ar">${l}</td><td>${Le.valor[l]}</td><td>${T[l] || 0}</td><td>${N[l] || 0}</td></tr>`).join('') +
         '</tbody>';
     }).join('') + '</table>';

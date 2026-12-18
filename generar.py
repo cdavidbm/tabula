@@ -14,7 +14,29 @@ from sellos import FAMILIAS, analizar, familia, pasos, canon, relacion  # famili
 from ecos import ecos
 from septenario import PLANETAS                                         # el cielo de Nomina Dei
 from tabula import coord, letras, senala as senala_l
-from elementos import DE, elemento, FILAS, CUALIDADES, predomina, elemento_y_escalon, SENTIDO
+from elementos import DE, elemento, FILAS, elemento_y_escalon, SENTIDO, MAYOR, mayores, empatados
+import importlib.util as _ilu
+_s = _ilu.spec_from_file_location('comprobar_letras', os.path.join(AQUI, '..', 'investigacion', 'elementos_ibn_arabi', 'comprobar.py'))
+_CL = _ilu.module_from_spec(_s)
+_s.loader.exec_module(_CL)   # «Las letras» de cada ficha, desde Ibn ʿArabī (2026-12-18): la misma comprobación que los borradores
+CUAL_F = {'fuego': 'cálido y seco', 'aire': 'cálido y húmedo', 'agua': 'fría y húmeda', 'tierra': 'fría y seca'}
+EL_ART = {'fuego': 'el fuego', 'aire': 'el aire', 'agua': 'el agua', 'tierra': 'la tierra'}
+DE_ART = {'fuego': 'del fuego', 'aire': 'del aire', 'agua': 'del agua', 'tierra': 'de la tierra'}
+
+
+def datos_letras(x):
+    """La línea de la ficha bajo las letras: la cuenta por el elemento mayor de cada letra (Ibn ʿArabī), el elemento del
+    Nombre y el escalón que lo da (capítulo 5, §2), y la cuenta de al-Būnī."""
+    ls, (e, esc) = letras(x['ar']), (x['elemento'], x['escalon'])
+    cuenta = lambda c: ' · '.join(f'{k} {c[k]}' for k in FILAS if c[k])
+    t = ' y '.join(EL_ART[k] for k in empatados(x))
+    s = {'mayor': f'predomina {EL_ART[e]}, {CUAL_F[e]}',
+         'menor': f'empatan {t}; por el elemento menor de sus letras, es {DE_ART[e]}, {CUAL_F[e]}',
+         'al-Būnī': f'empatan {t}; con al-Būnī, que da a cada letra un solo elemento, es {DE_ART[e]}, {CUAL_F[e]}',
+         'sentido': f'empatan {t}; por su sentido, es {DE_ART[e]}, {CUAL_F[e]}: '
+                    + re.sub(r'\*([^*]+)\*', r'<i>\1</i>', SENTIDO.get(x['tr'], {}).get('razon', ''))}[esc]
+    return (f'Por el elemento mayor de cada letra (Ibn ʿArabī): {cuenta(Counter(k for l in ls for k in mayores(l)))}; {s}. '
+            f'Con al-Būnī: {cuenta(Counter(DE[l] for l in ls))}.')
 from nombres import leer, resto, numero
 
 COLORES = 5   # al menos cinco; donde una casilla junta a más Nombres, tantos como ellos (tabla.js y estilo.css tienen siete)
@@ -218,24 +240,20 @@ for x in datos['nombres']:
     x['cartas'] = de_carta.get(k, [])
     sig, _, let = re.split(r'^- \*\*', textos[k], maxsplit=1, flags=re.M)[0].partition('### Las letras')
     x['significado'] = html(sig)
-    # las letras como se trazan, con su elemento; el texto que las lee solo cita letras del Nombre y nombra el que predomina
-    x['elementos'] = [[l, DE[l]] for l in letras(x['ar'])]
-    x['predomina'] = predomina(x)                  # el de sus letras (escalón 1), o None si empatan
-    x['elemento'], x['escalon'] = elemento_y_escalon(x)   # el que le da la regla de los tres escalones (capítulo 5, §2)
-    x['razon_elemento'] = SENTIDO[x['tr']]['razon'] if x['escalon'] == 'sentido' else ''
+    # las letras como se trazan, con su elemento en Ibn ʿArabī (el mayor y el menor; la alif, ninguno), y el elemento del
+    # Nombre por los cuatro escalones (capítulo 5, §2); el texto, primero Ibn ʿArabī y luego al-Būnī (_CL.fallos_letras)
+    x['elementos'] = [[l, ' y '.join(MAYOR[l]) or 'ninguno'] for l in letras(x['ar'])]
+    x['elemento'], x['escalon'] = elemento_y_escalon(x)
+    x['letras_datos'] = datos_letras(x)
     assert let.strip(), f"nombres.md, {x['tr']}: falta «### Las letras»"
     x['letras_txt'] = html(let)
-    sueltas = set(re.findall(r'(?<![؀-ۿ])[ء-ي](?![؀-ۿ])', let))
-    propias = set(letras(x['ar'])) | set(x['ar'].replace(' ', ''))   # también las del artículo que no se traza
-    assert sueltas <= propias, f"nombres.md, {x['tr']}: «Las letras» cita {sueltas - propias}"
-    assert not x['predomina'] or x['predomina'] in let.lower(), f"nombres.md, {x['tr']}: «Las letras» no nombra el {x['predomina']}"
-    # segundo párrafo: lo propio de cada letra, con su página (Sulamī en Böwering, Tustarī en Garrido, al-Būnī en Coullaut)
-    assert len(re.split(r'\n\s*\n', let.strip())) >= 2, f"nombres.md, {x['tr']}: «Las letras» sin el párrafo de lo propio de cada letra"
+    assert not (_f := _CL.fallos_letras(x, let)), f"nombres.md, {x['tr']}: «Las letras»: {_f}"
+    # lo propio de alguna letra, con su página (Sulamī en Böwering, Tustarī en Garrido, al-Būnī en Coullaut)
     for fuente, a, b in (('Böwering', 348, 365), ('Garrido', 93, 97), ('Coullaut', 580, 598)):
         for cita in re.findall(rf'{fuente}, pp?\. ([^);]*)', let):
             assert all(a <= int(n) <= b for n in re.findall(r'\d+', cita)), f"nombres.md, {x['tr']}: {fuente}, p. {cita} fuera de {a}–{b}"
     # tercer párrafo, en algunos: Ibn ʿArabī en los Awrād (Beneito y Hirtenstein, 2000); sus citas, tal cual en la traducción
-    for par in re.split(r'\n\s*\n', let.strip())[2:]:
+    for par in _CL.partes(let)[2]:
         assert re.search(r'\((Ibn ʿArabī, en )?Beneito y Hirtenstein, (apéndice D|notas|víspera del \w+)', par), f"nombres.md, {x['tr']}: tercer párrafo sin Beneito y Hirtenstein"
         for c in re.findall(r'«([^«»]{12,})»', par):
             assert llano_cita(c) in AWRAD_ES, f"nombres.md, {x['tr']}: «{c}» no está en los Awrād"
@@ -614,12 +632,12 @@ assert (len(sin_el), len(coinc), len(conserva)) == (40, 59, 16)
 elem_fut = {'titulo': 'Los elementos en las Futūḥāt', 'cap': 9,
             'texto': ('El reparto de las letras entre los elementos que da Ibn ʿArabī en el capítulo 2 de las <i>Futūḥāt</i>, '
                       'por el elemento mayor de cada letra, sobre las casillas de la principal. No cuenta el abŷad de cuatro en '
-                      'cuatro, como al-Būnī, cuyo reparto sigue el libro: los dos coinciden en cinco letras de veintisiete, '
+                      'cuatro, como al-Būnī, cuyo reparto el libro sigue ahora solo para desempatar: los dos coinciden en cinco letras de veintisiete, '
                       '<bdi lang="ar">ق د ص ظ و</bdi>. La alif no es de ningún elemento: «es el punto central del círculo y su circunferencia».'),
             'items': it_elem + [
                 it_libro('La alif, sin elemento', [], f'{len(sin_el)} casillas') | {'celdas': sin_el},
                 it_libro('Donde coinciden', [], f'{len(coinc)} casillas tienen el mismo elemento en los dos repartos') | {'celdas': coinc},
-                it_libro('Los que conservan su elemento', conserva, 'el elemento que predomina en sus letras es el mismo en '
+                it_libro('Los Nombres en que coinciden', conserva, 'el elemento que predomina en sus letras es el mismo en '
                          'los dos repartos')]}
 registro = {'titulo': 'El registro claro', 'cap': 17,
             'texto': ('En el capítulo 22 de las <i>Futūḥāt</i>, Ibn ʿArabī ordena las ciencias del mundo creado en diecinueve '
@@ -799,9 +817,11 @@ explicar(datos['lecturas'])
 datos['notas'] = NOTAS
 datos['basmala_lectura'] = 'La basmala, 786'
 
-LETRAS_PIE = ('Las letras de cada Nombre se reparten entre los cuatro elementos como en al-Būnī, y se leen por las '
-              'cualidades de su elemento. Lo propio de cada letra viene de la ciencia de las letras: Sulamī, en Böwering (2012); Tustarī, en Garrido '
-              '(2006); al-Būnī, en Coullaut (2009), y, en algunos, Ibn ʿArabī, en Beneito y Hirtenstein (2000).')
+LETRAS_PIE = ('Las letras de cada Nombre se leen como las lee Ibn ʿArabī en las <i>Futūḥāt</i>: la raíz y las letras que se le '
+              'añaden, las vocales, que la tablilla no escribe, y el elemento de cada letra (capítulo 2). El del Nombre es el que '
+              'predomina en ellas; si empatan, deciden el elemento menor de sus letras, el reparto de al-Būnī y, al final, su '
+              'sentido. Después, la lectura breve de al-Būnī; de alguna letra, Sulamī, en Böwering (2012), o Tustarī, en Garrido '
+              '(2006), y, en algunos, los <i>Awrād</i>, en Beneito y Hirtenstein (2000).')
 CAMINO_PIE = 'Cada Nombre es un camino de casilla en casilla; el banderín marca la letra por la que empieza, y sus ecos, a trazos, '
 COLOR_PIE = 'Dos Nombres que comparten casilla nunca llevan el mismo color. '
 REGLAS_PIE = ('Las reglas: cada Nombre parte de la casilla que señala su valor (o salta a la siguiente), va de vecina en vecina '
@@ -810,7 +830,7 @@ datos['pie'] = CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + 
 
 # ---- las otras tablillas, con los mismos datos que la principal. Lo que se lee de cada Nombre va una sola vez, en TEXTOS,
 # con las tablillas en que está: [tablilla, 'n', su número]
-CAMPOS = ('glosa', 'planeta', 'cartas', 'significado', 'elementos', 'predomina', 'elemento', 'escalon', 'razon_elemento', 'letras_txt', 'rel')
+CAMPOS = ('glosa', 'planeta', 'cartas', 'significado', 'elementos', 'elemento', 'escalon', 'letras_datos', 'letras_txt', 'rel')
 TEXTOS = {x['tr']: {k: x.pop(k) for k in CAMPOS} for x in datos['nombres']}
 for o in SEM.AW['oraciones']:   # en qué oraciones de los Awrād está: [clave de su lectura, título]
     for t in o['nombres']:

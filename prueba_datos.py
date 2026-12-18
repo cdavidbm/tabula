@@ -87,11 +87,12 @@ def main(pedidas):
                         and pl == plegables(esperado) and abiertos == 0)
                 if v == 'cifras':   # una cifra en cada barra de cada gráfico, y los Nombres de las frases enlazados
                     # una cifra en cada barra: las de las letras (28 por gráfico, dos) y las de cada apartado; la tabla
-                    # por elementos, con su subtotal; y los Nombres de las frases, enlazados a la tablilla
+                    # por elementos (los cuatro de Ibn ʿArabī y la alif, sin elemento), con su subtotal; y los Nombres de
+                    # las frases, enlazados a la tablilla
                     barras = 56 + sum(len(b['filas']) for c in lista()['cifras'] for b in c['barras'])
                     cifras, enl = len(re.findall(r'class="cifra"', dom)), len(re.findall(r'href="\.\./tablilla\.html\?n=\d+"', dom))
                     sub = len(re.findall(r'class="subtotal"', dom))
-                    bien = bien and cifras == barras and enl >= 20 and sub == 4
+                    bien = bien and cifras == barras and enl >= 20 and sub == 5
                     print(f'    cifras: {cifras} de {barras} barras con su cifra, {enl} Nombres enlazados')
                 print(f"{'ok ' if bien else 'MAL'} {v}: {n} Nombres, {pl} plegables ({abiertos} abiertos), vista {activo}, ids repetidos {ids[:3]}, errores {errores[:2]}")
                 if not bien:

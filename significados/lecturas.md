@@ -657,9 +657,9 @@ En su entrada del capítulo 2 la alif no tiene elemento: Ibn ʿArabī la pone ap
 
 Son las casillas de las cinco letras que tienen el mismo elemento en los dos repartos: la qāf, con 16, y la ẓāʾ, con 3, de agua; la wāw, con 18, y la ṣād, con 7, de aire, y la dāl, con 15, de tierra. Ninguna es de fuego: las dos cuentas dan al fuego 116 casillas, y no comparten ninguna. En la tablilla, una casilla de cada seis tiene el mismo elemento para Ibn ʿArabī y para al-Būnī.
 
-## Los elementos en las Futūḥāt · Los que conservan su elemento
+## Los elementos en las Futūḥāt · Los Nombres en que coinciden
 
-Son dieciséis: ocho de fuego, seis de tierra y dos de aire, y ninguno de agua. Algunos lo conservan por las mismas letras: *al-Muṣawwir* es de aire en los dos repartos por la ṣād y la wāw, que coinciden, y *al-Raʾūf*, por las dos wāw de su escritura. Otros, por letras distintas: *al-Raḥmān* es de tierra en al-Būnī por la rāʾ y la ḥāʾ, y en las *Futūḥāt* por la mīm y la nūn; *al-Salām* es de fuego por la alif y la mīm en uno, y por la sīn y la lām en el otro.
+Son dieciséis: ocho de fuego, seis de tierra y dos de aire, y ninguno de agua. En ellos el reparto de Ibn ʿArabī y el de al-Būnī dan, por la cuenta de las letras, el mismo elemento. Algunos coinciden por las mismas letras: *al-Muṣawwir* es de aire en los dos repartos por la ṣād y la wāw, que coinciden, y *al-Raʾūf*, por las dos wāw de su escritura. Otros, por letras distintas: *al-Raḥmān* es de tierra en al-Būnī por la rāʾ y la ḥāʾ, y en las *Futūḥāt* por la mīm y la nūn; *al-Salām* es de fuego por la alif y la mīm en uno, y por la sīn y la lām en el otro.
 
 ## Los 99 · Los encuentros · 6·5 · ي
 
@@ -795,19 +795,19 @@ De las 130 raíces de la lista, 103 dan un solo Nombre; las otras 27 reúnen a 6
 
 ## Por el elemento · Fuego
 
-El fuego es caliente y seco: lo caliente expande y lo seco separa. Reúne 62 Nombres, 37 por sus letras, 17 por las cualidades y 8 por el sentido. Pesa en él la alif, que para al-Būnī es de fuego y es la letra que más se repite. Se puede leer en el grupo lo que hace el fuego: abre y hiende, con *al-Fattāḥ*, *al-Fāliq*, *al-Fātiq* y *al-Fāṭir*; alza y extiende, con *al-Rāfiʿ*, *al-Bāsiṭ* y *al-Wāsiʿ*; y vence, con *al-Qahhār* y *al-Qāhir*. Los ocho que entraron por el sentido, como *al-Karīm* o *al-Bāʿiṯ*, lo hicieron por el calor, lo que se derrama y se lanza hacia fuera.
+El fuego es cálido y seco: lo caliente expande y lo seco separa. Reúne 83 Nombres, la mitad de la lista: 67 por el elemento mayor de sus letras, uno por el menor, 9 por al-Būnī y 6 por su sentido. Lo explica el alfabeto de Ibn ʿArabī: la yāʾ, la rāʾ y la lām, tres de las cinco letras que más salen en los Nombres, son de fuego. Se leen en él el señorío, con *al-Rabb*, *al-Malik*, *Mālik al-Mulk*, *al-Kabīr* y *al-Qahhār*; la cercanía, con *al-Qarīb*, *al-Aqrab*, *al-Walī* y *al-Rafīq*, y el ver y el oír, con *al-Baṣīr*, *al-Samīʿ* y *al-Raqīb*. *Allāh* es de fuego por sus dos lām. Los seis que entran por el sentido, como *al-Awwal* y *al-Mubdiʾ*, lo hacen por el calor, que saca hacia fuera.
 
 ## Por el elemento · Aire
 
-El aire es húmedo y caliente: lo húmedo une y lo caliente expande. Reúne 60 Nombres, 41 por sus letras. Se leen en él los Nombres de la cercanía y el trato: *al-Qarīb*, *al-Aqrab*, *al-Wadūd*, *al-Rafīq*, *al-Ṣāḥib*, *al-Walī*, *al-Mawlā*, *al-Naṣīr*, *al-Mugīṯ* y *al-Muŷīb*; y los de la vida y el sostén: *al-Ḥayy*, *al-Muḥyī*, *al-Qayyūm* y *al-Rabb*. Los doce que entraron por el sentido lo hicieron todos por la humedad: *al-Wadūd* une al que ama con el amado, y *al-Ŷabbār* recompone lo partido. En la principal, el aire se cruza más de lo esperable: sesenta y ocho de sus pares comparten casilla.
+El aire es cálido y húmedo: lo caliente expande y lo húmedo une. Reúne 22 Nombres, sobre todo por la wāw, que Ibn ʿArabī pone en el aire: dieciséis la llevan. Están en él cuatro de los cinco compuestos con *Ḏū*, y los Nombres del don y de la vuelta: *al-Wahhāb*, *al-Wadūd*, *al-Tawwāb*, *al-ʿAfuww*, *al-Raʾūf* y *al-Wāsiʿ*. Es el grupo en que más decide el desempate: solo ocho entran por el elemento mayor de sus letras; cinco, por el menor; siete, por al-Būnī, y dos por el sentido, *al-ʿAẓīm* y *al-Wadūd*, por la humedad que une.
 
 ## Por el elemento · Agua
 
-El agua es fría y húmeda: lo frío contrae y lo húmedo une. Es el grupo más pequeño, porque sus letras son las más raras: de las 699 letras de los Nombres, 81 son de agua. Cinco entran por sus letras, *al-Quddūs*, *al-Muzakkī*, *al-ʿAzīz*, *al-Rāziq* y *al-Razzāq*; *al-Sajī*, por las cualidades, y *al-Ḥakīm*, *al-Ḥafīẓ* y *al-Wāriṯ*, por el sentido, porque contienen y recogen. Se lee en ellos lo que el agua hace: lava, en el Santo y el Purificador, y alimenta, en los que proveen.
+El agua es fría y húmeda: lo frío contrae y lo húmedo une. Reúne 21 Nombres: 13 por el elemento mayor de sus letras, 7 por el menor y uno, *al-Qābiḍ*, el que Contrae, por su sentido. Sus letras en Ibn ʿArabī son la ḥāʾ, la ṭāʾ, la fāʾ, la šīn, la ḍād, la ẓāʾ, la gayn y, a medias, la qāf. Por la gayn y la fāʾ entran los tres Nombres del perdón, *al-Gāfir*, *al-Gaffār* y *al-Gafūr*: perdonar (*gafr*) es cubrir, como el agua cubre. Por la fāʾ, los que abren y hienden, *al-Fattāḥ*, *al-Fātiq* y *al-Fāṭir*. Y está *al-Ḥayy*, el Viviente: «Y hemos hecho del agua toda cosa viviente» (Corán 21:30; *Fut.* II 452).
 
 ## Por el elemento · Tierra
 
-La tierra es seca y fría: lo seco separa y lo frío contrae. Reúne 35 Nombres, 27 por sus letras. Se leen en ella los Nombres que distinguen y fijan: el juicio, en *al-ʿAdl*, *al-Ḥakam*, *al-Ḥaqq* y *al-Ṣādiq*; la unidad, en *al-Aḥad*, *al-Wāḥid* y *al-Fard*, y la medida y el poder, en *al-Muqaddir*, *al-Qadīr*, *al-Qādir* y *al-Muqtadir*. *Al-ʿAdl* es el único Nombre con todas sus letras de un elemento, y es este. *Al-Qadīr* es el único en que la tradición y las letras coinciden: al-Tilimsānī le da la tierra. En la principal, la tierra es el grupo más disperso de los que el libro mide.
+La tierra es fría y seca: lo frío contrae y lo seco separa. Reúne 40 Nombres: 25 por el elemento mayor de sus letras, 7 por el menor, 5 por al-Būnī y 3 por el sentido. La mīm es de tierra en Ibn ʿArabī, y en el Aliento es la letra del hombre; por ella cae aquí casi la mitad de los Nombres que empiezan por *mu-*, dieciséis de treinta y cinco: los del que hace, como *al-Muqaddim*, *al-Muqtadir*, *al-Mumīt* o *al-Muhaymin*. Con la dāl, también de tierra, están los de la unidad, *al-Aḥad*, *al-Wāḥid*, *al-Fard* y *al-Ṣamad*, y los del juicio, *al-ʿAdl* y *al-Ḥakam*. *Al-Raḥmān*, el Omnicompasivo, es de tierra por la mīm y la nūn.
 
 ## Por el valor · Decenas
 
