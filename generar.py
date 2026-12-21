@@ -910,6 +910,10 @@ assert (sum(1 for it in JW['items'] if it.get('pariente')), len(JW_RAIZ)) == (36
 _RC = {r['raiz'].translate(str.maketrans({'أ': 'ء', 'إ': 'ء', 'آ': 'ء', 'ؤ': 'ء', 'ئ': 'ء'})): r
        for r in json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_coranicas.json'), encoding='utf-8'))['raices']}
 txt_u = {llano(t): c for t, c in apartados('umbral.md').items()}
+_su = _ilu.spec_from_file_location('comprobar_umbral', os.path.join(AQUI, '..', 'investigacion', 'umbral', 'comprobar.py'))
+_CU = _ilu.module_from_spec(_su); _su.loader.exec_module(_CU)   # la misma comprobación que los borradores (ENCARGO.md)
+_mal = {w['tr']: f for w in UMB if llano(w['tr']) in txt_u and (f := _CU.fallos(w, txt_u[llano(w['tr'])]))}
+assert not _mal, f'umbral.md: {_mal}'
 assert set(txt_u) <= {llano(w['tr']) for w in UMB}, f'umbral.md: sobra {set(txt_u) - {llano(w["tr"]) for w in UMB}}'
 for w in UMB:
     x = {'tr': w['tr'], 'ar': w['llano'], 'elemento': w['elemento'], 'escalon': w['escalon']}

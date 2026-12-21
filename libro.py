@@ -532,7 +532,7 @@ def fichas():
         t = TEXTOS[x['tr']]
         h = t.get('significado', '')
         if t.get('letras_txt'):
-            h += ('<h4>Las letras</h4<p class="elems" lang="ar" dir="rtl">' +
+            h += ('<h4>Las letras</h4><p class="elems" lang="ar" dir="rtl">' +
                   ''.join(f'<span class="elem"><b>{l}</b><small lang="es" dir="ltr">{e}</small></span>' for l, e in t['elementos']) +
                   f'</p><p class="datos">{t["letras_datos"]}</p>{t["letras_txt"]}')
         rel = t.get('rel') or {}
