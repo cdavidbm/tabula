@@ -182,30 +182,36 @@ FAMILIAS = ['rectas', 'quiebres', 'zigzags', 'ganchos', 'compuestas']   # como s
 
 def lamina_viva(nombre):
     """La lámina del PDF (diagramas/<nombre>, de scripts/dibujar.py) dibujada en la página desde los datos, con el estilo
-    del libro: (lo que necesita libro.js, las tablillas que usa), o None si aún no tiene versión viva."""
-    P = T['principal']
-    if nombre in ('lamina_tablilla', 'lamina_noventa'):
-        ids = {'lamina_tablilla': ['principal'], 'lamina_noventa': ['noventa']}[nombre]
-        return {'tipo': 'tablillas', 'ids': ids}, set(ids)
+    del libro: (lo que necesita libro.js, las tablillas que usa), o None si aún no tiene versión viva. Las lamina99_* son
+    de la tablilla de los 99 (el libro gira a su alrededor desde el 2026-12-21); las lamina_*, de la principal."""
+    tab = 'noventa' if nombre.startswith('lamina99_') else 'principal'
+    nombre = nombre.replace('lamina99_', 'lamina_')
+    P = T[tab]
+    if nombre == 'lamina_tablilla':
+        return {'tipo': 'tablillas', 'ids': [tab], 'limpia': True}, {tab}
+    if nombre == 'lamina_noventa':
+        return {'tipo': 'tablillas', 'ids': ['noventa']}, {'noventa'}
     if nombre in ('lamina_todos', 'lamina_nudos'):
-        return {'tipo': nombre[7:]}, {'principal'}
-    if nombre == 'lamina_trazado':   # al-Muhaymin con el número de cada letra; al-Mannān, que comparte sus dos últimas, a trazos
-        return {'tipo': 'trazado', 'n': nombre_de('principal', 'al-Muhaymin')['n'], 'otro': nombre_de('principal', 'al-Mannān')['n']}, {'principal'}
-    if nombre == 'lamina_parejas':   # las doce parejas (build/lecturas.json), con su distancia
-        L_ = json.load(open(os.path.join(PROY, 'build', 'lecturas.json'), encoding='utf-8'))
+        return {'tipo': nombre[7:], 'tab': tab}, {tab}
+    if nombre == 'lamina_trazado':   # al-Muhaymin con el número de cada letra; a trazos, el que comparte casillas con él (como dibujar.py)
+        otro = 'al-Mannān' if tab == 'principal' else 'al-Mumīt'
+        return {'tipo': 'trazado', 'tab': tab, 'n': nombre_de(tab, 'al-Muhaymin')['n'], 'otro': nombre_de(tab, otro)['n']}, {tab}
+    if nombre == 'lamina_parejas':   # las parejas (build/lecturas*.json), con su distancia
+        L_ = json.load(open(os.path.join(PROY, 'build', 'lecturas.json' if tab == 'principal' else 'lecturas_noventa.json'), encoding='utf-8'))
         pares = [[q['a'], q['b'], q['dist']] for q in L_['parejas']['lista']]
-        assert len(pares) == 13 and all(str(n) in datos_tablilla('principal')['nombres'] for p in pares for n in p[:2])
-        return {'tipo': 'parejas', 'pares': pares}, {'principal'}
+        assert len(pares) == (13 if tab == 'principal' else 11) and all(str(n) in datos_tablilla(tab)['nombres'] for p in pares for n in p[:2])
+        return {'tipo': 'parejas', 'tab': tab, 'pares': pares}, {tab}
     if nombre == 'lamina_sellos':   # por familias; dentro, los semejantes juntos y al final los únicos (como dibujar.py)
         fam = [[f, [n for g in P['grupos'] if g['familia'] == f for n in g['nombres']] +
                 [x['n'] for x in P['nombres'] if x['familia'] == f and not x['grupo']]] for f in FAMILIAS]
         assert sorted(n for _, ns in fam for n in ns) == sorted(x['n'] for x in P['nombres'])
-        return {'tipo': 'sellos', 'familias': fam}, {'principal'}
-    if nombre == 'lamina_raices':   # las lecturas en línea recta de las tres maneras (arte/raices.js; índice = fila · lado + columna)
-        rj = open(os.path.join(AQUI, 'raices.js'), encoding='utf-8').read()
+        return {'tipo': 'sellos', 'tab': tab, 'familias': fam}, {tab}
+    if nombre == 'lamina_raices':   # las lecturas en línea recta de las tres maneras (arte/raices.js o raices_noventa.js; índice = fila · lado + columna)
+        rj = open(os.path.join(AQUI, 'raices.js' if tab == 'principal' else 'raices_noventa.js'), encoding='utf-8').read()
         rj = json.loads(rj[rj.index('=') + 1:rj.rindex(';')])
+        assert rj['lado'] == P['lado']
         rectas = [l[:3] for x in rj['raices'] for l in x['lec'] if l[4]] + [l[0] for x in rj['mas'] for l in x['lec'] if l[2]]
-        return {'tipo': 'raices', 'rectas': rectas}, {'principal'}
+        return {'tipo': 'raices', 'tab': tab, 'rectas': rectas}, {tab}
     return None
 
 
@@ -313,7 +319,7 @@ def escena(m, pag, texto_plano, usadas):
         d['ids'] = ids
         usadas.update(ids)
     elif tipo == 'letras':
-        d['lado'], d['letras'] = T['principal']['lado'], letras_de(ps, donde)
+        d['lado'], d['letras'] = T[tab]['lado'], letras_de(ps, donde, tab)
         del d['tab']
     elif tipo == 'cifras':
         vs, qs = grupos_de(a.get('valores', '')), grupos_de(a.get('quien', ''))
@@ -339,12 +345,12 @@ def escena(m, pag, texto_plano, usadas):
 usados_nombres = set()
 
 
-def letras_de(ps, donde):
+def letras_de(ps, donde, tab='principal'):
     """Las 29 letras del §9 del capítulo 2, una por párrafo («La alif (ا, I 65)…»), en el orden de la articulación, con
-    lo que la escena muestra de cada una: de scripts/alfabeto.py, de elementos.DE (al-Būnī) y de la tablilla principal."""
+    lo que la escena muestra de cada una: de scripts/alfabeto.py, de elementos.DE (al-Būnī) y de la tablilla `tab`."""
     sys.path.insert(0, os.path.join(PROY, 'scripts'))
     import alfabeto as A, elementos as E
-    grid, out = T['principal']['tablilla'], []
+    grid, out = T[tab]['tablilla'], []
     for p in ps:
         m = re.search(r'<strong>La [^<]+</strong> \(([\u0600-\u06FF])', p)
         if not m:
@@ -365,7 +371,8 @@ def letras_de(ps, donde):
 
 
 def todos_los_nombres():
-    return {x['tr']: [x['n'], x['ar'], GLOSA.get(x['tr'], ''), x['valor']] for x in T['principal']['nombres']}
+    en99 = {x['n'] for x in T['noventa']['nombres']}   # el quinto: si está entre los 99 (su enlace abre esa tablilla)
+    return {x['tr']: [x['n'], x['ar'], GLOSA.get(x['tr'], ''), x['valor'], x['n'] in en99] for x in T['principal']['nombres']}
 
 
 def datos_tablilla(tab):

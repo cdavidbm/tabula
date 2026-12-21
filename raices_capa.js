@@ -1,11 +1,11 @@
-// La capa de las raíces del Corán (tablilla.html?t=raices): sobre la tablilla principal que dibuja tabla.js (sin los caminos),
+// La capa de las raíces del Corán (tablilla.html?t=raices99 o ?t=raices): sobre la tablilla que dibuja tabla.js (sin los caminos),
 // las raíces de tres letras que se leen en ella, de tres maneras (raices.py): letra a letra, como se escriben y como
 // palabra; en el índice, el buscador, la ficha de una raíz o de una casilla y las
 // listas. Lee RAICES (raices.js, de raices.py), que tabla.js carga antes que este. ?r=<raíz> abre una raíz; ?c=<f·c>,
 // una casilla. Usa de tabla.js: svg, el, centro, coord, T, X0, alTocarCasilla. Va en un bloque: sus nombres no chocan.
 'use strict';
 {
-  const LR = RAICES.lado, G = RAICES.tablilla, P = TABLILLAS.principal;
+  const LR = RAICES.lado, G = RAICES.tablilla, P = TABLILLAS[ID];
   const trNom = Object.fromEntries(P.nombres.map(x => [x.n, x.tr]));
   const ABJAD = 'ابجدهوزحطيكلمنسعفصقرشتثخذضظغ';
   const esc = s => String(s).replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'})[c]);
@@ -13,7 +13,7 @@
   const rc = i => [Math.floor(i / LR), i % LR];          // el índice de raices.js: fila · LR + columna, como la tablilla
   const coordI = i => coord(rc(i));
   const centroI = i => centro(rc(i));
-  const nombre = n => `<a href="?n=${n}"><i>${esc(trNom[n])}</i></a>`;   // a la principal, con el Nombre fijo
+  const nombre = n => `<a href="?t=${ID}&n=${n}"><i>${esc(trNom[n])}</i></a>`;   // a su tablilla, con el Nombre fijo
   const separadas = r => [...r].join(' ');
   // todas las raíces leídas, con sus lecturas en una forma: casillas (c), 'd' o 'e' (t), recta (re), Nombres de cada
   // casilla (ns) y las posiciones de las vocales largas (v); m, la manera: 0 letra a letra, 1 como se escribe, 2 como palabra

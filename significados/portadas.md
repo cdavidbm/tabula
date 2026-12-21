@@ -9,8 +9,8 @@ entrada: Caben todos, y no sobra nada: ninguna casilla queda vacía.
 
 ## 03
 
-gigante: ١٥٦
-entrada: Una raíz árabe da una familia de formas, y la lista guarda familias enteras.
+gigante: ٩٩
+entrada: Una raíz árabe da una familia de formas, y la lista guarda algunas por parejas.
 
 ## 04
 
@@ -19,8 +19,8 @@ entrada: Cada Nombre se escribe sobre lo que dejaron los anteriores, así que el
 
 ## 05
 
-gigante: ٩٩
-entrada: El libro traza dos tablillas: la principal, con los 166, y la de los noventa y nueve de la tradición, con las mismas reglas (§3).
+gigante: ١٦٦
+entrada: Este capítulo da los dos repartos con que el libro agrupa la lista: cada Nombre en un planeta, o en ninguno, y cada Nombre en un elemento.
 
 ## 13
 
@@ -34,7 +34,7 @@ entrada: Una casilla por la que pasan seis Nombres no se parte en seis: cada uno
 
 ## 15
 
-gigante: ن
+gigante: د
 entrada: La escuela de Ibn ʿArabī habla de las «presencias» (ḥaḍarāt) de los Nombres, y el capítulo 558 de las Futūḥāt al-makkiyya es el libro de esas presencias: las recorre una por una, cien y una más.
 
 ## 16
@@ -54,7 +54,7 @@ entrada: Están las veintiocho letras, todas, y ninguna lleva vocal.
 
 ## 10
 
-gigante: ١٩
+gigante: ١٤
 entrada: Leer en la figura es leer signos; que el signo esté puesto con intención o no, es la pregunta que el que lee no puede resolver desde la figura.
 
 ## 11
@@ -74,7 +74,7 @@ entrada: El arte islámico hizo de la escritura su forma mayor.
 
 ## 07
 
-gigante: ٢٠
+gigante: ٦
 entrada: Ninguna mano les dio intención, y el ojo los llena.
 
 ## 08
@@ -94,23 +94,23 @@ entrada: La tablilla está llena, y deja fuera lo que no se cuenta.
 
 ## a
 
-gigante: ع د ل
+gigante: ر ح م ن
 entrada: Las casillas se cuentan como en las láminas: la fila de arriba abajo, la columna de derecha a izquierda.
 
 ## b
 
-gigante: ١٦٦
+gigante: ٩٩
 entrada: Con él y con las reglas del capítulo 4, la tablilla se rehace a mano.
 
 ## c
 
-gigante: ١٩٥
+gigante: ١١٦
 entrada: Los Nombres de cada casilla van en el orden en que se trazaron: el primero escribió la letra y los demás pasaron por ella.
 
 ## d
 
-gigante: ٩٩
-entrada: Alrededor, en lugar de la basmala, las catorce letras solares, arriba y abajo, y las catorce lunares, a los lados
+gigante: ١٦٦
+entrada: Alrededor, en lugar de las letras solares y lunares, la basmala, una vez en cada lado
 
 ## e
 

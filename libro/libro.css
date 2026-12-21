@@ -353,6 +353,7 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
 .nudo.n4 { fill: color-mix(in srgb, var(--oro) 55%, transparent); }
 .nudo.n5 { fill: color-mix(in srgb, var(--oro) 78%, transparent); }
 .nudo.n6 { fill: var(--oro); }
+.nudo.n7 { fill: color-mix(in srgb, var(--oro) 70%, var(--tinta)); }
 .leyenda { display: flex; flex-wrap: wrap; gap: 4px 14px; margin: .6rem 4px 0; font-size: .88rem; color: var(--tinta-2); }
 .leyenda span { display: inline-flex; align-items: center; gap: 6px; }
 .sw { display: inline-block; width: 14px; height: 14px; border-radius: 3px; border: 1px solid var(--regla); flex: none; }
@@ -362,6 +363,7 @@ span .sw.nudo { background: currentColor; }
 .leyenda .sw.nudo.n4 { background: color-mix(in srgb, var(--oro) 55%, transparent); }
 .leyenda .sw.nudo.n5 { background: color-mix(in srgb, var(--oro) 78%, transparent); }
 .leyenda .sw.nudo.n6 { background: var(--oro); }
+.leyenda .sw.nudo.n7 { background: color-mix(in srgb, var(--oro) 70%, var(--tinta)); }
 .leyenda .sw.t-fuego { background: color-mix(in srgb, #d55e00 30%, transparent); }
 .leyenda .sw.t-aire { background: color-mix(in srgb, #e69f00 30%, transparent); }
 .leyenda .sw.t-agua { background: color-mix(in srgb, #0072b2 30%, transparent); }

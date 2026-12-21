@@ -1,11 +1,12 @@
-// Una tablilla con el camino de cada Nombre: la principal, de 19 × 19, o, con ?t=noventa, la de los 99 (una ?t= que no
-// está, como las de los planetas, ya archivadas, abre la principal). Lee TABLILLAS y TEXTOS (datos.js, de generar.py).
-// ?n= y ?l= dejan fijo, al abrir, un Nombre o una lectura de la principal.
-const Q = new URLSearchParams(location.search);
-const ID = Q.get('t') in TABLILLAS ? Q.get('t') : 'principal';
-// ?t=raices: la capa de las raíces del Corán (raices_capa.js) sobre la principal: la misma matriz, sin los caminos, y en el
-// índice, en lugar de los Nombres, lo de las raíces
-const CAPA_RAICES = Q.get('t') === 'raices';
+// Una tablilla con el camino de cada Nombre: la de los 99 de la tradición (sin ?t=, o ?t=noventa) o la extensión, de
+// 19 × 19 (?t=principal). Las direcciones viejas, de cuando la de 19 × 19 abría primero (?n=, ?l=, ?f= sin ?t=, o una ?t=
+// de las tablillas archivadas), abren la extensión. Lee TABLILLAS y TEXTOS (datos.js, de generar.py).
+// ?n= y ?l= dejan fijo, al abrir, un Nombre (por su número alfabético, el de la extensión) o una lectura.
+const Q = new URLSearchParams(location.search), T_ = Q.get('t');
+// ?t=raices99 y ?t=raices: la capa de las raíces del Corán (raices_capa.js) sobre la de los 99 o sobre la extensión: la
+// misma matriz, sin los caminos, y en el índice, en lugar de los Nombres, lo de las raíces
+const CAPA_RAICES = T_ === 'raices' || T_ === 'raices99';
+const ID = T_ === 'raices99' ? 'noventa' : T_ in TABLILLAS ? T_ : T_ || Q.has('n') || Q.has('l') || Q.has('f') ? 'principal' : 'noventa';
 let alTocarCasilla = null;  // en la capa de las raíces, lo que hace un toque en una casilla (lo pone raices_capa.js)
 const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
 for (const x of [...TABULA.nombres, ...TABULA.fuera]) Object.assign(x, TEXTOS[x.tr]);
@@ -171,22 +172,24 @@ const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" st
 const filaFuera = (i, nota, x = TABULA.fuera[i]) => `<button type="button" class="fila fuera" data-fuera="${i}">` +
   `<span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
   `<span class="nota">· ${nota || x.nota || `valor ${x.valor}, señala la ${x.senala}`}</span></span></button>`;
-// la lectura de cada planeta y de cada carta, por su clave ('Sol', 'II'); son de la principal
+// la lectura de cada planeta, de cada carta, de cada oración…, por su clave ('Sol', 'II'): [tablilla, 'i.j'], la de esta
+// tablilla si la tiene; si no, la de la extensión
 const lecturaDe = {};
-PRINCIPAL.lecturas.forEach((s, i) => s.items.forEach((it, j) => { if (it.clave) lecturaDe[it.clave] = `${i}.${j}`; }));
-// en la de 19 × 19 la lectura se abre en la ficha; desde las otras, allí
-const aLectura = (k, texto) => ID === 'principal' ? `<button type="button" class="enlace" data-lectura="${k}">${texto}</button>`
-  : `<a class="enlace" href="?l=${k}">${texto}</a>`;
+for (const k of new Set([ID, 'principal']))
+  (TABLILLAS[k].lecturas || []).forEach((s, i) => s.items.forEach((it, j) => { if (it.clave && !lecturaDe[it.clave]) lecturaDe[it.clave] = [k, `${i}.${j}`]; }));
+// una lectura de esta tablilla se abre en la ficha; una de la otra, allí
+const aLectura = (ref, texto, [k, l] = ref || []) => !ref ? texto : k === ID ? `<button type="button" class="enlace" data-lectura="${l}">${texto}</button>`
+  : `<a class="enlace" href="?t=${k}&l=${l}">${texto}</a>`;
 // el significado de un Nombre y lo que aporta a su planeta y a cada una de sus cartas
 const vinculo = (x, k, titulo, rol) => `<p class="rel">${aLectura(lecturaDe[k], titulo)}` +
   `${rol ? ` <span class="nota">(${rol})</span>` : ''}${x.rel?.[k] ? `. ${x.rel[k]}` : ''}</p>`;
-// dónde más está un Nombre: su número en la otra tablilla (los 99 no tienen a todos)
+// dónde más está un Nombre: su número en la otra tablilla (los 99 no tienen a todos; en la de los 99, el de la tradición)
 function enTablillas(x) {
   const otras = (x.en || []).filter(([k]) => k !== ID);
   if (!otras.length) return '';
-  return `<h3>En la otra tablilla</h3><div class="cruces">` + otras.map(([k, t, i]) =>
-    `<a class="cruce" href="?${k === 'principal' ? '' : `t=${k}&`}${t}=${i}">${TABLILLAS[k].corto}` +
-    `<span class="nota">${t === 'n' ? ` · n.º ${i}` : ' · no cabe'}</span></a>`).join('') + '</div>';
+  return `<h3>En la otra tablilla</h3><div class="cruces">` + otras.map(([k, t, i, num]) =>
+    `<a class="cruce" href="?t=${k}&${t}=${i}">${TABLILLAS[k].corto}` +
+    `<span class="nota">${t === 'n' ? ` · n.º ${num ?? i}` : ' · no cabe'}</span></a>`).join('') + '</div>';
 }
 // las letras del Nombre con su elemento en Ibn ʿArabī (capítulo 2) y la línea que da el del Nombre (generar.py, datos_letras)
 function lasLetras(x) {
@@ -207,7 +210,7 @@ const sentido = x => (x.significado ? `<div class="significado">${x.significado}
     (x.jawshan?.length ? `<p class="rel">` + x.jawshan.map(([k, t]) => aLectura(lecturaDe[k], t)).join(' · ') + '</p>' : '') +
     (x.jawshan_raiz?.length ? `<p class="rel">De su raíz: ${x.jawshan_raiz.join(' · ')}</p>` : '') : '') +
   (x.futuhat?.length ? `<h3>En las <i>Futūḥāt</i>, capítulo 558</h3><p class="rel">${x.futuhat.join(' · ')}</p>` : '');
-const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${n} <i>${porN[n].tr}</i></button>`;
+const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${porN[n].num ?? n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
 const caja = document.getElementById('ficha-caja'), asa = caja.querySelector('.asa'), ampliar = caja.querySelector('.ampliar');
@@ -337,19 +340,17 @@ if (TABULA.aleya) {   // la principal: en lugar del subtítulo, la aleya 2:115
   sub.textContent = `«${TABULA.aleya.es}» (${TABULA.aleya.ref})`;
 } else document.getElementById('sub').textContent = TABULA.sub;
 document.getElementById('pie').textContent = TABULA.pie;
-if (ID !== 'principal') {
-  document.title = `Tabula Nominum · ${TABULA.titulo[0].toLowerCase()}${TABULA.titulo.slice(1)}`;
-  document.getElementById('tabla-titulo').textContent = `${TABULA.titulo}, con el camino de cada Nombre`;
-}
+document.title = `Tabula Nominum · ${TABULA.titulo[0].toLowerCase()}${TABULA.titulo.slice(1)}`;
+document.getElementById('tabla-titulo').textContent = `${TABULA.titulo}, con el camino de cada Nombre`;
 document.querySelector('[data-modo=lecturas]').hidden = !TABULA.lecturas;
 // todas las tablillas, para pasar de una a otra, en dos niveles: arriba las familias; debajo, las de la familia abierta
 {
   const FAMILIAS = [
-    ['Principal', [['principal', 'Los Nombres'], ['raices', 'Las raíces del Corán']]],
-    ['Los 99', [['noventa']]],   // las de los planetas y los elementos, archivadas (2026-12-13)
-  ].map(([f, ks]) => [f, ks.filter(([k]) => k === 'raices' || TABLILLAS[k])]);   // solo las que generar.py trae
-  const actual = CAPA_RAICES ? 'raices' : ID;
-  const url = k => k === 'principal' ? '?' : `?t=${k}`;
+    ['Los 99', [['noventa', 'Los Nombres'], ['raices99', 'Las raíces del Corán']]],
+    ['La extensión', [['principal', 'Los Nombres'], ['raices', 'Las raíces del Corán']]],
+  ].map(([f, ks]) => [f, ks.filter(([k]) => k.startsWith('raices') || TABLILLAS[k])]);   // solo las que generar.py trae
+  const actual = CAPA_RAICES ? T_ : ID;
+  const url = k => k === 'noventa' ? '?' : `?t=${k}`;
   const corto = (k, r) => r || TABLILLAS[k].corto;
   const abierta = FAMILIAS.find(([, ks]) => ks.some(([k]) => k === actual)) || FAMILIAS[0];
   const nav = document.getElementById('tablillas');
@@ -365,15 +366,15 @@ if (CAPA_RAICES) {
   document.title = 'Tabula Nominum · las raíces del Corán en la tablilla';
   document.querySelector('h1').textContent = 'Las raíces del Corán en la tablilla';
   document.getElementById('sub').classList.remove('aleya');
-  document.getElementById('sub').textContent = 'Otra capa de la principal: las raíces de tres letras del Corán que se leen ' +
-    'en ella, de casilla en casilla, como en una sopa de letras.';
+  document.getElementById('sub').textContent = `Otra capa de ${ID === 'noventa' ? 'la tablilla de los 99' : 'la extensión'}: ` +
+    'las raíces de tres letras del Corán que se leen en ella, de casilla en casilla, como en una sopa de letras.';
   document.getElementById('pie').textContent = 'Una raíz se lee letra a letra en tres casillas vecinas, también en diagonal; ' +
     'como se escribe, con la letra doble en una sola y la hamza y la débil en su soporte; como palabra, con una vocal larga ' +
     'entre sus radicales. Trazo entero si todas sus casillas son de un mismo Nombre; a trazos, si pasa de un Nombre a otro. ' +
-    'Solo cuentan las letras de dentro: la basmala de la orla es adorno.';
-  document.getElementById('tabla-titulo').textContent = 'La tablilla principal, con sus 361 letras; toca una casilla para ver qué raíces pasan por ella';
+    'Solo cuentan las letras de dentro: la orla es adorno.';
+  document.getElementById('tabla-titulo').textContent = `${TABULA.titulo}, con sus ${N * N} letras; toca una casilla para ver qué raíces pasan por ella`;
   const cargar = src => new Promise((ok, mal) => document.body.append(Object.assign(document.createElement('script'), {src, onload: ok, onerror: mal})));
-  cargar('raices.js').then(() => cargar('raices_capa.js'));
+  cargar(ID === 'noventa' ? 'raices_noventa.js' : 'raices.js').then(() => cargar('raices_capa.js'));
 }
 
 // ---- lo que se resalta: lo que está bajo el cursor; si no hay nada, lo fijado con un clic
@@ -518,7 +519,7 @@ function rellenar(v) {
 function intro() {
   const k = TABULA.clave && lecturaDe[TABULA.clave];
   return `<div class="cab"><h2 class="recto">${TABULA.titulo}</h2></div>` +
-    (k ? `<div class="significado">${lectura(k)[1].largo}</div>` : '') + TABULA.intro +
+    (k ? `<div class="significado">${lectura(k[1])[1].largo}</div>` : '') + TABULA.intro +
     (k ? `<p class="datos">${aLectura(k, `Sus Nombres en la tabla principal`)}</p>` : '');
 }
 

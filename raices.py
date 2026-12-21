@@ -10,13 +10,16 @@
 # Lee
 # datos/raices_coranicas.json (fase 1, de investigacion/raices_coranicas/exportar.py) y build/tabula.json; lo comprueba
 # y escribe arte/raices.js. Se rehace después de tabula.py:  python3 arte/raices.py
-import itertools, json, os, random
+# Con «noventa» (python3 arte/raices.py noventa) hace lo mismo con la de los 99 (build/noventa.json; la orla de las
+# letras solares y lunares tampoco cuenta) y escribe arte/raices_noventa.js; raices.js no cambia.
+import itertools, json, os, random, sys
 from multiprocessing import Pool
 from collections import defaultdict
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
+NOVENTA = sys.argv[1:] == ['noventa']
 R = json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_coranicas.json'), encoding='utf-8'))['raices']
-T = json.load(open(os.path.join(AQUI, '..', 'build', 'tabula.json'), encoding='utf-8'))
+T = json.load(open(os.path.join(AQUI, '..', 'build', 'noventa.json' if NOVENTA else 'tabula.json'), encoding='utf-8'))
 G, L = T['tablilla'], T['lado']
 V = [(a, b) for a in (-1, 0, 1) for b in (-1, 0, 1) if (a, b) != (0, 0)]
 pasan = defaultdict(set)
@@ -189,17 +192,18 @@ testigo_maneras = [{'real': real[k], 'media': round(sum(m[k] for m in maneras) /
 
 # las comprobaciones (las cifras de la fase 2, medir.txt, y el testigo de estimar.txt)
 todas = [l for x in raices for l in x['lec']]
-assert len(raices) == 948, len(raices)
-assert sum(l[3] == 'd' for l in todas) == 453 and sum(l[3] == 'e' for l in todas) == 2081
-assert sum(l[4] for l in todas if l[3] == 'd') == 54 and sum(l[4] for l in todas if l[3] == 'e') == 304
 for x in raices:
     for i1, i2, i3, *_ in x['lec']:
         assert ''.join(G[i // L][i % L] for i in (i1, i2, i3)) == x['l'], x['r']
         assert len({i1, i2, i3}) == 3 and all(max(abs(a // L - b // L), abs(a % L - b % L)) == 1 for a, b in ((i1, i2), (i2, i3)))
-assert sum(any(l[3] == 'd' for l in x['lec']) for x in raices) == 296
-assert leibles(G) == 948 and (testigo['media'], testigo['mayores']) == (843, 0), testigo
-# las maneras 1 y 2 (con la principal de 166: 1132 y 1433; la 1, una barajada de 200 la iguala)
-assert real == [948, 948 + sum(x['m'] == 1 for x in mas), 948 + len(mas)] == [948, 1132, 1433], real
+assert leibles(G) == len(raices) and real == [len(raices), len(raices) + sum(x['m'] == 1 for x in mas), len(raices) + len(mas)], real
+# las cifras de cada tablilla (las del libro; si cambian, cambia el cap. 17 y su comprobación en verificar.py)
+CIFRAS = {'noventa': (698, 242, 1122, 21, 170, 180, (597, 0), [698, 900, 1310], [(597.3, 694, 0), (814.8, 896, 0), (1117.3, 1250, 0)]),
+          'principal': (948, 453, 2081, 54, 304, 296, (843, 0), [948, 1132, 1433], [(843.0, 929, 0), (1051.4, 1135, 1), (1337.2, 1402, 0)])}
+assert (len(raices), sum(l[3] == 'd' for l in todas), sum(l[3] == 'e' for l in todas), sum(l[4] for l in todas if l[3] == 'd'),
+        sum(l[4] for l in todas if l[3] == 'e'), sum(any(l[3] == 'd' for l in x['lec']) for x in raices),
+        (testigo['media'], testigo['mayores']), real, [(t['media'], t['max'], t['mayores']) for t in testigo_maneras]) \
+    == CIFRAS['noventa' if NOVENTA else 'principal'], (len(raices), testigo, real, testigo_maneras)
 for x in mas:
     vs = variantes(next(y for y in R if y['raiz'] == x['r']))
     for ix, tipo, recta, ns, voc in x['lec']:
@@ -207,9 +211,9 @@ for x in mas:
         assert len(set(ix)) == len(ix) and all(max(abs(a[0] - b[0]), abs(a[1] - b[1])) == 1 for a, b in zip(cam, cam[1:]))
         assert (x['m'] == 1) == (not voc) and all(G[cam[k][0]][cam[k][1]] in MATRES for k in voc)
         assert ''.join(G[r][c] for k, (r, c) in enumerate(cam) if k not in voc) in vs, x['r']
-assert [(t['media'], t['max'], t['mayores']) for t in testigo_maneras] == [(843.0, 929, 0), (1051.4, 1135, 1), (1337.2, 1402, 0)], testigo_maneras
 
-with open(os.path.join(AQUI, 'raices.js'), 'w', encoding='utf-8') as f:
+SALIDA = os.path.join(AQUI, 'raices_noventa.js' if NOVENTA else 'raices.js')
+with open(SALIDA, 'w', encoding='utf-8') as f:
     f.write('const RAICES = ' + json.dumps({'lado': L, 'tablilla': G, 'raices': raices, 'mas': mas, 'total': len(R),
                                             'testigo': testigo, 'testigo_maneras': testigo_maneras,
                                             'veces_total': sum(x['veces'] for x in R),
@@ -218,4 +222,4 @@ with open(os.path.join(AQUI, 'raices.js'), 'w', encoding='utf-8') as f:
 print('por manera (acumulado), real · barajadas:', testigo_maneras)
 print(f'{len(raices)} raíces se leen letra a letra, {sum(x["m"] == 1 for x in mas)} más como se escriben y '
       f'{sum(x["m"] == 2 for x in mas)} como palabra (de {len(R)}); {len(todas)} + {sum(len(x["lec"]) for x in mas)} lecturas; '
-      f'{os.path.getsize(os.path.join(AQUI, "raices.js")) // 1024} KB')
+      f'{os.path.getsize(SALIDA) // 1024} KB')

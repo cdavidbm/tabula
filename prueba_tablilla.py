@@ -2,15 +2,18 @@
 # la ficha cambia de Nombre pero la lista no se mueve (antes la ficha iba encima, crecía y la empujaba: la fila bajo el
 # cursor cambiaba y todo titilaba). La ficha va debajo de la lista. Y los caminos: sin el trazado paso a paso (play), la
 # tablilla empieza solo con las letras; «Caminos» los muestra todos, y un filtro elegido (un color, una familia) solo los suyos.
-# Y la línea «En los Awrād» de la ficha abre su oración en la lectura «La semana». La raíz del sitio (index.html) lleva al
-# libro, y una dirección vieja de la tablilla (index.html?n=…), a tablilla.html.
+# Y la línea «En los Awrād» de la ficha abre su oración en la lectura «La semana». Todo eso, en la extensión (?t=principal).
+# La raíz del sitio (index.html) lleva al libro, y una dirección vieja de la tablilla (index.html?n=…), a tablilla.html;
+# tablilla.html sin nada abre la de los 99 (sus 99 Nombres, con la aleya), y las direcciones viejas (?n=, ?l=) y las capas
+# de raíces abren la tablilla que les toca, sin errores. La de los 99 lleva también las lecturas del libro, detrás de sus
+# siete de antes (sus ?t=noventa&l=i.j no cambian), y una dirección ?t=noventa&l=i.j abre la entrada que dice.
 #   python3 arte/prueba_tablilla.py
-import os, re, subprocess, sys, tempfile, time
+import json, os, re, subprocess, sys, tempfile, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from prueba_datos import libre, abrir, AQUI
 
 SONDA = """<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0">
-<iframe id="f" src="tablilla.html" width="1400" height="900" style="border:0"></iframe><pre id="o"></pre>
+<iframe id="f" src="tablilla.html?t=principal" width="1400" height="900" style="border:0"></iframe><pre id="o"></pre>
 <script>
 const f = document.getElementById('f'), out = [], espera = ms => new Promise(r => setTimeout(r, ms));
 f.addEventListener('load', async () => {
@@ -88,6 +91,12 @@ f.addEventListener('load', async () => {
 });
 </script></body></html>"""
 
+# la de los 99: las siete de antes (índices 0 a 6) y, de las del libro, la primera y la última
+SIETE = ['El alfabeto', 'Los encuentros', 'Las parejas', 'Los parientes por el número', 'Los ecos', 'El cielo', 'Los arcanos']
+L99 = ('?t=noventa&l=0.0', '?t=noventa&l=7.4', '?t=noventa&l=18.26')
+_d = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
+TAB = json.loads(re.search(r'^const TABLILLAS = (.*?);$', _d, re.M | re.S)[1])
+
 
 def main():
     puerto = libre()
@@ -103,9 +112,24 @@ def main():
                                 f'http://127.0.0.1:{puerto}/_sonda_tablilla.html'], capture_output=True, text=True, timeout=120)
             # la raíz del sitio lleva al libro; una dirección vieja de la tablilla (index.html?n=…), a la tablilla
             raiz, vieja = (abrir(f'http://127.0.0.1:{puerto}/{q}', perfil)[0] for q in ('', '?n=1'))
+            abre = {q: abrir(f'http://127.0.0.1:{puerto}/tablilla.html{q}', perfil)
+                    for q in ('', '?n=1', '?l=5.0', '?t=noventa&n=126', '?t=raices', '?t=raices99') + L99}
         m = re.search(r'RESULTADO ([^<]*)', r.stdout)
         res = m[1] if m else 'SIN RESULTADO'
         res += ' raiz=' + ('libro' if 'tapa-libro' in raiz else 'MAL') + ' vieja=' + ('tablilla' if 'id="tabla"' in vieja else 'MAL')
+        h1 = lambda q: (re.search(r'<h1>([^<]*)</h1>', abre[q][0]) or [None, ''])[1]
+        noventa = h1('') == 'La tabla de los Nombres de Dios' and abre[''][0].count('class="fila"') == 99 and 'aleya' in abre[''][0]
+        res += ' por_defecto=' + ('los99' if noventa else f'MAL[{h1("")}]')
+        res += ' viejas=' + ('extension' if h1('?n=1') == h1('?l=5.0') == 'La extensión' and h1('?t=noventa&n=126') == h1('') else 'MAL')
+        res += ' capas=' + ('bien' if all('Las raíces del Corán' in h1(q) for q in ('?t=raices', '?t=raices99')) else 'MAL')
+        lec = TAB['noventa']['lecturas']
+        h2 = lambda q: re.sub(r'<[^>]+>', '', (re.search(r'<h2[^>]*>(.*?)</h2>', abre[q][0]) or [None, ''])[1])
+        tit = lambda q: re.sub(r'<[^>]+>', '', (lambda i, j: lec[i]['items'][j]['titulo'])(*map(int, q.split('=')[-1].split('.'))))
+        bien99 = ([x['titulo'] for x in lec[:7]] == SIETE and len(lec) == 19 and all(x.get('cap') for x in lec)
+                  and all(h2(q) == tit(q) for q in L99))
+        res += ' lecturas99=' + ('bien' if bien99 else f'MAL{[(h2(q), tit(q)) for q in L99]}')
+        malos = {q: e for q, (_, e) in abre.items() if e}
+        res += ' errores_js=' + (f'MAL{malos}' if malos else '0')
     finally:
         srv.terminate()
         os.remove(sonda)

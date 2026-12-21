@@ -789,6 +789,218 @@ Estos veintiún Nombres no añaden ninguna letra a la tablilla: cuando les llega
 
 Estos Nombres se leen aquí una sola vez. En esta tablilla, la pareja del Manifiesto y el Oculto se invierte respecto de la principal: *al-Ẓāhir*, el Manifiesto, no tiene eco, y *al-Bāṭin*, el Oculto, tiene dos. *Al-Ājir*, el Último, tampoco tiene, y *al-Awwal*, el Primero, tiene cuatro. Entre los que solo se leen en su camino están también *al-Raḥmān*, el Omnicompasivo, *al-Ḥaqq*, la Verdad, y *al-Nūr*, la Luz. Cada uno de estos Nombres tiene en la figura un solo sitio, y cuál lo tenga cambia con la escritura.
 
+## Los 99 · Los mundos y las clases · La Inmensidad
+
+Ibn ʿArabī llama a este mundo el de la grandeza (*ʿaẓama*), al que Abū Ṭālib al-Makkī daba el nombre de *ŷabarūt* (*Fut.* I 58). Sus dos letras, la hāʾ y la hamza, salen de lo más hondo de la garganta, y en el Aliento del capítulo 198 son las dos primeras: la hamza da el Cálamo y la hāʾ, la Tabla. En esta tablilla, lo más hondo de la garganta es lo que menos sitio tiene: tres casillas, todas de la hāʾ, la letra con que empieza *huwa*, «Él». Desde la de la 8·2 se lee *huwa*.
+
+## Los 99 · Los mundos y las clases · El Malakūt
+
+La ḥāʾ, la jāʾ, la ʿayn y la gayn, el resto de la garganta, son del *Malakūt*, el mundo superior. En el capítulo 2 salen de las mismas esferas: «Del movimiento de ochenta y ocho esferas existen solo el frío y la sequedad» (*Fut.* I 52), y de ellas, estas cuatro. En el Aliento del capítulo 198 dan, por su orden, la Naturaleza, la sustancia polvorienta, el Cuerpo universal y la Figura. En esta tablilla, la ʿayn tiene 11 casillas, la ḥāʾ 6, la jāʾ 4 y la gayn 2: 23 en total.
+
+## Los 99 · Los mundos y las clases · El mundo intermedio
+
+Son las dieciocho letras en que interviene la lengua, de la qāf, en su raíz, a la ṯāʾ, en su punta. Ibn ʿArabī lo llama, con la mayoría de sus compañeros, «el mundo de la omnipotencia» (*Fut.* I 58), el *Ŷabarūt*, el de en medio. En el Aliento del capítulo 198, estas letras dan todo lo que va del Trono a los animales. En esta tablilla tienen 102 de las 196 casillas: más de la mitad es del mundo que está entre lo alto y lo sensible.
+
+## Los 99 · Los mundos y las clases · El Mulk
+
+La bāʾ, la mīm y la wāw salen de los labios, las últimas de la boca. Ibn ʿArabī las pone en «el mundo inferior, que es el mundo del reino visible y del testimonio» (*Fut.* I 58). En el Aliento del capítulo 198 cierran la serie: la bāʾ da los genios; la mīm, el hombre, y la wāw, la asignación de los rangos. En esta tablilla, la mīm tiene 18 casillas, tantas como la alif, y es la primera letra de 26 de los noventa y nueve Nombres; la wāw tiene 14 y la bāʾ, 12.
+
+## Los 99 · Los mundos y las clases · La mezcla de lo sensible y lo intermedio
+
+Ibn ʿArabī da a la fāʾ un mundo para ella sola, «el mundo mezclado entre el mundo del testimonio y el intermedio» (*Fut.* I 58). Su articulación lo explica: el labio, que es del *Mulk*, contra los dientes, donde se articulan las letras del mundo intermedio. En el Aliento del capítulo 198 da los ángeles, con *al-Qawiyy*, el Fuerte. En esta tablilla tiene 6 casillas; una es la primera letra de *al-Fattāḥ*, el que Abre, el primer Nombre que se trazó.
+
+## Los 99 · Los mundos y las clases · Las débiles
+
+Son la alif y, cuando alargan una vocal, la wāw y la yāʾ. Ibn ʿArabī las pone en un mundo propio, el que se asemeja a lo que no está dentro de nosotros ni fuera (*Fut.* I 58). La tablilla no lleva vocales, y en ella una wāw o una yāʾ largas no se distinguen de las consonantes; por eso esta clase se queda con la alif, que tiene 18 casillas, tantas como la mīm, y ninguna letra tiene más. Ibn ʿArabī la pone aparte de todas: «El alif no es una letra para quien ha olido algo de las realidades» (*Fut.* I 65).
+
+## Los 99 · Los mundos y las clases · Las catorce letras sueltas
+
+Son las que abren veintinueve suras, como *alif-lām-mīm*. Ibn ʿArabī las cuenta entre «Las selectas que están un grado por encima de las comunes» (*Fut.* I 58), y en el capítulo 383 las da a los catorce hombres que guardan el mundo: «Y tienen, de las letras del alfabeto, las letras de los comienzos de las suras» (*Fut.* III 519). En esta tablilla ocupan 124 de las 196 casillas, casi dos tercios. De las cinco letras con más casillas, cuatro son de ellas, la alif, la mīm, la yāʾ y la rāʾ; la quinta, la wāw, no.
+
+## Los 99 · Los mundos y las clases · Las seis comunes
+
+La ŷīm, la ḍād, la jāʾ, la ḏāl, la gayn y la šīn no abren ni cierran ninguna sura y no están en la basmala. Ibn ʿArabī les da el tramo del medio de la Vía: son «de medio del camino», «porque el Corán es el camino recto» (*Fut.* I 83). Las seis llevan punto. En esta tablilla suman 18 casillas, menos de una de cada diez: la ŷīm tiene 5, la jāʾ 4, la ḍād 3, y la ḏāl, la gayn y la šīn, 2 cada una.
+
+## Los 99 · Los mundos y las clases · Con punto
+
+El nombre árabe del alfabeto, *ḥurūf al-muʿŷam*, dice que las letras llevan puntos, y en su raíz está también lo oscuro: «Se llaman así porque su sentido es oscuro (uʿǧimat) para quien las examina» (*Fut.* I 52). Ibn ʿArabī lee los puntos: la gayn es una ʿayn, «ojo» y «esencia», velada por un punto. En esta tablilla, la ʿayn está en 11 casillas y la gayn, en 2. Las quince letras con punto ocupan 78 casillas y suman 114 puntos.
+
+## Los 99 · Los mundos y las clases · Sin punto
+
+Son la alif, la ḥāʾ, la dāl, la rāʾ, la sīn, la ṣād, la ṭāʾ, la ʿayn, la kāf, la lām, la mīm, la hāʾ y la wāw. Once de ellas están entre las catorce letras sueltas que abren las suras. En esta tablilla ocupan 118 de las 196 casillas, y de las cinco letras con más casillas, cuatro no tienen punto: la alif, la mīm, la wāw y la rāʾ. La tablilla está escrita sobre todo con letras sin velo.
+
+## Los 99 · Las letras en las Futūḥāt · Siete esferas · la Presencia divina
+
+Ibn ʿArabī da tres letras a la Presencia divina por tres realidades suyas: «la esencia, el atributo y el vínculo entre la esencia y el atributo» (*Fut.* I 53). En esta tablilla, la alif tiene 18 casillas, la lām 10 y la zāy 4: por letra, ningún rango tiene más sitio. *Azal* se lee de casilla en casilla dos veces, y las dos pasan por la ز de la 13·10, en el camino de *al-Razzāq*, el que Provee, y acaban en la ل de la 12·10, que comparten *al-ʿAlī*, el Altísimo, y *al-Mutaʿālī*, el Sublime.
+
+## Los 99 · Las letras en las Futūḥāt · Ocho esferas · el hombre
+
+El hombre tiene, como la Presencia divina, tres letras: «por estar hecho según la forma, le correspondieron tres, como a Él» (*Fut.* I 53); se distingue de ella por la materia de sus letras. La nūn escrita es medio círculo; en la ṣād y la ḍād es más completa, «porque en ellas el círculo está completo» (*Fut.* I 54). En esta tablilla, la nūn tiene 5 casillas, la ṣād 3 y la ḍād 3: 11, el rango con menos.
+
+## Los 99 · Las letras en las Futūḥāt · Nueve esferas · los genios
+
+Los genios, que son de fuego, tienen cuatro letras. Ibn ʿArabī lo explica por las cuatro direcciones por las que Iblīs promete venir a los hombres, «por delante y por detrás, por su derecha y por su izquierda» (Corán 7:17; *Fut.* I 53). Son dos parejas de la misma figura, que distingue el punto: ع y غ, س y ش. En esta tablilla, la ʿayn tiene 11 casillas, la sīn 6, la šīn 2 y la gayn 2.
+
+## Los 99 · Las letras en las Futūḥāt · Diez esferas · los ángeles
+
+A los ángeles les quedan las dieciocho letras restantes. Ibn ʿArabī saca el número de multiplicar los tres grados del testimonio por los seis que reúnen la Presencia divina y la humana: «el resultado es dieciocho, que es la existencia del ángel» (*Fut.* I 54). En esta tablilla, estas letras ocupan 132 de las 196 casillas, dos de cada tres. Una de ellas, la fāʾ, da los ángeles en el Aliento del capítulo 198.
+
+## Los 99 · Las letras en las Futūḥāt · Los Nombres de la hamza
+
+La hamza «corta a veces y une» (*Fut.* I 65): es el golpe de la garganta que detiene el aliento. Ibn ʿArabī le da los Nombres de la alif, la wāw y la yāʾ, las tres letras que le sirven de soporte en la escritura, y cinco suyos, los de la fuerza. Cuatro están entre los noventa y nueve: *al-Qahhār*, de la raíz del dominio; *al-Muqtadir* y *al-Qādir*, de la del poder, y *al-Qawiyy*, el Fuerte. El quinto, *al-Qāhir*, el Dominador, está en la extensión, y también *al-Dahr*, el Tiempo, del que el mismo poema dice: «Es el tiempo (*dahr*), de rango inmenso» (*Fut.* I 65).
+
+## Los 99 · Kun, kawn y huwa · huwa
+
+*Huwa* sale una vez, del principio de *al-Wahhāb*, el Dador, leído al revés: su camino va de la و de la 9·2 a la ه de la 8·2, y *huwa* va de la ه a la و. En la ه empieza también *al-Hādī*, el Guía, y por la و pasan *al-Wadūd*, el Amoroso, y *al-Wāḥid*, el Uno. En las respuestas a al-Tirmiḏī, la wāw que *kun* oculta «se adhirió a la ipseidad» (*Fut.* II 123). *Allāh* tiene una wāw que «no tiene huella en la escritura» (*Fut.* I 104); en esta tablilla, donde *Allāh* no está, la wāw de *huwa* la pone el Uno.
+
+## Los 99 · Kun, kawn y huwa · kun y kawn
+
+La kāf y la nūn escriben la orden creadora, *kun*, «¡Sé!», y con la wāw entre las dos, *kawn*, lo creado. En esta tablilla hay cinco ك y cinco ن, y ninguna ك toca una ن: no se lee ninguna de las dos palabras. En tablillas con las mismas letras barajadas, falta *kun* en dos de cada cinco y *kawn* en dos de cada tres. En las respuestas a al-Tirmiḏī, la wāw de *kun* no se ve: al encontrarse con la nūn sin vocal, «la wāw se calificó de lo oculto, y no se manifestó» (*Fut.* II 123).
+
+## Los 99 · El Aliento del Misericordioso · ك · al-Šakūr
+
+El Escabel está dentro del Trono «como un anillo arrojado en un desierto» (*Fut.* II 437), y es el lugar de los dos pies de la tradición. Desde él «se divide la palabra divina en juicio [normativo] e información» (*Fut.* II 437), y por él se distinguen el Verdadero y la creación. Lo produce *al-Šakūr*, el Muy Agradecido, con la kāf, y es de los cinco Nombres de la serie que llevan en sus letras la que producen: شكور. En esta tablilla, su ك es la de la 7·10, y ninguna de las cinco ك toca una ن.
+
+## Los 99 · El Aliento del Misericordioso · ج · al-Ganī
+
+La esfera sin astros, la atlas, es la de los signos del zodiaco: lisa, «sin astro en ella, de partes semejantes» (*Fut.* II 437), y «no se conoce a su movimiento comienzo ni fin» (*Fut.* II 437). De su giro salen los días: una vuelta es un día, y cada uno de los siete lo determina un atributo divino. La produce *al-Ganī*, el Rico, que se ayuda en ella del nombre el Tiempo, *al-Dahr*, que no está entre los noventa y nueve. Su letra es la ŷīm, con 5 casillas en esta tablilla. El primer día empezó con el primer grado de Géminis, y es el domingo, *al-aḥad*, «el primero».
+
+## Los 99 · El Aliento del Misericordioso · ث · al-Razzāq
+
+Con *al-Razzāq*, el que Provee, salen las plantas y la ṯāʾ. El capítulo explica la forma intensiva del Nombre «por la diversidad de los sustentos» (*Fut.* II 462): lo que alimenta a un animal puede no convenir a otro, y lo que mata no es sustento. De ahí saca un consejo: pedir con el Nombre propio de lo que se pide. En esta tablilla, la ṯāʾ tiene dos casillas, las últimas de *al-Bāʿiṯ*, el que Resucita, y de *al-Wāriṯ*, el Heredero; *al-Razzāq* pasa por la ز de las dos lecturas de *azal*.
+
+## Los 99 · El Aliento del Misericordioso · م · al-Ŷāmiʿ
+
+Con *al-Ŷāmiʿ*, el que Reúne, salen el hombre y la mīm. «El nombre que reúne es Allah» (*Fut.* II 468): para formar a Adán, Dios reunió Sus dos manos, «le dio todas las realidades del mundo, y se le manifestó en todos los nombres» (*Fut.* II 468). El hombre es el espíritu del mundo, y si se separara de él, el mundo moriría. En esta tablilla, la mīm tiene 18 casillas, tantas como la alif, y en las letras de los noventa y nueve Nombres es la que más se repite: 47 veces de 397.
+
+## Los 99 · Figuras de los sellos · Las verticales
+
+*Al-Barr*, el Bondadoso, sube un paso; *al-Ŷabbār*, el que Recompone, baja tres, en la misma columna, junto al borde derecho. Los dos acaban en la ر de la 7·1, por la que pasa también *al-Ḍārr*, el que Daña. En una letra se juntan el daño, la bondad que sube y el que baja a recomponer.
+
+## Los 99 · Figuras de los sellos · Las horizontales
+
+*Al-Fattāḥ*, el que Abre, es el primer Nombre que se traza, y va tres pasos por la fila de arriba; *al-Muŷīb*, el que Responde, va otros tres por la de abajo, en sentido contrario. La tablilla se abre con una recta arriba y tiene abajo, al revés, la del que responde. *Al-Muḏill*, el que Humilla, va dos pasos por la fila de arriba desde la 1·1, la casilla en que empieza la escritura.
+
+## Los 99 · Figuras de los sellos · Las diagonales
+
+*Al-Ḥaqq*, la Verdad, y *al-Ḥayy*, el Viviente, son diagonales de un solo paso, y semejantes. Con *al-Barr*, el Bondadoso, son los tres Nombres de dos letras, que no pueden doblar: sus sellos son los únicos de un solo paso. La Verdad, la Vida y la Bondad tienen el trazo más breve de la tablilla.
+
+## Los 99 · Figuras de los sellos · La inclinación
+
+El sello de *al-ʿAdl*, el Justo, es un ángulo agudo: un paso en diagonal y otro recto, hacia arriba. Ibn ʿArabī define la justicia por la inclinación, y el sello del Justo se inclina un paso y se endereza en el siguiente. Es la figura más común de la tablilla: la tienen, en una u otra posición, el Rey, el Juez, el Justo, el Fuerte, el Amigo, el que Ennoblece y el que Daña. Es la figura del gobierno: reinar, juzgar, tener la fuerza, proteger, dar la honra y hacer daño.
+
+## Los 99 · Figuras de los sellos · Lo oculto sube a la luz
+
+*Al-Bāṭin*, el Oculto, sube desde abajo en tres pasos: el sello empieza en lo hondo. Acaba en la ن de la 10·5, donde empieza *al-Nūr*, la Luz: la última letra del Oculto es la primera de la Luz. Lo oculto sube hasta la luz.
+
+## Los 99 · Figuras de los sellos · La copa
+
+*Al-Raḥīm*, el Misericordioso, es una copa: baja, cruza el fondo en diagonal y sube. Tienen su figura, en otra posición, *al-Ḥalīm*, el Indulgente, y *al-Šahīd*, el Testigo. La misericordia y la indulgencia tienen la forma de lo que contiene.
+
+## Los 99 · Figuras de los sellos · La N
+
+*Al-Wahhāb*, el Dador; *al-Nāfiʿ*, el que Beneficia, y *al-Bāriʾ*, el Hacedor, son la misma N, que llena un cuadrado de dos por dos, cada uno en una posición. Dar, beneficiar y hacer: un solo gesto.
+
+## Los 99 · Figuras de los sellos · El que vuelve
+
+*Al-Tawwāb*, el que siempre Vuelve, sube una fila y vuelve a la suya: empieza y acaba en la fila 13. El Nombre del que vuelve una y otra vez hacia quien se arrepiente tiene la figura de una vuelta.
+
+## Los 99 · Figuras de los sellos · El arco
+
+*Al-Wadūd*, el Amoroso, es un arco: sube, se tiende y baja, cerca del borde derecho. Acaba en la 10·1, en la columna del borde, y pasa por la و de la 9·2, la de la única lectura de *huwa*.
+
+## Los 99 · Figuras de los sellos · La custodia
+
+*Al-Muhaymin*, el Custodio, rodea por tres de sus lados un cuadrado de cuatro casillas y sale en diagonal: la custodia es un recinto. Su sello es de los trece únicos de la tablilla, y ningún otro se le parece.
+
+## Los 99 · Figuras de los sellos · La vuelta
+
+*Al-Muntaqim*, el que Restablece, da una vuelta y acaba a un paso de donde empezó: empieza en la 14·5, en la fila de abajo, y acaba en la 13·5, encima. Restablecer es volver a donde se estaba. Su sello es único.
+
+## Los 99 · Figuras de los sellos · La escalera
+
+*Al-Muqtadir*, el que Cumple su designio, sube en escalera, dos peldaños, hasta el borde izquierdo, en la 10·14. Es uno de los Nombres de la fuerza que Ibn ʿArabī da a la hamza, y su sello es único.
+
+## Los 99 · Figuras de los sellos · El reino
+
+*Mālik al-Mulk*, el Dueño del Reino, baja en zigzag desde el borde derecho hacia el centro, y toca a catorce Nombres, más que ningún otro: el reino es lo que toca. Acaba en la ك de la 8·6, la misma en que acaba *al-Malik*, el Rey, que empieza en el centro.
+
+## Los 99 · Figuras de los sellos · El tallo y su zarcillo
+
+*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, llega al borde izquierdo, sube junto a él en zigzag y arriba se enrosca antes de acabar. Es el más largo de los Nombres, dieciséis casillas, y su sello es un tallo con su zarcillo.
+
+## Los 99 · Figuras de los sellos · Los que se cruzan a sí mismos
+
+Dos de los pasos de *al-Gafūr*, el Perdonador, y de *al-Qahhār*, el que Todo lo Vence, son las dos diagonales de un mismo cuadrado, y el trazo forma una X. Es la misma figura, girada media vuelta: el Perdonador se ata arriba, en las dos primeras filas; el que Todo lo Vence, abajo, en las dos últimas. El perdón y la victoria son la misma figura, cabeza abajo.
+
+## Los 99 · Figuras de los sellos · Los gemelos
+
+Ibn ʿArabī niega la repetición y admite la semejanza: «no hay repetición en el mundo, por la amplitud divina» (*Fut.* I 342). Dos gemelos son eso en la tablilla: un mismo sello en dos Nombres, y cada uno no es el otro. Hay seis parejas. Saber y ver, *al-ʿAlīm* y *al-Baṣīr*, tienen el mismo trazo; el Guía tiene la forma del que Encuentra; la paciencia y el perdón repetido esperan los dos; el Único tiene la del que Borra. La sexta, *al-Wāriṯ* y *al-Karīm*, no dice nada.
+
+## Los 99 · Figuras de los sellos · Los únicos
+
+Trece sellos no se parecen a ningún otro: los de los dos compuestos, *Mālik al-Mulk* y *Ḏū l-Ŷalāl wa-l-Ikrām*, y once más. Entre ellos están el del Custodio y el de *al-Muḥṣī*, el que Enumera: la custodia y la cuenta tienen figuras que no se repiten. Y el de *al-Ṣamad*, el Sostén absoluto, uno de los dos Nombres de la sura 112, que acaba diciendo que nadie es igual a Él (112:4).
+
+## Los 99 · La semana · Víspera del miércoles · ا س
+
+El miércoles, día de Mercurio y de Jesús, es para Ibn ʿArabī el día de la Luz y el centro de la semana, y su víspera lleva la alif, la letra de la Esencia. Empieza por el Nombre que reúne a los demás: «Tu Nombre es señor de los Nombres» (Beneito y Hirtenstein, 2000). Pide ver la unidad de lo exterior y lo interior. Seis de sus siete Nombres están entre los noventa y nueve, todos menos *al-Rabb*, el Señor, y los dos que llevan la alif son esa pareja: *al-Ẓāhir*, el Manifiesto, y *al-Bāṭin*, el Oculto. Es también la noche de *al-Nūr*, la Luz, a quien llama «¡Oh Luz de la luz!».
+
+## Los 99 · La semana · Mañana del miércoles
+
+La mañana de Jesús es una oración de perdón y de amparo, con alusiones a la sura de los Profetas. Su centro es una letanía, de «¡Oh Perdonador! ¡Oh Velador!» a «¡Oh Paz Sin Tacha e Ilimitada!», que vuelve luego en peticiones, una por Nombre: «Perdóname, vélame y presérvame» (Beneito y Hirtenstein, 2000). Siete de sus ocho Nombres están entre los noventa y nueve, de *al-Gaffār*, el que Perdona sin cesar, a *al-Salām*, la Paz; *al-Muḥsin*, el Benevolente, está en la extensión. Cerca del final dice las palabras de Jonás en el vientre del pez (21:87).
+
+## Los 99 · La semana · Víspera del jueves · ب ث
+
+La noche que lleva al jueves, día de Júpiter, trata de las causas: Dios es «el autor de las causas y su ordenador», y el siervo pide ver su orden, de la primera a la última (Beneito y Hirtenstein, 2000). Invoca tres de los noventa y nueve, y es la única víspera en que todos llevan una letra de su noche, la bāʾ; *al-Bāʿiṯ*, el que Resucita, lleva las dos. *Al-Badīʿ*, el Originador, y *al-Bāqī*, el que Permanece, se reparten el principio y el fin: «oh Originador Sin Tacha, por todo comienzo», «oh Eternamente Perdurable, por todo final». El cuarto Nombre de la oración, *al-Rabb*, el Señor, está en la extensión.
+
+## Los 99 · La semana · Mañana del jueves
+
+La mañana de Moisés pide la extinción en la contemplación, la de Moisés ante el monte, y repite como estribillo «¡No hay más dios que Tú!». Cerca del final junta siete Nombres en una sola llamada: «¡Oh Primero, oh Último! ¡Oh Manifiesto, oh Oculto! ¡Oh Luz, oh Verdad, oh Evidentísimo!» (Beneito y Hirtenstein, 2000). Seis están entre los noventa y nueve; el séptimo, *al-Mubīn*, el Clarificador, en la extensión. Al principio están *al-Wāḥid*, el Uno, y *al-Aḥad*, el Único: «eres el Uno, el Único». De sus trece Nombres de la lista, diez son de los noventa y nueve.
+
+## Los 99 · La semana · Mañana del viernes
+
+La mañana de José es la única cuyo modo de invocar es *rabb*: «Oh Señor mío», «Señor de señores», «Señor de todos los seres». Es una oración de la escritura: pide llenarse del Punto «para que pueda proveer tinta a las letras de las cosas creadas», y que en la tabla de su mente se inscriba el secreto «oculto entre la kāf y la nūn» (Beneito y Hirtenstein, 2000). De sus ocho Nombres, seis están entre los noventa y nueve; *al-Rabb*, el Señor, y *al-Muʿṭī*, el que Concede, están en la extensión. En esta tablilla, ninguna ك toca una ن.
+
+## Los 99 · La semana · Víspera del sábado · د ص
+
+La noche que lleva al sábado, día de Saturno, pide permanencia y conocimiento. La dāl es la de *dāma*, perdurar, y la oración empieza: «Tu Subsistencia perdura por siempre» (Beneito y Hirtenstein, 2000). Los Nombres que llevan sus letras llegan juntos al final, en «el Uno, el Único, el Singular, el Sostén Universal». Tres son de los noventa y nueve: *al-Wāḥid*, *al-Aḥad* y *al-Ṣamad*, que lleva las dos; *al-Fard*, el Singular, está en la extensión, como *al-ʿAllām*, el Conocedor Supremo. Antes pasan *al-ʿAlīm*, el que Sabe, y *Ḏū l-Ŷalāl wa-l-Ikrām*.
+
+## Los 99 · La semana · Mañana del sábado
+
+La mañana de Abraham, modelo de la hospitalidad, empieza, tras una aleya, con siete alabanzas en el séptimo día: «¡Alabado sea Dios, que me ha admitido en el jardín de la Compasión de Dios!» (Beneito y Hirtenstein, 2000). Invoca dos Nombres, juntos cerca del final: «Él es la más clara Verdad», *al-Ḥaqq*, la Verdad, y *al-Mubīn*, el Clarificador. Entre los noventa y nueve solo está *al-Ḥaqq*: de las catorce, es la que menos invoca.
+
+## Los 99 · Los elementos en las Futūḥāt · El fuego
+
+En el capítulo 2 son de fuego, por su elemento mayor, la bāʾ, la zāy, la yāʾ, la kāf, la lām, la sīn, la rāʾ y la hamza, y ninguna de ellas es de fuego para al-Būnī. En esta tablilla, el fuego de las *Futūḥāt* tiene 67 casillas, sobre todo por la yāʾ, la rāʾ, la bāʾ y la lām; el de al-Būnī, 51, y 36 de ellas son de la alif y la mīm. Las dos cuentas no comparten ninguna casilla de fuego. La hamza no tiene casilla propia.
+
+## Los 99 · Los elementos en las Futūḥāt · El aire
+
+Son del aire la wāw, la ʿayn, la ṣād, la jāʾ y la ḏāl: las cálidas y húmedas, y la jāʾ, que tiene la cabeza fría y seca y el cuerpo cálido y húmedo. La wāw y la ṣād son de aire también para al-Būnī. En esta tablilla, el aire tiene 34 casillas con las *Futūḥāt* y 58 con al-Būnī, que le da la yāʾ y la bāʾ. Ibn ʿArabī dice de las letras que «en el elemento del aire está su soberanía» (*Fut.* II 123).
+
+## Los 99 · Los elementos en las Futūḥāt · El agua
+
+Son de agua la ḥāʾ, la ṭāʾ, la fāʾ, la šīn, la ḍād, la ẓāʾ y la gayn, y la qāf, que va aparte: las frías y húmedas, y dos, la ẓāʾ y la fāʾ, de agua y de aire. Sin la qāf, el agua es en esta tablilla el elemento con menos casillas, 24; con al-Būnī, 32, y también el que menos tiene. Las dos de la garganta, la ḥāʾ y la gayn, son de agua aquí y de tierra en al-Būnī.
+
+## Los 99 · Los elementos en las Futūḥāt · La tierra
+
+Son de tierra la ŷīm, la dāl, la hāʾ, la mīm, la nūn, la tāʾ y la ṯāʾ: las frías y secas, y dos con otro elemento menor, la ŷīm, de fuego, y la hāʾ, de aire. Solo la dāl es de tierra también para al-Būnī. En esta tablilla, la tierra tiene 46 casillas con las *Futūḥāt* y 55 con al-Būnī. La mīm, con 18, es de tierra aquí y de fuego en al-Būnī, y en los dos capítulos de Ibn ʿArabī es la letra del hombre.
+
+## Los 99 · Los elementos en las Futūḥāt · La qāf, de agua y de fuego
+
+En el capítulo 2, la qāf tiene dos elementos a partes iguales, el agua y el fuego, y para al-Būnī es de agua. El capítulo dice de ella: «El secreto de la perfección de la *qāf* está en su cabeza» (*Fut.* I 67), el círculo con su punto. En esta tablilla tiene 7 casillas. Está en dieciséis de los noventa y nueve Nombres, entre ellos los cuatro de la fuerza que Ibn ʿArabī da a la hamza, y al contar el elemento de un Nombre cuenta los dos.
+
+## Los 99 · Los elementos en las Futūḥāt · La alif, sin elemento
+
+En su entrada del capítulo 2 la alif no tiene elemento: Ibn ʿArabī la pone aparte de las letras. Al principio del capítulo, donde las letras salen de las esferas, tiene las cuatro naturalezas y toma la de su lugar: «con lo cálido es cálido, con lo húmedo húmedo, con lo frío frío y con lo seco seco, según los mundos que lo rodean» (*Fut.* I 52). Al-Būnī la pone en el fuego. En esta tablilla tiene 18 casillas, y en las letras de los noventa y nueve Nombres sale 41 veces de 397, detrás de la mīm y la yāʾ.
+
+## Los 99 · Los elementos en las Futūḥāt · Donde coinciden
+
+Son las casillas de las cinco letras que tienen el mismo elemento en los dos repartos: la qāf, con 7, y la ẓāʾ, con 3, de agua; la wāw, con 14, y la ṣād, con 3, de aire, y la dāl, con 8, de tierra. Ninguna es de fuego. En esta tablilla son 35 de las 196 casillas, algo más de una de cada seis.
+
+## Los 99 · Los elementos en las Futūḥāt · Los Nombres en que coinciden
+
+De los 48 Nombres en que un elemento predomina con los dos repartos, once conservan el mismo: cinco de fuego, cuatro de tierra y dos de aire, y ninguno de agua. Algunos coinciden por las mismas letras: *al-Muṣawwir* es de aire en los dos por la ṣād y la wāw, y *al-Raʾūf*, por las dos wāw de su escritura. Otros, por letras distintas: *al-Raḥmān* es de tierra en al-Būnī por la rāʾ y la ḥāʾ, y en las *Futūḥāt* por la mīm y la nūn; *al-Salām* es de fuego por la alif y la mīm en uno, y por la sīn y la lām en el otro.
+
 ## Por la raíz · Raíces de un solo Nombre
 
 De las 130 raíces de la lista, 103 dan un solo Nombre; las otras 27 reúnen a 61, y dos compuestos no tienen raíz. La lista se ensancha por raíces: cada uno de estos Nombres es la única entrada de la suya, y quitarlo sería quitarla. Los que la lista añade a los 99 de Meyer et al. traen 45 raíces nuevas. Se ve también en las parejas de contrarios: en seis, cada polo tiene su raíz y los dos están aquí, como *al-Qābiḍ*, el que Contrae, y *al-Bāsiṭ*, el que Expande, o *al-Ẓāhir*, el Manifiesto, y *al-Bāṭin*, el Oculto.
