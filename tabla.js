@@ -197,6 +197,8 @@ function lasLetras(x) {
 }
 const sentido = x => (x.significado ? `<div class="significado">${x.significado}</div>` : '') + lasLetras(x) +
   (x.planeta ? `<h3>En el cielo</h3>` + vinculo(x, x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
+  (x.cielo_prop?.length ? x.cielo_prop.map(([k, sim, t]) => `<h3>${sim ? 'En el cielo' : 'En los arcanos'} <small>(propuesta)</small></h3>` +
+    `<p class="rel"><b>${sim ? sim + ' ' : ''}${k}</b>. ${t}</p>`).join('') : '') +
   (x.cartas.length ? `<h3>En los arcanos</h3>` +
     x.cartas.map(([num, carta, rol]) => vinculo(x, num, `${num} · ${carta}`, rol)).join('') : '') +
   (x.awrad?.length ? `<h3>En los <i>Awrād</i> de Ibn ʿArabī</h3><p class="rel">` +

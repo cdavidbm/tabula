@@ -923,6 +923,15 @@ assert (sum(1 for it in JW['items'] if it.get('pariente')), len(JW_RAIZ)) == (36
 _RC = {r['raiz'].translate(str.maketrans({'أ': 'ء', 'إ': 'ء', 'آ': 'ء', 'ؤ': 'ء', 'ئ': 'ء'})): r
        for r in json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_coranicas.json'), encoding='utf-8'))['raices']}
 txt_u = {llano(t): c for t, c in apartados('umbral.md').items()}
+# el planeta o la carta que propone investigacion/umbral/cielo_arcanos.json, con su línea en umbral.md
+_CA = json.load(open(os.path.join(AQUI, '..', 'investigacion', 'umbral', 'cielo_arcanos.json'), encoding='utf-8'))
+SIMBOLO = {p: s_ for p, s_, _ in PLANETAS}
+for w in UMB:
+    v = _CA[w['tr']]
+    esperado = {v['planeta']} if v['planeta'] else set()
+    esperado |= {f"{v['carta'][0]} · {v['carta'][1]}"} if v['carta'] else set()
+    dado = {k for k, _ in re.findall(r'^- \*\*([^*]+?) \(propuesta\):\*\* (.+)$', txt_u.get(llano(w['tr']), ''), re.M)}
+    assert dado == esperado, f"umbral.md, {w['tr']}: la propuesta dice {dado}, cielo_arcanos.json {esperado}"
 _su = _ilu.spec_from_file_location('comprobar_umbral', os.path.join(AQUI, '..', 'investigacion', 'umbral', 'comprobar.py'))
 _CU = _ilu.module_from_spec(_su); _su.loader.exec_module(_CU)   # la misma comprobación que los borradores (ENCARGO.md)
 _mal = {w['tr']: f for w in UMB if llano(w['tr']) in txt_u and (f := _CU.fallos(w, txt_u[llano(w['tr'])]))}
@@ -934,7 +943,8 @@ for w in UMB:
     if w['escalon'] == 'sentido':
         SENTIDO.setdefault(w['tr'], {'elemento': w['elemento'], 'razon': w['razon']})
     rc = _RC.get(w['raiz_ar'])
-    sig, _, let = txt_u.get(llano(w['tr']), '').partition('### Las letras')
+    prop = dict(re.findall(_CU.PROP, txt_u.get(llano(w['tr']), ''), re.M))   # planeta o carta propuestos
+    sig, _, let = re.sub(_CU.PROP, '', txt_u.get(llano(w['tr']), ''), flags=re.M).partition('### Las letras')
     if not sig.strip() and rc:
         sig = f"*{w['tr']}*, {w['glosa']}. Su raíz, {w['raiz']}, es la de «{rc['sentido']}». {rc['explicacion']}"
     TEXTOS[w['tr']] = {'glosa': w['glosa'], 'planeta': None, 'cartas': [], 'rel': {}, 'significado': html(sig),
@@ -942,6 +952,7 @@ for w in UMB:
                        'elemento': w['elemento'], 'escalon': w['escalon'], 'letras_datos': datos_letras(x),
                        'letras_txt': html(let) if let.strip() else '',
                        'jawshan': [[f"jawshan-{w['sec']}", f"sección {w['sec']}"]],
+                       'cielo_prop': [[k, SIMBOLO.get(k, ''), html(v, False)] for k, v in prop.items()],
                        'coran_u': {'raiz': w['raiz'], 'sentido': rc['sentido'] if rc else '', 'veces': w['coran']['raiz_veces'],
                                    'suras': w['coran']['raiz_suras'], 'tal': ' '.join(w['coran']['aleyas'])}}
 # en qué presencia del capítulo 558 de las Futūḥāt está (investigacion/futuhat/cap558/presencias.json): la del Nombre del

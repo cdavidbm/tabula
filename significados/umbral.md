@@ -25,6 +25,8 @@ Si la raíz es b-r-h-n, sus cuatro letras son la ب, la ر, la ه y la ن, y el 
 
 Con al-Būnī, la ه y la alif son de fuego, la ب y la ن de aire y la ر de tierra: empatarían el fuego y el aire. Entre el fuego y la tierra empatados arriba, el fuego tiene dos letras y la tierra una.
 
+- **Mercurio (propuesta):** La prueba es la demostración, y la razón y la lógica son de Mercurio.
+
 ## Sulṭān
 
 *Sulṭān*, la Autoridad, es de la raíz s-l-ṭ, la del poder; el sitio de estudio del Corán añade que *sulṭān* es también la prueba que convence, la que tiene poder de persuadir. El Corán dice la palabra treinta y siete veces, y en muchas es esa prueba: Dios no ha dado autoridad a lo que se Le asocia (Corán 3:151, 6:81 y 7:33). A Moisés le dio una autoridad manifiesta (Corán 4:153), y con ella lo envió al Faraón (Corán 51:38). Lane da como primer sentido la fuerza o el poder, el predominio y la autoridad, el poder de un rey o de un gobernador (Lane, p. 1405). Es también la prueba o el argumento, con *ḥuŷŷa* y *burhān* por sinónimos, porque la verdad se impone con fuerza al entendimiento; según Ibn ʿAbbās, en el Corán significa siempre prueba, y Lane da dos lecturas para el condenado que ha perdido su *sulṭān*: su dominio o su alegato (Corán 69:29). Otros lo derivan de *salīṭ*, el aceite de oliva, porque alumbra (Lane, p. 1406).
@@ -36,6 +38,8 @@ Sabzawārī lo explica en pocas palabras: el que gobierna el reino de la existen
 La raíz s-l-ṭ da la س, la ل y la ط, y el molde *fuʿlān* le añade una alif larga y una ن, las dos de las diez letras de aumento: cinco letras, س ل ط ا ن. Las vocales son una *ḍamma* sobre la س y una *fatḥa* larga en la alif. En las *Futūḥāt*, la س es de fuego y del rango de los genios; la ل, de fuego con la tierra por menor; la ط, de agua, y la ن, de tierra. La alif no tiene elemento. La ل y la alif son dos de las tres letras de la Presencia divina. En el Aliento, la ط hace existir el sexto cielo con *al-Muḥṣī*, el que Enumera, y la ل el tercero con *al-Qāhir*, el Dominador. Dos letras de fuego contra una de agua y otra de tierra: la palabra es del fuego.
 
 Con al-Būnī, la ط y la alif son de fuego, la س de agua, la ل de tierra y la ن de aire: también sería del fuego.
+
+- **Sol (propuesta):** Sabzawārī lo lee como el que gobierna el reino de la existencia; la autoridad, la realeza y el mando son del Sol.
 
 ## Riḍwān
 
@@ -60,6 +64,8 @@ Sabzawārī toma del *Qāmūs* dos sentidos: declarar a Dios libre del mal, o da
 La raíz s-b-ḥ da la س, la ب y la ح, y el molde *fuʿlān* le añade una alif larga y una ن, de las diez letras de aumento: cinco letras, س ب ح ا ن. Las vocales son una *ḍamma* sobre la س y una *fatḥa* larga en la alif. En las *Futūḥāt*, la س y la ب son de fuego; la ح, de agua y del *Malakūt*, el mundo de la garganta; la ن, de tierra, y la alif no tiene elemento. En el Aliento, la س hace existir el agua con *al-Muḥyī*, el que da la Vida, y la ب a los genios con *al-Laṭīf*, el Sutil. Dos letras de fuego contra una de agua y una de tierra: la palabra es del fuego.
 
 Con al-Būnī, la ب y la ن son de aire, la س de agua, la ح de tierra y la alif de fuego: sería del aire.
+
+- **Venus (propuesta):** Comparte raíz y sentido, declarar a Dios libre de toda imperfección, con *Subbūḥ*, que se propone para Venus.
 
 ## Mustaʿān
 
@@ -121,6 +127,8 @@ La raíz d-l-l es doble: su segunda y su tercera letra son la misma ل. El molde
 
 Con al-Būnī, la د y las dos ل son de tierra, y la ي de aire: sería de la tierra.
 
+- **Mercurio (propuesta):** Sabzawārī dice que indica a las criaturas los caminos de su salvación; guiar y distinguir el camino es de Mercurio, como *al-Hādī*.
+
 ## Qabīl
 
 *Qabīl*, el Fiador, es de la raíz q-b-l, la de lo que está de frente: *qabla*, antes; *qibla*, la dirección de la oración; *qabila*, aceptar, recibir lo que viene de frente. En el Corán la palabra sale dos veces y no se dice de Dios: Satanás y su hueste ven a los hombres desde donde ellos no los ven (Corán 7:27), y los que no creen piden al Profeta que traiga a Dios y a los ángeles *qabīlan*, que Cortés entiende como en su apoyo (Corán 17:92). Lane, en el Suplemento, da *qabīl* como especie o clase, y como un grupo de hombres de varios antepasados (Lane, p. 2984).
@@ -145,6 +153,8 @@ La raíz d-w-l es de letra débil. El participio de la cuarta forma le pone dela
 
 Con al-Būnī, la د y la ل son de tierra, la م de fuego y la ي de aire: también sería de la tierra.
 
+- **Luna (propuesta):** Sabzawārī lo explica por el vuelco del tiempo, los días que Dios alterna entre los hombres (Corán 3:140); la fortuna, que crece y mengua, es de la Luna. Podría ser también de Saturno.
+
 ## Munīl
 
 *Munīl*, el que hace Alcanzar, es el participio de *anāla*, cuarta forma de la raíz n-y-l, alcanzar u obtener, un bien o un daño. El Corán usa la raíz doce veces y no esta palabra: no alcanzaréis la piedad hasta que gastéis de lo que amáis (Corán 3:92); de los sacrificios, a Dios no Le llegan la carne ni la sangre, y sí la piedad de quien los ofrece (Corán 22:37). Lane solo tiene la raíz en el Suplemento, cuya primera nota es *nāla minhu*, hablar mal de alguien, y para la cuarta forma remite a la primera (Lane, p. 3040).
@@ -156,6 +166,8 @@ Sabzawārī la explica por *anāla*, dar: el *munīl* es el que da, y el *nawāl
 La raíz n-y-l lleva una ي en medio. El participio de la cuarta forma le pone delante la م, de las diez letras de aumento, y la ي de la raíz suena como *ī* larga: cuatro letras, م ن ي ل. Las vocales son una *ḍamma* sobre la م y una *kasra* larga en la ي. En las *Futūḥāt*, la م es de tierra y del rango de los ángeles; la ن, de tierra y del rango del hombre; la ي, de fuego con el agua por menor, y la ل, de fuego con la tierra por menor. En el Aliento, la ن hace existir el cuarto cielo, el corazón del mundo, con *al-Nūr*, la Luz. Tierra y fuego empatan a dos letras; el menor de la ل es la tierra, y el de la ي, el agua, queda fuera: la palabra es de la tierra.
 
 Con al-Būnī, la ن y la ي son de aire, la م de fuego y la ل de tierra: sería del aire.
+
+- **Júpiter (propuesta):** Hacer alcanzar es dar, y *nawāl* es el don (Sabzawārī); otorgar es de Júpiter, como *al-Muʿṭī*.
 
 ## Muqīl
 
@@ -205,6 +217,8 @@ La raíz l-q-n da la ل, la ق y la ن. El molde *mufaʿʿil*, el participio de 
 
 Con al-Būnī, cada letra es de un elemento: la م de fuego, la ل de tierra, la ق de agua y la ن de aire. No habría mayoría.
 
+- **Mercurio (propuesta):** *Talqīn* es hacer entender, dictar al siervo su argumento (Sabzawārī); la enseñanza, las letras y el razonamiento son de Mercurio.
+
 ## Muhawwin
 
 *Muhawwin*, el que hace Leve, es el participio de *hawwana*, segunda forma de la raíz h-w-n, que junta lo fácil y lo bajo. *Hayyin* es fácil, y repetir la creación Le es a Dios más fácil, *ahwan* (Corán 30:27); los siervos del Compasivo caminan por la tierra con sosiego, *hawnan* (Corán 25:63); y de lo leve salen *hūn*, la humillación, y *muhīn*, humillante, que acompaña al castigo. La palabra no está en el Corán. Lane, en el Suplemento, explica la segunda forma como hacerle Dios a alguien una cosa fácil y ligera, y da como sentido primero de la raíz ser bajo, vil, despreciable o débil (Lane, p. 3046).
@@ -241,6 +255,8 @@ La raíz z-y-n da la ز, la ي y la ن. El molde *mufaʿʿil* le pone delante la
 
 Con al-Būnī, la ي y la ن son de aire, la م de fuego y la ز de agua: sería del aire. Entre la tierra y el fuego empatados arriba, la م de fuego inclina la balanza.
 
+- **Venus (propuesta):** Adorna el cielo con los astros y la tierra con sus adornos (Sabzawārī); el ornato es de Venus.
+
 ## Muʿlin
 
 *Muʿlin*, el que hace Público, es el participio de *aʿlana*, cuarta forma de la raíz ʿ-l-n, manifestar: *ʿalāniya* es lo que se hace abiertamente, en la pareja del Corán en secreto y en público (Corán 2:274), y Dios sabe lo que se oculta y lo que se manifiesta. La raíz sale dieciséis veces en el Corán; la palabra, ninguna. Lane da como sentido primero de la raíz estar un asunto a la vista, ser público o difundirse, y explica la cuarta forma como poner a la vista, manifestar, revelar o hacer público un asunto (Lane, p. 2142).
@@ -252,6 +268,8 @@ Sabzawārī solo cita la invocación (Sabzawārī, I 85). En la sección 17 del 
 La raíz ʿ-l-n da la ع, la ل y la ن. El participio de la cuarta forma le pone delante la م, de las diez letras de aumento, y no dobla ninguna letra: cuatro letras, م ع ل ن. Las vocales son dos, una *ḍamma* sobre la م y una *kasra* bajo la ل; la ع no lleva vocal. En las *Futūḥāt*, la م y la ن son de tierra; la ع, de aire y del rango de los genios, y la ل, de fuego con la tierra por menor. En el Aliento, la ع hace existir la Naturaleza con *al-Bāṭin*, el Oculto, y la ن el cuarto cielo con *al-Nūr*, la Luz. Dos letras de tierra contra una de aire y una de fuego: la palabra es de la tierra.
 
 Con al-Būnī, la ع y la ل son de tierra, la م de fuego y la ن de aire: también sería de la tierra.
+
+- **Sol (propuesta):** Hacer público es manifestar, y lo manifiesto es del Sol, con *al-Ẓāhir*. Es la más dudosa de estas propuestas.
 
 ## Muqassim
 
@@ -349,6 +367,8 @@ La raíz d-w-m da la د y la م; su *wāw* se vuelve hamza en el participio, y l
 
 Con al-Būnī, la alif y la م son de fuego, la د de tierra y la ي de aire: sería del fuego.
 
+- **Júpiter (propuesta):** Su د es la letra de Júpiter en al-Būnī, y la permanencia cuadra con el planeta.
+
 ## Qāsim
 
 *Qāsim*, el que Reparte, es el participio de *qasama*, repartir, de la raíz q-s-m, que tiene dos sentidos, dividir y jurar: de ella vienen *qisma*, el reparto, y *aqsama*, jurar, con las fórmulas de juramento de las suras de La Meca. La palabra no sale en el Corán. Lane tiene la raíz solo en el Suplemento, y *qāsim* sale en su léxico solo como nombre de persona (Lane, p. 874). Sabzawārī lo glosa como el que reparte con justicia el sustento de todo lo que existe (Sabzawārī, I 124). En el *Ŷawšan* va en la sección 29, entre *al-ʿĀlim*, el Conocedor, y *al-Qābiḍ*, el que Contrae, que cierra la sección con *al-Bāsiṭ*, el que Expande. De la misma raíz es *Muqassim*, el que Distribuye, en la sección 17.
@@ -399,6 +419,8 @@ La raíz k-s-r da la ك, la س y la ر. El molde *fāʿil* añade la alif larga 
 
 Con al-Būnī, la ك y la س son de agua, la alif de fuego y la ر de tierra: sería del agua.
 
+- **Marte (propuesta):** Quebranta la violencia de los contrarios y luego repara lo roto (Sabzawārī); la fuerza que corta es de Marte.
+
 ## Ḏākir
 
 *Ḏākir*, el que Recuerda, es el participio de *ḏakara*, recordar o mencionar, de la raíz ḏ-k-r, la de tener algo presente y decirlo: *ḏikr* es el recuerdo y la invocación de Dios, y también un nombre del Corán, y *ḏakkara* es hacer recordar, amonestar. La palabra sale dos veces en el Corán, dicha de los hombres: la aleya que manda la oración en los dos extremos del día dice que eso es una amonestación para los que recuerdan (Corán 11:114), y Dios ha preparado perdón y recompensa para los que lo recuerdan mucho (Corán 33:35). Lane da como sentido primero de la raíz guardar algo en la memoria, recordarlo (Lane, p. 968); de *ḏākir* dice solo que es el participio activo (Lane, p. 970). Sabzawārī solo cita la invocación (Sabzawārī, I 146). En el *Ŷawšan*, la sección 40 lo pone entre *Ŷābir*, el que Recompone, y *Nāẓir*, el que Mira.
@@ -408,6 +430,8 @@ Con al-Būnī, la ك y la س son de agua, la alif de fuego y la ر de tierra: se
 La raíz ḏ-k-r da la ذ, la ك y la ر. El molde *fāʿil* añade la alif larga tras la ذ, de las diez letras de aumento, y quedan cuatro letras, ذ ا ك ر. Las vocales son una *fatḥa* larga y una *kasra*, sobre la ك. En las *Futūḥāt*, la ذ es de aire, y en el Aliento sale con *al-Muḏill* en los animales; la ك es de fuego, y sale con *al-Šakūr* en el Escabel; la ر es de fuego, y sale con *al-Muṣawwir* en el quinto cielo. Las tres son del rango de los ángeles y del mundo intermedio; la alif, sin elemento, es de la Presencia divina. Dos letras de fuego contra una de aire: la palabra es del fuego.
 
 Con al-Būnī, la ذ y la alif son de fuego, la ك de agua y la ر de tierra: también sería del fuego.
+
+- **Luna (propuesta):** Recordar es la memoria, y la memoria es de la Luna.
 
 ## Nāẓir
 
@@ -419,6 +443,8 @@ La raíz n-ẓ-r da la ن, la ظ y la ر. El molde *fāʿil* añade la alif larg
 
 Con al-Būnī, la ن es de aire, la alif de fuego, la ظ de agua y la ر de tierra: un elemento por letra, sin mayoría.
 
+- **Sol (propuesta):** Mirar: la vista es el atributo del Sol, el que todo lo ve.
+
 ## Ḥabīb
 
 *Ḥabīb*, el Amado, es de la raíz ḥ-b-b, que tiene dos sentidos: amar, de donde *ḥubb*, el amor, y *aḥabb*, el más querido; y el grano o la semilla, *ḥabb* y *ḥabba*, como en la parábola del grano (Corán 2:261). La raíz sale noventa y cinco veces en el Corán, y esta palabra ninguna. Lane la explica como la persona amada, querida, estimada o aprobada, lo mismo que *maḥbūb* (Lane, p. 497). Sabzawārī dice que *ḥabīb* significa el amado, *maḥbūb*, y a veces el que ama, *muḥibb*, y lo prueba con un verso (Sabzawārī, I 163). En el *Ŷawšan* abre la sección 44, delante de *Ṭabīb*, el Médico: las dos palabras difieren solo en la primera letra, y la serie sigue con *al-Qarīb*, *al-Raqīb* y *al-Ḥasīb*, también del molde *faʿīl*.
@@ -428,6 +454,8 @@ Con al-Būnī, la ن es de aire, la alif de fuego, la ظ de agua y la ر de tier
 La raíz ḥ-b-b da la ح y dos veces la ب. El molde *faʿīl* pone entre las dos ب una ي larga, de las diez letras de aumento, y quedan cuatro letras, ح ب ي ب. Las vocales son una *fatḥa* sobre la ح y una *kasra* que la ي alarga. En las *Futūḥāt*, la ح es de agua y del *Malakūt*; Ibn ʿArabī dice que es pura y que «eleva a quien se une a ella» (*Fut.* I 67), y en el Aliento sale con *al-Ājir* en la sustancia polvorienta. La ب es de fuego, y sale con *al-Laṭīf* en los genios; la ي tiene el fuego por mayor y el agua por menor. Las dos ب y la ي dan tres letras de fuego contra una de agua: la palabra es del fuego.
 
 Con al-Būnī, las dos ب y la ي son de aire y la ح de tierra: sería del aire.
+
+- **Venus (propuesta):** El Amado, y a veces el Amante (Sabzawārī); el amor es de Venus, con *al-Wadūd*.
 
 ## Ṭabīb
 
@@ -459,6 +487,8 @@ La raíz ṯ-w-b da la ث y la ب; su *wāw* se escribe ي en el participio de l
 
 Con al-Būnī, la م es de fuego, la ث de agua y la ي y la ب de aire: sería del aire, y entre la tierra y el fuego de arriba solo cuenta la م de fuego.
 
+- **VII · El Carro (propuesta):** Como corte. El Carro tiene al Padre que recompensa, y ninguno de sus Nombres lo dice; *ṯawāb* es la paga de los actos, y Sabzawārī dice que da la paga del bien.
+
 ## Musahhil
 
 *Musahhil*, el que Allana, es el participio de *sahhala*, de la raíz s-h-l, la de la llanura y de lo fácil: el Corán la usa una sola vez, en *suhūl*, las llanuras en que el pueblo de Ṣāliḥ construía palacios (Corán 7:74). La palabra no sale. Lane da como sentido primero de la raíz ser liso, blando, llano, dicho de un lugar o de una tierra, lo contrario de lo áspero (Lane, p. 1453). De la segunda forma, de la que *musahhil* es participio, dice que es volver llano o blando un lugar, y hacer fácil una cosa, dicho de Dios; allanar el cauce para que pase el agua; y en la oración que pide que Dios haga fácil un asunto, que tome sobre Sí su peso y lo aligere (Lane, p. 1453). Sabzawārī solo cita la invocación (Sabzawārī, I 184). En el *Ŷawšan* abre la sección 49, una serie de diez participios en *-il*, de las formas segunda y cuarta, que acaba en *Muŷmil*, el que obra con Belleza.
@@ -478,6 +508,8 @@ Con al-Būnī, la م y la ه son de fuego, la س de agua y la ل de tierra: ser�
 La raíz f-ṣ-l da la ف, la ص y la ل. El participio de la segunda forma pone delante la م, de las diez letras de aumento, y dobla la ص, que la tablilla escribe una vez: quedan م ف ص ل. Las vocales son una *ḍamma* sobre la م, una *fatḥa* sobre la ف y una *kasra* sobre la ص doble. En las *Futūḥāt*, cada letra tiene un elemento mayor distinto: la م es de tierra; la ف, de agua con el aire por menor; la ص, de aire, y la ل, de fuego con la tierra por menor. Los menores dejan empatados el aire y la tierra, y el reparto del párrafo siguiente también. Decide el sentido: detallar es separar y distinguir cada cosa, y la palabra es de la tierra.
 
 Con al-Būnī, la م y la ف son de fuego, la ص de aire y la ل de tierra: sería del fuego.
+
+- **Mercurio (propuesta):** Detallar es dividir con claridad, y dividir y clasificar es de Mercurio: Júpiter multiplica y Mercurio divide.
 
 ## Mubaddil
 
@@ -499,6 +531,8 @@ La raíz n-z-l da la ن, la ز y la ل. El participio de la segunda forma pone d
 
 Con al-Būnī, la م es de fuego, la ن de aire, la ز de agua y la ل de tierra: un elemento por letra, sin mayoría.
 
+- **Mercurio (propuesta):** *Nazzala* es el verbo de la revelación, y la revelación a los profetas es de Mercurio. Podría ser también de la Luna.
+
 ## Munawwil
 
 *Munawwil*, el que Otorga, es el participio de *nawwala*, de la raíz n-w-l, que no está en el Corán. Lane no recoge la palabra ni la segunda forma; de la raíz, que tiene solo en el Suplemento, da el verbo *nāla* y sus nombres de acción, sin más (Lane, p. 3039). Sabzawārī la explica como el que da la *nawāla*, el don: en el lenguaje de los gnósticos, la *nawāla* es lo que el Verdadero concede a la gente de la cercanía de los vestidos de la complacencia, y se dice también de todo vestido de honor con que Dios viste a alguien (Sabzawārī, I 185). En el *Ŷawšan* va en la sección 49, entre *Munazzil*, el que hace Descender, y *al-Mufḍil*, el que Favorece, en una serie de diez participios en *-il*.
@@ -508,6 +542,8 @@ Con al-Būnī, la م es de fuego, la ن de aire, la ز de agua y la ل de tierra
 La raíz n-w-l da la ن, la و y la ل. El participio de la segunda forma pone delante la م, de las diez letras de aumento, y dobla la و, que la tablilla escribe una vez: quedan م ن و ل. La و es aquí consonante, con *kasra*; las vocales son una *ḍamma* sobre la م, una *fatḥa* sobre la ن y esa *kasra*. En las *Futūḥāt*, la م y la ن son de tierra; la و es de aire, su poema dice que «Es un espíritu perfeccionado» (*Fut.* I 75), y en el Aliento asigna los rangos con *Rafīʿ al-daraŷāt*; la ل tiene el fuego por mayor y la tierra por menor. Dos letras de tierra contra una de aire y una de fuego: la palabra es de la tierra.
 
 Con al-Būnī, la ن y la و son de aire, la م de fuego y la ل de tierra: sería del aire.
+
+- **Júpiter (propuesta):** El que da el don (Sabzawārī); otorgar es de Júpiter, como *al-Muʿṭī*.
 
 ## Muŷzil
 
@@ -530,6 +566,8 @@ Sabzawārī la explica como el que da plazo a quien le desobedece y no se apresu
 La raíz m-h-l da la م, la ه y la ل. El participio de la cuarta forma, en el molde *mufʿil*, le añade delante otra م, una de las diez letras de aumento, y quedan cuatro letras, م م ه ل. Las vocales son una *ḍamma* sobre la primera م y una *kasra* sobre la ه; la segunda م va sin vocal. En las *Futūḥāt*, las dos م son de tierra y del *Mulk*; la ه tiene la tierra por mayor y el aire por menor, y la ل, el fuego por mayor y la tierra por menor. En el Aliento, la ه produce la Tabla Preservada con *al-Bāʿiṯ*, y la ل el tercer cielo con *al-Qāhir*. Tres letras de tierra contra una de fuego: la palabra es de la tierra.
 
 Con al-Būnī, las dos م y la ه son de fuego, y la ل de tierra: sería del fuego.
+
+- **Saturno (propuesta):** Da plazo al que desobedece y no se apresura a castigarle (Sabzawārī); la deliberación y el no apresurarse son de Saturno.
 
 ## Sayyid
 
@@ -579,6 +617,8 @@ La raíz s-b-ḥ da la س, la ب y la ح. El molde *fuʿʿūl* dobla la ب y añ
 
 Con al-Būnī, la ب y la و son de aire, la س de agua y la ح de tierra: sería del aire.
 
+- **Venus (propuesta):** La fórmula *subbūḥ quddūs* va con la esfera de Venus, donde está *al-Quddūs*.
+
 ## Nāṭiq
 
 *Nāṭiq*, el que Habla, es el participio de *naṭaqa*, hablar, de la raíz n-ṭ-q. El Corán la usa doce veces y no trae la palabra. Abraham reta a su pueblo a preguntar a los ídolos, si es que pueden hablar (Corán 21:63); Salomón dice que se le ha enseñado el lenguaje de los pájaros (Corán 27:16); la Escritura que está junto a Dios dice la verdad (Corán 23:62 y 45:29); y la piel de los condenados, que atestigua contra ellos, dice que la hizo hablar Dios, que ha dado a todos la facultad de hablar (Corán 41:21). El Suplemento de Lane da algunos usos de *nāṭiq*: las aves que cantan; un epíteto del dinar; la raíz racional en aritmética, opuesta a la sorda; y el animal racional, *ḥayawān nāṭiq*, donde *nāṭiq* quiere decir racional (Lane, p. 3034).
@@ -591,6 +631,8 @@ La raíz n-ṭ-q da la ن, la ط y la ق, y el molde *fāʿil*, el del que hace,
 
 Con al-Būnī, la alif y la ط son de fuego, la ن de aire y la ق de agua: sería del fuego.
 
+- **Mercurio (propuesta):** El habla es el atributo de Mercurio; Abū Maʿšar le da la razón, la lógica y el habla.
+
 ## Fāriq
 
 *Fāriq*, el que Distingue, es el participio de *faraqa*, separar, de la raíz f-r-q. El Corán la usa setenta y dos veces: *farīq*, un grupo; *furqān*, el criterio que Dios concede a los que Le temen (Corán 8:29) y el que reveló a Su siervo, que da nombre a la sura 25 (Corán 25:1). La palabra no sale tal cual, pero sí su femenino plural: Lane explica que *al-fāriqāt*, por las que jura el Corán (Corán 77:4), son los ángeles que bajan con lo que distingue la verdad de lo falso, o lo lícito de lo prohibido. *Fāriq* es también la camella que, con los dolores del parto, se aparta sola, y la nube que se separa de las demás (Lane, p. 2386).
@@ -602,6 +644,8 @@ Sabzawārī la glosa como el que distingue la verdad de lo falso y el que decide
 La raíz f-r-q da la ف, la ر y la ق, y el molde *fāʿil* añade la alif larga tras la primera, de las diez letras de aumento: quedan cuatro letras, ف ا ر ق. Las vocales son una *fatḥa* larga y una *kasra*. En las *Futūḥāt*, la ف tiene el agua por mayor y el aire por menor; la ر es de fuego, y la ق tiene el agua y el fuego iguales y cuenta los dos; la alif no tiene elemento. En el Aliento, la ر sale con *al-Muṣawwir* en el quinto cielo, y la ف con *al-Qawiyy* en la esfera de los ángeles. Dos de agua y dos de fuego empatan, y el menor de la ف, el aire, no entra en el empate; lo decide el tercer escalón, el reparto del párrafo siguiente: la palabra es del fuego.
 
 Con al-Būnī, la ف y la alif son de fuego, la ر de tierra y la ق de agua: el fuego, con dos letras, desempata.
+
+- **Mercurio (propuesta):** Distingue la verdad de lo falso (Sabzawārī), y la distinción, el *furqān*, de su misma raíz, es de Mercurio.
 
 ## Sābiq
 
@@ -795,6 +839,8 @@ La raíz w-ṣ-l da la و, la ص y la ل, y el molde *fāʿil* añade la alif la
 
 Con al-Būnī, la و y la ص son de aire, la alif de fuego y la ل de tierra: también sería del aire.
 
+- **Venus (propuesta):** Unir es de Venus, que mantiene junto lo que Marte corta; suyo es *al-Rātiq*.
+
 ## Gālib
 
 *Gālib*, el Vencedor, es el participio de *galaba*, vencer, de la raíz g-l-b. El Corán usa la raíz 31 veces, y la palabra tal cual sale en trece aleyas. Una la dice de Dios: Dios prevalece en lo que ordena, aunque la mayoría de los hombres no lo sepa (Corán 12:21). Otras la niegan a cualquier otro: si Dios auxilia a los creyentes, nadie podrá vencerlos (Corán 3:160), y los partidarios de Dios son los que vencen (Corán 5:56). Lane da *gālib* como el que vence, conquista, somete, domina o aventaja; con el artículo, la palabra significa además la mayor parte, lo general, y de ahí *gāliban*, por lo común, y también lo más probable (Lane, p. 2280). En el *Ŷawšan*, la sección 81 reúne diez participios del molde *fāʿil*, de *Fāʿil*, el que Hace, a *Wāhib*, el que Da; *Gālib* va el octavo, tras *ʿĀdil*, el Justo, y antes de *Ṭālib*, el que Persigue. Sabzawārī solo cita la invocación (Sabzawārī, I 261).
@@ -804,6 +850,8 @@ Con al-Būnī, la و y la ص son de aire, la alif de fuego y la ل de tierra: ta
 La raíz g-l-b da la غ, la ل y la ب. El molde *fāʿil*, el del que hace, le añade una alif larga, una de las diez letras de aumento, y quedan cuatro letras, غ ا ل ب. Las vocales son una *fatḥa* larga, que escribe la alif, y una *kasra*, que la tablilla no escribe. En las *Futūḥāt*, la غ es de agua y del rango de los genios, y en el Aliento hace existir el Cuerpo universal con *al-Ẓāhir*. La ل es de la Presencia divina, de fuego con la tierra por menor: «La *lām* es para la eternidad sin comienzo, sublime y santa» (*Fut.* I 69). La ب es de fuego y produce a los genios; la alif no tiene elemento. Dos letras de fuego contra una de agua: la palabra es del fuego.
 
 Con al-Būnī, la غ y la ل son de tierra, la alif de fuego y la ب de aire: sería de la tierra.
+
+- **Marte (propuesta):** Vencer: la guerra es de Marte, y su regente es *al-Qahhār*.
 
 ## Ṭālib
 
@@ -828,6 +876,8 @@ Sabzawārī trae la misma etimología, con ejemplos: se dice que alguien encaden
 La lista toma *sarmad* por raíz de cuatro letras, s-r-m-d, sin ninguna añadida, y la tablilla escribe las cuatro, س ر م د. La etimología que recogen Lane y Sabzawārī haría de la م una letra de aumento. Las vocales son dos *fatḥa*, sobre la س y sobre la م; la ر va sin vocal. En las *Futūḥāt*, la س es de fuego y del rango de los genios: «En la *sīn* están los cuatro secretos de la existencia» (*Fut.* I 73); en el Aliento hace existir el agua con *al-Muḥyī*. La ر es de fuego y sale con el quinto cielo. La م y la د son de tierra, y de la د dice su poema: «En ella está la permanencia (*dawām*), y la generosidad del Verdadero es su morada» (*Fut.* I 70). Fuego y tierra quedan a dos, ninguna letra tiene elemento menor, y decide el tercer escalón, el reparto del párrafo siguiente: la palabra es de la tierra.
 
 Con al-Būnī, la ر y la د son de tierra, la س de agua y la م de fuego: dos de tierra, y por ellas se deshace el empate.
+
+- **Saturno (propuesta):** Lo que dura siempre, por la sucesión de las partes del tiempo (Sabzawārī); el tiempo y el eón son de Saturno. Sabzawārī lo iguala a *Dāʾim*, que se propone para Júpiter.
 
 ## Bāḏij
 
@@ -939,6 +989,8 @@ La raíz f-n-y acaba en una ي, que se alarga en la última vocal. La cuarta for
 
 Con al-Būnī, la م y la ف son de fuego, y la ن y la ي de aire: dos y dos, sin decidir.
 
+- **Saturno (propuesta):** Aniquila hasta las esferas y los ángeles (Sabzawārī); la muerte es de Saturno, con *al-Mumīt*.
+
 ## Murḍī
 
 *Murḍī*, el que Satisface, es el participio de *arḍā*, contentar, de la raíz r-ḍ-w, la de estar complacido. El Corán la usa 73 veces; *riḍwān* es la complacencia, sobre todo la de Dios, y una fórmula la hace recíproca: Dios está complacido con ellos y ellos con Él (Corán 98:8). La palabra misma no sale. Lane da la cuarta forma como hacer que alguien quede complacido, contento o satisfecho, o darle aquello con que lo quede (Lane, p. 1099); así se dice, en una aleya, de los que contentan con la boca mientras su corazón se niega (Corán 9:8). Comparte raíz con *Riḍwān*, la Complacencia, que también espera casilla en el umbral. En el *Ŷawšan* va la novena de la sección 93, entre *al-Muḥyī*, el que da la Vida, y *Munŷī*, el que Salva. Sabzawārī solo cita la invocación (Sabzawārī, I 277).
@@ -1030,6 +1082,8 @@ Sabzawārī solo cita la invocación, y la comenta junto con la siguiente: el te
 La raíz j-w-f tiene una و en medio, que la segunda forma dobla y la tablilla escribe una vez; el participio pone delante la م, de las diez letras de aumento: quedan cuatro letras, م خ و ف. Las vocales son la *ḍamma* de la م, la *fatḥa* de la خ y la *kasra* de la و doble. En las *Futūḥāt*, la خ tiene el aire por mayor y la tierra por menor, y en el Aliento sale con la Figura. La و es de aire, del *Mulk*, y en el Aliento asigna los rangos: «La *wāw* de *iyyāka* es más santa» (*Fut.* I 75). La ف tiene el agua por mayor y el aire por menor, y la م es de tierra. Dos letras de aire, una de agua y una de tierra: la palabra es del aire.
 
 Con al-Būnī, la م y la ف son de fuego, la خ de tierra y la و de aire: sería del fuego.
+
+- **Saturno (propuesta):** Atemorizar: Abū Maʿšar da a Saturno el miedo.
 
 ## Muḥaḏḏir
 
