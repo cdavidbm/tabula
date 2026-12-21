@@ -877,6 +877,14 @@ for t, ss in JW_SOLO.items():   # en qué secciones del Ŷawšan se invoca, solo
     TEXTOS[t]['jawshan'] = [[f'jawshan-{s}', f'sección {s}'] for s in dict.fromkeys(ss)]
 for t, ss in JW_COMP.items():
     TEXTOS[t].setdefault('jawshan', []).append(['jawshan-compuestos', f'en un compuesto, secc. {secs_(ss)}'])
+JW_RAIZ = defaultdict(dict)   # las invocaciones de su raíz que no están en la lista (nuevos.tsv, «pariente»): tr → [glosa, secc.]
+for it in JW['items']:
+    for t in it.get('pariente') or []:
+        JW_RAIZ[t].setdefault(it['tr'], [it['glosa'], []])[1].append(it['sec'])
+assert set(JW_RAIZ) <= set(TEXTOS), set(JW_RAIZ) - set(TEXTOS)
+for t, vs in JW_RAIZ.items():
+    TEXTOS[t]['jawshan_raiz'] = [f'<i>{tr}</i>, {g} (secc. {secs_(ss)})' for tr, (g, ss) in vs.items()]
+assert (sum(1 for it in JW['items'] if it.get('pariente')), len(JW_RAIZ)) == (36, 45), (len(JW_RAIZ),)
 # en qué presencia del capítulo 558 de las Futūḥāt está (investigacion/futuhat/cap558/presencias.json): la del Nombre del
 # encabezado o, si el encabezado no nombra ninguno de la lista, la de su siervo, y la de los otros siervos que nombra
 # (`tambien`: los que no encabezan ninguna; cap. 15, §1); su título, de la traducción, y su página

@@ -545,8 +545,12 @@ def fichas():
                 (f'. {rel[num]}' if rel.get(num) else '') + '</p>' for num, carta, papel in t['cartas'])
         if t.get('awrad'):
             h += '<h4>En los <i>Awrād</i> de Ibn ʿArabī</h4><p class="rel">' + ' · '.join(tit for _, tit in t['awrad']) + '</p>'
-        if t.get('jawshan'):
-            h += '<h4>En el <i>Ŷawšan al-kabīr</i></h4><p class="rel">' + ' · '.join(tit for _, tit in t['jawshan']) + '</p>'
+        if t.get('jawshan') or t.get('jawshan_raiz'):
+            h += '<h4>En el <i>Ŷawšan al-kabīr</i></h4>'
+            if t.get('jawshan'):
+                h += '<p class="rel">' + ' · '.join(tit for _, tit in t['jawshan']) + '</p>'
+            if t.get('jawshan_raiz'):
+                h += '<p class="rel">De su raíz: ' + ' · '.join(t['jawshan_raiz']) + '</p>'
         if t.get('futuhat'):
             h += '<h4>En las <i>Futūḥāt</i>, capítulo 558</h4><p class="rel">' + ' · '.join(t['futuhat']) + '</p>'
         out[x['tr']] = {'c': x['camino'], 'k': x['color'], 'h': h}
