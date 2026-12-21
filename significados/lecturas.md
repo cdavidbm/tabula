@@ -451,7 +451,7 @@ Tres Nombres valen ochenta y seis, y los tres dicen la unicidad. *Al-Ilāh al-W�
 
 ## Los parientes por el número · 117
 
-*Al-Muʿizz*, el que Ennoblece, y *al-Wāqī*, el Defensor, valen ciento diecisiete. *Al-Muʿizz* comparte raíz con *al-ʿAzīz*, el Inexpugnable, y en las *Futūḥāt* hace del siervo un recinto inexpugnable frente a quien le disputa su estación. *Al-Wāqī* protege por medio de las cosas: del hambre por el que Provee, de la enfermedad por el Sanador, del Fuego por el que Da Seguridad (al-Tilimsānī, §83). La dignidad es aquí una muralla, y ennoblecer, una manera de defender.
+*Al-Muʿizz*, el que Ennoblece, y *al-Wāqī*, el que Preserva, valen ciento diecisiete. *Al-Muʿizz* comparte raíz con *al-ʿAzīz*, el Inexpugnable, y en las *Futūḥāt* hace del siervo un recinto inexpugnable frente a quien le disputa su estación. *Al-Wāqī* protege por medio de las cosas: del hambre por el que Provee, de la enfermedad por el Sanador, del Fuego por el que Da Seguridad (al-Tilimsānī, §83). La dignidad es aquí una muralla, y ennoblecer, una manera de defender.
 
 ## Los parientes por el número · 129
 
@@ -491,7 +491,7 @@ Ciento cuarenta y uno valen dos Nombres del saber, *al-ʿĀlim*, el Conocedor, y
 
 ## Los parientes por el número · 911
 
-*Al-Ḏāriʾ*, el Multiplicador, y *al-Qāḍī*, el Juez, valen novecientos once. El primero es el Nombre de la aleya que dice que Dios multiplicó a los hombres sobre la tierra, y al-Tilimsānī lo pone entre los Nombres de la existencia, después del Creador, el Hacedor y el Formador. El segundo es aquel cuyo decreto se acata, y su juicio da a cada mineral, planta, animal y hombre lo que le corresponde. Los dos entran en la lista por las autoridades que recoge al-Tilimsānī: al primero solo lo cuenta Ibn Barraŷān; al segundo, al-Bayhaqī e Ibn Barraŷān.
+*Al-Ḏāriʾ*, el Multiplicador, y *al-Qāḍī*, el que Decreta, valen novecientos once. El primero es el Nombre de la aleya que dice que Dios multiplicó a los hombres sobre la tierra, y al-Tilimsānī lo pone entre los Nombres de la existencia, después del Creador, el Hacedor y el Formador. El segundo es aquel cuyo decreto se acata, y su juicio da a cada mineral, planta, animal y hombre lo que le corresponde. Los dos entran en la lista por las autoridades que recoge al-Tilimsānī: al primero solo lo cuenta Ibn Barraŷān; al segundo, al-Bayhaqī e Ibn Barraŷān.
 
 ## Los parientes por el número · 1100
 
@@ -571,7 +571,7 @@ El sello de *al-Tawwāb* traza tres lados de un rombo y queda a un paso de donde
 
 ## El cielo · Sin planeta
 
-El reparto de base da un planeta a un Nombre cuando el capítulo de ese planeta le da un título que cuenta, y la ampliación, cuando un texto o su sentido lo acercan a uno (capítulo 5, §1). A estos no les llega ninguna de las dos cosas. Quedan fuera raíces enteras: la de Dios, con *Allāh* y *al-Ilāh al-Wāḥid*; la del perdón, غ ف ر; la de la riqueza, *al-Ganī* y *al-Mugnī*; las dos de la altura, ع ل و y ر ف ع, y la del favor, ف ض ل. Quedan también tres Nombres de la creación, *al-Jāliq*, el Creador, *al-Bāriʾ*, el Hacedor, y *al-Fāṭir*, el Originador, y cuatro de los cinco compuestos con *Ḏū*.
+El reparto de base da un planeta a un Nombre cuando el capítulo de ese planeta le da un título que cuenta, y la ampliación, cuando un texto o su sentido lo acercan a uno (capítulo 5, §1). A estos no les llega ninguna de las dos cosas. Quedan fuera raíces enteras: la de Dios, con *Allāh* y *al-Ilāh al-Wāḥid*; la del perdón, غ ف ر; la de la riqueza, *al-Ganī* y *al-Mugnī*; las dos de la altura, ع ل و y ر ف ع, y la del favor, ف ض ل. Quedan también tres Nombres de la creación, *al-Jāliq*, el Creador, *al-Bāriʾ*, el Hacedor, y *al-Fāṭir*, el Iniciador, y cuatro de los cinco compuestos con *Ḏū*.
 
 ## La semana · La apertura
 
@@ -947,7 +947,7 @@ El miércoles, día de Mercurio y de Jesús, es para Ibn ʿArabī el día de la 
 
 ## Los 99 · La semana · Mañana del miércoles
 
-La mañana de Jesús es una oración de perdón y de amparo, con alusiones a la sura de los Profetas. Su centro es una letanía, de «¡Oh Perdonador! ¡Oh Velador!» a «¡Oh Paz Sin Tacha e Ilimitada!», que vuelve luego en peticiones, una por Nombre: «Perdóname, vélame y presérvame» (Beneito y Hirtenstein, 2000). Siete de sus ocho Nombres están entre los noventa y nueve, de *al-Gaffār*, el que Perdona sin cesar, a *al-Salām*, la Paz; *al-Muḥsin*, el Benevolente, está en la extensión. Cerca del final dice las palabras de Jonás en el vientre del pez (21:87).
+La mañana de Jesús es una oración de perdón y de amparo, con alusiones a la sura de los Profetas. Su centro es una letanía, de «¡Oh Perdonador! ¡Oh Velador!» a «¡Oh Paz Sin Tacha e Ilimitada!», que vuelve luego en peticiones, una por Nombre: «Perdóname, vélame y presérvame» (Beneito y Hirtenstein, 2000). Siete de sus ocho Nombres están entre los noventa y nueve, de *al-Gaffār*, el que Perdona sin cesar, a *al-Salām*, la Paz; *al-Muḥsin*, el que Hace el Bien, está en la extensión. Cerca del final dice las palabras de Jonás en el vientre del pez (21:87).
 
 ## Los 99 · La semana · Víspera del jueves · ب ث
 

@@ -71,7 +71,7 @@ Las 19 letras de la basmala que ciñe la tablilla, *bismi llāhi l-raḥmāni l-
 
 ## esquinas · Las cuatro esquinas
 
-En la primera casilla, la 1·1, arriba a la derecha, hay una <bdi lang="ar">ح</bdi> y pasa un solo Nombre: *al-Ḥayy*, el Viviente. En la 19·1, abajo a la derecha, la casilla cero desde la que se cuentan todas las demás, hay una <bdi lang="ar">د</bdi> de *al-Wadūd*, el Amoroso. En la 1·19 está *al-Rafīʿ*, el Sublime, y en la 19·19, la última esquina, se cruzan *al-Qādir* y *al-Muqaddir*, el Capaz y el que lo Determina todo.
+En la primera casilla, la 1·1, arriba a la derecha, hay una <bdi lang="ar">ح</bdi> y pasa un solo Nombre: *al-Ḥayy*, el Viviente. En la 19·1, abajo a la derecha, la casilla cero desde la que se cuentan todas las demás, hay una <bdi lang="ar">د</bdi> de *al-Wadūd*, el Amoroso. En la 1·19 está *al-Rafīʿ*, el Excelso, y en la 19·19, la última esquina, se cruzan *al-Qādir* y *al-Muqaddir*, el Capaz y el que lo Determina todo.
 
 ## centro · El centro
 
