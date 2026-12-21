@@ -630,6 +630,19 @@ jawshan_lect = {'titulo': 'El Ŷawšan al-kabīr', 'cap': 3,
                           it_libro('Los que no invoca', [ntr[t] for t in JW_FUERA],
                                    f'{len(JW_FUERA)} de los {len(nom)}: ni solos ni al frente de un compuesto')]}
 assert (len(JW['items']), len(JW_SOLO), len(set(JW_COMP) - set(JW_SOLO)), len(JW_FUERA)) == (1001, 111, 13, 42)
+# En el umbral, en la pestaña de las lecturas (el usuario, 2026-12-21): las 95, por su sección del Ŷawšan; cada palabra
+# abre su ficha (datos['fuera'])
+_secs_u = list(dict.fromkeys(w['sec'] for w in UMB))
+umbral_lect = {'titulo': 'En el umbral', 'cap': 3,
+               'texto': (f'{len(UMB)} palabras del <i>Ŷawšan al-kabīr</i>, de {len({w["raiz"] for w in UMB})} raíces que no '
+                         'están en la lista, esperan su casilla: la búsqueda que intenta trazarlas en la tablilla con los otros, '
+                         'sin dar prioridad a ninguno, sigue en marcha. Cada una tiene su ficha, con su raíz en el Corán, lo que '
+                         'dicen de ella Lane y Sabzawārī, su sección de la súplica y sus letras. Van por la sección en que se '
+                         'invocan.'),
+               'items': [it_libro(f'Sección {s}', [], ', '.join(i_(w['tr']) for w in UMB if w['sec'] == s))
+                         | {'fuera': [UMB_I[w['tr']] for w in UMB if w['sec'] == s], 'fuera_t': 'En el umbral:'}
+                         for s in _secs_u]}
+assert sum(len(it['fuera']) for it in umbral_lect['items']) == len(UMB)
 
 # las Futūḥāt de Ibn ʿArabī (caps. 17, §7; 2, §4; 9, §§4–5): las letras del capítulo 2 (datos/letras_futuhat.json, de
 # investigacion/futuhat/letras.py) y el registro claro del 22. Un ítem con `celdas` enciende esas casillas, sin Nombres.
@@ -794,7 +807,7 @@ LETRAS = {l: ficha_letra(l) for l in ORD_AB}
 EXPL = {re.sub(r'\s+', ' ', t): c for t, c in apartados('lecturas.md').items()}
 DE_SU_TABLILLA = {'Los encuentros', 'Los parientes por el número', 'Los ecos'}
 EXENTAS = {'Las esquinas y el centro', 'La Tabla y el Cálamo', 'El registro claro', 'Las rimas del número', 'La basmala, 786',
-           'El Ŷawšan al-kabīr'}
+           'El Ŷawšan al-kabīr', 'En el umbral'}
 sin_marcas = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s)).strip()
 from comprobar import esta as _esta, VICIOS as _VICIOS
 
@@ -854,7 +867,7 @@ CAPS = {'Los encuentros': 15, 'Las parejas': 16, 'Los parientes por el número':
 for s in datos['lecturas']:
     s['cap'] = CAPS[s['titulo']]
 por_titulo = {s['titulo']: s for s in datos['lecturas'] + [esquinas, tabla_calamo, rimas, basmala, sellos_lect, kun_lect, semana_lect,
-                                                           jawshan_lect,
+                                                           jawshan_lect, umbral_lect,
                                                            registro, letras_fut, elem_fut, alfabeto_lect, mundos_lect, aliento_lect]}
 datos['lecturas'] = [por_titulo[t] for t in ('Los encuentros', 'Las esquinas y el centro', 'Las parejas', 'La Tabla y el Cálamo',
                                              'El registro claro', 'El alfabeto', 'Los mundos y las clases',
@@ -862,7 +875,7 @@ datos['lecturas'] = [por_titulo[t] for t in ('Los encuentros', 'Las esquinas y e
                                              'Los parientes por el número', 'Las rimas del número', 'La basmala, 786', 'Los ecos',
                                              'Figuras de los sellos', 'El cielo', 'La semana', 'Los arcanos',
                                              'Los elementos en las Futūḥāt',
-                                             'El Ŷawšan al-kabīr')]   # al final: los índices ?l=i.j no cambian
+                                             'El Ŷawšan al-kabīr', 'En el umbral')]   # al final: los índices ?l=i.j no cambian
 # los apartados de la lista de lecturas (docs/2026-12-13-lecturas-indice-portada-diseno.md): las que se leen casilla a
 # casilla (las letras) y las de los Nombres; las agrupaciones de lista.js son el tercero («La lista agrupada», tabla.js)
 DE_LETRAS = {'El alfabeto', 'Los mundos y las clases', 'Las letras en las Futūḥāt', 'El Aliento del Misericordioso',
@@ -870,7 +883,7 @@ DE_LETRAS = {'El alfabeto', 'Los mundos y las clases', 'Las letras en las Futū�
              'Los elementos en las Futūḥāt'}
 assert DE_LETRAS <= {x['titulo'] for x in datos['lecturas']}
 for x in datos['lecturas']:
-    x['grupo'] = 'letras' if x['titulo'] in DE_LETRAS else 'nombres'
+    x['grupo'] = 'letras' if x['titulo'] in DE_LETRAS else 'umbral' if x['titulo'] == 'En el umbral' else 'nombres'
 explicar(datos['lecturas'])
 datos['notas'] = NOTAS
 datos['basmala_lectura'] = 'La basmala, 786'

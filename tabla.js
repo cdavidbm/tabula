@@ -10,7 +10,7 @@ let alTocarCasilla = null;  // en la capa de las raíces, lo que hace un toque e
 const PRINCIPAL = TABLILLAS.principal, TABULA = TABLILLAS[ID];
 for (const x of [...TABULA.nombres, ...TABULA.fuera]) Object.assign(x, TEXTOS[x.tr]);
 const DEL = {fuego: 'del fuego', aire: 'del aire', agua: 'del agua', tierra: 'de la tierra'};
-const APARTADOS = [['letras', 'Las letras'], ['nombres', 'Los Nombres en la tablilla'], ['lista', 'La lista agrupada']];
+const APARTADOS = [['letras', 'Las letras'], ['nombres', 'Los Nombres en la tablilla'], ['lista', 'La lista agrupada'], ['umbral', 'En el umbral']];
 // en la principal, las lecturas acaban con cinco agrupaciones de los Nombres que hace lista.py (lista.js); se leen solo aquí,
 // no en nombres.html:
 // por el valor, por el número de letras, los semejantes y las familias de Physicians, cada grupo con sus Nombres
@@ -275,9 +275,9 @@ function ponerLista() {
     lista.innerHTML = (ID === 'principal' ? '' : `<li><button type="button" class="titulo lectura" data-intro="1">` +
       `${TABULA.titulo}<small>${TABULA.sub}</small></button></li>`) +
       nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('') +
-      TABULA.fuera.map((x, i, f) => (i && f[i - 1].seccion === x.seccion ? '' : `<li class="cabeza de-fuera">` +
+      TABULA.fuera.map((x, i, f) => x.seccion === 'umbral' ? '' : ((i && f[i - 1].seccion === x.seccion ? '' : `<li class="cabeza de-fuera">` +
         `${TABULA.secciones[x.seccion].titulo}</li><li class="aviso de-fuera">${TABULA.secciones[x.seccion].aviso}</li>`) +
-        `<li class="de-fuera">${filaFuera(i)}</li>`).join('');
+        `<li class="de-fuera">${filaFuera(i)}</li>`)).join('');
   } else if (estado.modo === 'lecturas') {
     // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta; en tres apartados y,
     // dentro, por capítulo; cada una guarda su índice en los datos (las direcciones ?l=i.j no cambian)
