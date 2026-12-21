@@ -587,13 +587,33 @@ for it in JW['items']:
         JW_COMP[it['lista'] or it['cabeza']].append(it['sec'])
 JW_FUERA = [x['tr'] for x in nom if x['tr'] not in JW_SOLO and x['tr'] not in JW_COMP]
 secs_ = lambda ss: ', '.join(map(str, dict.fromkeys(ss)))
+# En el umbral (2026-12-21; datos/umbral.json, de investigacion/umbral/palabras.py): las 95 palabras del Ŷawšan de raíz
+# nueva, que esperan casilla mientras la búsqueda intenta trazarlas en 19 × 19 con los 166, sin dar prioridad a ninguno
+# (investigacion/jawshan/encaje/afinar19.py). En la principal son los de fuera: al final de la lista, con su ficha; su texto,
+# de significados/umbral.md (mientras falte, el sentido de su raíz en el sitio de estudio del Corán)
+UMB = json.load(open(os.path.join(AQUI, '..', 'datos', 'umbral.json'), encoding='utf-8'))
+assert len(UMB) == 95
+UMB_I = {w['tr']: i for i, w in enumerate(UMB)}
+UMB_DE = lambda t: UMB_I.get({'Sayyidanā': 'Sayyid'}.get(t, t))      # en la oración, «nuestro Soberano»
+datos['secciones']['umbral'] = {
+    'titulo': 'En el umbral',
+    'aviso': f'{len(UMB)} Nombres del <i>Ŷawšan al-kabīr</i>, de raíz que no está en la lista, esperan su casilla: la '
+             'búsqueda que intenta trazarlos en la tablilla con los otros, sin dar prioridad a ninguno, sigue en marcha.'}
+for w in UMB:
+    datos['fuera'].append({'tr': w['tr'], 'ar': w['llano'], 'glosa': w['glosa'], 'valor': w['valor'], 'senala': w['senala'],
+                           'rc': list(senala_l(w['valor'])), 'seccion': 'umbral', 'nota': f"secc. {w['sec']} del Ŷawšan",
+                           'porque': f"Lo invoca el <i>Ŷawšan al-kabīr</i> en la sección {w['sec']}. Espera casilla: la "
+                                     'búsqueda que intenta trazarlo con los otros sigue en marcha.'})
+assert all(datos['fuera'][i]['senala'] == coord(senala_l(w['valor'])) for i, w in enumerate(UMB))
 
 
 def it_seccion(s):
     its = [i for i in JW['items'] if i['sec'] == s]
     ns = list(dict.fromkeys(ntr[i['lista']] for i in its if i['lista']))
     nota = '; '.join(i_(i['lista']) if i['lista'] else f"{i_(i['tr'])}, {i['glosa']}" for i in its)
-    return it_libro(f'Sección {s}', ns, f'{len(ns)} de la lista: {nota}') | {'clave': f'jawshan-{s}'}
+    umb = [UMB_DE(i['tr']) for i in its if i.get('tr') and UMB_DE(i['tr']) is not None]
+    return (it_libro(f'Sección {s}', ns, f'{len(ns)} de la lista: {nota}') | {'clave': f'jawshan-{s}'}
+            | ({'fuera': umb, 'fuera_t': 'En el umbral:'} if umb else {}))
 
 
 jawshan_lect = {'titulo': 'El Ŷawšan al-kabīr', 'cap': 3,
@@ -885,6 +905,28 @@ assert set(JW_RAIZ) <= set(TEXTOS), set(JW_RAIZ) - set(TEXTOS)
 for t, vs in JW_RAIZ.items():
     TEXTOS[t]['jawshan_raiz'] = [f'<i>{tr}</i>, {g} (secc. {secs_(ss)})' for tr, (g, ss) in vs.items()]
 assert (sum(1 for it in JW['items'] if it.get('pariente')), len(JW_RAIZ)) == (36, 45), (len(JW_RAIZ),)
+# las fichas del umbral: como las de la lista, sin planeta ni cartas; el elemento por la misma regla (los cinco que decide
+# el sentido, en palabras.py); En el Corán, la raíz y las aleyas en que sale la palabra tal cual
+_RC = {r['raiz'].translate(str.maketrans({'أ': 'ء', 'إ': 'ء', 'آ': 'ء', 'ؤ': 'ء', 'ئ': 'ء'})): r
+       for r in json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_coranicas.json'), encoding='utf-8'))['raices']}
+txt_u = {llano(t): c for t, c in apartados('umbral.md').items()}
+assert set(txt_u) <= {llano(w['tr']) for w in UMB}, f'umbral.md: sobra {set(txt_u) - {llano(w["tr"]) for w in UMB}}'
+for w in UMB:
+    x = {'tr': w['tr'], 'ar': w['llano'], 'elemento': w['elemento'], 'escalon': w['escalon']}
+    assert (w['elemento'], w['escalon']) == (elemento_y_escalon(x) if w['escalon'] != 'sentido' else (w['elemento'], 'sentido'))
+    if w['escalon'] == 'sentido':
+        SENTIDO.setdefault(w['tr'], {'elemento': w['elemento'], 'razon': w['razon']})
+    rc = _RC.get(w['raiz_ar'])
+    sig, _, let = txt_u.get(llano(w['tr']), '').partition('### Las letras')
+    if not sig.strip() and rc:
+        sig = f"*{w['tr']}*, {w['glosa']}. Su raíz, {w['raiz']}, es la de «{rc['sentido']}». {rc['explicacion']}"
+    TEXTOS[w['tr']] = {'glosa': w['glosa'], 'planeta': None, 'cartas': [], 'rel': {}, 'significado': html(sig),
+                       'elementos': [[l, ' y '.join(MAYOR[l]) or 'ninguno'] for l in w['letras']],
+                       'elemento': w['elemento'], 'escalon': w['escalon'], 'letras_datos': datos_letras(x),
+                       'letras_txt': html(let) if let.strip() else '',
+                       'jawshan': [[f"jawshan-{w['sec']}", f"sección {w['sec']}"]],
+                       'coran_u': {'raiz': w['raiz'], 'sentido': rc['sentido'] if rc else '', 'veces': w['coran']['raiz_veces'],
+                                   'suras': w['coran']['raiz_suras'], 'tal': ' '.join(w['coran']['aleyas'])}}
 # en qué presencia del capítulo 558 de las Futūḥāt está (investigacion/futuhat/cap558/presencias.json): la del Nombre del
 # encabezado o, si el encabezado no nombra ninguno de la lista, la de su siervo, y la de los otros siervos que nombra
 # (`tambien`: los que no encabezan ninguna; cap. 15, §1); su título, de la traducción, y su página
@@ -1050,7 +1092,8 @@ _T99.setdefault('notas', {})[coord(_p99, _T99['lado'])] = (
 for ident, T in TABLILLAS.items():
     for x in T['nombres']:
         TEXTOS[x['tr']].setdefault('en', []).append([ident, 'n', x['n']])
-assert all(sum(e[0] == 'principal' for e in v['en']) == 1 for v in TEXTOS.values())          # todos, en la principal
+assert all(sum(e[0] == 'principal' for e in v['en']) == 1 for t, v in TEXTOS.items() if t not in UMB_I)   # todos, en la principal
+assert not any('en' in TEXTOS[t] for t in UMB_I)                                                 # los del umbral, en ninguna
 
 # dónde dice el Corán cada Nombre, del sitio de estudio del Corán (../datos/coran_nombres.json, de scripts/coran_nombres.py):
 # por transliteración, su número en el sitio (para enlazar su cuadrado mágico y su cúfico), las aleyas que lo escriben tal

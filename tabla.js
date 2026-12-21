@@ -261,6 +261,8 @@ function aplicarFiltros() {
   svg.classList.toggle('solo-letras', !estado.caminos && !estado.elegidos.size);   // «Caminos» o algo elegido
   for (const li of lista.querySelectorAll('li[data-n]')) li.hidden = !seVe(li.dataset.n);
   for (const li of lista.querySelectorAll('li[data-miembros]')) li.hidden = !li.dataset.miembros.split(',').some(seVe);
+  const filtrando = nombres.some(x => !seVe(x.n));   // los de fuera no tienen color ni sello: con un filtro, se ocultan
+  for (const li of lista.querySelectorAll('li.de-fuera')) li.hidden = filtrando;
   const n = estado.busca && estado.modo !== 'lecturas' ? nombres.filter(x => casa(x.n)).length : null;
   buscaN.textContent = n === null ? '' : n ? `${n} Nombre${n === 1 ? '' : 's'}` : 'Ningún Nombre casa con lo buscado.';
 }
@@ -273,9 +275,9 @@ function ponerLista() {
     lista.innerHTML = (ID === 'principal' ? '' : `<li><button type="button" class="titulo lectura" data-intro="1">` +
       `${TABULA.titulo}<small>${TABULA.sub}</small></button></li>`) +
       nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('') +
-      TABULA.fuera.map((x, i, f) => (i && f[i - 1].seccion === x.seccion ? '' : `<li class="cabeza">` +
-        `${TABULA.secciones[x.seccion].titulo}</li><li class="aviso">${TABULA.secciones[x.seccion].aviso}</li>`) +
-        `<li>${filaFuera(i)}</li>`).join('');
+      TABULA.fuera.map((x, i, f) => (i && f[i - 1].seccion === x.seccion ? '' : `<li class="cabeza de-fuera">` +
+        `${TABULA.secciones[x.seccion].titulo}</li><li class="aviso de-fuera">${TABULA.secciones[x.seccion].aviso}</li>`) +
+        `<li class="de-fuera">${filaFuera(i)}</li>`).join('');
   } else if (estado.modo === 'lecturas') {
     // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta; en tres apartados y,
     // dentro, por capítulo; cada una guarda su índice en los datos (las direcciones ?l=i.j no cambian)
@@ -457,7 +459,8 @@ function rellenar(v) {
   if (v.fuera !== undefined) {
     const x = TABULA.fuera[v.fuera];
     ficha.innerHTML = `<div class="cab"><h2>${x.tr}</h2><span class="grande" lang="ar" dir="rtl">${x.ar}</span></div>` +
-      `<p>${x.glosa}</p>` + sentido(x) + `<h3>Fuera de la tablilla</h3><p class="datos">Valor ${x.valor}` +
+      `<p>${x.glosa}</p>` + sentido(x) + enElCoranUmbral(x) +
+      `<h3>${TABULA.secciones[x.seccion]?.titulo || 'Fuera de la tablilla'}</h3><p class="datos">Valor ${x.valor}` +
       `${x.senala ? `: señala la ${x.senala}, marcada` : ''}. ${x.porque}</p>` + enTablillas(x);
   } else if (v.intro) {
     ficha.innerHTML = intro();
@@ -466,7 +469,7 @@ function rellenar(v) {
     ficha.innerHTML = `<div class="cab"><h2 class="recto">${it.titulo}</h2></div>` +
       (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.nota ? `<p>${it.nota}</p>` : '') +
       `<p class="datos">${s.texto}${s.cap ? ` (capítulo ${s.cap})` : ''}</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
-      (it.fuera ? `<p class="datos">No caben en la tablilla:</p>` +
+      (it.fuera ? `<p class="datos">${it.fuera_t || 'No caben en la tablilla:'}</p>` +
         it.fuera.map(i => filaFuera(i, it.papel?.[`f${i}`])).join('') : '') +
       (it.otros?.length ? `<p class="datos">No están en la lista: ` +
         it.otros.map(([t, r]) => `<i>${t}</i> (${r})`).join(', ') + '.</p>' : '');

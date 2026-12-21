@@ -19,7 +19,7 @@ f.addEventListener('load', async () => {
   try {
     await espera(500);
     const lista = D.getElementById('lista'), caja = D.getElementById('ficha-caja');
-    const filas = [...lista.querySelectorAll('.fila')];
+    const filas = [...lista.querySelectorAll('.fila:not(.fuera)')], umbral = lista.querySelectorAll('.fila.fuera').length;
     const donde = () => { const r = lista.getBoundingClientRect(); return [Math.round(r.top), Math.round(r.height), Math.round(filas[3].getBoundingClientRect().top)]; };
     const antes = donde(), altos = new Set(), mueve = [], vistos = new Set();
     // por Nombres de ficha corta y larga, como quien baja el ratón por la lista
@@ -48,7 +48,7 @@ f.addEventListener('load', async () => {
              `caminos=${todos}/${otra_vez}${todos === filas.length && !otra_vez ? '' : ' MAL'} ` +
              `un_color=${con_uno}${con_uno[0] === n0 && con_uno[1] === n0 ? '' : ' MAL'} dos=${con_dos}${con_dos === n0 + n1 ? '' : ' MAL'} ` +
              `ninguno=${sin_ninguno}${!sin_ninguno[0] && sin_ninguno[1] === filas.length ? '' : ' MAL'}`);
-    out.push(`filas=${filas.length} fichas=${vistos.size}${vistos.size < 40 ? ' MAL' : ''} ` +
+    out.push(`umbral=${umbral}${umbral === 95 ? '' : ' MAL'} filas=${filas.length} fichas=${vistos.size}${vistos.size < 40 ? ' MAL' : ''} ` +
              `mueve=${mueve.length ? mueve.slice(0, 5).join(',') + ' MAL' : 0} ficha_debajo=${debajo ? 'bien' : 'MAL'} ` +
              `alto_ficha=${altos.size === 1 ? 'fijo' : 'cambia MAL'}`);
     // los Awrād: la ficha de un Nombre que se invoca en ellos lleva su línea, y el enlace abre la lectura «La semana»
