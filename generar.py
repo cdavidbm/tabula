@@ -576,6 +576,41 @@ semana_lect = {'titulo': 'La semana', 'cap': 8,
                'items': [it_oracion(SEM.ORACION[k]) for k in ['apertura'] + [f'{m}-{d}' for d in SEM.DIAS for m in ('vispera', 'manana')]]}
 assert len(semana_lect['items']) == 15 and (v_[0], v_[1], pl_[0]) == (22, 49, 7)
 
+# el Ŷawšan al-kabīr (cap. 3, §4; apéndice F; datos/jawshan.json, de investigacion/jawshan/leer.py): cada sección de
+# Nombres con los de la lista que invoca; los Nombres de la lista al frente de un compuesto, y los que no invoca
+JW = json.load(open(os.path.join(AQUI, '..', 'datos', 'jawshan.json'), encoding='utf-8'))
+JW_SOLO, JW_COMP = defaultdict(list), defaultdict(list)     # Nombre → secciones
+for it in JW['items']:
+    if it['lista'] and it['tipo'] == 'nombre':
+        JW_SOLO[it['lista']].append(it['sec'])
+    elif it['lista'] or it['cabeza']:
+        JW_COMP[it['lista'] or it['cabeza']].append(it['sec'])
+JW_FUERA = [x['tr'] for x in nom if x['tr'] not in JW_SOLO and x['tr'] not in JW_COMP]
+secs_ = lambda ss: ', '.join(map(str, dict.fromkeys(ss)))
+
+
+def it_seccion(s):
+    its = [i for i in JW['items'] if i['sec'] == s]
+    ns = list(dict.fromkeys(ntr[i['lista']] for i in its if i['lista']))
+    nota = '; '.join(i_(i['lista']) if i['lista'] else f"{i_(i['tr'])}, {i['glosa']}" for i in its)
+    return it_libro(f'Sección {s}', ns, f'{len(ns)} de la lista: {nota}') | {'clave': f'jawshan-{s}'}
+
+
+jawshan_lect = {'titulo': 'El Ŷawšan al-kabīr', 'cap': 3,
+                'texto': (f'La súplica de la Gran Cota de Malla, en el texto de al-Kafʿamī: cien secciones y '
+                          f'{len(JW["items"])} invocaciones. Las de una palabra están en las {len(JW["asaluka"])} secciones '
+                          f'que piden a Dios por Su Nombre, y ahí se invocan {len(JW_SOLO)} de los {len(nom)} Nombres de la '
+                          f'lista; otros {len(set(JW_COMP) - set(JW_SOLO))} solo salen al frente de un compuesto, y '
+                          f'{len(JW_FUERA)} no se invocan. Cada sección, con sus diez invocaciones: las que no están en la '
+                          f'lista, con una glosa propia (apéndice F).'),
+                'items': [it_seccion(s) for s in JW['asaluka']] +
+                         [it_libro('Al frente de un compuesto', [ntr[t] for t in JW_COMP],
+                                   '; '.join(f'{i_(t)} (secc. {secs_(ss)})' for t, ss in sorted(JW_COMP.items())))
+                          | {'clave': 'jawshan-compuestos'},
+                          it_libro('Los que no invoca', [ntr[t] for t in JW_FUERA],
+                                   f'{len(JW_FUERA)} de los {len(nom)}: ni solos ni al frente de un compuesto')]}
+assert (len(JW['items']), len(JW_SOLO), len(set(JW_COMP) - set(JW_SOLO)), len(JW_FUERA)) == (1001, 111, 13, 42)
+
 # las Futūḥāt de Ibn ʿArabī (caps. 17, §7; 2, §4; 9, §§4–5): las letras del capítulo 2 (datos/letras_futuhat.json, de
 # investigacion/futuhat/letras.py) y el registro claro del 22. Un ítem con `celdas` enciende esas casillas, sin Nombres.
 FU = json.load(open(os.path.join(AQUI, '..', 'datos', 'letras_futuhat.json'), encoding='utf-8'))['letras']
@@ -738,7 +773,8 @@ LETRAS = {l: ficha_letra(l) for l in ORD_AB}
 # la carta la tienen de grupos.md. Las agrupaciones de la lista («Por el valor · …») las lee lista.py.
 EXPL = {re.sub(r'\s+', ' ', t): c for t, c in apartados('lecturas.md').items()}
 DE_SU_TABLILLA = {'Los encuentros', 'Los parientes por el número', 'Los ecos'}
-EXENTAS = {'Las esquinas y el centro', 'La Tabla y el Cálamo', 'El registro claro', 'Las rimas del número', 'La basmala, 786'}
+EXENTAS = {'Las esquinas y el centro', 'La Tabla y el Cálamo', 'El registro claro', 'Las rimas del número', 'La basmala, 786',
+           'El Ŷawšan al-kabīr'}
 sin_marcas = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s)).strip()
 from comprobar import esta as _esta, VICIOS as _VICIOS
 
@@ -798,13 +834,15 @@ CAPS = {'Los encuentros': 15, 'Las parejas': 16, 'Los parientes por el número':
 for s in datos['lecturas']:
     s['cap'] = CAPS[s['titulo']]
 por_titulo = {s['titulo']: s for s in datos['lecturas'] + [esquinas, tabla_calamo, rimas, basmala, sellos_lect, kun_lect, semana_lect,
+                                                           jawshan_lect,
                                                            registro, letras_fut, elem_fut, alfabeto_lect, mundos_lect, aliento_lect]}
 datos['lecturas'] = [por_titulo[t] for t in ('Los encuentros', 'Las esquinas y el centro', 'Las parejas', 'La Tabla y el Cálamo',
                                              'El registro claro', 'El alfabeto', 'Los mundos y las clases',
                                              'Las letras en las Futūḥāt', 'Kun, kawn y huwa', 'El Aliento del Misericordioso',
                                              'Los parientes por el número', 'Las rimas del número', 'La basmala, 786', 'Los ecos',
                                              'Figuras de los sellos', 'El cielo', 'La semana', 'Los arcanos',
-                                             'Los elementos en las Futūḥāt')]
+                                             'Los elementos en las Futūḥāt',
+                                             'El Ŷawšan al-kabīr')]   # al final: los índices ?l=i.j no cambian
 # los apartados de la lista de lecturas (docs/2026-12-13-lecturas-indice-portada-diseno.md): las que se leen casilla a
 # casilla (las letras) y las de los Nombres; las agrupaciones de lista.js son el tercero («La lista agrupada», tabla.js)
 DE_LETRAS = {'El alfabeto', 'Los mundos y las clases', 'Las letras en las Futūḥāt', 'El Aliento del Misericordioso',
@@ -835,6 +873,10 @@ TEXTOS = {x['tr']: {k: x.pop(k) for k in CAMPOS} for x in datos['nombres']}
 for o in SEM.AW['oraciones']:   # en qué oraciones de los Awrād está: [clave de su lectura, título]
     for t in o['nombres']:
         TEXTOS[t].setdefault('awrad', []).append([o['id'], TIT_OR[o['id']]])
+for t, ss in JW_SOLO.items():   # en qué secciones del Ŷawšan se invoca, solo o al frente de un compuesto: [clave, texto]
+    TEXTOS[t]['jawshan'] = [[f'jawshan-{s}', f'sección {s}'] for s in dict.fromkeys(ss)]
+for t, ss in JW_COMP.items():
+    TEXTOS[t].setdefault('jawshan', []).append(['jawshan-compuestos', f'en un compuesto, secc. {secs_(ss)}'])
 # en qué presencia del capítulo 558 de las Futūḥāt está (investigacion/futuhat/cap558/presencias.json): la del Nombre del
 # encabezado o, si el encabezado no nombra ninguno de la lista, la de su siervo, y la de los otros siervos que nombra
 # (`tambien`: los que no encabezan ninguna; cap. 15, §1); su título, de la traducción, y su página

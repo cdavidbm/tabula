@@ -201,6 +201,8 @@ const sentido = x => (x.significado ? `<div class="significado">${x.significado}
     x.cartas.map(([num, carta, rol]) => vinculo(x, num, `${num} · ${carta}`, rol)).join('') : '') +
   (x.awrad?.length ? `<h3>En los <i>Awrād</i> de Ibn ʿArabī</h3><p class="rel">` +
     x.awrad.map(([k, t]) => aLectura(lecturaDe[k], t)).join(' · ') + '</p>' : '') +
+  (x.jawshan?.length ? `<h3>En el <i>Ŷawšan al-kabīr</i></h3><p class="rel">` +
+    x.jawshan.map(([k, t]) => aLectura(lecturaDe[k], t)).join(' · ') + '</p>' : '') +
   (x.futuhat?.length ? `<h3>En las <i>Futūḥāt</i>, capítulo 558</h3><p class="rel">${x.futuhat.join(' · ')}</p>` : '');
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${n} <i>${porN[n].tr}</i></button>`;
 

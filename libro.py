@@ -78,8 +78,9 @@ def paginas():
     return out
 
 
-# «Algunos datos» (datos.html, que no sale de un .md) es el apéndice G del libro web (decisión del usuario, 2026-12-16)
-DATOS = ('datos', None, 'G', 'Algunos datos', 'apendice')
+# «Algunos datos» (datos.html, que no sale de un .md) es el último apéndice del libro web, el H (decisión del usuario,
+# 2026-12-16; era el G hasta que entró el del Ŷawšan, 2026-12-21)
+DATOS = ('datos', None, 'H', 'Algunos datos', 'apendice')
 
 
 def portadas():
@@ -544,6 +545,8 @@ def fichas():
                 (f'. {rel[num]}' if rel.get(num) else '') + '</p>' for num, carta, papel in t['cartas'])
         if t.get('awrad'):
             h += '<h4>En los <i>Awrād</i> de Ibn ʿArabī</h4><p class="rel">' + ' · '.join(tit for _, tit in t['awrad']) + '</p>'
+        if t.get('jawshan'):
+            h += '<h4>En el <i>Ŷawšan al-kabīr</i></h4><p class="rel">' + ' · '.join(tit for _, tit in t['jawshan']) + '</p>'
         if t.get('futuhat'):
             h += '<h4>En las <i>Futūḥāt</i>, capítulo 558</h4><p class="rel">' + ' · '.join(t['futuhat']) + '</p>'
         out[x['tr']] = {'c': x['camino'], 'k': x['color'], 'h': h}
@@ -554,8 +557,8 @@ def fichas():
 def pagina_datos(pags):
     """Algunos datos: las cifras (con las letras) y las curiosidades, que pinta datos.js con ../lista.js (de lista.py)."""
     return (cabeza('Algunos datos').replace('</head>', '<link rel="stylesheet" href="datos.css">\n</head>') +
-            '<body class="pagina-libro pagina-datos">\n' + barra('Apéndice G · Algunos datos') +
-            '<main><header class="cab-datos"><p class="rub">Apéndice G</p><h1>Algunos datos</h1><div class="filete"></div>'
+            '<body class="pagina-libro pagina-datos">\n' + barra('Apéndice H · Algunos datos') +
+            '<main><header class="cab-datos"><p class="rub">Apéndice H</p><h1>Algunos datos</h1><div class="filete"></div>'
             '<p class="entr">Las cifras de la tablilla, sus letras y algunas curiosidades.</p>'
             '<nav class="vistas" id="vistas" aria-label="Los datos"></nav></header><div class="listado" id="listado" aria-live="polite"></div></main>\n' +
             comun(pags, 'datos', {'tablillas': {}, 'nombres': {}}) + '<script src="../lista.js"></script>\n<script src="datos.js"></script>\n</body>\n</html>\n')
