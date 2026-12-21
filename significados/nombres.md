@@ -2474,7 +2474,7 @@ Con al-Būnī, la ذ y la ا son de fuego, la ر de tierra y la ي de aire: pred
 
 ### Las letras
 
-*Maʿāriŷ* es plural, las gradas por las que se sube: el molde *mafāʿil* pone una م delante de la raíz ʿ-r-ŷ, la de subir, y una alif tras su primera letra, las dos de las diez de aumento. El Nombre tiene así dos alif, y la voz trata a cada una de un modo. La del artículo se escribe y no se pronuncia, *ḏu l-maʿāriŷ*; la del molde va unida a la ع y alarga su *fatḥa*, que sigue a la de la م. Ibn ʿArabī las separa así: la alif suelta no aparece en la pronunciación, y la unida da la prolongación (*Fut.* I 61–62). Sigue la *kasra* de la ر, y la ج recibe la vocal del caso. De la ج dice que «eleva a quien se une a ella» (*Fut.* I 69).
+*Maʿāriŷ* es plural, las gradas por las que se sube: el molde *mafāʿil* pone una م delante de la raíz ʿ-r-ŷ, la de subir, y una alif tras su primera letra, las dos de las diez de aumento. El Nombre tiene así dos alif, y la voz trata a cada una de un modo. La del artículo se escribe y no se pronuncia, *ḏu l-maʿāriŷ*; la del molde va unida a la ع y alarga su *fatḥa*, que sigue a la de la م. Ibn ʿArabī las separa así: la alif suelta no aparece en la pronunciación, y la unida da la prolongación (*Fut.* I 61–62). Sigue la *kasra* de la ر, y la ج recibe la vocal del caso. De la ج dice su poema que «eleva a quien desea unirse a ella» hasta los lugares de contemplación de los piadosos y los elegidos (*Fut.* I 68).
 
 La ذ, la و y la ع son del aire, y la ع, de los genios; la ل, de la Presencia divina, y la ر dan el fuego; la م y la ج, la tierra, aunque la ج tiene el fuego por menor. Tres de aire, dos de fuego y dos de tierra: el Nombre es del aire.
 
