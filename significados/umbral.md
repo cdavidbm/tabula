@@ -153,7 +153,7 @@ La raíz d-w-l es de letra débil. El participio de la cuarta forma le pone dela
 
 Con al-Būnī, la د y la ل son de tierra, la م de fuego y la ي de aire: también sería de la tierra.
 
-- **Luna (propuesta):** Sabzawārī lo explica por el vuelco del tiempo, los días que Dios alterna entre los hombres (Corán 3:140); la fortuna, que crece y mengua, es de la Luna. Podría ser también de Saturno.
+- **Luna (propuesta):** Sabzawārī lo explica por el vuelco del tiempo, los días que Dios alterna entre los hombres (Corán 3:140); la fortuna, que crece y mengua, es de la Luna.
 
 ## Munīl
 
@@ -207,7 +207,7 @@ Con al-Būnī, la و y la ن son de aire, la م de fuego y la ك de agua: sería
 
 ## Mulaqqin
 
-*Mulaqqin*, el que Enseña las palabras, es el participio de *laqqana*, segunda forma de la raíz l-q-n. Ni la raíz ni la palabra están en el Corán, y Lane no la recoge: la raíz solo tiene en el Suplemento dos notas que no tocan este sentido (Lane, p. 3012). Sabzawārī la explica por *talqīn*, hacer entender, y pone un ejemplo. Cuando el Corán pregunta al hombre qué lo engañó respecto de su Señor, el Generoso, Dios le está enseñando el argumento, como dijo Ibn ʿArabī: le pone en la boca la respuesta, Tu generosidad, Señor (Sabzawārī, I 84). En el ejemplo, enseñar es poner en boca del siervo lo que ha de responder.
+*Mulaqqin*, el que Enseña las palabras, es el participio de *laqqana*, segunda forma de la raíz l-q-n. Ni la raíz ni la palabra están en el Corán, y Lane no la recoge: la raíz solo tiene en el Suplemento dos notas que no tocan este sentido (Lane, p. 3012). Sabzawārī la explica por *talqīn*, hacer entender, y pone un ejemplo. Cuando el Corán pregunta al hombre qué lo engañó respecto de su Señor, el Generoso, Dios le está enseñando el argumento, como dijo Ibn ʿArabī: le pone en la boca la respuesta, Tu generosidad, Señor (Sabzawārī, I 84).
 
 En la sección 17 del *Ŷawšan* va entre *Mukawwin*, el que da el Ser, y *Mubayyin*, el que Aclara.
 
@@ -253,7 +253,7 @@ Sabzawārī dice que Dios adornó los corazones con las luces, los espíritus co
 
 La raíz z-y-n da la ز, la ي y la ن. El molde *mufaʿʿil* le pone delante la م, de las diez letras de aumento, y dobla la ي, que la tablilla escribe una vez: cuatro letras, م ز ي ن. Las vocales son una *ḍamma* sobre la م, una *fatḥa* sobre la ز y una *kasra* bajo la ي. En las *Futūḥāt*, la م y la ن son de tierra; la ز, de fuego, y la ي, de fuego con el agua por menor. La ز es una de las tres letras de la Presencia divina, y en el Aliento hace existir el aire con *al-Ḥayy*, el Viviente. Tierra y fuego empatan a dos; el menor de la ي, el agua, no está en el empate, y lo decide el tercer escalón, el reparto del párrafo siguiente: la palabra es del fuego.
 
-Con al-Būnī, la ي y la ن son de aire, la م de fuego y la ز de agua: sería del aire. Entre la tierra y el fuego empatados arriba, la م de fuego inclina la balanza.
+Con al-Būnī, la ي y la ن son de aire, la م de fuego y la ز de agua: sería del aire. Entre la tierra y el fuego empatados arriba, la م de fuego desempata.
 
 - **Venus (propuesta):** Adorna el cielo con los astros y la tierra con sus adornos (Sabzawārī); el ornato es de Venus.
 
@@ -269,7 +269,7 @@ La raíz ʿ-l-n da la ع, la ل y la ن. El participio de la cuarta forma le pon
 
 Con al-Būnī, la ع y la ل son de tierra, la م de fuego y la ن de aire: también sería de la tierra.
 
-- **Sol (propuesta):** Hacer público es manifestar, y lo manifiesto es del Sol, con *al-Ẓāhir*. Es la más dudosa de estas propuestas.
+- **Sol (propuesta):** Hacer público es manifestar, y lo manifiesto es del Sol, con *al-Ẓāhir*.
 
 ## Muqassim
 
@@ -531,7 +531,7 @@ La raíz n-z-l da la ن, la ز y la ل. El participio de la segunda forma pone d
 
 Con al-Būnī, la م es de fuego, la ن de aire, la ز de agua y la ل de tierra: un elemento por letra, sin mayoría.
 
-- **Mercurio (propuesta):** *Nazzala* es el verbo de la revelación, y la revelación a los profetas es de Mercurio. Podría ser también de la Luna.
+- **Mercurio (propuesta):** *Nazzala* es el verbo de la revelación, y la revelación a los profetas es de Mercurio.
 
 ## Munawwil
 
@@ -869,7 +869,7 @@ Con al-Būnī, la ط y la alif son de fuego, la ل de tierra y la ب de aire: ta
 
 *Sarmad*, el Eterno, es lo que dura sin interrupción. Su raíz es de cuatro letras, s-r-m-d, y el Corán la usa dos veces, con la misma palabra: si Dios hiciera la noche perpetua hasta el día de la Resurrección, ¿qué otro dios traería la claridad?; y si hiciera perpetuo el día, ¿quién traería la noche para el reposo? (Corán 28:71 y 28:72). Lane dice que *sarmad* indica la continuidad incesante del tiempo, de la noche o del día; como epíteto, lo que dura sin cortarse, y de la noche, la larga. Recoge también la etimología de Fajr al-Dīn al-Rāzī: viene de *sard*, la sucesión sin interrupción, con una *mīm* añadida para intensificar (Lane, p. 1353).
 
-Sabzawārī trae la misma etimología, con ejemplos: se dice que alguien encadena los ayunos, o que se teje una cota de malla; como el tiempo dura por la sucesión de sus partes, se le añadió la *mīm*, porque más letras dicen más sentido. Luego da el sentido técnico: lo sempiterno es el recipiente de la existencia permanente del Real, en un solo estado simple, sin comienzo ni fin. De los antiguos recoge que la relación de lo que cambia con lo que cambia es el tiempo; la de lo que cambia con lo fijo, el *dahr*, y la de lo fijo con lo fijo, lo sempiterno (Sabzawārī, I 271–272). *Sarmad* cierra la sección 85 del *Ŷawšan*, tras nueve Nombres de la lista, de *al-Awwal*, el Primero, a *al-Ṣamad*, el Sostén absoluto, con el que rima.
+Sabzawārī trae la misma etimología, con ejemplos: se dice que alguien encadena los ayunos, o que se teje una cota de malla; como el tiempo dura por la sucesión de sus partes, se le añadió la *mīm*, porque más letras dicen más sentido. Luego da el sentido técnico: lo sempiterno es el recipiente de la existencia permanente del Real, en un solo estado simple, sin comienzo ni fin. De los antiguos recoge que la relación de lo que cambia con lo que cambia es el tiempo; la de lo que cambia con lo fijo, el *dahr*, y la de lo fijo con lo fijo, lo sempiterno (Sabzawārī, I 271–272). *Sarmad* cierra la sección 85 del *Ŷawšan*, tras otros nueve Nombres, de *al-Awwal*, el Primero, a *al-Ṣamad*, el Sostén absoluto, con el que rima.
 
 ### Las letras
 
@@ -883,7 +883,7 @@ Con al-Būnī, la ر y la د son de tierra, la س de agua y la م de fuego: dos 
 
 *Bāḏij*, el Encumbrado, viene de la raíz b-ḏ-j, que el Corán no usa. Lane da *bāḏij* como lo alto o elevado, dicho de un monte, y por eso también el monte alto; en sentido figurado, el hombre orgulloso que se alza sobre los demás con sus palabras y su jactancia, y la nobleza alta, *šaraf bāḏij*; y el camello que brama con fuerza. Del verbo, el sentido primero es que un monte sea alto (Lane, p. 173).
 
-Sabzawārī la explica con el *Qāmūs*: *baḏaj* es el orgullo; *baḏija* y *tabaḏḏaja*, enorgullecerse y elevarse; de una nobleza alta se dice *bāḏij*, y los montes altos son *bawāḏij*. Concluye que *Bāḏij*, entre los Nombres de Dios, es como *al-Mutakabbir*, el Altivo (Sabzawārī, I 273). En el *Ŷawšan*, la sección 89 la pone la cuarta, tras tres Nombres de la lista, *al-Ḥāfiẓ*, *al-Bāriʾ* y *al-Ḏāriʾ*, y antes de *Fāriŷ*, el que Alivia, en una serie de diez participios del molde *fāʿil*.
+Sabzawārī la explica con el *Qāmūs*: *baḏaj* es el orgullo; *baḏija* y *tabaḏḏaja*, enorgullecerse y elevarse; de una nobleza alta se dice *bāḏij*, y los montes altos son *bawāḏij*. Concluye que *Bāḏij*, entre los Nombres de Dios, es como *al-Mutakabbir*, el Altivo (Sabzawārī, I 273). En el *Ŷawšan*, la sección 89 la pone la cuarta, tras *al-Ḥāfiẓ*, *al-Bāriʾ* y *al-Ḏāriʾ*, y antes de *Fāriŷ*, el que Alivia, en una serie de diez participios del molde *fāʿil*.
 
 ### Las letras
 
@@ -975,7 +975,7 @@ Sabzawārī la deriva de *qinya*, con *u* o con *i*: el capital y lo que se adqu
 
 La raíz q-n-y acaba en una ي, que aquí se alarga. La cuarta forma, *mufʿil*, pone delante la م, de las diez letras de aumento, y quedan cuatro letras, م ق ن ي. Las vocales son la *ḍamma* de la م y la *kasra* larga que lleva la ي. En las *Futūḥāt*, la ق tiene el agua y el fuego iguales: «su final es cálido y seco, y el resto, frío y húmedo» (*Fut.* I 68); en el Aliento hace existir el Trono con *al-Muḥīṭ*. La م y la ن son de tierra, y la ي tiene el fuego por mayor y el agua por menor. Tierra y fuego quedan a dos. El menor de la ي es el agua, que no está en el empate, y decide el tercer escalón, el reparto del párrafo siguiente: la palabra es del fuego.
 
-Con al-Būnī, la ن y la ي son de aire, la م de fuego y la ق de agua: sería del aire. Entre la tierra y el fuego empatados arriba, la م de fuego inclina la balanza.
+Con al-Būnī, la ن y la ي son de aire, la م de fuego y la ق de agua: sería del aire. Entre la tierra y el fuego empatados arriba, la م de fuego desempata.
 
 ## Mufnī
 
@@ -1015,7 +1015,7 @@ Con al-Būnī, la ن y la ي son de aire, la م de fuego y la ج de agua: sería
 
 *Musabbib*, el que pone las Causas, es el participio de *sabbaba*, de la raíz s-b-b. En el Corán la raíz tiene dos ramas: *sabab*, plural *asbāb*, es la vía o el medio para llegar a algo, y en el castigo se les cortan todos los recursos (Corán 2:166); y *sabba* es insultar, en la aleya que prohíbe insultar a los que se invocan fuera de Dios (Corán 6:108). La palabra no sale. Lane recoge *musabbib* en los dos sentidos: el que insulta mucho, y el que dispone o prepara un medio o una causa, el que causa; *musabbib al-asbāb*, el que pone las causas, es un epíteto de Dios (Lane, p. 1286). El sentido primero de la raíz es cortar (Lane, p. 1284).
 
-Sabzawārī solo añade que pone las causas por una hechura simple, *ŷaʿl basīṭ*, y no por una compuesta, *ŷaʿl muʾallaf* (Sabzawārī, I 284). En el *Ŷawšan* abre la sección 97: diez participios de la segunda forma, *mufaʿʿil*, todos con una letra doble y todos de raíces que no están en la lista, de *Musabbib* a *Mugayyir*, el que Cambia.
+Sabzawārī solo añade que pone las causas por una hechura simple, *ŷaʿl basīṭ*, y no por una compuesta, *ŷaʿl muʾallaf* (Sabzawārī, I 284). En el *Ŷawšan* abre la sección 97: diez participios de la segunda forma, *mufaʿʿil*, todos con una letra doble, de *Musabbib* a *Mugayyir*, el que Cambia.
 
 ### Las letras
 

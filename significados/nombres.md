@@ -226,7 +226,7 @@ En las *Futūḥāt*, la presencia de la formación es la última de la creació
 
 Con al-Būnī, el reparto coincide: la ص y la و son de aire, la م de fuego y la ر de tierra. Leería la formación como lo que el aire hace con las piezas, unirlas y darles volumen, y la ر final como el cuerpo que recibe la forma.
 
-- **Venus:** Es el Nombre que Ibn al-ʿArabī da a la esfera de Venus: la imaginación que forma, la belleza que toma figura.
+- **Venus:** Es el Nombre que Ibn ʿArabī da a la esfera de Venus: la imaginación que forma, la belleza que toma figura.
 - **XV · El Diablo:** Invertido, es la coagulación: los seres artificiales que la imaginación y la voluntad humanas llegan a solidificar.
 - **XVII · La Estrella:** Rige la carta: el agente de crecimiento, que adapta sin descanso la existencia a la esencia.
 
@@ -903,7 +903,7 @@ La ك es de fuego: «La *kāf* de la esperanza (*raǧāʾ*) contempla la majesta
 
 Con al-Būnī, la و y la ي son de aire, la ك de agua y la ل de tierra: predominaría el aire, lo húmedo que se deja contener, y confiar se leería como dejar el asunto en manos de otro.
 
-- **Mercurio:** Ibn al-ʿArabī lo relaciona con las causas segundas, que Dios encargó explicar a los profetas, sus mensajeros: la confianza que atraviesa ese velo.
+- **Mercurio:** Ibn ʿArabī lo relaciona con las causas segundas, que Dios encargó explicar a los profetas, sus mensajeros: la confianza que atraviesa ese velo.
 - **VII · El Carro:** Es la confianza mutua entre Dios y los que se fían de Él.
 - **XII · El Colgado:** Es la confianza de Abraham, que salió sin saber adónde iba.
 - **XXI · El Loco:** Es el que no se defiende porque confía solo en Dios.
@@ -992,7 +992,7 @@ Cada letra tiene un elemento mayor distinto: la م es de tierra, la ح de agua, 
 
 Con al-Būnī predomina el aire, con la ص y la ي; la م es de fuego y la ح de tierra. Lo húmedo del aire, que une, se leería como la serie que enlaza lo contado, y la ح de tierra, como los guijarros.
 
-- **Mercurio:** Es el Nombre que Ibn al-ʿArabī da a la esfera de Mercurio: el número y el conocimiento exacto, del planeta que cuenta y clasifica.
+- **Mercurio:** Es el Nombre que Ibn ʿArabī da a la esfera de Mercurio: el número y el conocimiento exacto, del planeta que cuenta y clasifica.
 
 ## al-Mubdiʾ
 
@@ -1730,7 +1730,7 @@ Solo dos letras quedan en la tablilla, y la raíz tiene tres, ر ب ب: el seño
 
 Con al-Būnī, la ر es de tierra y la ب de aire: una y una, sin mayoría. Se leería la crianza con los dos: la tierra que sostiene y el aire, húmedo, de lo que crece.
 
-- **Saturno:** Es el Nombre que Ibn al-ʿArabī da a la esfera de Saturno: la relación recíproca y necesaria entre señor y siervo.
+- **Saturno:** Es el Nombre que Ibn ʿArabī da a la esfera de Saturno: la relación recíproca y necesaria entre señor y siervo.
 
 ## al-Muḥīṭ
 
@@ -1823,7 +1823,7 @@ Con al-Būnī predomina el aire, con la ب, la ت y la ي; la م es de fuego y l
 
 *Al-Kāfī*, el Suficiente, sale del versículo de la sura de la Vaca en que Dios basta al Profeta frente a sus adversarios; al-Gazālī no lo cuenta entre los Nombres. Para al-Tilimsānī significa el que basta a su creación o el que basta a quienes confían en Él. En el primer sentido, la creación entera, alta y baja, la parte y el todo, proclama con su estado que Dios le basta; y como solo Él hace manifiestas las cosas, sustancias o accidentes, basta para darles existencia, y en esto el Suficiente queda incluido en *al-Jāliq*, el Creador (al-Tilimsānī, §21).
 
-Queda incluido también en *al-Razzāq*, el que Provee, porque se encarga de la provisión de sus siervos, distinta según cada clase de alimento. En la presencia sin principio la provisión es luz, la tinta unida al Cálamo Supremo que se vuelve inscripción en la Tabla Preservada; Dios basta para que esa provisión continúe, se diferencie en la Tabla y alimente a los cuerpos según lo que cada uno recibe. En suma, Dios basta para manifestar los dictámenes de todos los Nombres, que son infinitos, y cuanto basta a otra cosa viene del Suficiente (al-Tilimsānī, §21).
+Queda incluido también en *al-Razzāq*, el que Provee, porque se encarga de la provisión de sus siervos, distinta según cada clase de alimento. En la presencia sin principio la provisión es luz, la tinta unida al Cálamo Supremo que se vuelve inscripción en la Tabla Preservada; Dios basta para que esa provisión continúe, se diferencie en la Tabla y alimente a los cuerpos según lo que cada uno recibe. Dios basta para manifestar los dictámenes de todos los Nombres, que son infinitos, y cuanto basta a otra cosa viene del Suficiente (al-Tilimsānī, §21).
 
 ### Las letras
 
@@ -1983,7 +1983,7 @@ En el Aliento del Misericordioso, *al-Qāhir* es el Nombre de la lām y del terc
 
 Con al-Būnī, igual que en *al-Qahhār*, la ا y la ه son de fuego, la ق de agua y la ر de tierra: predomina el fuego. El fuego se leería como la fuerza que se impone, y la ق, la única fría, como lo que la retiene.
 
-- **Marte:** Es el Nombre que Ibn al-ʿArabī da a la esfera de Marte: la voluntad que se impone, de la raíz del regente, *al-Qahhār*.
+- **Marte:** Es el Nombre que Ibn ʿArabī da a la esfera de Marte: la voluntad que se impone, de la raíz del regente, *al-Qahhār*.
 
 ## al-Qāḍī
 
@@ -2524,7 +2524,7 @@ Con al-Būnī predominaría el fuego, con las dos ش, la alif y la ط, frente a 
 
 ### Las letras
 
-Frente a *al-Maŷīd*, de la misma raíz, m-ŷ-d, la gloria, este Nombre cambia la yāʾ por una ا: el molde es *fāʿil*, y la ا de aumento alarga la *fatḥa* de la م; la ج lleva *kasra*. El *Kašf* hace de *al-Māŷid* la eminencia en suma, sin diferenciar, y de *al-Maŷīd*, la misma eminencia en detalle; la letra que los separa es la ا, y para Ibn ʿArabī «La estación del *alif* es la de la reunión» (*Fut.* I 65). La ا, que no admite vocal, es la letra de la Presencia divina en el Nombre.
+Frente a *al-Maŷīd*, de la misma raíz, m-ŷ-d, la gloria, este Nombre cambia la yāʾ por una ا: el molde es *fāʿil*, y la ا de aumento alarga la *fatḥa* de la م; la ج lleva *kasra*. El *Kašf* hace de *al-Māŷid* la eminencia en conjunto, sin diferenciar, y de *al-Maŷīd*, la misma eminencia en detalle; la letra que los separa es la ا, y para Ibn ʿArabī «La estación del *alif* es la de la reunión» (*Fut.* I 65). La ا, que no admite vocal, es la letra de la Presencia divina en el Nombre.
 
 Las otras tres letras son de tierra por el elemento mayor: la م, del *Mulk*; la ج, con fuego por menor, y la د, que no se une en la escritura a la letra siguiente. Donde *al-Maŷīd* tenía una yāʾ de fuego, *al-Māŷid* tiene una ا sin elemento, y la tierra queda sola, tres letras de tres. El Nombre es de la tierra.
 

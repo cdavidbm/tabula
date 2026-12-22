@@ -38,21 +38,21 @@ La tabla de los Nombres de Dios
 
 ## La tablilla · subtítulo
 
-Los 99 Nombres de la tradición en las {casillas} casillas de {lado} × {lado}, sin que sobre ninguna: {letras} letras,
+Los 99 Nombres de la tradición en las {casillas} casillas de {lado} × {lado}: {letras} letras,
 {cruces} casillas compartidas
 
 ## La tablilla · sin Nombres
 
-Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.
+Ningún Nombre pasa por esta casilla.
 
 ## La tablilla · introducción
 
 Los noventa y nueve Nombres de la lista más difundida, la de al-Tirmiḏī completada con *al-Aḥad* (la de Meyer et al.
 con *al-Māŷid* en lugar de *al-Muʿṭī*), cada uno con su número en la tradición, trazados con las reglas del libro en
-la tablilla más pequeña en que caben todos sin que sobre ninguna casilla: {lado} × {lado}. {en_su_casilla} parten de
+una tablilla de {lado} × {lado}, la más pequeña en que la búsqueda los encajó a todos. {en_su_casilla} parten de
 la casilla exacta de su valor. Alrededor, las catorce letras solares, arriba y abajo, y las catorce lunares, a los
-lados. Los demás Nombres de la lista, hasta 265, son su extensión: no están en la tablilla, y cada uno tiene su ficha
-en la lectura «Fuera de esta tablilla».
+lados. Los demás Nombres de la lista, hasta 265, son su extensión, y cada uno tiene su ficha en la
+lectura «Fuera de esta tablilla».
 
 ## La tablilla · pie
 
@@ -92,7 +92,9 @@ final los que no tienen ninguno.
 ## Los arcanos
 
 Las cartas que tienen algún Nombre de esta tablilla (capítulo 8, §6), cada una con los suyos. Cada carta se lee con
-las *Meditaciones sobre los 22 arcanos mayores del tarot*, de autor anónimo.
+las *Meditaciones sobre los 22 arcanos mayores del tarot*, de autor anónimo, y tiene sus Nombres en cinco papeles: el
+regente, que nombra su núcleo (el Diablo tiene tres); a veces una polaridad, uno o dos pares de Nombres opuestos, y el
+trascendente, que la reúne y la supera; una corte, los Nombres de sus facetas, y un temple, los que corrigen su sombra.
 
 ## Las esquinas y el centro
 
@@ -113,7 +115,7 @@ La alif, «raíz subsistente por sí de las letras», comparte con la mīm el pr
 
 ## Las rimas del número
 
-Lo que el valor abŷad de cada Nombre rima con su sentido: una segunda lengua, hecha de sumas.
+Lo que el valor abŷad de cada Nombre rima con su sentido.
 
 ## La basmala, 786
 
@@ -123,7 +125,7 @@ tablilla.
 
 ## Figuras de los sellos
 
-El sello es el camino visto solo: el lugar del Nombre, hecho figura. Algunos dibujan figuras, y algunos se repiten.
+El sello es el camino de un Nombre visto solo, sin la tablilla. Algunos dibujan figuras, y algunos se repiten.
 
 ## La semana
 
@@ -159,7 +161,7 @@ daría treinta y ocho.
 
 ## La lista · Familias de Meyer et al.
 
-Las familias de Nombres de Meyer, Hyde, Muqaddam y Kahn (*Physicians of the Heart*, caps. 6–24). Los que el capítulo
+Las familias de Nombres de Meyer et al. (*Physicians of the Heart*, caps. 6–24). Los que el capítulo
 trata van con borde entero; los que añade este libro, con borde a trazos y su razón.
 
 ## La lista · Sin semejante cercano

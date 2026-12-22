@@ -11,7 +11,7 @@
 
 ## Las parejas · al-Qābiḍ · al-Bāsiṭ
 
-*Al-Qābiḍ*, el que Contrae, y *al-Bāsiṭ*, el que Expande, rigen los estados del alma, que pasan: la sobriedad y el gozo. Al-Tilimsānī los explica uno por otro: «los grados del que Contrae ofrecen así un panorama de los sentidos del que Expande, y a la inversa» (al-Tilimsānī, §32). Ibn ʿArabī da la precedencia a la expansión: la contracción viene siempre de una expansión, y la expansión puede venir de entrada, como la misericordia precede a la ira (*Fut.* IV 225). Meyer et al. los llevan a *al-Wāsiʿ*, el Inmenso, una estación que ni se contrae ni se expande, que Meyer et al. describen como un abrazo infinito de todas las condiciones (Meyer et al., 2011, cap. 7).
+*Al-Qābiḍ*, el que Contrae, y *al-Bāsiṭ*, el que Expande, rigen los estados del alma, que pasan: la sobriedad y el gozo. Al-Tilimsānī los explica uno por otro: «los grados del que Contrae ofrecen así un panorama de los sentidos del que Expande, y a la inversa» (al-Tilimsānī, §32). Ibn ʿArabī da la precedencia a la expansión: la contracción viene siempre de una expansión, y la expansión puede venir de entrada, como la misericordia precede a la ira (*Fut.* IV 225). Meyer et al. los llevan a *al-Wāsiʿ*, el Inmenso, una estación que ni se contrae ni se expande, un abrazo infinito de todas las condiciones (Meyer et al., 2011, cap. 7).
 
 ## Las parejas · al-Jāfiḍ · al-Rāfiʿ
 
@@ -79,7 +79,7 @@ El Cuerpo universal es el primer cuerpo: Dios manifestó su forma en la sustanci
 
 ## El Aliento del Misericordioso · خ · al-Ḥakīm
 
-La Figura (*šakl*) es la traba: *šikāl* es la cuerda con que se traba la pata de la bestia, y lo figurado queda trabado por la figura con que aparece. Cada cosa obra según su manera, y el mundo, obra de Dios, según la Suya. El capítulo da la razón del Nombre: «Esto es lo que dio el nombre el Sabio, que ordena los asuntos en sus grados y hace descender las cosas en sus medidas» (*Fut.* II 435). Con *al-Ḥakīm*, el Sabio, sale la jāʾ. En este libro, *al-Ḥakīm* es de agua por su sentido, la brida que contiene; en el Aliento, su obra es la traba de cada cosa.
+La Figura (*šakl*) es la traba: *šikāl* es la cuerda con que se traba la pata de la bestia, y lo figurado queda trabado por la figura con que aparece. Cada cosa obra según su manera, y el mundo, obra de Dios, según la Suya. El capítulo da la razón del Nombre: «Esto es lo que dio el nombre el Sabio, que ordena los asuntos en sus grados y hace descender las cosas en sus medidas» (*Fut.* II 435). Con *al-Ḥakīm*, el Sabio, sale la jāʾ.
 
 ## El Aliento del Misericordioso · ق · al-Muḥīṭ
 
@@ -91,7 +91,7 @@ Debajo de la esfera atlas está la de las mansiones y los jardines: en su parte 
 
 ## El Aliento del Misericordioso · ي · al-Rabb
 
-El primer cielo, el más alto de los siete, es el de Saturno; su día es el sábado y su morador, Abraham, el Amigo. Con él salen la Casa poblada y el Azufaifo. Lo produce *al-Rabb*, el Señor, que en el Corán va siempre anexionado, «Señor de los cielos y de la tierra», «Señor de los orientes», «porque el mundo lo necesita más que a los otros nombres» (*Fut.* II 442). De esta esfera sale el sábado, «que es el día de la eternidad» (*Fut.* II 444). Su letra es la yāʾ. En el reparto de los planetas de este libro, *al-Rabb* está en la corte de Saturno.
+El primer cielo, el más alto de los siete, es el de Saturno; su día es el sábado y su morador, Abraham, el Amigo. Con él salen la Casa poblada y el Azufaifo. Lo produce *al-Rabb*, el Señor, que en el Corán va siempre anexionado, «Señor de los cielos y de la tierra», «Señor de los orientes», «porque el mundo lo necesita más que a los otros nombres» (*Fut.* II 442). De esta esfera sale el sábado, «que es el día de la eternidad» (*Fut.* II 444). Su letra es la yāʾ. En el reparto de los planetas de este libro, *al-Rabb* es de Saturno.
 
 ## El Aliento del Misericordioso · ض · al-ʿAlīm
 
@@ -119,19 +119,19 @@ El cielo de este mundo es el de la Luna, el del lunes, y lo habita Adán, «que 
 
 ## El Aliento del Misericordioso · ت · al-Qābiḍ
 
-Con *al-Qābiḍ*, el que Contrae, salen la tāʾ y lo que aparece en el éter: los astros con cola y las combustiones. «El éter (*al-aṯīr*) es el elemento del fuego» (*Fut.* II 450), y cuando lo toca la humedad del aire, se enciende como las chispas que el abanico saca del fuego. Desde la misión del Profeta, esas centellas son proyectiles contra los demonios que suben a escuchar a los ángeles. Ibn ʿArabī cuenta que vio una en la circunvalación de la Kaaba, y que su luz duró más de una hora. En este libro, *al-Qābiḍ* es de aire por sus letras.
+Con *al-Qābiḍ*, el que Contrae, salen la tāʾ y lo que aparece en el éter: los astros con cola y las combustiones. «El éter (*al-aṯīr*) es el elemento del fuego» (*Fut.* II 450), y cuando lo toca la humedad del aire, se enciende como las chispas que el abanico saca del fuego. Desde la misión del Profeta, esas centellas son proyectiles contra los demonios que suben a escuchar a los ángeles. Ibn ʿArabī cuenta que vio una en la circunvalación de la Kaaba, y que su luz duró más de una hora.
 
 ## El Aliento del Misericordioso · ز · al-Ḥayy
 
-Con *al-Ḥayy*, el Viviente, sale lo que aparece en el aire, con la zāy. El viento es el aire que se mueve, y «tiene espíritu que entiende» (*Fut.* II 450): su soplar es su glorificación. Ibn ʿArabī lo pone arriba en una escala de fuerzas: el aire vence al agua, el agua al fuego y el fuego al hierro, «Y no hay cosa más fuerte que el aire sino el hombre» (*Fut.* II 451), cuando su intelecto domina su pasión. En este libro, *al-Ḥayy* empataba entre el aire y la tierra, y es de aire por este grado del Aliento.
+Con *al-Ḥayy*, el Viviente, sale lo que aparece en el aire, con la zāy. El viento es el aire que se mueve, y «tiene espíritu que entiende» (*Fut.* II 450): su soplar es su glorificación. Ibn ʿArabī lo pone arriba en una escala de fuerzas: el aire vence al agua, el agua al fuego y el fuego al hierro, «Y no hay cosa más fuerte que el aire sino el hombre» (*Fut.* II 451), cuando su intelecto domina su pasión.
 
 ## El Aliento del Misericordioso · س · al-Muḥyī
 
-Con *al-Muḥyī*, el que da la Vida, sale lo que aparece en el agua, con la sīn. El capítulo empieza por la aleya «Y hemos hecho del agua toda cosa viviente» (Corán 21:30; *Fut.* II 452), y lee la lluvia que purifica (Corán 8:11) como la ciencia que baja de Dios y quita del corazón «la mugre de la ignorancia» (*Fut.* II 452). El agua da la vida al cuerpo, y la ciencia, al corazón. En este libro, *al-Muḥyī* es de aire por sus letras; en el Aliento es el Nombre del agua.
+Con *al-Muḥyī*, el que da la Vida, sale lo que aparece en el agua, con la sīn. El capítulo empieza por la aleya «Y hemos hecho del agua toda cosa viviente» (Corán 21:30; *Fut.* II 452), y lee la lluvia que purifica (Corán 8:11) como la ciencia que baja de Dios y quita del corazón «la mugre de la ignorancia» (*Fut.* II 452). El agua da la vida al cuerpo, y la ciencia, al corazón.
 
 ## El Aliento del Misericordioso · ص · al-Mumīt
 
-Con *al-Mumīt*, el que da la Muerte, sale lo que aparece en la tierra, con la ṣād. La tierra es «la primera criatura de los elementos» (*Fut.* II 453). Dios la hizo lugar de la formación de los minerales, las plantas, los animales y el hombre, y de su arcilla amasó a Adán con Sus dos manos. «Y le dio el grado del Alma universal» (*Fut.* II 453): de la tierra salen los nacidos como del Alma salió el mundo. En este libro, *al-Mumīt* es de aire, por las cualidades.
+Con *al-Mumīt*, el que da la Muerte, sale lo que aparece en la tierra, con la ṣād. La tierra es «la primera criatura de los elementos» (*Fut.* II 453). Dios la hizo lugar de la formación de los minerales, las plantas, los animales y el hombre, y de su arcilla amasó a Adán con Sus dos manos. «Y le dio el grado del Alma universal» (*Fut.* II 453): de la tierra salen los nacidos como del Alma salió el mundo.
 
 ## El Aliento del Misericordioso · ظ · al-ʿAzīz
 
@@ -195,7 +195,7 @@ Cinco de los seis pasan por esta ي con la *ī* larga de la forma *faʿīl*: *al
 
 ## Los 99 · Los encuentros · 9·3 · د
 
-Cinco de los seis acaban en esta د: *al-Ḥamīd*, el Alabado, *al-Wāŷid*, el que Encuentra, *al-Māŷid*, el Ilustre, *al-Wāḥid*, el Uno, y *al-Aḥad*, el Único; *al-Wadūd*, el Amoroso, pasa por ella con la primera de sus dos د. Varios se escriben casi igual: *al-Wāḥid* y *al-Wāŷid* difieren en una letra, y *al-Wāŷid* y *al-Māŷid*, en otra. La د es el final común de la unidad, el hallazgo, la gloria, la alabanza y el amor. En las *Futūḥāt*, *al-Wāḥid* y *al-Aḥad* comparten una presencia, la de la afirmación de la unidad.
+Cinco de los seis acaban en esta د: *al-Ḥamīd*, el Alabado, *al-Wāŷid*, el que Encuentra, *al-Māŷid*, el Ilustre, *al-Wāḥid*, el Uno, y *al-Aḥad*, el Único; *al-Wadūd*, el Amoroso, pasa por ella con la primera de sus dos د. Varios se escriben casi igual: *al-Wāḥid* y *al-Wāŷid* difieren en una letra, y *al-Wāŷid* y *al-Māŷid*, en otra. En las *Futūḥāt*, *al-Wāḥid* y *al-Aḥad* comparten una presencia, la de la afirmación de la unidad.
 
 ## Los 99 · Los encuentros · 11·10 · ي
 
@@ -259,11 +259,11 @@ Tres Nombres del gobierno de las cosas se cruzan en esta ل: *Mālik al-Mulk*, e
 
 ## Los 99 · Los encuentros · 7·3 · ا
 
-Tres de los cuatro pasan por esta ا con la *ā* larga del participio activo (*fāʿil*): *al-Wāŷid*, el que Encuentra, *al-Māŷid*, el Ilustre, y *al-Wālī*, el Gobernador; *Mālik al-Mulk*, el Dueño del Reino, pasa con la alif del artículo de *al-Mulk*. *Al-Wāŷid* y *al-Māŷid* difieren solo en la primera letra, y desde aquí van juntos hasta el final, por la ا, la ج y la د: un mismo trazo con dos comienzos. El hallazgo y la gloria son aquí una sola palabra que empieza de dos maneras.
+Tres de los cuatro pasan por esta ا con la *ā* larga del participio activo (*fāʿil*): *al-Wāŷid*, el que Encuentra, *al-Māŷid*, el Ilustre, y *al-Wālī*, el Gobernador; *Mālik al-Mulk*, el Dueño del Reino, pasa con la alif del artículo de *al-Mulk*. *Al-Wāŷid* y *al-Māŷid* difieren solo en la primera letra, y desde aquí van juntos hasta el final, por la ا, la ج y la د: un mismo trazo con dos comienzos.
 
 ## Los 99 · Los encuentros · 10·2 · ح
 
-*Al-Ḥayy*, el Viviente, y *al-Ḥafīẓ*, el Guardián, empiezan en esta ح; *al-Wāḥid*, el Uno, y *al-Aḥad*, el Único, pasan por ella y siguen juntos a la د de la 9·3, donde acaban. Ibn ʿArabī pone a *al-Ḥayy* el primero de todos: «el primer Nombre divino en rango es el Nombre *al-Ḥayy*» (*Fut.* IV 298). La unidad está junto a la vida y a la guarda: el Uno y el Único, con el que vive y el que conserva.
+*Al-Ḥayy*, el Viviente, y *al-Ḥafīẓ*, el Guardián, empiezan en esta ح; *al-Wāḥid*, el Uno, y *al-Aḥad*, el Único, pasan por ella y siguen juntos a la د de la 9·3, donde acaban. Ibn ʿArabī pone a *al-Ḥayy* el primero de todos: «el primer Nombre divino en rango es el Nombre *al-Ḥayy*» (*Fut.* IV 298).
 
 ## Los 99 · Los encuentros · Los que más tocan
 
@@ -279,31 +279,31 @@ Estos veintiún Nombres no añaden ninguna letra a la tablilla: cuando les llega
 
 ## Los 99 · Los parientes por el número · 14
 
-*Al-Wahhāb*, el Dador, y *al-Wāŷid*, el que Encuentra, valen catorce, que es también el lado de esta tablilla. El Dador da por pura bondad, sin contrapartida; en las *Futūḥāt*, la presencia del que Encuentra es la de «¡Sé!»: a lo que dice que sea, es, y nada se le resiste. Los dos dicen el don sin falta: dar sin pedir nada y hallar sin que nada falte. En la principal comparten casilla.
+*Al-Wahhāb*, el Dador, y *al-Wāŷid*, el que Encuentra, valen catorce, que es también el lado de esta tablilla. El Dador da por pura bondad, sin contrapartida; en las *Futūḥāt*, la presencia del que Encuentra es la de «¡Sé!»: a lo que dice que sea, es, y nada se le resiste.
 
 ## Los 99 · Los parientes por el número · 20
 
-*Al-Wadūd*, el Amoroso, y *al-Hādī*, el Guía, valen veinte. En esta tablilla comparten casilla, y en la principal quedan lejos. Meyer et al. emparejan a *al-Wadūd* con *al-Tawwāb*, el que siempre Vuelve, para ver el amor divino en las relaciones difíciles; *al-Hādī* es la guía destinada a toda la humanidad o a una comunidad. El amor que sujeta y la guía que pone en camino tienen la misma cuenta.
+*Al-Wadūd*, el Amoroso, y *al-Hādī*, el Guía, valen veinte. En esta tablilla comparten casilla. Meyer et al. emparejan a *al-Wadūd* con *al-Tawwāb*, el que siempre Vuelve, para ver el amor divino en las relaciones difíciles; *al-Hādī* es la guía destinada a toda la humanidad o a una comunidad.
 
 ## Los 99 · Los parientes por el número · 62
 
-*Al-Ḥamīd*, el Alabado, y *al-Bāṭin*, el Oculto, valen sesenta y dos. Ibn ʿArabī da a *al-Ḥamīd* los dos sentidos de su forma: es el que alaba y el alabado, porque todo elogio vuelve a Dios. Y lee a *al-Bāṭin* por los vientres, lugares de la formación y del nacimiento: por ser Oculto, el mundo apareció de Él. La alabanza vuelve así al lugar de donde salió lo alabado. Aquí están a un paso; en la principal, a siete.
+*Al-Ḥamīd*, el Alabado, y *al-Bāṭin*, el Oculto, valen sesenta y dos. Ibn ʿArabī da a *al-Ḥamīd* los dos sentidos de su forma: es el que alaba y el alabado, porque todo elogio vuelve a Dios. Y lee a *al-Bāṭin* por los vientres, lugares de la formación y del nacimiento: por ser Oculto, el mundo apareció de Él. La alabanza vuelve así al lugar de donde salió lo alabado. Aquí están a un paso.
 
 ## Los 99 · Los parientes por el número · 68
 
-*Al-Ḥakam*, el Juez, y *al-Muḥyī*, el que da la Vida, valen sesenta y ocho, la mitad de *al-Muʾmin*, el que Da Seguridad, que también está en esta tablilla. Para Ibn ʿArabī, el Juez juzga las cosas por sus definiciones, de modo que «no se ha juzgado sobre las cosas sino por medio de las cosas» (*Fut.* IV 235); el que da la Vida da a cada cosa la vida que desborda del Viviente. El Juez da a cada cosa su juicio, y el que da la Vida, su vida.
+*Al-Ḥakam*, el Juez, y *al-Muḥyī*, el que da la Vida, valen sesenta y ocho, la mitad de *al-Muʾmin*, el que Da Seguridad, que también está en esta tablilla. Para Ibn ʿArabī, el Juez juzga las cosas por sus definiciones, de modo que «no se ha juzgado sobre las cosas sino por medio de las cosas» (*Fut.* IV 235); el que da la Vida da a cada cosa la vida que desborda del Viviente.
 
 ## Los 99 · Los parientes por el número · 156
 
-*Al-Qayyūm*, el Subsistente, y *al-ʿAfuww*, el que Borra, valen ciento cincuenta y seis, y los dos completan a *al-Muntaqim*, el que Restablece, hasta 786, la basmala. Ibn ʿArabī lee a *al-ʿAfuww* por una palabra que dice a la vez lo poco y lo mucho: Dios es *ʿAfuww* por lo poco del tormento y por lo mucho del perdón. Al-Tilimsānī compara a *al-Qayyūm* con el hilo que ensarta las perlas de un collar. Uno borra la falta; el otro mantiene en la existencia todo lo que existe.
+*Al-Qayyūm*, el Subsistente, y *al-ʿAfuww*, el que Borra, valen ciento cincuenta y seis, y los dos completan a *al-Muntaqim*, el que Restablece, hasta 786, la basmala. Ibn ʿArabī lee a *al-ʿAfuww* por una palabra que dice a la vez lo poco y lo mucho: Dios es *ʿAfuww* por lo poco del tormento y por lo mucho del perdón. Al-Tilimsānī compara a *al-Qayyūm* con el hilo que ensarta las perlas de un collar.
 
 ## Los 99 · Los parientes por el número · 298
 
-*Al-Raḥmān*, el Omnicompasivo, y *al-Ṣabūr*, el Paciente, valen doscientos noventa y ocho. Ibn ʿArabī dice que, en realidad, Dios no tuvo paciencia con nadie más que consigo mismo, con el dictamen de uno de sus Nombres, y el *Kašf* llama paciente al siervo que no devuelve la agresión. La misericordia que abarca todas las cosas sostiene la paciencia de Dios con ellas. Aquí están a tres pasos; en la principal, a uno.
+*Al-Raḥmān*, el Omnicompasivo, y *al-Ṣabūr*, el Paciente, valen doscientos noventa y ocho. Ibn ʿArabī dice que, en realidad, Dios no tuvo paciencia con nadie más que consigo mismo, con el dictamen de uno de sus Nombres, y el *Kašf* llama paciente al siervo que no devuelve la agresión. La misericordia que abarca todas las cosas sostiene la paciencia de Dios con ellas. Aquí están a tres pasos.
 
 ## Los 99 · Los parientes por el número · 1100
 
-*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, y *al-Mugnī*, el que Enriquece, valen mil cien. Meyer et al. dan el primero a quien no sabe emplear bien la fuerza ni fijar límites, y el segundo contra la dependencia del otro. Para Ibn ʿArabī, el primer grado de la riqueza es el contento con lo que hay. Los dos dan: el primero, con una generosidad que se armoniza con la fuerza; el segundo, con una riqueza que libra de la necesidad.
+*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, y *al-Mugnī*, el que Enriquece, valen mil cien. Meyer et al. dan el primero a quien no sabe emplear bien la fuerza ni fijar límites, y el segundo contra la dependencia del otro. Para Ibn ʿArabī, el primer grado de la riqueza es el contento con lo que hay.
 
 ## Los 99 · Los ecos · al-Barr
 
@@ -315,7 +315,7 @@ Estos veintiún Nombres no añaden ninguna letra a la tablilla: cuando les llega
 
 ## Los 99 · Los ecos · Sin ecos
 
-Estos Nombres se leen aquí una sola vez. En esta tablilla, la pareja del Manifiesto y el Oculto se invierte respecto de la principal: *al-Ẓāhir*, el Manifiesto, no tiene eco, y *al-Bāṭin*, el Oculto, tiene dos. *Al-Ājir*, el Último, tampoco tiene, y *al-Awwal*, el Primero, tiene cuatro. Entre los que solo se leen en su camino están también *al-Raḥmān*, el Omnicompasivo, *al-Ḥaqq*, la Verdad, y *al-Nūr*, la Luz. Cada uno de estos Nombres tiene en la figura un solo sitio, y cuál lo tenga cambia con la escritura.
+Estos Nombres se leen aquí una sola vez. En esta tablilla, *al-Ẓāhir*, el Manifiesto, no tiene eco, y *al-Bāṭin*, el Oculto, tiene dos. *Al-Ājir*, el Último, tampoco tiene, y *al-Awwal*, el Primero, tiene cuatro. Entre los que solo se leen en su camino están también *al-Raḥmān*, el Omnicompasivo, *al-Ḥaqq*, la Verdad, y *al-Nūr*, la Luz.
 
 ## Los 99 · Los mundos y las clases · La Inmensidad
 
@@ -407,11 +407,11 @@ Con *al-Ŷāmiʿ*, el que Reúne, salen el hombre y la mīm. «El nombre que re�
 
 ## Los 99 · Figuras de los sellos · Las horizontales
 
-*Al-Fattāḥ*, el que Abre, es el primer Nombre que se traza, y va tres pasos por la fila de arriba; *al-Muŷīb*, el que Responde, va otros tres por la de abajo, en sentido contrario. La tablilla se abre con una recta arriba y tiene abajo, al revés, la del que responde. *Al-Muḏill*, el que Humilla, va dos pasos por la fila de arriba desde la 1·1, la casilla en que empieza la escritura.
+*Al-Fattāḥ*, el que Abre, es el primer Nombre que se traza, y va tres pasos por la fila de arriba; *al-Muŷīb*, el que Responde, va otros tres por la de abajo, en sentido contrario. *Al-Muḏill*, el que Humilla, va dos pasos por la fila de arriba desde la 1·1, la casilla en que empieza la escritura.
 
 ## Los 99 · Figuras de los sellos · Las diagonales
 
-*Al-Ḥaqq*, la Verdad, y *al-Ḥayy*, el Viviente, son diagonales de un solo paso, y semejantes. Con *al-Barr*, el Bondadoso, son los tres Nombres de dos letras, que no pueden doblar: sus sellos son los únicos de un solo paso. La Verdad, la Vida y la Bondad tienen el trazo más breve de la tablilla.
+*Al-Ḥaqq*, la Verdad, y *al-Ḥayy*, el Viviente, son diagonales de un solo paso, y semejantes. Con *al-Barr*, el Bondadoso, son los tres Nombres de dos letras, que no pueden doblar: sus sellos son los únicos de un solo paso.
 
 ## Los 99 · Figuras de los sellos · La inclinación
 
@@ -419,7 +419,7 @@ El sello de *al-ʿAdl*, el Justo, es un ángulo agudo: un paso en diagonal y otr
 
 ## Los 99 · Figuras de los sellos · Lo oculto sube a la luz
 
-*Al-Bāṭin*, el Oculto, sube desde abajo en tres pasos: el sello empieza en lo hondo. Acaba en la ن de la 10·5, donde empieza *al-Nūr*, la Luz: la última letra del Oculto es la primera de la Luz. Lo oculto sube hasta la luz.
+*Al-Bāṭin*, el Oculto, sube desde abajo en tres pasos: el sello empieza en lo hondo. Acaba en la ن de la 10·5, donde empieza *al-Nūr*, la Luz: la última letra del Oculto es la primera de la Luz.
 
 ## Los 99 · Figuras de los sellos · La copa
 
@@ -451,7 +451,7 @@ El sello de *al-ʿAdl*, el Justo, es un ángulo agudo: un paso en diagonal y otr
 
 ## Los 99 · Figuras de los sellos · El reino
 
-*Mālik al-Mulk*, el Dueño del Reino, baja en zigzag desde el borde derecho hacia el centro, y toca a catorce Nombres, más que ningún otro: el reino es lo que toca. Acaba en la ك de la 8·6, la misma en que acaba *al-Malik*, el Rey, que empieza en el centro.
+*Mālik al-Mulk*, el Dueño del Reino, baja en zigzag desde el borde derecho hacia el centro, y toca a catorce Nombres, más que ningún otro. Acaba en la ك de la 8·6, la misma en que acaba *al-Malik*, el Rey, que empieza en el centro.
 
 ## Los 99 · Figuras de los sellos · El tallo y su zarcillo
 
@@ -459,7 +459,7 @@ El sello de *al-ʿAdl*, el Justo, es un ángulo agudo: un paso en diagonal y otr
 
 ## Los 99 · Figuras de los sellos · Los que se cruzan a sí mismos
 
-Dos de los pasos de *al-Gafūr*, el Perdonador, y de *al-Qahhār*, el que Todo lo Vence, son las dos diagonales de un mismo cuadrado, y el trazo forma una X. Es la misma figura, girada media vuelta: el Perdonador se ata arriba, en las dos primeras filas; el que Todo lo Vence, abajo, en las dos últimas. El perdón y la victoria son la misma figura, cabeza abajo.
+Dos de los pasos de *al-Gafūr*, el Perdonador, y de *al-Qahhār*, el que Todo lo Vence, son las dos diagonales de un mismo cuadrado, y el trazo forma una X. Es la misma figura, girada media vuelta: el Perdonador se ata arriba, en las dos primeras filas; el que Todo lo Vence, abajo, en las dos últimas.
 
 ## Los 99 · Figuras de los sellos · Los gemelos
 
@@ -531,35 +531,35 @@ De los 48 Nombres en que un elemento predomina con los dos repartos, once conser
 
 ## Por la raíz · Raíces de un solo Nombre
 
-De las 130 raíces de la lista, 103 dan un solo Nombre; las otras 27 reúnen a 61, y dos compuestos no tienen raíz. La lista se ensancha por raíces: cada uno de estos Nombres es la única entrada de la suya, y quitarlo sería quitarla. Los que la lista añade a los 99 de Meyer et al. traen 45 raíces nuevas. Se ve también en las parejas de contrarios: en seis, cada polo tiene su raíz y los dos están aquí, como *al-Qābiḍ*, el que Contrae, y *al-Bāsiṭ*, el que Expande, o *al-Ẓāhir*, el Manifiesto, y *al-Bāṭin*, el Oculto.
+De las 213 raíces de la lista, 175 dan un solo Nombre; las otras 38 reúnen a 88, y dos compuestos no tienen raíz. Los 99 de la tablilla tienen 84 raíces, y los otros 166 traen 129 más. En cuatro parejas de contrarios, cada polo tiene su raíz y los dos están aquí, como *al-Qābiḍ*, el que Contrae, y *al-Bāsiṭ*, el que Expande, o *al-Ẓāhir*, el Manifiesto, y *al-Bāṭin*, el Oculto.
 
 ## Por el elemento · Fuego
 
-El fuego es cálido y seco: lo caliente expande y lo seco separa. Reúne 83 Nombres, la mitad de la lista: 67 por el elemento mayor de sus letras, uno por el menor, 9 por al-Būnī y 6 por su sentido. Lo explica el alfabeto de Ibn ʿArabī: la yāʾ, la rāʾ y la lām, tres de las cinco letras que más salen en los Nombres, son de fuego. Se leen en él el señorío, con *al-Rabb*, *al-Malik*, *Mālik al-Mulk*, *al-Kabīr* y *al-Qahhār*; la cercanía, con *al-Qarīb*, *al-Aqrab*, *al-Walī* y *al-Rafīq*, y el ver y el oír, con *al-Baṣīr*, *al-Samīʿ* y *al-Raqīb*. *Allāh* es de fuego por sus dos lām. Los seis que entran por el sentido, como *al-Awwal* y *al-Mubdiʾ*, lo hacen por el calor, que saca hacia fuera.
+El fuego es cálido y seco: lo caliente expande y lo seco separa. Reúne 134 Nombres, la mitad de la lista: 105 por el elemento mayor de sus letras, 3 por el menor, 18 por al-Būnī y 8 por su sentido. Lo explica el alfabeto de Ibn ʿArabī: la yāʾ, la rāʾ y la lām, tres de las cinco letras que más salen en los Nombres, son de fuego. Se leen en él el señorío, con *al-Rabb*, *al-Malik*, *Mālik al-Mulk*, *al-Kabīr* y *al-Qahhār*; la cercanía, con *al-Qarīb*, *al-Aqrab*, *al-Walī* y *al-Rafīq*, y el ver y el oír, con *al-Baṣīr*, *al-Samīʿ* y *al-Raqīb*. *Allāh* es de fuego por sus dos lām. Los ocho que entran por el sentido, como *al-Awwal* y *al-Mubdiʾ*, lo hacen por el calor, que saca hacia fuera.
 
 ## Por el elemento · Aire
 
-El aire es cálido y húmedo: lo caliente expande y lo húmedo une. Reúne 22 Nombres, sobre todo por la wāw, que Ibn ʿArabī pone en el aire: dieciséis la llevan. Están en él cuatro de los cinco compuestos con *Ḏū*, y los Nombres del don y de la vuelta: *al-Wahhāb*, *al-Wadūd*, *al-Tawwāb*, *al-ʿAfuww*, *al-Raʾūf* y *al-Wāsiʿ*. Es el grupo en que más decide el desempate: solo ocho entran por el elemento mayor de sus letras; cinco, por el menor; siete, por al-Būnī, y dos por el sentido, *al-ʿAẓīm* y *al-Wadūd*, por la humedad que une.
+El aire es cálido y húmedo: lo caliente expande y lo húmedo une. Reúne 32 Nombres, sobre todo por la wāw, que Ibn ʿArabī pone en el aire: veintiuno la llevan. Están en él cuatro de los cinco compuestos con *Ḏū*, y los Nombres del don y de la vuelta: *al-Wahhāb*, *al-Wadūd*, *al-Tawwāb*, *al-ʿAfuww*, *al-Raʾūf* y *al-Wāsiʿ*. Es el grupo en que más decide el desempate: solo trece entran por el elemento mayor de sus letras; ocho, por el menor; nueve, por al-Būnī, y dos por el sentido, *al-ʿAẓīm* y *al-Wadūd*, por la humedad que une.
 
 ## Por el elemento · Agua
 
-El agua es fría y húmeda: lo frío contrae y lo húmedo une. Reúne 21 Nombres: 13 por el elemento mayor de sus letras, 7 por el menor y uno, *al-Qābiḍ*, el que Contrae, por su sentido. Sus letras en Ibn ʿArabī son la ḥāʾ, la ṭāʾ, la fāʾ, la šīn, la ḍād, la ẓāʾ, la gayn y, a medias, la qāf. Por la gayn y la fāʾ entran los tres Nombres del perdón, *al-Gāfir*, *al-Gaffār* y *al-Gafūr*: perdonar (*gafr*) es cubrir, como el agua cubre. Por la fāʾ, los que abren y hienden, *al-Fattāḥ*, *al-Fātiq* y *al-Fāṭir*. Y está *al-Ḥayy*, el Viviente: «Y hemos hecho del agua toda cosa viviente» (Corán 21:30; *Fut.* II 452).
+El agua es fría y húmeda: lo frío contrae y lo húmedo une. Reúne 28 Nombres: 20 por el elemento mayor de sus letras, 7 por el menor y uno, *al-Qābiḍ*, el que Contrae, por su sentido. Sus letras en Ibn ʿArabī son la ḥāʾ, la ṭāʾ, la fāʾ, la šīn, la ḍād, la ẓāʾ, la gayn y, a medias, la qāf. Por la gayn y la fāʾ entran los tres Nombres del perdón, *al-Gāfir*, *al-Gaffār* y *al-Gafūr*: perdonar (*gafr*) es cubrir, como el agua cubre. Por la fāʾ, los que abren y hienden, *al-Fattāḥ*, *al-Fātiq* y *al-Fāṭir*. Y está *al-Ḥayy*, el Viviente: «Y hemos hecho del agua toda cosa viviente» (Corán 21:30; *Fut.* II 452).
 
 ## Por el elemento · Tierra
 
-La tierra es fría y seca: lo frío contrae y lo seco separa. Reúne 40 Nombres: 25 por el elemento mayor de sus letras, 7 por el menor, 5 por al-Būnī y 3 por el sentido. La mīm es de tierra en Ibn ʿArabī, y en el Aliento es la letra del hombre; por ella cae aquí casi la mitad de los Nombres que empiezan por *mu-*, dieciséis de treinta y cinco: los del que hace, como *al-Muqaddim*, *al-Muqtadir*, *al-Mumīt* o *al-Muhaymin*. Con la dāl, también de tierra, están los de la unidad, *al-Aḥad*, *al-Wāḥid*, *al-Fard* y *al-Ṣamad*, y los del juicio, *al-ʿAdl* y *al-Ḥakam*. *Al-Raḥmān*, el Omnicompasivo, es de tierra por la mīm y la nūn.
+La tierra es fría y seca: lo frío contrae y lo seco separa. Reúne 71 Nombres: 44 por el elemento mayor de sus letras, 13 por el menor, 8 por al-Būnī y 6 por el sentido. La mīm es de tierra en Ibn ʿArabī, y en el Aliento es la letra del hombre; por ella cae aquí la mitad de los Nombres que empiezan por *mu-*, cuarenta de setenta y nueve: los del que hace, como *al-Muqaddim*, *al-Muqtadir*, *al-Mumīt* o *al-Muhaymin*. Con la dāl, también de tierra, están los de la unidad, *al-Aḥad*, *al-Wāḥid*, *al-Fard* y *al-Ṣamad*, y los del juicio, *al-ʿAdl* y *al-Ḥakam*. *Al-Raḥmān*, el Omnicompasivo, es de tierra por la mīm y la nūn.
 
 ## Por el valor · Decenas
 
-Los Nombres que no llegan a cien se escriben solo con letras de las unidades y las decenas; la mayor que llevan es la ف de *al-Wafī*, el Cumplidor, que con 96 cierra el grupo. Lo abre *al-Aḥad*, el Único, con 13, el valor más bajo de la lista; *al-Wāḥid*, el Uno, tiene 19. Aquí está *Allāh*, con 66, el mismo valor que *al-Wakīl*, el Fiduciario, y *al-Ilāh al-Wāḥid*, el Dios Único, el único compuesto que no pasa de cien. Aquí está también *al-Bāṭin*, el Oculto, con 62, mientras su pareja, *al-Ẓāhir*, el Manifiesto, pasa del millar.
+Los Nombres que no llegan a cien se escriben solo con letras de las unidades y las decenas; la mayor que llevan es la ف, la de *al-Wafī*, el Cumplidor, con 96, y la de *Ḥafī*, el Solícito, que con 98 cierra el grupo. Lo abre *al-Aḥad*, el Único, con 13, el valor más bajo de la lista; *al-Wāḥid*, el Uno, tiene 19. Aquí está *Allāh*, con 66, el mismo valor que *al-Wakīl*, el Fiduciario, y *al-Ilāh al-Wāḥid*, el Dios Único, el único compuesto que no pasa de cien. Aquí está también *al-Bāṭin*, el Oculto, con 62, mientras su pareja, *al-Ẓāhir*, el Manifiesto, pasa del millar.
 
 ## Por el valor · Centenas
 
-Es el grupo mayor: más de dos tercios de la lista valen entre cien y mil. Va de *al-Ṣāḥib*, el Compañero, con 101, a los dos Nombres de la raíz ح ف ظ, *al-Ḥāfiẓ*, el Preservador, con 989, y *al-Ḥafīẓ*, el Guardián, con 998: llevan la ظ, que vale 900, y se quedan a las puertas del millar. Aquí se ve bien que la letra doble se escribe una vez: los moldes *fāʿil* y *faʿʿāl* de una raíz tienen las mismas letras y suman lo mismo, como *al-Qāhir* y *al-Qahhār* (306), *al-Rāziq* y *al-Razzāq* (308) o *al-ʿĀlim* y *al-ʿAllām* (141).
+Es el grupo mayor: más de dos tercios de la lista valen entre cien y mil. Va de *al-Malīk*, el Soberano, con 100, a los dos Nombres de la raíz ح ف ظ, *al-Ḥāfiẓ*, el Preservador, con 989, y *al-Ḥafīẓ*, el Guardián, con 998: llevan la ظ, que vale 900, y se quedan a las puertas del millar. Aquí se ve bien que la letra doble se escribe una vez: los moldes *fāʿil* y *faʿʿāl* de una raíz tienen las mismas letras y suman lo mismo, como *al-Qāhir* y *al-Qahhār* (306), *al-Rāziq* y *al-Razzāq* (308) o *al-ʿĀlim* y *al-ʿAllām* (141).
 
 ## Por el valor · Millares
 
-Los dieciséis llevan una de las cuatro últimas letras del abŷad: ذ (700), ض (800), ظ (900) o غ (1000). Llevarla no basta: *al-Ḥafīẓ* se queda en 998. Con la غ, que sola vale mil, están aquí enteras dos raíces, la del perdón, *al-Gāfir*, *al-Gaffār* y *al-Gafūr*, y la de la riqueza, *al-Ganī*, el Rico, y *al-Mugnī*, el que Enriquece. Seis de los once compuestos caen en este grupo, y entre ellos el mayor valor de la lista, *Ḏū l-Faḍl*, el Dueño del Favor, con 1647. *Al-Ẓāhir*, el Manifiesto, con 1106, también es de aquí; su pareja, *al-Bāṭin*, el Oculto, vale 62.
+Los veintiséis llevan una de las cuatro últimas letras del abŷad: ذ (700), ض (800), ظ (900) o غ (1000). Llevarla no basta: *al-Ḥafīẓ* se queda en 998. Con la غ, que sola vale mil, están aquí enteras dos raíces, la del perdón, *al-Gāfir*, *al-Gaffār* y *al-Gafūr*, y la de la riqueza, *al-Ganī*, el Rico, y *al-Mugnī*, el que Enriquece. Seis de los once compuestos caen en este grupo, y entre ellos el mayor valor de la lista, *Ḏū l-Faḍl*, el Dueño del Favor, con 1647. *Al-Ẓāhir*, el Manifiesto, con 1106, también es de aquí; su pareja, *al-Bāṭin*, el Oculto, vale 62.
 
 ## Por el número de letras · 2 letras
 
@@ -575,11 +575,11 @@ Cuatro letras es la medida corriente de un Nombre: tres de la raíz y una del mo
 
 ## Por el número de letras · 5 letras
 
-La quinta letra la pone casi siempre el molde. Cuatro son participios de la forma VIII, que mete una *t* tras la primera letra de la raíz, y son los cuatro de ese molde en la lista: *al-Mubtalī*, el que Pone a Prueba, *al-Mumtaḥin*, el Examinador, *al-Muntaqim*, el que Restablece, y *al-Muqtadir*, el que Cumple su designio. *Al-Mutakabbir*, el Altivo, lleva también una *t*, la de la forma V. Los otros dos son *al-Muhaymin*, el Custodio, con una *y* entre sus letras, y *al-Jalīfa*, el Lugarteniente, con la ة final. El que Pone a Prueba y el Examinador comparten sentido: los dos prueban al siervo.
+La quinta letra la pone casi siempre el molde. Seis son participios de la forma VIII, que mete una *t* tras la primera letra de la raíz, y son los seis de ese molde en la lista: *al-Mubtalī*, el que Pone a Prueba, *al-Mumtaḥin*, el Examinador, *al-Muntaqim*, el que Restablece, *al-Muqtadir*, el que Cumple su designio, *Mujtār*, el que Elige, y *Murtāḥ*, el que se Regocija. *Al-Mutakabbir*, el Altivo, lleva también una *t*, la de la forma V. Cuatro acaban en *-ān*: *Sulṭān*, *Riḍwān* y *Subḥān*, de los moldes *fuʿlān* y *fiʿlān*, y *Burhān*, cuya *nūn* unos tienen por añadida y otros por radical. *Masʾūl*, Aquel a quien se pide, escribe la hamza sobre una *wāw*, además de la *wāw* larga de su molde. Los otros dos son *al-Muhaymin*, el Custodio, con una *y* entre sus letras, y *al-Jalīfa*, el Lugarteniente, con la ة final. El que Pone a Prueba y el Examinador comparten sentido: los dos prueban al siervo.
 
 ## Por el número de letras · 6 letras
 
-*Al-Mutaʿālī*, el Sublime, es la palabra más larga de la lista fuera de los compuestos. Es el participio de la forma VI de la raíz ع ل و, la misma de *al-ʿAlī*, el Altísimo, que tiene tres letras: la altura, dicha con el doble de letras. Los dos se invocan en la víspera del lunes de los *Awrād*, que dice a Dios: «Tú eres el Supremamente Exaltado en Tu eminencia» (Beneito y Hirtenstein, 2000). Ninguno de los dos tiene planeta en el reparto del libro.
+*Al-Mutaʿālī*, el Sublime, y *Mustaʿān*, Aquel a quien se pide ayuda, son las palabras más largas de la lista fuera de los compuestos, y las dos son participios de formas derivadas, la VI y la X. *Al-Mutaʿālī* es de la raíz ع ل و, la misma de *al-ʿAlī*, el Altísimo, que tiene tres letras: la altura, dicha con el doble de letras. *Al-ʿAlī* y *al-Mutaʿālī* se invocan en la víspera del lunes de los *Awrād*, que dice a Dios: «Tú eres el Supremamente Exaltado en Tu eminencia» (Beneito y Hirtenstein, 2000), y ninguno de los dos tiene planeta en el reparto del libro.
 
 ## Por el número de letras · 7 letras
 
@@ -595,4 +595,4 @@ Los dos tienen la misma hechura: un adjetivo del molde *faʿīl*, de cuatro letr
 
 ## Por el número de letras · 16 letras
 
-*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, es el Nombre más largo de la lista y el único de tres palabras, unidas por la conjunción *wa-*. Vale 1100, lo mismo que *al-Mugnī*, el que Enriquece. Ninguna carta del tarot lo tiene, porque ninguna reúne en un atributo la majestad y la honra (capítulo 8, §7). En la tablilla se cruza con diez Nombres. En los *Awrād* se invoca la víspera del sábado, con la aleya «Bendito sea el Nombre de tu Señor, Señor de Majestad y Generosidad» (Beneito y Hirtenstein, 2000).
+*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, es el Nombre más largo de la lista y el único de tres palabras, unidas por la conjunción *wa-*. Vale 1100, lo mismo que *al-Mugnī*, el que Enriquece. Ninguna carta del tarot lo tiene, porque ninguna reúne en un atributo la majestad y la honra (capítulo 8, §7). En la tablilla se cruza con ocho Nombres. En los *Awrād* se invoca la víspera del sábado, con la aleya «Bendito sea el Nombre de tu Señor, Señor de Majestad y Generosidad» (Beneito y Hirtenstein, 2000).

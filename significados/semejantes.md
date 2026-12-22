@@ -3,7 +3,7 @@
 <!-- Formato (lo lee arte/lista.py): «## <título>», una línea con los Nombres del grupo («*a* · *b* · …», de 2 a 5),
      y uno o más párrafos que dicen lo propio de cada uno, nombrándolos a todos y con su fuente en cada párrafo.
      Cada Nombre va en un solo grupo; los que no tienen semejante cercano los junta lista.py al final.
-     Fuentes: Meyer et al. = Physicians of the Heart (n.º de su capítulo 5, o cap.); TIL = al-Tilimsānī (§); Kašf = Ibn al-ʿArabī (n.º). -->
+     Fuentes: Meyer et al. = Physicians of the Heart (n.º de su capítulo 5, o cap.); TIL = al-Tilimsānī (§); Kašf = Ibn ʿArabī (n.º). -->
 
 ## El perdón
 

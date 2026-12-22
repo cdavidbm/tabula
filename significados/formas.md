@@ -8,7 +8,7 @@
 
 ## fāʿil · El que hace
 
-El participio activo de la forma básica del verbo: el que hace la acción, como *ʿālim* es el que sabe (lecciones del sitio de estudio del Corán, el participio activo). Es el agente, y el más discutido de los moldes de los Nombres, porque nombra a Dios por lo que hace.
+El participio activo de la forma básica del verbo: el que hace la acción, como *ʿālim* es el que sabe (lecciones del sitio de estudio del Corán, el participio activo). Es el agente: nombra a Dios por lo que hace.
 
 ## faʿīl · La cualidad estable
 

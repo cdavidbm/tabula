@@ -5,7 +5,7 @@
 ## 01
 
 gigante: ١٩٦
-entrada: Caben todos, y no sobra nada: ninguna casilla queda vacía.
+entrada: Cada Nombre es un camino que va de casilla en casilla, de una letra a la vecina, hasta deletrearse entero.
 
 ## 03
 
@@ -40,7 +40,7 @@ entrada: La escuela de Ibn ʿArabī habla de las «presencias» (ḥaḍarāt) d
 ## 16
 
 gigante: جمال
-entrada: Si la tablilla supiera algo de los contrarios, los pondría juntos.
+entrada: La tablilla no junta a los contrarios.
 
 ## 17
 
@@ -50,7 +50,7 @@ entrada: El Libro entero se recoge, por grados, en un punto.
 ## 02
 
 gigante: حروف
-entrada: Están las veintiocho letras, todas, y ninguna lleva vocal.
+entrada: En la tablilla están las veintiocho letras del alfabeto, sin vocales.
 
 ## 10
 
@@ -80,7 +80,7 @@ entrada: Ninguna mano les dio intención, y el ojo los llena.
 ## 08
 
 gigante: ٧
-entrada: La tablilla, en cambio, los escribe a todos
+entrada: Ibn ʿArabī caracteriza los siete cielos, en el capítulo 371, por lo que Dios depositó junto a cada astro.
 
 ## 09
 
@@ -90,7 +90,7 @@ entrada: Los Nombres de Dios no son de ningún elemento.
 ## 18
 
 gigante: ٢
-entrada: La tablilla está llena, y deja fuera lo que no se cuenta.
+entrada: La tablilla deja fuera lo que no entra en su cuenta.
 
 ## a
 

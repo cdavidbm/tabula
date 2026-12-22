@@ -97,6 +97,10 @@ def fijo(clave):
 def familias(P):
     """El sistema de las familias de Physicians, de familias.md."""
     porTr = {x['tr']: x['n'] for x in P['nombres']}
+    # los de la lista sin número de las listas de Nombres (los del Ŷawšan y del Corán): un «fuera» que es uno de ellos va
+    # con su ficha, como en las agrupaciones completas (Meyer et al. escriben al-Dāʾim; la lista, Dāʾim)
+    sin_n = {re.sub(r'^al-', '', x['tr']): x['tr'] for x in
+             json.load(open(os.path.join(AQUI, '..', 'build', 'lista.json'), encoding='utf-8'))['nombres'] if not x.get('n')}
     grupos = []
     for titulo, cuerpo in secciones('familias.md'):
         cap, titulo = titulo.split(' · ', 1)
@@ -112,10 +116,12 @@ def familias(P):
                 miembros.append({'n': porTr[m.group(1)], 'propuesta': True, 'nota': html(m.group(2))[3:-4]})
             else:
                 raise ValueError(f'familias.md, línea que no se entiende: {l}')
+        en_lista = [[sin_n[re.sub(r'^al-', '', f)], ''] for f in fuera if re.sub(r'^al-', '', f) in sin_n]
+        fuera = [f for f in fuera if re.sub(r'^al-', '', f) not in sin_n]
         aparte = [f"Meyer et al. tratan también aquí a {', '.join(f'<i>{f}</i>' for f in fuera)}, que no "
-                  f"{'está' if len(fuera) == 1 else 'están'} en la lista de la tablilla."] if fuera else []
+                  f"{'está' if len(fuera) == 1 else 'están'} en la lista."] if fuera else []
         grupos.append({'titulo': titulo, 'cap': int(cap), 'texto': html(texto + f' (Meyer et al., 2011, cap. {cap}.)'),
-                       'nombres': sorted(miembros, key=lambda m: m['n']), 'aparte': aparte})
+                       'nombres': sorted(miembros, key=lambda m: m['n']), 'aparte': aparte, 'fuera': en_lista})
     return {'id': 'familias', 'titulo': 'Familias de Meyer et al.',
             'nota': fijo('Familias de Meyer et al.'), 'grupos': grupos}
 
@@ -430,6 +436,8 @@ def completos(S, R, N):
         assert sum(map(len, de.values())) == len(E), f'{id_}: alguno de fuera sin grupo'
         out[id_] = [g | {'fuera': [[x['tr'], ''] for x in sorted(de[g['titulo']], key=lambda x: (x['valor'], x['tr']))]}
                     for g in sis[id_]['grupos']]
+    for g in out['elemento']:      # el texto cuenta los 265 del grupo (lecturas.md, «Por el elemento»)
+        assert f"Reúne {len(g['nombres']) + len(g['fuera'])} Nombres" in g['texto'], f"lecturas.md, Por el elemento · {g['titulo']}: la cifra"
     # la raíz: un grupo por cada raíz de dos o más de los 265; los demás, en «Raíces de un solo Nombre»
     rc = {r['raiz']: r for r in json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_coranicas.json'), encoding='utf-8'))['raices']}
     viejos = {g['titulo']: g for g in sis['raiz']['grupos']}
@@ -458,6 +466,10 @@ def completos(S, R, N):
              viejos['Raíz pendiente'] | {'fuera': []}]
     assert sum(len(g['nombres']) for g in raiz) == len(N) and sum(len(g['fuera']) for g in raiz) == len(E)
     assert any(g['titulo'] == 'خ ل ق' for g in raiz) and sum(1 for g in raiz if g['titulo'] not in viejos) == 11
+    n_solos = len(raiz[-2]['nombres']) + len(raiz[-2]['fuera'])
+    multi = raiz[:-2]
+    assert (f"De las {len(multi) + n_solos} raíces de la lista, {n_solos} dan un solo Nombre; las otras {len(multi)} reúnen a "
+            f"{sum(len(g['nombres']) + len(g['fuera']) for g in multi)}") in raiz[-2]['texto'], 'lecturas.md, Raíces de un solo Nombre: las cifras'
     out['raiz'] = raiz
     # el molde: los de fuera que caen en un molde que tiene su texto (formas.md); los demás moldes, sin cotejar, se quedan fuera
     # shortcut: 9 del umbral con un molde que la lista no tiene (fuʿlān, fiʿlān, mustafʿal, fayʿil, mafʿūl, fuʿʿūl, faʿlal) no

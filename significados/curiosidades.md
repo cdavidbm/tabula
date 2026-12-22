@@ -4,14 +4,12 @@
      comprobación en CIFRAS (lista.py): las cifras se calculan, y cada número y cada Nombre que la comprobación da tienen
      que estar en el párrafo. Desde el 2026-12-22, sobre la tablilla de los 99; lo que mira la lista entera, sobre los 265. -->
 
-Lo que sigue son juegos del número y de la figura: coincidencias que salen al contar las letras, sumar los valores o mirar
-dónde cayó cada Nombre en la tablilla de los noventa y nueve. Ninguna estaba buscada, y ninguna añade nada a la doctrina de
-los Nombres. Se recogen por el gusto de mirarlas, como quien se detiene ante un mosaico, y para que cada una sea una puerta
-más hacia los Nombres que nombra. Todas las cifras las calcula un programa.
+Coincidencias que salen al contar las letras, sumar los valores o mirar dónde cayó cada Nombre en la tablilla de los
+noventa y nueve. Todas las cifras las calcula un programa.
 
 ## extremos · El más pequeño y el más grande
 
-El Nombre de menor valor es *al-Aḥad*, el Único: <bdi lang="ar">ا ح د</bdi>, 1 + 8 + 4 = 13. El de mayor valor es *al-Jāfiḍ*, el que Rebaja, 1481, por la <bdi lang="ar">ض</bdi>, que vale 800, y la <bdi lang="ar">خ</bdi>, que vale 600. El que rebaja es el que más pesa en la cuenta.
+El Nombre de menor valor es *al-Aḥad*, el Único: <bdi lang="ar">ا ح د</bdi>, 1 + 8 + 4 = 13. El de mayor valor es *al-Jāfiḍ*, el que Rebaja, 1481, por la <bdi lang="ar">ض</bdi>, que vale 800, y la <bdi lang="ar">خ</bdi>, que vale 600.
 
 ## suma · Todos juntos
 
@@ -27,7 +25,7 @@ Los valores de los noventa y nueve Nombres suman 33 801.
 
 ## cuenta · La lista vale lo que el Viviente
 
-La lista de la tradición tiene 99 Nombres, y ninguno vale 99. Las cifras de 99 suman 18, el valor de *al-Ḥayy*, el Viviente: la cuenta entera, despojada de sus decenas, vale lo que la Vida.
+La lista de la tradición tiene 99 Nombres, y ninguno vale 99. Las cifras de 99 suman 18, el valor de *al-Ḥayy*, el Viviente.
 
 ## luz · La Luz, un cuadrado
 
@@ -43,7 +41,7 @@ Cinco Nombres valen un múltiplo de diecinueve: *al-Wāḥid* (19), *al-Maŷīd*
 
 ## mismo · Las parejas del mismo valor
 
-Entre los noventa y nueve hay 7 valores que comparten dos Nombres, y ninguno lo comparten tres. *Al-Raḥmān*, el Misericordioso, y *al-Ṣabūr*, el Paciente, valen 298: la misericordia y la paciencia pesan lo mismo. *Al-Mugnī*, el que Enriquece, y *Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, valen 1100.
+Entre los noventa y nueve hay 7 valores que comparten dos Nombres, y ninguno lo comparten tres. *Al-Raḥmān*, el Omnicompasivo, y *al-Ṣabūr*, el Paciente, valen 298. *Al-Mugnī*, el que Enriquece, y *Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, valen 1100.
 
 ## anagramas · Las mismas letras
 
@@ -59,7 +57,7 @@ Algunos Nombres están escritos, letra por letra, dentro de otros. *Al-Aḥad*, 
 
 ## jupiter · La tabla de Júpiter
 
-*Al-Muʾmin* vale 136, y 136 es la suma de los números del 1 al 16, los del cuadrado mágico de 4 × 4 que la tradición latina da a Júpiter: «4 en cualquier línea o diámetro, constituyendo 34, pero la suma entera es 136» (Agrippa, *Filosofía oculta*, II, 22). Al-Būnī da a *al-Muʾmin* un cuadrado de 4 × 4 que se compone en la exaltación de Júpiter, con líneas de 136, y ese cuadrado es la tabla de Agrippa con cada número *k* cambiado por 2*k* + 17 (Coullaut, 2009, p. 879). El reparto de los planetas cuenta a *al-Muʾmin* entre los Nombres de Júpiter, el planeta de la fe.
+*Al-Muʾmin* vale 136, y 136 es la suma de los números del 1 al 16, los del cuadrado mágico de 4 × 4 que la tradición latina da a Júpiter: «4 en cualquier línea o diámetro, constituyendo 34, pero la suma entera es 136» (Agripa, *Filosofía oculta*, II, 22). Al-Būnī da a *al-Muʾmin* un cuadrado de 4 × 4 que se compone en la exaltación de Júpiter, con líneas de 136, y ese cuadrado es la tabla de Agripa con cada número *k* cambiado por 2*k* + 17 (Coullaut, 2009, p. 879). El reparto de los planetas cuenta a *al-Muʾmin* entre los Nombres de Júpiter, el planeta de la fe.
 
 ## primos · Los primos
 
@@ -87,7 +85,7 @@ Los 99 Nombres dan 298 pasos de casilla en casilla, y 160 van a una vecina que y
 
 ## escritura · Las ocho flechas
 
-De los 298 pasos, la flecha más frecuente es ↓, 45 veces, y la que menos, ↙, 31: las ocho direcciones salen casi por igual, y ninguna manda.
+De los 298 pasos, la flecha más frecuente es ↓, 45 veces, y la que menos, ↙, 31: las ocho direcciones salen casi por igual.
 
 ## solos · El que no toca a nadie
 
