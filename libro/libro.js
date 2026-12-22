@@ -88,16 +88,16 @@ document.addEventListener('click', e => {
 function abrirNombre(tr, desde) {
     const d = DATOS.nombres[tr];
     if (!d) return;
-    const [n, ar, glosa, valor, en99] = d;
+    const [n, ar, glosa, valor, en99, q] = d;
     // lo corto, enseguida; la ficha entera (la de la tablilla) llega con fichas.json, que se pide una vez
     abrir(`<h3>${esc(tr)}</h3><div class="cab-n"><span class="sello" aria-hidden="true"></span><p class="ar" lang="ar" dir="rtl">${ar}</p></div>` +
       `<p>${glosa ? esc(glosa[0].toUpperCase() + glosa.slice(1)) + ' · ' : ''}vale ${valor} · ` +
-      `<a class="ir" href="../tablilla.html?t=${en99 ? 'noventa' : 'principal'}&n=${n}">verlo en la tablilla →</a></p><div class="ficha-n"></div>`, desde);
+      `<a class="ir" href="../tablilla.html?${q}">${en99 ? 'verlo en la tablilla' : 'su ficha'} →</a></p><div class="ficha-n"></div>`, desde);
     cuerpo.dataset.tr = tr;
     pedirFichas().then(F => {
       const f = F && F[tr];
       if (!f || hoja.hidden || cuerpo.dataset.tr !== tr) return;
-      $('.sello', cuerpo).innerHTML = sello(f.c, f.k);
+      $('.sello', cuerpo).innerHTML = f.c ? sello(f.c, f.k) : '';
       $('.ficha-n', cuerpo).innerHTML = f.h;
     });
 }
@@ -564,12 +564,12 @@ const VIVAS = {
     }
   },
   todos(caja, d) {   // los caminos de todos los Nombres, sin las letras
-    const fig = dibujar(d.tab || 'principal');
+    const fig = dibujar(d.tab || 'noventa');
     fig.svg.classList.add('sin-letras');
     caja.appendChild(fig.svg);
   },
   nudos(caja, d) {   // cada casilla compartida, más intensa cuantos más Nombres pasan; en las de cuatro o más, el número
-    const fig = dibujar(d.tab || 'principal'), cuenta = {};
+    const fig = dibujar(d.tab || 'noventa'), cuenta = {};
     fig.svg.classList.add('solo-letras');
     for (const [cam] of Object.values(fig.t.nombres)) for (const [r, k] of cam) cuenta[r + ',' + k] = (cuenta[r + ',' + k] || 0) + 1;
     for (const [rk, v] of Object.entries(cuenta)) {
@@ -582,7 +582,7 @@ const VIVAS = {
     caja.insertAdjacentHTML('beforeend', leyenda([2, 3, 4, 5, 6, 7].filter(v => v <= Math.max(...Object.values(cuenta))).map(v => `<span><i class="sw nudo n${v}"></i>${v} Nombres</span>`)));
   },
   trazado(caja, d) {   // al-Muhaymin con el número de cada letra; al-Mannān a trazos
-    const fig = dibujar(d.tab || 'principal'), mu = camino(fig, d.n), ma = camino(fig, d.otro);
+    const fig = dibujar(d.tab || 'noventa'), mu = camino(fig, d.n), ma = camino(fig, d.otro);
     for (const [n, p] of Object.entries(fig.porN)) p.classList.toggle('tenue', +n !== d.n && +n !== d.otro);
     fig.porN[d.n].classList.add('destacado');
     fig.porN[d.n].style.stroke = 'var(--rojo)';
@@ -602,7 +602,7 @@ const VIVAS = {
       `<span><i class="sw sw-trazos" style="--sw: var(--c0)"></i>${esc(TR[d.otro])}, a trazos</span>`]));
   },
   parejas(caja, d) {   // las doce parejas, cada una en su color; tocar una en la leyenda la deja sola
-    const fig = dibujar(d.tab || 'principal'), en = new Set(d.pares.flatMap(p => p.slice(0, 2)));
+    const fig = dibujar(d.tab || 'noventa'), en = new Set(d.pares.flatMap(p => p.slice(0, 2)));
     const color = i => `var(--c${[0, 1, 2, 3, 4, 6][i % 6]})`;
     for (const [n, p] of Object.entries(fig.porN)) p.classList.toggle('fuera', !en.has(+n));
     d.pares.forEach(([a, b], i) => { for (const n of [a, b]) { fig.porN[n].style.stroke = color(i); fig.porN[n].classList.add('destacado'); fig.porN[n].classList.toggle('a-trazos', i >= 6); } });
@@ -624,13 +624,13 @@ const VIVAS = {
     });
   },
   raices(caja, d) {   // la sopa de letras: las lecturas en línea recta, sobre las letras
-    const fig = dibujar(d.tab || 'principal'), L = fig.t.lado;
+    const fig = dibujar(d.tab || 'noventa'), L = fig.t.lado;
     fig.svg.classList.add('solo-letras');
     for (const cs of d.rectas) el('polyline', {points: cs.map(i => fig.c(Math.floor(i / L), i % L).join(',')).join(' '), class: 'recta'}, fig.extra);
     caja.appendChild(fig.svg);
   },
   sellos(caja, d) {   // los sellos de todos los Nombres, por familias; cada uno abre su ficha
-    const P = DATOS.tablillas[d.tab || 'principal'].nombres;
+    const P = DATOS.tablillas[d.tab || 'noventa'].nombres;
     caja.classList.add('sellos-viva');
     caja.innerHTML = d.familias.map(([f, ns]) => `<h4 class="fam">${f[0].toUpperCase() + f.slice(1)} <small>${ns.length}</small></h4><div class="sellos">` +
       ns.map(n => `<button type="button" class="nombre sello-b" data-tr="${esc(TR[n])}" title="${esc(TR[n])}">${sello(...P[n])}` +

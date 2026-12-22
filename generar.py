@@ -1049,15 +1049,17 @@ def caminos_de(ns, grid):
     return out, [{'familia': g['familia'], 'nombres': g['nombres']} for g in A['grupos']]
 
 
-TABLILLAS = {'principal': datos}
-# la de los 99 de la tradición (la lista de al-Tirmiḏī con al-Aḥad), tras la principal
+# Una sola tablilla en la web, la de los 99 de la tradición (la lista de al-Tirmiḏī con al-Aḥad); la de 19 × 19 salió del
+# proyecto el 2026-12-22 (el usuario: «solamente centrar todo el proyecto en la tabula de 99 nombres»; mapa en
+# docs/2026-12-22-solo-99-mapa.md). `datos` sigue armando aquí los Nombres de la lista y lo que se lee de cada uno (TEXTOS).
+TABLILLAS = {}
 NOV = json.load(open(os.path.join(BUILD, 'noventa.json'), encoding='utf-8'))
 L = NOV['lado']
 ns, grupos = caminos_de(NOV['nombres'], NOV['tablilla'])
 trad = {x['n']: x['tradicion'] for x in NOV['nombres']}
 ns.sort(key=lambda x: trad[x['n']])   # en la lista, en el orden de la tradición
 for x in ns:
-    x['num'] = trad[x['n']]           # el número que se muestra: el de la tradición (el alfabético, `n`, es el de la extensión)
+    x['num'] = trad[x['n']]           # el número que se muestra: el de la tradición (`n` es interno, el de las direcciones)
 assert len(ns) == 99 and len({tuple(p) for x in ns for p in x['camino']}) == L * L
 TABLILLAS['noventa'] = {
     'lado': L, 'basmala': [], 'orla': NOV['orla'], 'tablilla': NOV['tablilla'], 'alfabeto': [], 'sombra': [],
@@ -1075,8 +1077,8 @@ TABLILLAS['noventa'] = {
              "(la de Meyer et al. con <i>al-Māŷid</i> en lugar de <i>al-Muʿṭī</i>), cada uno con su número en la tradición, "
              f"trazados con las reglas del libro en la tablilla más pequeña en que caben todos sin que sobre ninguna casilla: "
              f"{L} × {L}. {NOV['en_su_casilla']} parten de la casilla exacta de su valor. Alrededor, las catorce letras solares, "
-             "arriba y abajo, y las catorce lunares, a los lados. La extensión reúne los Nombres de las otras listas en una "
-             "tablilla mayor.</p>",
+             "arriba y abajo, y las catorce lunares, a los lados. Los demás Nombres de la lista, hasta 265, son su extensión: "
+             "no están en la tablilla, y cada uno tiene su ficha en la lectura «Fuera de esta tablilla».</p>",
     'pie': CAMINO_PIE + 'son los otros sitios donde se lee. ' + COLOR_PIE + REGLAS_PIE + LETRAS_PIE}
 
 
@@ -1359,7 +1361,7 @@ def lecturas_libro99(T, info):
               'texto': 'Lo que el valor abŷad de cada Nombre rima con su sentido: una segunda lengua, hecha de sumas.',
               'items': [it_libro('La lista vale <i>ḥayy</i>', ns_('al-Ḥayy'), f'la lista tiene {len(ns9)} Nombres, y ninguno vale {len(ns9)}; '
                                  f'las cifras de {len(ns9)} suman {cif9}, el valor del Viviente, el único que lo vale'),
-                        it_libro('Múltiplos de diecinueve', m19_, '19 son las letras de la basmala y el lado de la extensión; ' +
+                        it_libro('Múltiplos de diecinueve', m19_, '19 son las letras de la basmala; ' +
                                  ', '.join(str(por9[n]['valor']) for n in m19_) + f"; {i_('al-Ŷāmiʿ')}, 114, vale tantas como suras "
                                  'tiene el Corán'),
                         it_libro('Los primos', pr_, f'diez Nombres de valor indivisible, entre ellos el Único (13), el Uno (19) y el '
@@ -1632,6 +1634,10 @@ def completar99(T):
                       'cartas': [], 'senala': None, 'rc': None, 'seccion': 'fuera', 'nota': '',
                       'porque': f"El Corán lo dice de Dios tal cual: {', '.join(c['aleyas'])}."})
     assert len(F) == 166 and len(F) + len(en99) == 265 and not en99 & {x['tr'] for x in F}
+    NUM = {x['tr']: x['num'] for x in json.load(open(os.path.join(BUILD, 'lista.json'), encoding='utf-8'))['nombres']}
+    for x in F:   # el usuario, 2026-12-22: «simplemente se comenta que son extensiones aunque no estén en la tabla»
+        x['num'] = NUM[x['tr']]
+        x['porque'] = (f"Es de la extensión de la lista (n.º {x['num']} de {len(NUM)}): no está en la tablilla. " + x['porque']).strip()
     assert next(x['valor'] for x in F if x['tr'] == 'al-Akram') == 261
     T['fuera'] = F
     T['secciones'] = {'fuera': {'titulo': 'Fuera de esta tablilla'}}
@@ -1727,8 +1733,7 @@ assert not _sobran, f'lecturas.md: apartados sin entrada: {sorted(_sobran)[:5]}'
 for ident, T in TABLILLAS.items():
     for x in T['nombres']:
         TEXTOS[x['tr']].setdefault('en', []).append([ident, 'n', x['n'], x['num']])
-assert all(sum(e[0] == 'principal' for e in v['en']) == 1 for t, v in TEXTOS.items() if t not in UMB_I)   # todos, en la principal
-assert not any('en' in TEXTOS[t] for t in UMB_I)                                                 # los del umbral, en ninguna
+assert sum(1 for v in TEXTOS.values() if v.get('en')) == 99 and all(len(v.get('en', [])) <= 1 for v in TEXTOS.values())
 
 # dónde dice el Corán cada Nombre, del sitio de estudio del Corán (../datos/coran_nombres.json, de scripts/coran_nombres.py):
 # por transliteración, su número en el sitio (para enlazar su cuadrado mágico y su cúfico), las aleyas que lo escriben tal

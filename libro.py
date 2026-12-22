@@ -20,16 +20,12 @@ def leer_datos():
 
 
 T, SITIO, TEXTOS = leer_datos()
-B = json.load(open(os.path.join(PROY, 'build', 'tabula.json'), encoding='utf-8'))
-GLOSA = {x['tr']: x['glosa'] for x in B['nombres']}
-TRAZA = {'principal': {x['tr']: x['traza'] for x in B['nombres']}}
-for f, k in (('noventa', 'noventa'),):
-    try:
-        TRAZA[k] = {x['tr']: x['traza'] for x in json.load(open(os.path.join(PROY, 'build', f + '.json'), encoding='utf-8'))['nombres']}
-    except (OSError, KeyError):
-        pass
+LI = json.load(open(os.path.join(PROY, 'build', 'lista.json'), encoding='utf-8'))['nombres']   # la lista entera, los 265
+GLOSA = {x['tr']: x['glosa'] for x in LI}
+TRAZA = {'noventa': {x['tr']: x['traza'] for x in json.load(open(os.path.join(PROY, 'build', 'noventa.json'), encoding='utf-8'))['nombres']}}
 llano = lambda tr: tr[:1].lower() + tr[1:]   # «Al-Muhaymin» a principio de frase es al-Muhaymin (y allāh, Allāh)
-PRINCIPAL = {llano(x['tr']): x for x in T['principal']['nombres']}
+PRINCIPAL = {llano(x['tr']): x for x in LI}   # cada Nombre de la lista, en cursiva en el texto, es un botón con su ficha
+FUERA = {x['tr']: i for i, x in enumerate(T['noventa']['fuera'])}   # los de fuera de la tablilla: su ficha, ?f=i
 
 
 def nombre_de(tab, tr):
@@ -183,8 +179,8 @@ FAMILIAS = ['rectas', 'quiebres', 'zigzags', 'ganchos', 'compuestas']   # como s
 def lamina_viva(nombre):
     """La lámina del PDF (diagramas/<nombre>, de scripts/dibujar.py) dibujada en la página desde los datos, con el estilo
     del libro: (lo que necesita libro.js, las tablillas que usa), o None si aún no tiene versión viva. Las lamina99_* son
-    de la tablilla de los 99 (el libro gira a su alrededor desde el 2026-12-21); las lamina_*, de la principal."""
-    tab = 'noventa' if nombre.startswith('lamina99_') else 'principal'
+    de la tablilla de los 99, la única del libro desde el 2026-12-22."""
+    tab = 'noventa'
     nombre = nombre.replace('lamina99_', 'lamina_')
     P = T[tab]
     if nombre == 'lamina_tablilla':
@@ -194,12 +190,12 @@ def lamina_viva(nombre):
     if nombre in ('lamina_todos', 'lamina_nudos'):
         return {'tipo': nombre[7:], 'tab': tab}, {tab}
     if nombre == 'lamina_trazado':   # al-Muhaymin con el número de cada letra; a trazos, el que comparte casillas con él (como dibujar.py)
-        otro = 'al-Mannān' if tab == 'principal' else 'al-Mumīt'
+        otro = 'al-Mumīt'
         return {'tipo': 'trazado', 'tab': tab, 'n': nombre_de(tab, 'al-Muhaymin')['n'], 'otro': nombre_de(tab, otro)['n']}, {tab}
     if nombre == 'lamina_parejas':   # las parejas (build/lecturas*.json), con su distancia
-        L_ = json.load(open(os.path.join(PROY, 'build', 'lecturas.json' if tab == 'principal' else 'lecturas_noventa.json'), encoding='utf-8'))
+        L_ = json.load(open(os.path.join(PROY, 'build', 'lecturas_noventa.json'), encoding='utf-8'))
         pares = [[q['a'], q['b'], q['dist']] for q in L_['parejas']['lista']]
-        assert len(pares) == (13 if tab == 'principal' else 11) and all(str(n) in datos_tablilla(tab)['nombres'] for p in pares for n in p[:2])
+        assert len(pares) == 11 and all(str(n) in datos_tablilla(tab)['nombres'] for p in pares for n in p[:2])
         return {'tipo': 'parejas', 'tab': tab, 'pares': pares}, {tab}
     if nombre == 'lamina_sellos':   # por familias; dentro, los semejantes juntos y al final los únicos (como dibujar.py)
         fam = [[f, [n for g in P['grupos'] if g['familia'] == f for n in g['nombres']] +
@@ -207,7 +203,7 @@ def lamina_viva(nombre):
         assert sorted(n for _, ns in fam for n in ns) == sorted(x['n'] for x in P['nombres'])
         return {'tipo': 'sellos', 'tab': tab, 'familias': fam}, {tab}
     if nombre == 'lamina_raices':   # las lecturas en línea recta de las tres maneras (arte/raices.js o raices_noventa.js; índice = fila · lado + columna)
-        rj = open(os.path.join(AQUI, 'raices.js' if tab == 'principal' else 'raices_noventa.js'), encoding='utf-8').read()
+        rj = open(os.path.join(AQUI, 'raices_noventa.js'), encoding='utf-8').read()
         rj = json.loads(rj[rj.index('=') + 1:rj.rindex(';')])
         assert rj['lado'] == P['lado']
         rectas = [l[:3] for x in rj['raices'] for l in x['lec'] if l[4]] + [l[0] for x in rj['mas'] for l in x['lec'] if l[2]]
@@ -283,7 +279,7 @@ def escena(m, pag, texto_plano, usadas):
                 f'</footer></blockquote></section>')
     if not ps:
         raise SystemExit(f'libro: {donde}: sin párrafos')
-    tab = a.get('tablilla', 'principal')
+    tab = a.get('tablilla', 'noventa')
     if tab not in T:
         raise SystemExit(f'libro: {donde}: no hay tablilla «{tab}»')
     d = {'tipo': tipo, 'tab': tab}
@@ -345,7 +341,7 @@ def escena(m, pag, texto_plano, usadas):
 usados_nombres = set()
 
 
-def letras_de(ps, donde, tab='principal'):
+def letras_de(ps, donde, tab='noventa'):
     """Las 29 letras del §9 del capítulo 2, una por párrafo («La alif (ا, I 65)…»), en el orden de la articulación, con
     lo que la escena muestra de cada una: de scripts/alfabeto.py, de elementos.DE (al-Būnī) y de la tablilla `tab`."""
     sys.path.insert(0, os.path.join(PROY, 'scripts'))
@@ -371,8 +367,10 @@ def letras_de(ps, donde, tab='principal'):
 
 
 def todos_los_nombres():
-    en99 = {x['n'] for x in T['noventa']['nombres']}   # el quinto: si está entre los 99 (su enlace abre esa tablilla)
-    return {x['tr']: [x['n'], x['ar'], GLOSA.get(x['tr'], ''), x['valor'], x['n'] in en99] for x in T['principal']['nombres']}
+    """Los 265: [n, árabe, glosa, valor, si está entre los 99, la consulta de su ficha en la tablilla (n= o f=)]."""
+    en99 = {x['tr']: x['n'] for x in T['noventa']['nombres']}
+    q = lambda x: f"n={en99[x['tr']]}" if x['tr'] in en99 else f"f={FUERA[x['tr']]}"
+    return {x['tr']: [en99.get(x['tr'], x.get('n')), x['ar'], GLOSA.get(x['tr'], ''), x['valor'], x['tr'] in en99, q(x)] for x in LI}
 
 
 def datos_tablilla(tab):
@@ -538,9 +536,12 @@ def fichas():
     significado, las letras con su elemento, el cielo, las cartas y las oraciones de los Awrād. Va en libro/fichas.json,
     que se pide al abrir una."""
     out = {}
-    for x in T['principal']['nombres']:
-        t = TEXTOS[x['tr']]
-        h = t.get('significado', '')
+    en99 = {x['tr']: x for x in T['noventa']['nombres']}
+    fuera = {x['tr']: x for x in T['noventa']['fuera']}
+    for x in LI:
+        t = TEXTOS.get(x['tr'], {})
+        h = '' if x['tr'] in en99 else f'<p class="rel">{fuera[x["tr"]]["porque"]}</p>'   # de la extensión: sin camino
+        h += t.get('significado', '')
         if t.get('letras_txt'):
             h += ('<h4>Las letras</h4><p class="elems" lang="ar" dir="rtl">' +
                   ''.join(f'<span class="elem"><b>{l}</b><small lang="es" dir="ltr">{e}</small></span>' for l, e in t['elementos']) +
@@ -563,8 +564,9 @@ def fichas():
                 h += '<p class="rel">De su raíz: ' + ' · '.join(t['jawshan_raiz']) + '</p>'
         if t.get('futuhat'):
             h += '<h4>En las <i>Futūḥāt</i>, capítulo 558</h4><p class="rel">' + ' · '.join(t['futuhat']) + '</p>'
-        out[x['tr']] = {'c': x['camino'], 'k': x['color'], 'h': h}
-    assert len(out) == len(PRINCIPAL) and all(v['h'] for v in out.values())
+        y = en99.get(x['tr'], {})
+        out[x['tr']] = {'c': y.get('camino'), 'k': y.get('color'), 'h': h}
+    assert len(out) == len(PRINCIPAL) == 265 and all(v['h'] for v in out.values())
     return out
 
 

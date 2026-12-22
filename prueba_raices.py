@@ -1,5 +1,5 @@
-# Prueba de la capa de las raíces (arte/tablilla.html?t=raices, raices_capa.js) en Chrome sin cabeza: carga sin errores, dibuja las 361 letras, abre una raíz con ?r= y una
-# casilla con ?c=, y lista las raíces en grupos plegables. Lo esperado sale de arte/raices.js.
+# Prueba de la capa de las raíces (arte/tablilla.html?t=raices99, raices_capa.js) en Chrome sin cabeza: carga sin errores, dibuja las 196 letras, abre una raíz con ?r= y una
+# casilla con ?c=, y lista las raíces en grupos plegables. Lo esperado sale de arte/raices_noventa.js (la tablilla de los 99).
 #   python3 arte/prueba_raices.py
 import json, os, re, sys, tempfile, subprocess, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -7,7 +7,7 @@ from prueba_datos import libre, abrir, AQUI
 
 
 def datos():
-    s = open(os.path.join(AQUI, 'raices.js'), encoding='utf-8').read()
+    s = open(os.path.join(AQUI, 'raices_noventa.js'), encoding='utf-8').read()
     return json.loads(s[s.index('=') + 1:s.rindex(';')])
 
 
@@ -36,7 +36,7 @@ def main():
         time.sleep(1)
         with tempfile.TemporaryDirectory() as perfil:
             for q, que in casos:
-                dom, errores = abrir(f'http://127.0.0.1:{puerto}/tablilla.html?t=raices{q.replace("?", "&")}', perfil)
+                dom, errores = abrir(f'http://127.0.0.1:{puerto}/tablilla.html?t=raices99{q.replace("?", "&")}', perfil)
                 letras = len(re.findall(r'<text[^>]*>[^<]</text>', dom.split('class="letras"', 1)[1].split('</g>', 1)[0]))
                 lista_r = dom.split('id="listas-raices"', 1)[1] if 'id="listas-raices"' in dom else ''
                 grupos = len(re.findall(r'<details name="raices"', lista_r))   # en acordeón, como las «Lecturas»

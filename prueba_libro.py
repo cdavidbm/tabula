@@ -174,7 +174,9 @@ f.addEventListener('load', async () => {
     const bn = D.querySelector('button.nombre');
     if (bn) {
       bn.click(); await espera(1500);
-      const h = D.getElementById('hoja'), ok = h.querySelector('.sello svg') && h.querySelector('.ficha-n').textContent.length > 100;
+      // los de la extensión no tienen camino: su ficha lo dice, sin sello
+      const h = D.getElementById('hoja'), ok = (h.querySelector('.sello svg') || /no está en la tablilla/.test(h.querySelector('.ficha-n').textContent))
+        && h.querySelector('.ficha-n').textContent.length > 100;
       out.push(`ficha=${ok ? 'bien' : 'MAL'}`); h.querySelector('.cerrar').click();
     }
     const t0 = D.documentElement.dataset.tema; D.getElementById('tema').click();

@@ -4,7 +4,7 @@
 
 ## 01
 
-gigante: ٣٦١
+gigante: ١٩٦
 entrada: Caben todos, y no sobra nada: ninguna casilla queda vacía.
 
 ## 03
@@ -19,7 +19,7 @@ entrada: Cada Nombre se escribe sobre lo que dejaron los anteriores, así que el
 
 ## 05
 
-gigante: ١٦٦
+gigante: ٢٦٥
 entrada: Este capítulo da los dos repartos con que el libro agrupa la lista: cada Nombre en un planeta, o en ninguno, y cada Nombre en un elemento.
 
 ## 13
@@ -109,8 +109,8 @@ entrada: Los Nombres de cada casilla van en el orden en que se trazaron: el prim
 
 ## d
 
-gigante: ١٦٦
-entrada: Alrededor, en lugar de las letras solares y lunares, la basmala, una vez en cada lado
+gigante: ٢٦٥
+entrada: Los de la extensión no tienen casilla; cada uno tiene su ficha en la web.
 
 ## e
 

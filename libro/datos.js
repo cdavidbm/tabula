@@ -22,13 +22,13 @@ const porCuenta = c => Object.keys(c).sort((a, b) => c[b] - c[a] || LISTA.letras
 
 function letras() {
   const Le = LISTA.letras, T = Le.tablilla, N = Le.nombres;
-  const tn = Object.values(N).reduce((a, k) => a + k, 0), nn = Object.keys(LISTA.raiz).length;   // letras y Nombres de la lista
+  const tn = Object.values(N).reduce((a, k) => a + k, 0), nn = Le.cuantos, C = Le.casillas;   // letras y Nombres de la tablilla
   const por = c => Object.keys(c).sort((a, b) => c[b] - c[a]);
   const [t, n] = [por(T), por(N)];
   const menos = c => { const o = por(c), m = c[o[o.length - 1]]; return o.filter(l => c[l] === m); };
   const y = ls => ls.map(l => `la <bdi lang="ar">${l}</bdi>`).join(' y la ');   // bdi: la letra no arrastra el paréntesis
   const faltan = Le.orden.filter(l => !T[l]);
-  const resumen = `<p class="nota-sistema">En las 361 casillas de la tablilla, la letra que más sale es ${y([t[0]])} (${T[t[0]]} veces), ` +
+  const resumen = `<p class="nota-sistema">En las ${C} casillas de la tablilla, la letra que más sale es ${y([t[0]])} (${T[t[0]]} veces), ` +
     `y las que menos, ${y(menos(T))} (${T[menos(T)[0]]}). En las ${tn} letras de los ${nn} Nombres, la que más es ${y([n[0]])} ` +
     `(${N[n[0]]}), y la que menos, ${y(menos(N))} (${N[menos(N)[0]]}). ` +
     `${faltan.length ? 'Faltan en la tablilla ' + y(faltan) + '.' : 'Las veintiocho letras están en la tablilla.'}</p>`;
@@ -42,12 +42,12 @@ function letras() {
       const ls = Le.orden.filter(l => e ? Le.elemento[l].includes(e) : !Le.elemento[l].length);
       const st = ls.reduce((a, l) => a + (T[l] || 0), 0), sn = ls.reduce((a, l) => a + (N[l] || 0), 0);
       return `<tbody><tr class="subtotal"><th scope="rowgroup">${e ? e[0].toUpperCase() + e.slice(1) : 'Sin elemento'}</th><td></td>` +
-        `<td>${st} <span class="pc">${pc(st, 361)}</span></td><td>${sn} <span class="pc">${pc(sn, tn)}</span></td></tr>` +
+        `<td>${st} <span class="pc">${pc(st, C)}</span></td><td>${sn} <span class="pc">${pc(sn, tn)}</span></td></tr>` +
         ls.map(l => `<tr><td lang="ar">${l}</td><td>${Le.valor[l]}</td><td>${T[l] || 0}</td><td>${N[l] || 0}</td></tr>`).join('') +
         '</tbody>';
     }).join('') + '</table>';
-  return resumen + `<div class="graficos">${barras('En las casillas de la tablilla (361)', porCuenta(T), 361, true)}` +
-    `${barras('En las letras de los Nombres (673)', porCuenta(N), 673, true)}</div>` + tabla;
+  return resumen + `<div class="graficos">${barras(`En las casillas de la tablilla (${C})`, porCuenta(T), C, true)}` +
+    `${barras(`En las letras de los Nombres (${tn})`, porCuenta(N), tn, true)}</div>` + tabla;
 }
 // las cifras: un apartado plegable por tema, con su frase (de lista.py) y sus gráficos
 function cifras() {

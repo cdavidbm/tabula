@@ -19,10 +19,14 @@ ROMANOS = {r: i for i, r in enumerate('I II III IV V VI VII VIII IX X XI XII XII
 
 
 def leer_datos():
-    """(TABLILLAS.principal, TEXTOS) del datos.js que ya hizo generar.py."""
+    """(la lista, TEXTOS, la tablilla de los 99). La lista: los 166 de las listas de Nombres (los que tienen `n`), de
+    ../build/lista.json (scripts/la_lista.py); sus agrupaciones se completan con los demás de los 265 en `completos`. La
+    tablilla, la de los 99 del datos.js que ya hizo generar.py (la única desde el 2026-12-22): las letras, las cifras y las
+    curiosidades se cuentan en ella."""
     s = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
     var = {m.group(1): json.loads(m.group(2)) for m in re.finditer(r'^const (\w+) = (.*);$', s, flags=re.M)}
-    return var['TABLILLAS']['principal'], var['TEXTOS']
+    LI = json.load(open(os.path.join(AQUI, '..', 'build', 'lista.json'), encoding='utf-8'))['nombres']
+    return {'nombres': sorted((x for x in LI if x.get('n')), key=lambda x: x['n'])}, var['TEXTOS'], var['TABLILLAS']['noventa']
 
 
 def clave(tr):
@@ -128,6 +132,7 @@ def cuentas(P, T):
     elemento = {l: mayores(l) for l in ALFABETO}
     return {'orden': list(ALFABETO), 'tablilla': dict(Counter(c for f in P['tablilla'] for c in f)),
             'nombres': dict(Counter(l for x in P['nombres'] for l in letras(x['ar']))),
+            'casillas': len(P['tablilla']) ** 2, 'cuantos': len(P['nombres']),
             'valor': {l: ABJAD[l] for l in ALFABETO}, 'elemento': elemento}
 
 
@@ -163,17 +168,19 @@ def forma(P, R):
 def las_cifras(P, T):
     """Los apartados de la vista «Las cifras» (libro/datos.html?s=cifras): [{id, titulo, texto, barras: [{titulo, total,
     filas: [[etiqueta, cuenta]]}]}], en el orden en que se muestran. Las frases se arman aquí con lo calculado; comprobar()
-    exige que cada gráfico sume su total. Lee además build/tabula.json (los saltos), datos/coran_nombres.json y raices.js."""
+    exige que cada gráfico sume su total. P: la tablilla de los 99. Lee además build/noventa.json (los saltos),
+    datos/coran_nombres.json y raices_noventa.js."""
     from collections import Counter
     import statistics
     import ejemplos
     from sellos import FAMILIAS, flechas, pasos
     PR = os.path.join(AQUI, '..')
-    B = json.load(open(os.path.join(PR, 'build', 'tabula.json'), encoding='utf-8'))
+    B = json.load(open(os.path.join(PR, 'build', 'noventa.json'), encoding='utf-8'))
     CO = json.load(open(os.path.join(PR, 'datos', 'coran_nombres.json'), encoding='utf-8'))['nombres']
-    rz = open(os.path.join(AQUI, 'raices.js'), encoding='utf-8').read()
+    rz = open(os.path.join(AQUI, 'raices_noventa.js'), encoding='utf-8').read()
     RZ = json.loads(rz[rz.index('=') + 1:rz.rindex(';')])
     N = sorted(P['nombres'], key=lambda x: x['n'])
+    CAS = len(P['tablilla']) ** 2
     nb = {x['tr']: x for x in B['nombres']}
     nom = lambda x: f'<a href="../tablilla.html?n={x["n"]}"><i>{x["tr"]}</i></a>'   # su ficha en la tablilla (desde libro/datos.html)
     y = lambda xs: ', '.join(xs[:-1]) + ' y ' + xs[-1] if len(xs) > 1 else ''.join(xs)
@@ -218,8 +225,9 @@ def las_cifras(P, T):
     top = [x for x in orden if tal[x['tr']] >= tal[orden[4]['tr']]]
     out.append({'id': 'coran', 'titulo': 'En el Corán', 'texto':
         f"<p>Se cuenta en cuántas aleyas escribe el Corán cada Nombre tal cual, dicho de Dios; la ficha de cada uno las da "
-        f"todas, menos la de los {len(N) - len(NC)} del capítulo 558 de las <i>Futūḥāt</i>, que el sitio de estudio del Corán no tiene. "
-        f"De los otros {len(NC)}, {sum(1 for k in tal.values() if not k)} no salen nunca tal cual; de ellos, {len(ninguna)} tampoco con otra palabra "
+        + (f"todas, menos la de los {len(N) - len(NC)} del capítulo 558 de las <i>Futūḥāt</i>, que el sitio de estudio del Corán no tiene. "
+           f"De los otros {len(NC)}, " if len(NC) < len(N) else f"todas. De los {len(NC)}, ")
+        + f"{sum(1 for k in tal.values() if not k)} no salen nunca tal cual; de ellos, {len(ninguna)} tampoco con otra palabra "
         f"de su raíz dicha de Dios, y vienen de la lista del hadiz: {y([nom(x) for x in ninguna])}. Los que más: "
         + y([f"{nom(x)} ({tal[x['tr']]}{', contando la palabra «Allāh» en cualquier aleya' if x['tr'] == 'Allāh' else ''})"
              for x in top]) + '.</p>',
@@ -229,11 +237,11 @@ def las_cifras(P, T):
     pasan = Counter(tuple(p) for x in N for p in x['camino'])
     cc = Counter(pasan.values())
     out.append({'id': 'casillas', 'titulo': 'Las casillas', 'texto':
-        f"<p>De las 361 casillas, {cc[1]} son de un solo Nombre y {361 - cc[1]} las comparten dos o más: "
+        f"<p>De las {CAS} casillas, {cc[1]} son de un solo Nombre y {CAS - cc[1]} las comparten dos o más: "
         + y([f"{cc[k]} de {['', '', 'dos', 'tres', 'cuatro', 'cinco', 'seis', 'siete', 'ocho'][k]}" for k in sorted(cc) if k > 1])
-        + f". Así caben en 361 casillas las {sum(pasan.values())} letras de los Nombres.</p>",
+        + f". Así caben en {CAS} casillas las {sum(pasan.values())} letras de los Nombres.</p>",
         'barras': [barra('Casillas por los Nombres que pasan por cada una', [[f"{k} {'Nombre' if k == 1 else 'Nombres'}", cc[k]]
-                   for k in sorted(cc)], 361)]})
+                   for k in sorted(cc)], CAS)]})
 
     sal = {x['tr']: nb[x['tr']]['salto'] for x in N}
     assert sum(sal.values()) == B['saltos']
@@ -248,7 +256,7 @@ def las_cifras(P, T):
 
     mot = Counter()
     for x in N:
-        for q in ejemplos.pasos(nb[x['tr']]['n'])['pasos']:
+        for q in ejemplos.pasos(x['n'])['pasos']:
             mot['giro' if q['motivo'].startswith('giro') else q['motivo']] += 1
     fl = Counter(f for x in N for f in flechas(pasos(x)))
     FL = '↑↗→↘↓↙←↖'
@@ -329,7 +337,7 @@ def las_cifras(P, T):
         + f". {tam[0]} compuestos "
         f"quedan sin raíz. En la tablilla se leen además {sum(m)} de las {RZ['total']} raíces de tres letras del Corán: "
         f"{m[0]} letra a letra, {m[1]} más como se escriben y {m[2]} más como palabra "
-        f"(<a href=\"../tablilla.html?t=raices\">la capa de raíces</a>).</p>",
+        f"(<a href=\"../tablilla.html?t=raices99\">la capa de raíces</a>).</p>",
         'barras': [barra('Nombres por los que comparten su raíz', [['raíz propia', tam[1]]] +
                          [[f'la comparten {k}', tam[k]] for k in sorted(tam) if k > 1] + [['sin raíz', tam[0]]], len(N)),
                    barra('Raíces del Corán que se leen en la tablilla', [['letra a letra', m[0]], ['además, como se escribe', m[1]],
@@ -337,7 +345,7 @@ def las_cifras(P, T):
     return out
 
 
-def construir(P, T):
+def construir(P, T, P99):
     N = sorted(P['nombres'], key=lambda x: x['n'])
     AG, SI, FU = raices(P), raices_del_sitio(P), raices_futuhat(P)
     R = {n: AG[n] or SI.get(n) or FU.get(n) for n in AG}   # el Apéndice G manda; lo que deja en blanco, del sitio; los del cap. 558, del cuaderno
@@ -389,7 +397,7 @@ def construir(P, T):
              'grupos': [grupo(f'{k} letras', nl[k]) for k in sorted(nl)]},
         ],
         'raiz': {str(n): r for n, r in R.items()}, 'raiz_sitio': del_sitio, 'forma': forma(P, R)[1],
-        'letras': cuentas(P, T), 'cifras': las_cifras(P, T), 'curiosidades': curiosidades()[1], 'entrada_curiosidades': curiosidades()[0],
+        'letras': cuentas(P99, T), 'cifras': las_cifras(P99, T), 'curiosidades': curiosidades()[1], 'entrada_curiosidades': curiosidades()[0],
     }
     explicar(out['sistemas'])
     out['completos'] = completos(out['sistemas'], R, N)
@@ -507,10 +515,18 @@ def citas_sin_fuente(*archivos):
 
 def CIFRAS(P):
     """{id de la curiosidad: (lo calculado, lo que dice el texto)}. Cada número y cada Nombre de «lo que dice el texto»
-    tiene que aparecer en el párrafo de curiosidades.md con ese id."""
-    from collections import defaultdict
+    tiene que aparecer en el párrafo de curiosidades.md con ese id. P: la tablilla de los 99 (desde el 2026-12-22, la
+    única del libro); lo que mira la lista entera, de ../build/lista.json."""
+    from collections import defaultdict, Counter
     import itertools
+    import ejemplos
+    from sellos import flechas, pasos as spasos
+    from tabula import coord
     ns = sorted(P['nombres'], key=lambda x: x['n'])
+    L = P['lado']
+    LI = json.load(open(os.path.join(AQUI, '..', 'build', 'lista.json'), encoding='utf-8'))['nombres']
+    VL = {x['tr']: x['valor'] for x in LI}
+    BASM = json.load(open(os.path.join(AQUI, '..', 'datos', 'basmala.json'), encoding='utf-8'))
     v = {x['tr']: x['valor'] for x in ns}
     ls = {x['tr']: ''.join(letras(x['ar'])) for x in ns}
     pasan = defaultdict(set)
@@ -518,67 +534,74 @@ def CIFRAS(P):
         for r, c in x['camino']:
             pasan[(r, c)].add(x['tr'])
     f = lambda r, c: (P['tablilla'][r][c], sorted(pasan[(r, c)]))
-    anagramas = defaultdict(list)
-    for t in ls:
-        anagramas[''.join(sorted(ls[t]))].append(t)
+    anagramas = defaultdict(list)   # en la lista entera
+    for x in LI:
+        anagramas[''.join(sorted(letras(x['ar'])))].append(x['tr'])
+    ana = [g for g in anagramas.values() if len(g) > 1]
     primo = lambda k: k > 1 and all(k % i for i in range(2, int(k ** .5) + 1))
     AGRIPPA = [[4, 14, 15, 1], [9, 7, 6, 12], [5, 11, 10, 8], [16, 2, 3, 13]]           # Agrippa, II, 22
     BUNI = [[25, 45, 47, 19], [35, 31, 29, 41], [27, 39, 37, 33], [49, 21, 23, 43]]     # Coullaut, 2009, p. 879
-    rz = open(os.path.join(AQUI, 'raices.js'), encoding='utf-8').read()   # la capa de raíces (raices.py va antes)
+    rz = open(os.path.join(AQUI, 'raices_noventa.js'), encoding='utf-8').read()   # la capa de raíces de los 99 (raices.py noventa va antes)
     RZ = json.loads(rz[rz.index('=') + 1:rz.rindex(';')])
     tm = RZ['testigo_maneras']   # las tres maneras de leer, cada una con su testigo
     pct = round(100 * sum(x['v'] for x in RZ['raices'] + RZ['mas']) / RZ['veces_total'])
-    from collections import Counter
-    import ejemplos
-    from sellos import flechas, pasos as spasos
-    nb = {x['tr']: x['n'] for x in json.load(open(os.path.join(AQUI, '..', 'build', 'tabula.json'), encoding='utf-8'))['nombres']}
-    mot = Counter('giro' if q['motivo'].startswith('giro') else q['motivo'] for x in ns for q in ejemplos.pasos(nb[x['tr']])['pasos'])
-    fl = Counter(f for x in ns for f in flechas(spasos(x)))
+    mot = Counter('giro' if q['motivo'].startswith('giro') else q['motivo'] for x in ns for q in ejemplos.pasos(x['n'])['pasos'])
+    fl = Counter(fx for x in ns for fx in flechas(spasos(x)))
     CO = json.load(open(os.path.join(AQUI, '..', 'datos', 'coran_nombres.json'), encoding='utf-8'))['nombres']
-    tal = {x['tr']: len(CO[x['tr']]['tal']) for x in ns if x['tr'] in CO}   # los doce del cap. 558 no están en el sitio
+    tal = {x['tr']: len(CO[x['tr']]['tal']) for x in ns if x['tr'] in CO}
     toca = sorted(ns, key=lambda x: -len(x['toca']))
+    porl = sorted(ns, key=lambda x: -len(x['toca']) / len(x['camino']))   # los que más tocan para sus letras
     cv = Counter(v.values())
+    tl = sum(len(ls[t]) for t in ls)
     return {
-        'extremos': ([min(v, key=v.get), min(v.values()), max(v, key=v.get), max(v.values())], ['al-Aḥad', 13, 'Ḏū l-Faḍl', 1647]),
-        'suma': (sum(v.values()), 63280),
-        'uno': ([v['al-Wāḥid'], len(P['basmala']), P['lado']], [19, 19, 19]),
-        'allah': ([t for t in v if v[t] == v['Allāh']], ['Allāh', 'al-Wakīl']),
-        'cuenta': ([t for t in v if v[t] == len(ns)] + [len(ns), sum(map(int, str(len(ns)))), min(v, key=v.get), min(v.values())], [166, 13, 'al-Aḥad', 13]),
+        'extremos': ([min(v, key=v.get), min(v.values()), max(v, key=v.get), max(v.values())], ['al-Aḥad', 13, 'al-Jāfiḍ', 1481]),
+        'suma': (sum(v.values()), 33801),
+        'uno': ([v['al-Wāḥid'], len(BASM)], [19, 19]),
+        'allah': ([VL['Allāh'], [t for t in v if v[t] == VL['Allāh']], 'Allāh' in v, [x['tr'] for x in LI if x['valor'] == VL['Allāh']]],
+                  [66, ['al-Wakīl'], False, ['Allāh', 'Nāhī', 'al-Wakīl']]),
+        'cuenta': ([t for t in v if v[t] == len(ns)] + [len(ns), sum(map(int, str(len(ns))))] + [t for t in v if v[t] == sum(map(int, str(len(ns))))],
+                   [99, 18, 'al-Ḥayy']),
         'luz': ([t for t in v if int(v[t] ** .5) ** 2 == v[t]] + [v['al-Nūr'], 16], ['al-Nūr', 256, 16]),
-        'diecinueve': ([t for t in sorted(v, key=v.get) if v[t] % 19 == 0], ['al-Wāḥid', 'al-Maŷīd', 'al-Ŷāmiʿ', 'al-Dahr', 'al-Muqsiṭ', 'al-Mutaʿālī', 'al-Mufḍil']),
+        'diecinueve': ([t for t in sorted(v, key=v.get) if v[t] % 19 == 0], ['al-Wāḥid', 'al-Maŷīd', 'al-Ŷāmiʿ', 'al-Muqsiṭ', 'al-Mutaʿālī']),
         'suras': ([v['al-Ŷāmiʿ'], v['al-Ŷāmiʿ'] // 19], [114, 6]),
-        'anagramas': (sorted(sorted(g) for g in anagramas.values() if len(g) > 1),
-                      sorted(sorted(g) for g in [['al-Barr', 'al-Rabb'], ['al-Gaffār', 'al-Gāfir'], ['al-Qahhār', 'al-Qāhir'],
-                                                 ['al-Qarīb', 'al-Raqīb'], ['al-Rāziq', 'al-Razzāq'], ['al-ʿAllām', 'al-ʿĀlim']])),
+        'mismo': ([sum(1 for c in cv.values() if c > 1), max(cv.values()) == 2] + [sorted(t for t in v if v[t] == k) for k in (298, 1100)],
+                  [7, True, ['al-Raḥmān', 'al-Ṣabūr'], ['al-Mugnī', 'Ḏū l-Ŷalāl wa-l-Ikrām']]),
+        'anagramas': ([len(ana), sum(1 for g in ana if any(t in v for t in g)), max(sum(t in v for t in g) for g in ana) == 1] + sorted(sorted(g) for g in ana),
+                      [10, 7, True] + sorted(sorted(g) for g in [['al-Barr', 'al-Rabb'], ['al-Gaffār', 'al-Gāfir'], ['al-Ḥalīm', 'Muḥīl'],
+                                                              ['al-Jāliq', 'al-Jallāq'], ['al-Qahhār', 'al-Qāhir'], ['al-Qarīb', 'al-Raqīb'],
+                                                              ['al-Rāziq', 'al-Razzāq'], ['al-ʿĀlim', 'al-ʿAllām'], ['Qāsim', 'Sāmiq'], ['Sātir', 'Sattār']])),
         'dentro': (sorted((a, b) for a, b in itertools.permutations(ls, 2) if len(ls[a]) >= 3 and ls[a] in ls[b]),
-                   sorted([('al-Aḥad', 'al-Wāḥid'), ('al-Aḥad', 'al-Ilāh al-Wāḥid'), ('al-Wāḥid', 'al-Ilāh al-Wāḥid'), ('al-ʿAlī', 'al-ʿAlīm'),
-                           ('al-Ḥayiyy', 'al-Muḥyī'), ('al-Ganī', 'al-Mugnī'), ('al-Malik', 'Mālik al-Mulk'), ('al-Walī', 'al-Mawlā')])),
-        'dobles': ([v['al-Muʾmin'], v['al-Ḥakam'], v['al-Muḥyī'], v['al-Raḥīm'], v['al-Laṭīf'], v['al-Muʿṭī']], [136, 68, 68, 258, 129, 129]),
+                   sorted([('al-Aḥad', 'al-Wāḥid'), ('al-Ganī', 'al-Mugnī'), ('al-Malik', 'Mālik al-Mulk'), ('al-ʿAlī', 'al-ʿAlīm')])),
+        'dobles': ([v['al-Muʾmin'], v['al-Ḥakam'], v['al-Muḥyī'], v['al-Raḥīm'], v['al-Laṭīf'], v['al-Kabīr'], v['al-Qawiyy']],
+                   [136, 68, 68, 258, 129, 232, 116]),
         'jupiter': ([v['al-Muʾmin'], sum(map(sum, AGRIPPA)), {sum(r) for r in AGRIPPA} == {34}, {sum(r) for r in BUNI} == {136},
                      BUNI == [[2 * k + 17 for k in r] for r in AGRIPPA]], [136, 136, True, True, True]),
-        'primos': ([sum(primo(k) for k in v.values()), sum(len(ls[t]) for t in ls), sum(len(ls[t]) for t in ls) // 3, primo(sum(len(ls[t]) for t in ls) // 3)], [23, 699, 233, True]),
-        'basmala': ([sum(ABJAD[l] for l in P['basmala']), len(P['basmala'])], [786, 19]),
-        'esquinas': ([f(0, P['lado'] - 1), f(P['lado'] - 1, P['lado'] - 1), f(0, 0), f(P['lado'] - 1, 0)],
-                     [('ح', ['al-Ḥayy']), ('د', ['al-Wadūd']), ('ر', ['al-Rafīʿ']), ('د', ['al-Muqaddir', 'al-Qādir'])]),
-        'centro': (f(9, 9), ('س', ['al-Samīʿ'])),
-        'raices': ([tm[0]['real'], tm[1]['real'], tm[2]['real'], RZ['total'], pct, RZ['testigo']['n'], RZ['testigo']['media'],
-                    RZ['testigo']['mayores'] == 0, tm[2]['max'], tm[2]['max'] < tm[2]['real']],
-                   [948, 1132, 1433, 1608, 95, 200, 843, True, 1402, True]),
-        'mitad': ([sum(mot.values()), len(ns), mot['cruce'], sum(len(x['camino']) for x in ns), P['lado'] ** 2, mot['su dirección'],
-                   mot['giro']], [533, 166, 268, 699, 361, 135, 130]),
-        'escritura': ([max(fl, key=fl.get), fl['←'], min(fl, key=fl.get), fl['↖'], sum(fl.values())], ['←', 88, '↖', 43, 533]),
-        'solos': ([x['tr'] for x in ns if not x['toca']], ['al-Ḥaqq', 'al-Mursil', 'al-Rafīq']),
-        'majestad': ([y for x in toca[:2] for y in (x['tr'], len(x['toca']), len(x['camino']))],
-                     ['al-Ḥamīd', 12, 4, 'al-Muŷīb', 12, 4]),
-        'mismo': ([sum(1 for c in cv.values() if c > 1)] + [sorted(t for t in v if v[t] == k) for k in (141, 86)]
-                  + sorted(k for k, c in cv.items() if c >= 3),
-                  [19, ['al-Mannān', 'al-ʿAllām', 'al-ʿĀlim'], ['al-Badīʿ', 'al-Ilāh al-Wāḥid', 'al-Mawlā'], 86, 141]),
+        'primos': ([sum(primo(k) for k in v.values()), len(ns), min((t for t in v if primo(v[t])), key=v.get), v['al-Aḥad'], tl, primo(tl)],
+                   [10, 99, 'al-Aḥad', 13, 397, True]),
+        'basmala': ([sum(ABJAD[l] for l in BASM), len(BASM), [t for t in v if v[t] == 786]] + sorted(sorted(p) for p in itertools.combinations(v, 2) if v[p[0]] + v[p[1]] == 786),
+                    [786, 19, []] + sorted(sorted(p) for p in [('al-Bāʿiṯ', 'al-Bāriʾ'), ('al-Jāliq', 'al-Muŷīb'), ('al-Muntaqim', 'al-Qayyūm'),
+                                                               ('al-Muʿīd', 'al-Mutakabbir'), ('al-ʿAfuww', 'al-Muntaqim')])),
+        'esquinas': ([f(0, L - 1), f(L - 1, L - 1), f(0, 0), f(L - 1, 0)],
+                     [('م', ['al-Muqsiṭ', 'al-Muḏill', 'al-Māniʿ']), ('ي', ['al-Jabīr']), ('ع', ['al-Samīʿ']), ('س', ['al-Quddūs'])]),
+        'centro': ([f(L // 2 - 1, L // 2), f(L // 2 - 1, L // 2 - 1), f(L // 2, L // 2), f(L // 2, L // 2 - 1)],   # la 7·7, la 7·8, la 8·7 y la 8·8
+                   [('ف', ['al-Gaffār']), ('غ', ['al-Gaffār']), ('م', ['al-Malik']), ('ر', ['al-Baṣīr', 'al-Muṣawwir', 'al-Šakūr', 'al-Ṣabūr'])]),
+        'seis': (sorted((len(g), coord(p, L), sorted(g)) for p, g in pasan.items() if len(g) >= 5),
+                 [(5, '11·10', ['al-Bāqī', 'al-Mutaʿālī', 'al-Rašīd', 'al-Šahīd', 'al-ʿAlī']),
+                  (6, '6·5', ['al-Kabīr', 'al-Karīm', 'al-Wakīl', 'al-Wālī', 'al-Ḥakīm', 'al-Ḥasīb']),
+                  (6, '9·3', ['al-Aḥad', 'al-Māŷid', 'al-Wadūd', 'al-Wāŷid', 'al-Wāḥid', 'al-Ḥamīd'])]),
+        'mitad': ([sum(mot.values()), len(ns), mot['cruce'], sum(len(x['camino']) for x in ns), L ** 2, mot['su dirección'], mot['giro']],
+                  [298, 99, 160, 397, 196, 56, 82]),
+        'escritura': ([fl.most_common(1)[0][0], fl.most_common(1)[0][1], fl.most_common(2)[1][1] < fl.most_common(1)[0][1],
+                       min(fl, key=fl.get), min(fl.values()), sum(fl.values())], ['↓', 45, True, '↙', 31, 298]),
+        'solos': ([x['tr'] for x in ns if not x['toca']], ['al-Bāʿiṯ']),
+        'majestad': ([toca[0]['tr'], len(toca[0]['toca']), len(toca[0]['camino']), len(toca[1]['toca']) < len(toca[0]['toca']),
+                      porl[0]['tr'], len(porl[0]['toca']), len(porl[0]['camino']), len(porl[1]['toca']) / len(porl[1]['camino']) < 3],
+                     ['Mālik al-Mulk', 14, 9, True, 'al-Aḥad', 9, 3, True]),
         'hadiz': ([len(tal), sum(1 for k in tal.values() if not k)] + [t for t in tal if not CO[t]['tal'] and not CO[t]['raiz']]
-                  + [tal['al-Rabb'], tal['Allāh']], [154, 52, 'al-Jāfiḍ', 'al-Rašīd', 'al-Ṣabūr', 856, 1821]),
-        'seis': (sorted(sorted(g) for g in pasan.values() if len(g) >= 6),
-                 sorted(sorted(g) for g in [['al-Ḥakīm', 'al-Ḥalīm', 'al-Ḥamīd', 'al-Maŷīd', 'al-Muḥīṭ', 'al-Muḥyī', 'al-Muŷīb'],
-                                            ['al-Bāṭin', 'al-Ḥannān', 'al-Mannān', 'al-Matīn', 'al-Mugnī', 'al-Muḥsin'],
-                                            ['al-Ḥasīb', 'al-Ḥayiyy', 'al-Muḥīṭ', 'al-Muḥyī', 'al-Muŷīb', 'al-Sajī']])),
+                  + [max(tal, key=tal.get), max(tal.values())], [99, 27, 'al-Jāfiḍ', 'al-Rašīd', 'al-Ṣabūr', 'al-ʿAlīm', 153]),
+        'raices': ([tm[0]['real'], tm[1]['real'], tm[2]['real'], RZ['total'], pct, RZ['testigo']['n'], RZ['testigo']['media'],
+                    RZ['testigo']['mayores'] == 0, tm[0]['max'], tm[2]['max'], tm[2]['max'] < tm[2]['real']],
+                   [698, 900, 1310, 1608, 89, 200, 597, True, 694, 1250, True]),
     }
 
 
@@ -593,7 +616,7 @@ def numeros_y_nombres(dicho):
     return [dicho] if re.match(r'(al-|Ḏū |Allāh|Mālik)', str(dicho)) else []
 
 
-def comprobar(L, P):
+def comprobar(L, P, P99):
     """Las comprobaciones de la lista: si una falla, no se escribe lista.js."""
     ns = {x['n'] for x in P['nombres']}
     porTr = {x['tr']: x['n'] for x in P['nombres']}
@@ -634,7 +657,7 @@ def comprobar(L, P):
     assert not (f := citas_sin_fuente('familias.md', 'semejantes.md', 'curiosidades.md', 'lecturas.md')), f
     Le = L['letras']   # las letras de la tablilla y de los Nombres
     assert len(Le['orden']) == 28 and set(Le['tablilla']) <= set(Le['orden']) and set(Le['nombres']) <= set(Le['orden'])
-    assert sum(Le['tablilla'].values()) == 361 and sum(Le['nombres'].values()) == sum(len(x['camino']) for x in P['nombres'])
+    assert sum(Le['tablilla'].values()) == Le['casillas'] == len(P99['tablilla']) ** 2 and sum(Le['nombres'].values()) == sum(len(x['camino']) for x in P99['nombres'])
     assert all(Le['valor'][l] and (Le['elemento'][l] or l == 'ا') for l in Le['orden'])
     Fo = S['forma']   # la forma de la palabra: cada Nombre en un grupo; cada molde con su texto y su fuente; y el Corpus de acuerdo
     vistos = [m['n'] for g in Fo['grupos'] for m in g['nombres']]
@@ -652,9 +675,9 @@ def comprobar(L, P):
     Ci = L['cifras']   # las cifras: once apartados, y cada gráfico suma su total (las cartas no: un Nombre en varias)
     assert [c['id'] for c in Ci] == ['valores', 'longitud', 'coran', 'casillas', 'salto', 'pasos', 'cruces', 'ecos',
                                      'sellos', 'grupos', 'raices'], [c['id'] for c in Ci]
-    NN = len(ns)
-    PS = sum(len(x['camino']) - 1 for x in P['nombres'])   # los pasos de todos los caminos
-    totales = {'valores': [NN], 'longitud': [NN], 'coran': [NN - 12], 'casillas': [361], 'salto': [NN], 'pasos': [PS, PS],
+    NN = len(P99['nombres'])   # las cifras, de la tablilla de los 99
+    PS = sum(len(x['camino']) - 1 for x in P99['nombres'])   # los pasos de todos los caminos
+    totales = {'valores': [NN], 'longitud': [NN], 'coran': [None], 'casillas': [Le['casillas']], 'salto': [NN], 'pasos': [PS, PS],
                'cruces': [NN], 'ecos': [NN], 'sellos': [NN], 'grupos': [NN, NN, None], 'raices': [NN, None]}
     Cx = {c['id']: c['texto'] for c in Ci}   # el Corán solo cuenta lo dicho de Dios; las raíces de la capa se suman
     assert 'su raíz dicha de Dios' in Cx['coran'] and 'más como palabra' in Cx['raices']
@@ -664,7 +687,7 @@ def comprobar(L, P):
         for t, b in zip(totales[c['id']], c['barras']):
             assert t is None or sum(k for _, k in b['filas']) == t, (c['id'], b['titulo'], sum(k for _, k in b['filas']), t)
     C = {c['id']: c for c in L['curiosidades']}   # las curiosidades: cada cifra calculada, y dicha en su párrafo
-    K = CIFRAS(P)
+    K = CIFRAS(P99)
     assert set(C) == set(K), (set(C) ^ set(K))
     for k, (calculado, dicho) in K.items():
         assert calculado == (list(dicho) if isinstance(dicho, list) and not isinstance(calculado, list) else dicho), (k, calculado, dicho)
@@ -680,9 +703,9 @@ def comprobar(L, P):
 
 
 if __name__ == '__main__':
-    P, T = leer_datos()
-    L = construir(P, T)
-    comprobar(L, P)
+    P, T, P99 = leer_datos()
+    L = construir(P, T, P99)
+    comprobar(L, P, P99)
     with open(os.path.join(AQUI, 'lista.js'), 'w', encoding='utf-8') as f:
         f.write('const LISTA = ' + json.dumps(L, ensure_ascii=False) + ';\n')
     print(', '.join(f"{s['id']}: {len(s['grupos'])}" for s in L['sistemas']))
