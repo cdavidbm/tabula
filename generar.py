@@ -1608,9 +1608,21 @@ TABLILLAS['noventa']['lecturas'] = lecturas_de(TABLILLAS['noventa'], NOV)
 for s in TABLILLAS['noventa']['lecturas']:
     s['cap'] = {**CAPS, 'El alfabeto': 2}[s['titulo']]
 _nuevas, TABLILLAS['noventa']['notas'] = lecturas_libro99(TABLILLAS['noventa'], NOV)
-for s in _nuevas:
-    s['grupo'] = 'letras' if s['titulo'] in DE_LETRAS | {'Las coordenadas de la orla'} else 'nombres'
 TABLILLAS['noventa']['lecturas'] += _nuevas
+# los apartados de la de los 99 (2026-12-22, a petición del usuario): lo que el lector busca, y en cada uno el orden del
+# libro, por capítulo y sección (sec); el alfabeto abre las letras. tabla.js los pinta (APARTADOS) en este orden
+GRUPO99 = {'El alfabeto': ('letras', 0), 'Los mundos y las clases': ('letras', 2), 'Las letras en las Futūḥāt': ('letras', 4),
+           'Kun, kawn y huwa': ('letras', 6), 'El Aliento del Misericordioso': ('letras', 7),
+           'Las coordenadas de la orla': ('letras', 4), 'Los elementos en las Futūḥāt': ('letras', 5),
+           'La Tabla y el Cálamo': ('letras', 1),
+           'Figuras de los sellos': ('lugares', 3), 'Los ecos': ('lugares', 6), 'Los encuentros': ('lugares', 2),
+           'Las esquinas y el centro': ('lugares', 3), 'Las parejas': ('lugares', 3),
+           'Los parientes por el número': ('numero', 2), 'Las rimas del número': ('numero', 3), 'La basmala, 786': ('numero', 7),
+           'El cielo': ('cielo', 4), 'La semana': ('cielo', 5), 'Los arcanos': ('cielo', 6), 'Las mansiones de la Luna': ('cielo', 8),
+           'El Ŷawšan al-kabīr': ('lista', 4)}
+assert set(GRUPO99) == {s['titulo'] for s in TABLILLAS['noventa']['lecturas']}, 'GRUPO99 no cubre las lecturas de los 99'
+for s in TABLILLAS['noventa']['lecturas']:
+    s['grupo'], s['sec'] = GRUPO99[s['titulo']]
 explicar(TABLILLAS['noventa']['lecturas'], 'Los 99 · ')
 _sobran = {k for k in EXPL if not k.startswith('Por ')} - USADAS
 assert not _sobran, f'lecturas.md: apartados sin entrada: {sorted(_sobran)[:5]}'

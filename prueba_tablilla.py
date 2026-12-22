@@ -128,6 +128,14 @@ def main():
         bien99 = ([x['titulo'] for x in lec[:7]] == SIETE and len(lec) == 21 and all(x.get('cap') for x in lec)
                   and all(h2(q) == tit(q) for q in L99))
         res += ' lecturas99=' + ('bien' if bien99 else f'MAL{[(h2(q), tit(q)) for q in L99]}')
+        # los cinco apartados de la de los 99 (2026-12-22): en cada uno, por capítulo y sección; tabla.js los conoce todos
+        js = open(os.path.join(AQUI, 'tabla.js'), encoding='utf-8').read()
+        orden = lambda g: [x['titulo'] for x in sorted((x for x in lec if x.get('grupo') == g), key=lambda x: (x['cap'], x.get('sec', 0)))]
+        bienAp99 = ({x.get('grupo') for x in lec} == {'letras', 'lugares', 'numero', 'cielo', 'lista'}
+                    and all(f"['{g}', " in js for g in ('lugares', 'numero', 'cielo'))
+                    and orden('cielo') == ['El cielo', 'La semana', 'Los arcanos', 'Las mansiones de la Luna']
+                    and orden('letras')[0] == 'El alfabeto' and orden('lista') == ['El Ŷawšan al-kabīr'])
+        res += ' apartados99=' + ('bien' if bienAp99 else f"MAL{sorted({str(x.get('grupo')) for x in lec})}")
         malos = {q: e for q, (_, e) in abre.items() if e}
         res += ' errores_js=' + (f'MAL{malos}' if malos else '0')
     finally:
