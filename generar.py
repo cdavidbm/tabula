@@ -868,6 +868,7 @@ assert sum(1 for it in mansiones_lect['items'] if MANS[mansiones_lect['items'].i
 # la carta la tienen de grupos.md. Las agrupaciones de la lista («Por el valor · …») las lee lista.py.
 EXPL = {re.sub(r'\s+', ' ', t): c for t, c in apartados('lecturas.md').items()}
 DE_SU_TABLILLA = {'Los encuentros', 'Los parientes por el número', 'Los ecos'}
+SIN_TEXTO = set()   # (lectura, entrada) que van sin texto propio en lecturas.md: los parientes nuevos de la de los 99
 EXENTAS = {'Las esquinas y el centro', 'La Tabla y el Cálamo', 'El registro claro', 'Las rimas del número', 'La basmala, 786',
            'El Ŷawšan al-kabīr', 'En el umbral', 'Las mansiones de la Luna', 'Las coordenadas de la orla'}
 sin_marcas = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s)).strip()
@@ -910,7 +911,7 @@ def explicar(lecturas, prefijo=''):
                     assert not re.search(v, t, re.I), f'lecturas.md, {k}: estilo: {re.search(v, t, re.I)[0]}'
                 assert 15 <= len(re.findall(r'\w+', t)) <= 220, f'lecturas.md, {k}: largo'
                 it['largo'] = html(t) + it.get('largo', '')
-            assert it.get('largo') or s['titulo'] in EXENTAS, f'lecturas.md: falta «## {k}»'
+            assert it.get('largo') or s['titulo'] in EXENTAS or (s['titulo'], it['titulo']) in SIN_TEXTO, f'lecturas.md: falta «## {k}»'
 
 
 def citas_l(t):
@@ -1609,6 +1610,103 @@ for s in TABLILLAS['noventa']['lecturas']:
     s['cap'] = {**CAPS, 'El alfabeto': 2}[s['titulo']]
 _nuevas, TABLILLAS['noventa']['notas'] = lecturas_libro99(TABLILLAS['noventa'], NOV)
 TABLILLAS['noventa']['lecturas'] += _nuevas
+# cada categoría de los 99, completa con los 265 (2026-12-22, a petición del usuario: «para que todas las categorias esten
+# completas, aunque sus nombres no se vean en esta tablilla»): los que no están en ella (los 67 de la extensión, los 95 del
+# umbral y los 4 que el Corán dice de Dios tal cual, datos/coranicos.json) van en la lista «Fuera de esta tablilla» de
+# cada entrada (`fuera`: índices de TABLILLAS['noventa']['fuera'], que abren su ficha). Las agrupaciones de la lista los
+# toman de lista.js en tabla.js. Los parientes nuevos van sin texto propio en lecturas.md (SIN_TEXTO): su nota los nombra.
+COR = json.load(open(os.path.join(AQUI, '..', 'datos', 'coranicos.json'), encoding='utf-8'))['nombres']
+assert len(COR) == 4
+
+
+def completar99(T):
+    en99 = {x['tr'] for x in T['nombres']}
+    F = [{'tr': x['tr'], 'ar': x['ar'], 'glosa': x['glosa'], 'valor': x['valor'], 'n': x['n'], 'senala': None, 'rc': None,
+          'seccion': 'extension', 'nota': f"en la extensión, n.º {x['n']}",
+          'porque': 'No está entre los noventa y nueve de la tradición: su camino es de la extensión.'}
+         for x in sorted(nom, key=lambda x: x['n']) if x['tr'] not in en99]
+    F += [f | {'senala': None, 'rc': None, 'nota': 'en el umbral'} for f in datos['fuera']]
+    for c in COR:
+        x = {'tr': c['tr'], 'ar': c['ar']}
+        F.append(x | {'glosa': c['glosa'], 'valor': sum(ABJ[l] for l in letras(c['ar'])), 'elemento': elemento_y_escalon(x)[0],
+                      'cartas': [], 'senala': None, 'rc': None, 'seccion': 'coran', 'nota': 'en el umbral',
+                      'porque': f"El Corán lo dice de Dios tal cual ({', '.join(c['aleyas'])}). Espera casilla: la búsqueda "
+                                'que intenta trazarlo en la extensión con los otros sigue en marcha.'})
+    assert len(F) == 166 and len(F) + len(en99) == 265 and not en99 & {x['tr'] for x in F}
+    assert next(x['valor'] for x in F if x['tr'] == 'al-Akram') == 261
+    T['fuera'] = F
+    T['secciones'] = {'extension': {'titulo': 'En la extensión'}, 'umbral': {'titulo': 'En el umbral'},
+                      'coran': {'titulo': 'En el umbral'}}
+    FI = {x['tr']: i for i, x in enumerate(F)}
+    lec = {s['titulo']: s for s in T['lecturas']}
+    cuenta = lambda it: f"{len(it['ns'])} en esta tablilla; {len(it.get('fuera', []))} fuera"
+
+    def poner(it, trs, papel=None):
+        idx = list(dict.fromkeys(FI[t] for t in trs))
+        if idx:
+            it['fuera'], it['fuera_t'] = idx, 'Fuera de esta tablilla:'
+            it.setdefault('papel', {}).update({f'f{FI[t]}': r for t, r in (papel or {}).items()})
+        return it
+
+    prop = lambda t, conplaneta: [k for k, sim, _ in TEXTOS.get(t, {}).get('cielo_prop') or [] if bool(sim) == conplaneta]
+    pl_de = lambda t: (planeta.get(llano(t)) or prop(t, True) or [None])[0]
+    papel_prop = lambda ts: {t: 'propuesta de este libro' for t in ts if prop(t, True) or prop(t, False)}
+    # el cielo: cada planeta con los suyos de fuera (del umbral, los que propone este libro), y los que no tienen ninguno
+    for it in lec['El cielo']['items']:
+        p_ = it.get('clave')
+        ts = [x['tr'] for x in F if pl_de(x['tr']) == p_]
+        poner(it, ts, papel_prop(ts))
+        it['nota'] = cuenta(it)
+    assert {it.get('clave') for it in lec['El cielo']['items']} == {p for p, _, _ in PLANETAS} | {None}
+    # los arcanos: los de su papel en la carta y los que propone este libro para el umbral; «no están en la lista», los demás
+    trs_ll = {llano(x['tr']) for x in F} | {llano(t) for t in en99}
+    for (num, carta, papel), it in zip(arcanos, lec['Los arcanos']['items']):
+        assert it['clave'] == num
+        ts = [x['tr'] for x in F if llano(x['tr']) in papel]
+        pr = [x['tr'] for x in F if f'{num} · {carta}' in prop(x['tr'], False)]
+        poner(it, ts + pr, {t: papel[llano(t)][1] for t in ts} | {t: 'propuesta de este libro' for t in pr})
+        it['otros'] = [list(v) for k, v in papel.items() if k not in trs_ll]
+        it['nota'] = cuenta(it)
+    assert len(lec['Los arcanos']['items']) == len(arcanos)
+    # los parientes por el número: todos los valores que comparten dos o más de los 265
+    viejos = {it['titulo']: it for it in lec['Los parientes por el número']['items']}
+    val = defaultdict(lambda: ([], []))
+    for x in T['nombres']:
+        val[x['valor']][0].append(x)
+    for x in F:
+        val[x['valor']][1].append(x['tr'])
+    items = []
+    for v, (dentro, fuera_) in sorted(val.items()):
+        if len(dentro) + len(fuera_) < 2:
+            continue
+        it = viejos.pop(str(v), None)
+        if not it:
+            it = item(str(v), [x['n'] for x in dentro], ' · '.join(i_(t) for t in [x['tr'] for x in dentro] + fuera_))
+            SIN_TEXTO.add(('Los parientes por el número', str(v)))
+        items.append(poner(it, fuera_))
+    assert not viejos and len(items) == 44
+    lec['Los parientes por el número']['items'] = items
+    # la semana: los Nombres de la lista que invoca cada oración
+    for it in lec['La semana']['items']:
+        poner(it, [t for t in SEM.ORACION[it['clave']]['nombres'] if t not in en99 and t in FI])
+    # el Aliento: el Nombre de cada letra, si está fuera
+    for x, it in zip(ALF.ALIENTO.values(), lec['El Aliento del Misericordioso']['items']):
+        assert i_(x['tr']) in it['titulo']
+        if x['tr'] not in en99 and x['tr'] in FI:
+            poner(it, [x['tr']])
+            it['nota'] = x['grado'] + '; ' + ('en la extensión' if F[FI[x['tr']]]['seccion'] == 'extension' else 'en el umbral')
+    # las rimas: los múltiplos de diecinueve y los primos de fuera
+    for it in lec['Las rimas del número']['items']:
+        f_ = {'Múltiplos de diecinueve': lambda v: v % 19 == 0, 'Los primos': primo}.get(it['titulo'])
+        if f_:
+            poner(it, [x['tr'] for x in F if f_(x['valor'])])
+    for t in ('El cielo', 'Los arcanos', 'Los parientes por el número', 'La semana', 'El Aliento del Misericordioso',
+              'Las rimas del número'):
+        lec[t]['texto'] += (' Con cada entrada van aparte los Nombres de la lista entera que no están en esta tablilla: '
+                            'los de la extensión, los del umbral y los cuatro que el Corán dice de Dios tal cual.')
+
+
+completar99(TABLILLAS['noventa'])
 # los apartados de la de los 99 (2026-12-22, a petición del usuario): lo que el lector busca, y en cada uno el orden del
 # libro, por capítulo y sección (sec); el alfabeto abre las letras. tabla.js los pinta (APARTADOS) en este orden
 GRUPO99 = {'El alfabeto': ('letras', 0), 'Los mundos y las clases': ('letras', 2), 'Las letras en las Futūḥāt': ('letras', 4),

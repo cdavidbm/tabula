@@ -392,6 +392,69 @@ def construir(P, T):
         'letras': cuentas(P, T), 'cifras': las_cifras(P, T), 'curiosidades': curiosidades()[1], 'entrada_curiosidades': curiosidades()[0],
     }
     explicar(out['sistemas'])
+    out['completos'] = completos(out['sistemas'], R, N)
+    return out
+
+
+# la de los 99 lee cada agrupación con los 265 (2026-12-22, a petición del usuario: «para que todas las categorias esten
+# completas»): los del umbral y los cuatro que el Corán dice de Dios tal cual (datos/umbral.json, datos/coranicos.json)
+# entran por sus letras, su valor, su elemento, su raíz y su molde; tabla.js los pone aparte, «Fuera de esta tablilla».
+# Por la raíz los grupos se rehacen con todos: los del umbral que comparten raíz hacen grupo, y al-Jallāq va con al-Jāliq.
+def completos(S, R, N):
+    from elementos import elemento_y_escalon
+    umb = json.load(open(os.path.join(AQUI, '..', 'datos', 'umbral.json'), encoding='utf-8'))
+    cor = json.load(open(os.path.join(AQUI, '..', 'datos', 'coranicos.json'), encoding='utf-8'))['nombres']
+    E = [{'tr': w['tr'], 'ls': w['letras'], 'valor': int(w['valor']), 'elemento': w['elemento'],
+          'raiz': ' '.join(w['raiz_ar'].replace('ء', 'أ'))} for w in umb]
+    E += [{'tr': c['tr'], 'ls': letras(c['ar']), 'valor': sum(ABJAD[l] for l in letras(c['ar'])),
+           'elemento': elemento_y_escalon({'tr': c['tr'], 'ar': c['ar']})[0], 'raiz': c['raiz_ar']} for c in cor]
+    assert len(E) == 99 and len({x['tr'] for x in E}) == 99
+    sis = {x['id']: x for x in S}
+    por_titulo = lambda id_, f: {g['titulo']: [x for x in E if f(x) == g['titulo']] for g in sis[id_]['grupos']}
+    out = {}
+    for id_, f in (('valor', lambda x: {2: 'Decenas', 3: 'Centenas', 4: 'Millares'}[len(str(x['valor']))]),
+                   ('letras_n', lambda x: f"{len(x['ls'])} letras"), ('elemento', lambda x: x['elemento'].capitalize())):
+        de = por_titulo(id_, f)
+        assert sum(map(len, de.values())) == len(E), f'{id_}: alguno de fuera sin grupo'
+        out[id_] = [g | {'fuera': [[x['tr'], ''] for x in sorted(de[g['titulo']], key=lambda x: (x['valor'], x['tr']))]}
+                    for g in sis[id_]['grupos']]
+    # la raíz: un grupo por cada raíz de dos o más de los 265; los demás, en «Raíces de un solo Nombre»
+    rc = {r['raiz']: r for r in json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_coranicas.json'), encoding='utf-8'))['raices']}
+    viejos = {g['titulo']: g for g in sis['raiz']['grupos']}
+    solos_l = {m['n']: m for m in viejos['Raíces de un solo Nombre']['nombres']}
+    todos = {}
+    for g in sis['raiz']['grupos']:
+        if g['titulo'] not in ('Raíces de un solo Nombre', 'Raíz pendiente'):
+            todos.setdefault(g['titulo'], ([], []))[0].extend(g['nombres'])
+    for n, m in solos_l.items():
+        todos.setdefault(R[n], ([], []))[0].append(m)
+    for x in E:
+        todos.setdefault(x['raiz'], ([], []))[1].append(x)
+    raiz, solos, solos_f = [], [], []
+    for r, (ls, fs) in sorted(todos.items()):
+        if len(ls) + len(fs) == 1:
+            solos += ls
+            solos_f += [[x['tr'], x['raiz']] for x in fs]
+            continue
+        k = rc[r.replace(' ', '')] if r not in viejos else None
+        texto = viejos[r]['texto'] if r in viejos else (
+            html(f"**{k['sentido'][0].upper() + k['sentido'][1:]}.** {k['explicacion']} (sitio de estudio del Corán)"))
+        raiz.append({'titulo': r, 'texto': texto, 'aparte': [],
+                     'nombres': [m | {'nota': ''} if m['n'] in solos_l else m for m in sorted(ls, key=lambda m: m['n'])],
+                     'fuera': [[x['tr'], ''] for x in sorted(fs, key=lambda x: x['tr'])]})
+    raiz += [viejos['Raíces de un solo Nombre'] | {'nombres': sorted(solos, key=lambda m: m['n']), 'fuera': solos_f},
+             viejos['Raíz pendiente'] | {'fuera': []}]
+    assert sum(len(g['nombres']) for g in raiz) == len(N) and sum(len(g['fuera']) for g in raiz) == len(E)
+    assert any(g['titulo'] == 'خ ل ق' for g in raiz) and sum(1 for g in raiz if g['titulo'] not in viejos) == 11
+    out['raiz'] = raiz
+    # el molde: los de fuera que caen en un molde que tiene su texto (formas.md); los demás moldes, sin cotejar, se quedan fuera
+    # shortcut: 9 del umbral con un molde que la lista no tiene (fuʿlān, fiʿlān, mustafʿal, fayʿil, mafʿūl, fuʿʿūl, faʿlal) no
+    # entran; escribir su texto en formas.md para que entren. Cuatro, a mano: la superficie de una raíz débil sobre su molde
+    DEBILES = {'al-Aʿlā': 'afʿal', 'Dāʾim': 'fāʿil', 'Mujtār': 'muftaʿil', 'Murtāḥ': 'muftaʿil'}
+    pat = {x['tr']: DEBILES.get(x['tr']) or formas.patron(x['tr'], x['raiz']) for x in E}
+    out['forma'] = [g | {'fuera': [[t, ''] for t in sorted(pat) if pat[t] == g['titulo'].split(' · ')[0]]}
+                    for g in next(s_ for s_ in S if s_['id'] == 'forma')['grupos']]
+    assert sum(len(g['fuera']) for g in out['forma']) == 90, sum(len(g['fuera']) for g in out['forma'])
     return out
 
 

@@ -17,22 +17,33 @@ const APARTADOS = [['letras', 'Las letras'], ['lugares', 'Los lugares'], ['numer
 // en la principal, las lecturas acaban con cinco agrupaciones de los Nombres que hace lista.py (lista.js); se leen solo aquí,
 // no en nombres.html:
 // por el valor, por el número de letras, los semejantes y las familias de Physicians, cada grupo con sus Nombres
+// en la de los 99, cada grupo completo con los 265 (2026-12-22): los que no están en ella van aparte, con su ficha
+// (TABULA.fuera): los de la extensión por su número, los del umbral por su nombre (LISTA.completos, de lista.py)
 if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // la principal y la de los 99, con solo sus Nombres
   const suyos = new Set(TABULA.nombres.map(x => x.n));
+  const fuN = {}, fuT = {};
+  TABULA.fuera.forEach((x, i) => { if (x.n) fuN[x.n] = i; fuT[x.tr] = i; });
   const titulos = {valor: 'Por el valor', letras_n: 'Por el número de letras', semejantes: 'Los semejantes',
                    familias: 'Las familias de Meyer et al.', elemento: 'Por el elemento', raiz: 'Por la raíz',
                    forma: 'Por la forma'};
   for (const id of Object.keys(titulos)) {
     const sis = LISTA.sistemas.find(s => s.id === id);
     if (!sis) continue;
-    const grupos = sis.grupos.map(g => ({...g, nombres: g.nombres.filter(m => suyos.has(m.n))})).filter(g => g.nombres.length);
+    const papel = m => (m.propuesta ? 'lo añade este libro' : '') + (m.propuesta && m.nota ? ': ' : '') + (m.nota || '');
+    const grupos = ((ID === 'noventa' && LISTA.completos?.[id]) || sis.grupos).map(g => ({...g,
+      nombres: g.nombres.filter(m => suyos.has(m.n)),
+      fuera: [...g.nombres.filter(m => m.n in fuN).map(m => [fuN[m.n], papel(m)]), ...(g.fuera || []).map(([t, nota]) => [fuT[t], nota])]}))
+      .filter(g => g.nombres.length || g.fuera.length);
     TABULA.lecturas.push({titulo: titulos[id], grupo: 'lista',
-      texto: sis.nota,
+      texto: sis.nota + (TABULA.fuera.length && ID === 'noventa' ? ' Con cada grupo van aparte los Nombres de la lista entera que no '
+        + 'están en esta tablilla: los de la extensión, los del umbral y los cuatro que el Corán dice de Dios tal cual.' : ''),
       items: grupos.map(g => ({titulo: g.titulo, ns: g.nombres.map(m => m.n),
-        nota: `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`,
+        nota: g.fuera.length ? `${g.nombres.length} en esta tablilla; ${g.fuera.length} fuera`
+          : `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`,
         largo: g.texto || '',
-        papel: Object.fromEntries(g.nombres.filter(m => m.propuesta || m.nota)
-          .map(m => [m.n, (m.propuesta ? 'lo añade este libro' : '') + (m.propuesta && m.nota ? ': ' : '') + (m.nota || '')]))}))});
+        papel: Object.fromEntries([...g.nombres.filter(m => m.propuesta || m.nota).map(m => [m.n, papel(m)]),
+          ...g.fuera.filter(([, nota]) => nota).map(([i, nota]) => [`f${i}`, nota])]),
+        ...(g.fuera.length && {fuera: g.fuera.map(([i]) => i), fuera_t: 'Fuera de esta tablilla:'})}))});
   }
 }
 const N = TABULA.lado, nombres = CAPA_RAICES ? [] : TABULA.nombres;
@@ -173,7 +184,7 @@ const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" st
 // los que no caben: sin camino, ni sello, ni número; no se fijan
 const filaFuera = (i, nota, x = TABULA.fuera[i]) => `<button type="button" class="fila fuera" data-fuera="${i}">` +
   `<span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
-  `<span class="nota">· ${nota || x.nota || `valor ${x.valor}, señala la ${x.senala}`}</span></span></button>`;
+  `<span class="nota">· ${[x.nota || `valor ${x.valor}, señala la ${x.senala}`, nota].filter(Boolean).join('; ')}</span></span></button>`;
 // la lectura de cada planeta, de cada carta, de cada oración…, por su clave ('Sol', 'II'): [tablilla, 'i.j'], la de esta
 // tablilla si la tiene; si no, la de la extensión
 const lecturaDe = {};
@@ -268,8 +279,6 @@ function aplicarFiltros() {
   svg.classList.toggle('solo-letras', !estado.caminos && !estado.elegidos.size);   // «Caminos» o algo elegido
   for (const li of lista.querySelectorAll('li[data-n]')) li.hidden = !seVe(li.dataset.n);
   for (const li of lista.querySelectorAll('li[data-miembros]')) li.hidden = !li.dataset.miembros.split(',').some(seVe);
-  const filtrando = nombres.some(x => !seVe(x.n));   // los de fuera no tienen color ni sello: con un filtro, se ocultan
-  for (const li of lista.querySelectorAll('li.de-fuera')) li.hidden = filtrando;
   const n = estado.busca && estado.modo !== 'lecturas' ? nombres.filter(x => casa(x.n)).length : null;
   buscaN.textContent = n === null ? '' : n ? `${n} Nombre${n === 1 ? '' : 's'}` : 'Ningún Nombre casa con lo buscado.';
 }
@@ -278,13 +287,10 @@ function aplicarFiltros() {
 // como en las láminas XVI–XIX
 function ponerLista() {
   if (estado.modo === 'colores') {
-    // en las otras, primero la tablilla misma, que se abre en la ficha; al final, por apartados, los que no caben
+    // en las otras, primero la tablilla misma, que se abre en la ficha; los de fuera se leen en sus lecturas
     lista.innerHTML = (ID === 'principal' ? '' : `<li><button type="button" class="titulo lectura" data-intro="1">` +
       `${TABULA.titulo}<small>${TABULA.sub}</small></button></li>`) +
-      nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('') +
-      TABULA.fuera.map((x, i, f) => x.seccion === 'umbral' ? '' : ((i && f[i - 1].seccion === x.seccion ? '' : `<li class="cabeza de-fuera">` +
-        `${TABULA.secciones[x.seccion].titulo}</li><li class="aviso de-fuera">${TABULA.secciones[x.seccion].aviso}</li>`) +
-        `<li class="de-fuera">${filaFuera(i)}</li>`)).join('');
+      nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('');
   } else if (estado.modo === 'lecturas') {
     // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta; en tres apartados y,
     // dentro, por capítulo; cada una guarda su índice en los datos (las direcciones ?l=i.j no cambian)

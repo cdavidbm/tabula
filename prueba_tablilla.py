@@ -94,8 +94,10 @@ f.addEventListener('load', async () => {
 # la de los 99: las siete de antes (índices 0 a 6) y, de las del libro, la primera y la última
 SIETE = ['El alfabeto', 'Los encuentros', 'Las parejas', 'Los parientes por el número', 'Los ecos', 'El cielo', 'Los arcanos']
 L99 = ('?t=noventa&l=0.0', '?t=noventa&l=7.4', '?t=noventa&l=18.26')
+FUEGO = '?t=noventa&l=25.0'   # «Por el elemento · Fuego», la quinta agrupación de la lista, detrás de las 21 lecturas
 _d = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
 TAB = json.loads(re.search(r'^const TABLILLAS = (.*?);$', _d, re.M | re.S)[1])
+TEXTOS = json.loads(re.search(r'^const TEXTOS = (.*?);$', _d, re.M | re.S)[1])
 
 
 def main():
@@ -113,7 +115,7 @@ def main():
             # la raíz del sitio lleva al libro; una dirección vieja de la tablilla (index.html?n=…), a la tablilla
             raiz, vieja = (abrir(f'http://127.0.0.1:{puerto}/{q}', perfil)[0] for q in ('', '?n=1'))
             abre = {q: abrir(f'http://127.0.0.1:{puerto}/tablilla.html{q}', perfil)
-                    for q in ('', '?n=1', '?l=5.0', '?t=noventa&n=126', '?t=raices', '?t=raices99') + L99}
+                    for q in ('', '?n=1', '?l=5.0', '?t=noventa&n=126', '?t=raices', '?t=raices99', FUEGO) + L99}
         m = re.search(r'RESULTADO ([^<]*)', r.stdout)
         res = m[1] if m else 'SIN RESULTADO'
         res += ' raiz=' + ('libro' if 'tapa-libro' in raiz else 'MAL') + ' vieja=' + ('tablilla' if 'id="tabla"' in vieja else 'MAL')
@@ -136,6 +138,26 @@ def main():
                     and orden('cielo') == ['El cielo', 'La semana', 'Los arcanos', 'Las mansiones de la Luna']
                     and orden('letras')[0] == 'El alfabeto' and orden('lista') == ['El Ŷawšan al-kabīr'])
         res += ' apartados99=' + ('bien' if bienAp99 else f"MAL{sorted({str(x.get('grupo')) for x in lec})}")
+        # cada categoría de los 99, completa con los 265 (2026-12-22, a petición del usuario): los que no están en ella van
+        # en su lista «Fuera de esta tablilla» (los 67 de la extensión, los 95 del umbral y los 4 del Corán)
+        F9, trs99 = TAB['noventa']['fuera'], {x['tr'] for x in TAB['noventa']['nombres']}
+        de = lambda t: next(x for x in lec if x['titulo'] == t)['items']
+        miembros = lambda i: [TAB['noventa']['nombres'][[x['n'] for x in TAB['noventa']['nombres']].index(n)]['tr'] for n in i['ns']] + [F9[k]['tr'] for k in i.get('fuera', [])]
+        todos = {x['tr'] for x in F9} | trs99
+        elem = {t: x['elemento'] for t, x in TEXTOS.items()} | {x['tr']: x['elemento'] for x in F9 if x['seccion'] == 'coran'}
+        con_carta = {t for t, x in TEXTOS.items() if x.get('cartas') or any(not sim for _, sim, _ in x.get('cielo_prop') or [])}
+        valores = {}
+        for x in TAB['noventa']['nombres'] + F9:
+            valores.setdefault(x['valor'], set()).add(x['tr'])
+        fic = abre[FUEGO][0].split('id="ficha"', 1)[-1]
+        bienF = (len(F9) == 166 and len(todos) == 265 and not trs99 & {x['tr'] for x in F9}
+                 and sorted(t for i in de('El cielo') for t in miembros(i)) == sorted(todos)
+                 and {t for i in de('Los arcanos') for t in miembros(i)} == con_carta & todos
+                 and {frozenset(miembros(i)) for i in de('Los parientes por el número')} == {frozenset(v) for v in valores.values() if len(v) > 1}
+                 and all(len(miembros(i)) == 1 for i in de('El Aliento del Misericordioso') if i['titulo'].split('<i>')[1].split('</i>')[0] in todos)
+                 and fic.count('class="fila fuera"') > 0
+                 and fic.count('class="fila fuera"') + fic.count('class="fila"') == sum(1 for t in todos if elem.get(t) == 'fuego'))
+        res += ' completas99=' + ('bien' if bienF else 'MAL')
         malos = {q: e for q, (_, e) in abre.items() if e}
         res += ' errores_js=' + (f'MAL{malos}' if malos else '0')
     finally:
