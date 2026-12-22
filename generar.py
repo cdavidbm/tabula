@@ -831,16 +831,19 @@ _JUICIO = {'propicia': 'propicia', 'mixta': 'mixta', 'maligna': 'maligna', '—'
 
 
 def mansiones_de(ntr_):
-    """Las veintiocho mansiones en una tablilla (ntr_: transliteración → n de sus Nombres)."""
-    fuera = lambda t: '' if t in ntr_ else ' (no está en esta tablilla)'
+    """Las veintiocho mansiones en una tablilla (ntr_: transliteración → n de sus Nombres): los que no están en ella, de la
+    extensión o del umbral."""
+    fuera = lambda t: '' if t in ntr_ else ' (en la extensión)' if t in ntr else ' (en el umbral)'
     items = []
     for m in MANS:
         ia, b_ = m['ibn_arabi'], m['buni']
         ns = [ntr_[t] for t in [ia['tr']] + [x['tr'] for x in m['propuesta']] if t in ntr_]
-        nota = (f"<i>{m['tr']}</i>, {m['sentido']} ({m['estrellas']}). Ibn ʿArabī le da la <bdi lang=\"ar\">{ia['letra']}</bdi> "
+        desc = (f"<i>{m['tr']}</i>, {m['sentido']} ({m['estrellas']}). Ibn ʿArabī le da la <bdi lang=\"ar\">{ia['letra']}</bdi> "
                 f"y {i_(ia['tr'])}{fuera(ia['tr'])}, el Nombre que produce {ia['grado']}. En al-Būnī, la "
                 f"<bdi lang=\"ar\">{b_['letra']}</bdi>, {_JUICIO[b_['juicio']]}: {b_['uso']}.")
-        largo = ''.join(f"<p>{i_(x['tr'])}{fuera(x['tr'])}: {x['razon']}</p>" for x in m['propuesta'])
+        cursiva = lambda z: re.sub(r'\*([^*]+)\*', r'<i>\1</i>', z)
+        largo = f'<p>{desc}</p>' + ''.join(f"<p>{i_(x['tr'])}{fuera(x['tr'])}: {cursiva(x['razon'])}</p>" for x in m['propuesta'])
+        nota = f"{m['sentido']}; {i_(ia['tr'])}"
         items.append(it_libro(f"{m['n']} · {m['tr']}", ns, nota, largo=largo))
     return {'titulo': 'Las mansiones de la Luna', 'cap': 8,
             'texto': ('La Luna se aloja cada noche en una de las veintiocho mansiones. Ibn ʿArabī da a cada una un Nombre, '
@@ -850,6 +853,11 @@ def mansiones_de(ntr_):
 
 
 assert len(MANS) == 28 and [m['ibn_arabi']['letra'] for m in MANS] == list(ALF.ALIENTO)
+import importlib.util as _ilu                        # hay otros comprobar.py: este se carga por su ruta
+_spec = _ilu.spec_from_file_location('comprobar_mansiones', os.path.join(AQUI, '..', 'investigacion', 'mansiones', 'comprobar.py'))
+_comp_mans = _ilu.module_from_spec(_spec)
+_spec.loader.exec_module(_comp_mans)                 # las aleyas, las citas y las páginas de propuesta.tsv
+assert _comp_mans.main(), 'investigacion/mansiones/propuesta.tsv no pasa comprobar.py'
 mansiones_lect = mansiones_de(ntr)
 assert sum(1 for it in mansiones_lect['items'] if MANS[mansiones_lect['items'].index(it)]['ibn_arabi']['tr'] in ntr) == 27
 
