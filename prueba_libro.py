@@ -234,7 +234,7 @@ def probar(pag, puerto, perfil):
 
 
 def main():
-    pags = sys.argv[1:] or ['index'] + sorted(f[:-5] for f in os.listdir(os.path.join(AQUI, 'libro')) if re.fullmatch(r'(\d\d|[a-f])\.html', f))
+    pags = sys.argv[1:] or ['index'] + sorted(f[:-5] for f in os.listdir(os.path.join(AQUI, 'libro')) if re.fullmatch(r'(\d\d|[a-f]|imprimir)\.html', f))
     puerto = libre()
     srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(puerto), '--bind', '127.0.0.1'], cwd=AQUI,
                            stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)

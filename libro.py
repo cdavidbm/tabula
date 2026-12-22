@@ -77,6 +77,8 @@ def paginas():
 # «Algunos datos» (datos.html, que no sale de un .md) es el último apéndice del libro web, el G (decisión del usuario,
 # 2026-12-16; fue el H mientras hubo un apéndice del Ŷawšan, 2026-12-21 y 22)
 DATOS = ('datos', None, 'G', 'Algunos datos', 'apendice')
+# «Para imprimir» (imprimir.html), el H: el cuadro y el afiche de la tablilla de los 99, que hace imprimir.py (2026-12-22)
+IMPRIMIR = ('imprimir', None, 'H', 'Para imprimir', 'apendice')
 
 
 def portadas():
@@ -573,27 +575,59 @@ def fichas():
 def pagina_datos(pags):
     """Algunos datos: las cifras (con las letras) y las curiosidades, que pinta datos.js con ../lista.js (de lista.py)."""
     return (cabeza('Algunos datos').replace('</head>', '<link rel="stylesheet" href="datos.css">\n</head>') +
-            '<body class="pagina-libro pagina-datos">\n' + barra('Apéndice H · Algunos datos') +
-            '<main><header class="cab-datos"><p class="rub">Apéndice H</p><h1>Algunos datos</h1><div class="filete"></div>'
+            '<body class="pagina-libro pagina-datos">\n' + barra(f'Apéndice {DATOS[2]} · Algunos datos') +
+            f'<main><header class="cab-datos"><p class="rub">Apéndice {DATOS[2]}</p><h1>Algunos datos</h1><div class="filete"></div>'
             '<p class="entr">Las cifras de la tablilla, sus letras y algunas curiosidades.</p>'
             '<nav class="vistas" id="vistas" aria-label="Los datos"></nav></header><div class="listado" id="listado" aria-live="polite"></div></main>\n' +
             comun(pags, 'datos', {'tablillas': {}, 'nombres': {}}) + '<script src="../lista.js"></script>\n<script src="datos.js"></script>\n</body>\n</html>\n')
 
 
+def pagina_imprimir(pags):
+    """Para imprimir: el cuadro y el afiche (arte/imprimir/, de imprimir.py), con su vista previa y su PDF."""
+    imp = os.path.join(SAL, '..', 'imprimir')
+    mb = lambda n: f'{os.path.getsize(os.path.join(imp, n + ".pdf")) / 1e6:.1f}'.replace('.', ',') + ' MB'
+
+    def lamina(n, alt, pie):
+        return (f'<figure class="impresa"><a href="../imprimir/{n}.pdf"><img src="../imprimir/{n}.jpg" '
+                f'loading="lazy" alt="{alt}"></a><figcaption>{pie} <a href="../imprimir/{n}.pdf">PDF</a>, {mb(n)}.</figcaption></figure>')
+    texto = ('<p>Dos láminas de la tablilla de los noventa y nueve, para imprimir. Las dos llevan la misma figura: la tablilla con su '
+             'orla, las letras sueltas sobre el fondo y los caminos en curva. Donde varios Nombres pasan por el mismo tramo, el trazo '
+             'se dibuja una vez, y donde se separan, se abre en dos curvas. Alrededor, en un anillo, los 166 Nombres de la lista que '
+             'no están en la tablilla, en el orden de la lista.</p>' +
+             lamina('cuadro', 'El cuadro: la tablilla de los noventa y nueve sobre lapislázuli, con los 166 de fuera alrededor',
+                    'El cuadro, de 60 × 60 cm, en lapislázuli y oro: la orla lleva las letras solares en oro y las lunares en plata.') +
+             lamina('afiche', 'El afiche: la misma figura en papel, con la lista de los 265 Nombres',
+                    'El afiche, A0 (84,1 × 118,9 cm): la misma figura en papel; a sus lados, los noventa y nueve, cada uno con su '
+                    'número en la tradición, su sello y sus casillas, y debajo los 166 de fuera, por su número en la lista. De cada '
+                    'Nombre da el árabe, cómo se lee, qué significa y dónde se encuentra.') +
+             '<p>Los PDF son vectoriales: se imprimen nítidos a su tamaño y a otros mayores.</p>')
+    k = IMPRIMIR[2]
+    return (cabeza(f'Apéndice {k} · Para imprimir') + '<body class="pagina-libro">\n' + barra(f'Apéndice {k} · Para imprimir') +
+            f'<header class="portada"><span class="gigante" lang="ar" dir="rtl">٩٩</span><p class="rub">Apéndice</p><p class="num">{k}</p>'
+            '<h1>Para imprimir</h1><div class="filete"></div><p class="entr">La tablilla de los noventa y nueve, para enmarcar o '
+            'para estudiar.</p><p class="baja" aria-hidden="true">Desliza</p></header>'
+            f'<main class="texto" id="texto">\n{texto}\n</main>\n<nav class="sigue"><a class="siguiente" href="index.html"><small>Fin</small>'
+            '<span>Volver al índice</span><b>↑</b></a></nav>\n' + comun(pags, 'imprimir', {'tablillas': {}, 'nombres': {}}) +
+            '</body>\n</html>\n')
+
+
 def main():
     os.makedirs(SAL, exist_ok=True)
     json.dump(fichas(), open(os.path.join(SAL, 'fichas.json'), 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
-    pags, por = paginas() + [DATOS], portadas()
-    faltan = [p[0] for p in pags if p[0] not in por and p is not DATOS]
+    pags, por = paginas() + [DATOS, IMPRIMIR], portadas()
+    faltan = [p[0] for p in pags if p[0] not in por and p[1]]
     if faltan:
         raise SystemExit(f'libro: faltan portadas en arte/significados/portadas.md: {faltan}')
     hechas = []
-    for p in pags[:-1]:   # el último, DATOS, lo hace pagina_datos
+    for p in pags:
+        if not p[1]:   # DATOS e IMPRIMIR, que no salen de un .md: los hacen pagina_datos y pagina_imprimir
+            continue
         usados_nombres.clear()
         open(os.path.join(SAL, p[0] + '.html'), 'w', encoding='utf-8').write(pagina(p, pags, por))
         hechas.append(p[0])
     open(os.path.join(SAL, 'index.html'), 'w', encoding='utf-8').write(portada_libro(pags, por))
     open(os.path.join(SAL, 'datos.html'), 'w', encoding='utf-8').write(pagina_datos(pags))
+    open(os.path.join(SAL, 'imprimir.html'), 'w', encoding='utf-8').write(pagina_imprimir(pags))
     for f in os.listdir(SAL):   # lo que ya no es una página del libro
         if re.fullmatch(r'(\d\d|[a-z])\.html', f) and f[:-5] not in hechas:
             os.remove(os.path.join(SAL, f))

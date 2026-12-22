@@ -16,7 +16,7 @@ FUENTES = {
 LICENCIA = '/usr/share/doc/fonts-ebgaramond-extra/copyright'  # trae el texto de la OFL 1.1
 
 texto = ''.join(open(os.path.join(AQUI, f), encoding='utf-8').read() for f in
-               ['tablilla.html', 'tabla.js', 'datos.js', 'libro/libro.js'] + sorted(glob.glob('libro/*.html', root_dir=AQUI)))
+               ['tablilla.html', 'tabla.js', 'datos.js', 'libro/libro.js', 'imprimir.py'] + sorted(glob.glob('libro/*.html', root_dir=AQUI)))
 usados = {ord(c) for c in texto}
 es_arabe = lambda c: 0x600 <= c < 0x700
 # los alfabetos enteros (latino con sus extensiones y signos; árabe básico), y además cualquier otro carácter del texto

@@ -397,3 +397,9 @@ span .sw.nudo { background: currentColor; }
 .lista-n { display: flex; flex-direction: column; gap: 8px; align-items: flex-start; }
 .lista-n .nombre { display: inline-flex; align-items: center; gap: 8px; border: 0; }
 .punto { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+
+/* Para imprimir (apéndice H): la vista previa del cuadro y del afiche, que lleva a su PDF */
+.impresa { margin: 1.6rem 0 1.8rem; }
+.impresa > a { display: block; }
+.impresa img { display: block; width: 100%; height: auto; border-radius: 4px; box-shadow: 0 2px 14px rgb(0 0 0 / .18); }
+.impresa figcaption { font-size: .92rem; line-height: 1.4; color: var(--tinta-2); margin: .6rem 0 0; font-style: italic; }
