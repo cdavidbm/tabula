@@ -67,7 +67,7 @@ def recto(pts):
 
 
 def defs(p):
-    return f'''<defs>
+    return '''<defs>
   <linearGradient id="oro" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="1000" y2="1000">
     <stop offset="0" stop-color="#8f6b22"/><stop offset=".22" stop-color="#ecca7c"/><stop offset=".45" stop-color="#b88f3c"/>
     <stop offset=".62" stop-color="#f3da94"/><stop offset=".8" stop-color="#a98232"/><stop offset="1" stop-color="#e7c574"/>
@@ -105,8 +105,8 @@ def estrella(cx, cy, r):
 
 def figura(nombre):
     p = PALETAS[nombre]
-    o = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" class="figura" role="img" '
-         f'aria-label="La tablilla de los noventa y nueve Nombres y, alrededor, los ciento sesenta y seis de fuera">', defs(p)]
+    o = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" class="figura" role="img" '
+         'aria-label="La tablilla de los noventa y nueve Nombres y, alrededor, los ciento sesenta y seis de fuera">', defs(p)]
     if p['fondo']:
         o.append('<rect width="1000" height="1000" fill="url(#lapis)"/>')
         # el lapislázuli lleva motas de pirita
@@ -130,7 +130,7 @@ def figura(nombre):
     for i, x in enumerate(FUERA):
         a = -90 - i * 360 / len(FUERA)
         ra = math.radians(a)
-        dx, dy = math.cos(ra), math.sin(ra)
+        dx = math.cos(ra)
         texto = html.escape(x['ar'])
         if dx < -1e-9:   # a la izquierda: se lee hacia fuera
             textos.append(f'<text transform="rotate({f(a - 180)} {C} {C})" x="{f(C - R_RAYOS)}" y="{C}">{texto}</text>')

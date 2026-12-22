@@ -3,7 +3,7 @@
 # escenas marcadas en el markdown con «::: {.escena tipo=…}» (el PDF las atraviesa sin cambiar nada) y las láminas en
 # línea. Enlaza los Nombres en cursiva, las aleyas, los capítulos, las marcas y las notas. Falla si una escena, una
 # portada o una cita no casa con los datos o con el texto. Uso: python3 arte/libro.py (después de generar.py).
-import html, json, math, os, re, subprocess, sys
+import html, json, os, re, subprocess, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PROY = os.path.normpath(os.path.join(AQUI, '..'))
@@ -45,17 +45,8 @@ def casilla(tab, fc):
     return [int(m[1]) - 1, L - int(m[2])]
 
 
-def partes():
-    """Los capítulos de cada parte, como en build/main.tex: {número de capítulo: (parte, título)}."""
-    out, actual = {}, None
-    for l in open(os.path.join(PROY, 'build', 'main.tex'), encoding='utf-8'):
-        m = re.match(r'\\parte\{(.+?)\}\{(.+?)\}', l)
-        if m:
-            actual = (m[1], m[2])
-        m = re.match(r'\\input\{chapters/(\d\d)_', l)
-        if m and actual and int(m[1]) < 90:
-            out[int(m[1])] = actual
-    return out
+sys.path.insert(0, os.path.join(PROY, 'build'))
+from md_a_tex import partes   # los capítulos de cada parte, de libro/partes.txt: {número de capítulo: (parte, título)}
 
 
 def paginas():
@@ -377,7 +368,7 @@ def todos_los_nombres():
 
 def datos_tablilla(tab):
     t = T[tab]
-    return {'titulo': t.get('titulo', ''), 'corto': t.get('corto', ''), 'lado': t['lado'], 'grid': t['tablilla'], 'basmala': t.get('basmala') or [], 'orla': t.get('orla') or [],
+    return {'titulo': t.get('titulo', ''), 'corto': t.get('corto', ''), 'lado': t['lado'], 'grid': t['tablilla'], 'orla': t.get('orla') or [],
             'nombres': {str(x['n']): [x['camino'], x['color']] for x in t['nombres']}}
 
 
@@ -476,7 +467,7 @@ def pagina(pag, pags, por):
     rubrica = '' if tipo == 'capitulo' else '<p class="rub">Apéndice</p>'
     sig = pags[pags.index(pag) + 1] if pag != pags[-1] else None
     ant = pags[pags.index(pag) - 1] if pag != pags[0] else None
-    pie = (f'<nav class="sigue">' +
+    pie = ('<nav class="sigue">' +
            (f'<a class="siguiente" href="{sig[0]}.html"><small>Sigue</small><span>{sig[2] if sig[4] == "capitulo" else "Apéndice " + sig[2]} · '
             f'{html.escape(sig[3])}</span><b>→</b></a>' if sig else '<a class="siguiente" href="index.html"><small>Fin</small><span>Volver al índice</span><b>↑</b></a>') +
            (f'<a class="anterior" href="{ant[0]}.html">← {html.escape(ant[3])}</a>' if ant else '') + '</nav>')
@@ -496,7 +487,7 @@ def comun(pags, actual, datos):
             f'<template id="t-indice"><h3>Índice</h3><p class="volver"><a href="index.html">El libro</a> · <a href="../tablilla.html">La tablilla</a></p>'
             f'{indice_html(pags, actual)}</template>\n'
             f'<script type="application/json" id="datos-libro">{json.dumps(datos, ensure_ascii=False, separators=(",", ":"))}</script>\n'
-            f'<script>const SITIO = {json.dumps(SITIO)};</script>\n<script src="libro.js"></script>\n')
+            f'<script>const SITIO = {json.dumps(SITIO)};</script>\n<script src="../ficha.js"></script>\n<script src="libro.js"></script>\n')
 
 
 def portada_libro(pags, por):
@@ -533,42 +524,23 @@ def portada_libro(pags, por):
 
 
 
+# lo que pinta ../ficha.js (la ficha de la tablilla) de los campos de TEXTOS
+FICHA = ('significado', 'letras_txt', 'elementos', 'letras_datos', 'planeta', 'rel', 'cielo_prop', 'cartas', 'awrad', 'jawshan',
+         'jawshan_raiz', 'futuhat')
+
+
 def fichas():
-    """La ficha de cada Nombre, como la de la tablilla (tabla.js: sentido y lasLetras): su sello (camino y color) y el
-    significado, las letras con su elemento, el cielo, las cartas y las oraciones de los Awrād. Va en libro/fichas.json,
-    que se pide al abrir una."""
+    """Lo que necesita la ficha de cada Nombre en el libro web (libro/fichas.json, que se pide al abrir la primera): sus
+    campos de TEXTOS, que libro.js pinta con ../ficha.js, como la tablilla; su sello (camino y color) y, si está fuera de la
+    tablilla, por qué."""
     out = {}
     en99 = {x['tr']: x for x in T['noventa']['nombres']}
     fuera = {x['tr']: x for x in T['noventa']['fuera']}
     for x in LI:
-        t = TEXTOS.get(x['tr'], {})
-        h = '' if x['tr'] in en99 else f'<p class="rel">{fuera[x["tr"]]["porque"]}</p>'   # de la extensión: sin camino
-        h += t.get('significado', '')
-        if t.get('letras_txt'):
-            h += ('<h4>Las letras</h4><p class="elems" lang="ar" dir="rtl">' +
-                  ''.join(f'<span class="elem"><b>{l}</b><small lang="es" dir="ltr">{e}</small></span>' for l, e in t['elementos']) +
-                  f'</p><p class="datos">{t["letras_datos"]}</p>{t["letras_txt"]}')
-        rel = t.get('rel') or {}
-        if t.get('planeta'):
-            pl, sim = t['planeta']
-            h += f'<h4>En el cielo</h4><p class="rel"><b>{sim} {pl}</b>' + (f'. {rel[pl]}' if rel.get(pl) else '') + '</p>'
-        if t.get('cartas'):
-            h += '<h4>En los arcanos</h4>' + ''.join(
-                f'<p class="rel"><b>{num} · {carta}</b>' + (f' <span class="papel">({papel})</span>' if papel else '') +
-                (f'. {rel[num]}' if rel.get(num) else '') + '</p>' for num, carta, papel in t['cartas'])
-        if t.get('awrad'):
-            h += '<h4>En los <i>Awrād</i> de Ibn ʿArabī</h4><p class="rel">' + ' · '.join(tit for _, tit in t['awrad']) + '</p>'
-        if t.get('jawshan') or t.get('jawshan_raiz'):
-            h += '<h4>En el <i>Ŷawšan al-kabīr</i></h4>'
-            if t.get('jawshan'):
-                h += '<p class="rel">' + ' · '.join(tit for _, tit in t['jawshan']) + '</p>'
-            if t.get('jawshan_raiz'):
-                h += '<p class="rel">De su raíz: ' + ' · '.join(t['jawshan_raiz']) + '</p>'
-        if t.get('futuhat'):
-            h += '<h4>En las <i>Futūḥāt</i>, capítulo 558</h4><p class="rel">' + ' · '.join(t['futuhat']) + '</p>'
-        y = en99.get(x['tr'], {})
-        out[x['tr']] = {'c': y.get('camino'), 'k': y.get('color'), 'h': h}
-    assert len(out) == len(PRINCIPAL) == 265 and all(v['h'] for v in out.values())
+        t, y = TEXTOS.get(x['tr'], {}), en99.get(x['tr'], {})
+        out[x['tr']] = {k: t[k] for k in FICHA if t.get(k)} | {'c': y.get('camino'), 'k': y.get('color')} | \
+            ({} if y else {'porque': fuera[x['tr']]['porque']})
+    assert len(out) == len(PRINCIPAL) == 265 and all(v.get('significado') or v.get('porque') for v in out.values())
     return out
 
 

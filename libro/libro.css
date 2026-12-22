@@ -364,10 +364,6 @@ span .sw.nudo { background: currentColor; }
 .leyenda .sw.nudo.n5 { background: color-mix(in srgb, var(--oro) 78%, transparent); }
 .leyenda .sw.nudo.n6 { background: var(--oro); }
 .leyenda .sw.nudo.n7 { background: color-mix(in srgb, var(--oro) 70%, var(--tinta)); }
-.leyenda .sw.t-fuego { background: color-mix(in srgb, #d55e00 30%, transparent); }
-.leyenda .sw.t-aire { background: color-mix(in srgb, #e69f00 30%, transparent); }
-.leyenda .sw.t-agua { background: color-mix(in srgb, #0072b2 30%, transparent); }
-.leyenda .sw.t-tierra { background: color-mix(in srgb, #009e73 30%, transparent); }
 .pares .sw { background: var(--sw); }
 .sw.sw-trazos { background: repeating-linear-gradient(90deg, var(--sw) 0 4px, transparent 4px 7px); border: 0; height: 4px; }
 .pares { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 2px 10px; margin-top: .6rem; }

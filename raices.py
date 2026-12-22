@@ -1,6 +1,6 @@
-# La capa de raíces (arte/raices.html): las raíces coránicas de tres letras que se leen en la tablilla principal, cada
-# lectura un camino de tres casillas vecinas distintas, con los Nombres que pasan por cada casilla. Solo cuentan las 361
-# letras de dentro (la basmala de la orla es adorno). Tres maneras de leer, cada raíz en la primera en que se lee
+# La capa de raíces (tablilla.html?t=raices99): las raíces coránicas de tres letras que se leen en la tablilla de los 99,
+# cada lectura un camino de tres casillas vecinas distintas, con los Nombres que pasan por cada casilla. Solo cuentan las
+# 196 letras de dentro (la orla de las solares y las lunares es adorno). Tres maneras de leer, cada raíz en la primera en que se lee
 # (investigacion/raices_capa/ las mide todas):
 #   0 letra a letra   sus tres letras, tal cual, en tres casillas vecinas (raices: 912)
 #   1 como se escribe como escriben los Nombres: la letra doble, con una sola (ربب → ر ب, como al-Rabb); la hamza, en
@@ -8,18 +8,18 @@
 #   2 como palabra    lo mismo, con a lo sumo una vocal larga (ا و ي) entre dos radicales, y dos en toda la palabra
 #                     (رحيم, غفور, كاتب)
 # Lee
-# datos/raices_coranicas.json (fase 1, de investigacion/raices_coranicas/exportar.py) y build/tabula.json; lo comprueba
-# y escribe arte/raices.js. Se rehace después de tabula.py:  python3 arte/raices.py
-# Con «noventa» (python3 arte/raices.py noventa) hace lo mismo con la de los 99 (build/noventa.json; la orla de las
-# letras solares y lunares tampoco cuenta) y escribe arte/raices_noventa.js; raices.js no cambia.
+# datos/raices_coranicas.json (fase 1, de investigacion/raices_coranicas/exportar.py) y build/noventa.json; lo comprueba
+# y escribe arte/raices_noventa.js. Se rehace después de noventa.py: python3 arte/raices.py (el argumento «noventa», que
+# se daba cuando había dos tablillas, se acepta y no cambia nada; la capa de la de 19 × 19 quedó en
+# investigacion/tablillas_archivadas/diecinueve/arte/raices.js).
 import itertools, json, os, random, sys
 from multiprocessing import Pool
 from collections import defaultdict
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
-NOVENTA = sys.argv[1:] == ['noventa']
+assert sys.argv[1:] in ([], ['noventa']), sys.argv[1:]
 R = json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_coranicas.json'), encoding='utf-8'))['raices']
-T = json.load(open(os.path.join(AQUI, '..', 'build', 'noventa.json' if NOVENTA else 'tabula.json'), encoding='utf-8'))
+T = json.load(open(os.path.join(AQUI, '..', 'build', 'noventa.json'), encoding='utf-8'))
 G, L = T['tablilla'], T['lado']
 V = [(a, b) for a in (-1, 0, 1) for b in (-1, 0, 1) if (a, b) != (0, 0)]
 pasan = defaultdict(set)
@@ -197,13 +197,12 @@ for x in raices:
         assert ''.join(G[i // L][i % L] for i in (i1, i2, i3)) == x['l'], x['r']
         assert len({i1, i2, i3}) == 3 and all(max(abs(a // L - b // L), abs(a % L - b % L)) == 1 for a, b in ((i1, i2), (i2, i3)))
 assert leibles(G) == len(raices) and real == [len(raices), len(raices) + sum(x['m'] == 1 for x in mas), len(raices) + len(mas)], real
-# las cifras de cada tablilla (las del libro; si cambian, cambia el cap. 17 y su comprobación en verificar.py)
-CIFRAS = {'noventa': (698, 242, 1122, 21, 170, 180, (597, 0), [698, 900, 1310], [(597.3, 694, 0), (814.8, 896, 0), (1117.3, 1250, 0)]),
-          'principal': (948, 453, 2081, 54, 304, 296, (843, 0), [948, 1132, 1433], [(843.0, 929, 0), (1051.4, 1135, 1), (1337.2, 1402, 0)])}
+# las cifras de la tablilla (las del libro; si cambian, cambia el cap. 17 y su comprobación en verificar.py)
+CIFRAS = (698, 242, 1122, 21, 170, 180, (597, 0), [698, 900, 1310], [(597.3, 694, 0), (814.8, 896, 0), (1117.3, 1250, 0)])
 assert (len(raices), sum(l[3] == 'd' for l in todas), sum(l[3] == 'e' for l in todas), sum(l[4] for l in todas if l[3] == 'd'),
         sum(l[4] for l in todas if l[3] == 'e'), sum(any(l[3] == 'd' for l in x['lec']) for x in raices),
         (testigo['media'], testigo['mayores']), real, [(t['media'], t['max'], t['mayores']) for t in testigo_maneras]) \
-    == CIFRAS['noventa' if NOVENTA else 'principal'], (len(raices), testigo, real, testigo_maneras)
+    == CIFRAS, (len(raices), testigo, real, testigo_maneras)
 for x in mas:
     vs = variantes(next(y for y in R if y['raiz'] == x['r']))
     for ix, tipo, recta, ns, voc in x['lec']:
@@ -212,7 +211,7 @@ for x in mas:
         assert (x['m'] == 1) == (not voc) and all(G[cam[k][0]][cam[k][1]] in MATRES for k in voc)
         assert ''.join(G[r][c] for k, (r, c) in enumerate(cam) if k not in voc) in vs, x['r']
 
-SALIDA = os.path.join(AQUI, 'raices_noventa.js' if NOVENTA else 'raices.js')
+SALIDA = os.path.join(AQUI, 'raices_noventa.js')
 with open(SALIDA, 'w', encoding='utf-8') as f:
     f.write('const RAICES = ' + json.dumps({'lado': L, 'tablilla': G, 'raices': raices, 'mas': mas, 'total': len(R),
                                             'testigo': testigo, 'testigo_maneras': testigo_maneras,

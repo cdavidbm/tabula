@@ -56,11 +56,11 @@ if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // con solo sus Nombres
   }
 }
 const N = TABULA.lado, nombres = CAPA_RAICES ? [] : TABULA.nombres;
-// la orla: una sucesión por lado (las solares y las lunares; una basmala por lado, si una tablilla la trajera)
-const LADOS = TABULA.orla || (TABULA.basmala.length ? Array(4).fill(TABULA.basmala) : null);
-const B = LADOS ? 44 : 14;  // la franja de la orla
+// la orla: una sucesión de letras por lado (las solares arriba y abajo, las lunares a los lados)
+const LADOS = TABULA.orla;
+const B = 44;  // la franja de la orla
 const NF = TABULA.tablilla.length, NC = TABULA.tablilla[0].length;  // filas y columnas: la Gran Tabla no es cuadrada
-// de fuera adentro: la franja de los números de fila y columna (NB), la orla, la franja de la basmala (B) y un respiro (G)
+// de fuera adentro: la franja de los números de fila y columna (NB), la franja de la orla (B) y un respiro (G)
 const T = 44, NB = 28, G = 12, X0 = NB + B + G, FIN = X0 + NC * T, ANCHO = FIN + X0, ALTO = X0 + NF * T + X0;
 const PIEZAS = [{r: 0, c: 0, lado: N}];   // la tablilla entera (la Gran Tabla, suprimida, tenía ocho)
 const pieza = ([r, c]) => PIEZAS.find(p => r >= p.r && r < p.r + p.lado && c >= p.c && c < p.c + p.lado);
@@ -114,15 +114,15 @@ for (const p of PIEZAS) marco(p, 'borde');
 
 // la orla, en una sola vuelta: arriba de derecha a izquierda, baja por la izquierda, abajo de izquierda a derecha y sube
 // por la derecha; una letra por columna o por fila
-const basmala = el('g', {class: 'basmala'}, svg), ext = NB + B / 2 + 8;
-(LADOS || []).forEach((lado, s) => lado.forEach((l, i, todas) => {
+const orla = el('g', {class: 'orla-letras'}, svg), ext = NB + B / 2 + 8;
+LADOS.forEach((lado, s) => lado.forEach((l, i, todas) => {
   const k = (i + .5) / todas.length;
   const [x, y] = [[X0 + (1 - k) * NC * T, ext], [ext, X0 + k * NF * T], [X0 + k * NC * T, ALTO - ext], [ANCHO - ext, X0 + (1 - k) * NF * T]][s];
-  el('text', {x, y}, basmala, l);
+  el('text', {x, y}, orla, l);
 }));
 const numeros = el('g', {class: 'numeros'}, svg);
 for (let i = 0; i < N; i++) {
-  // fuera de la orla y de la basmala, en el margen, como las coordenadas de un mapa
+  // fuera de la orla, en el margen, como las coordenadas de un mapa
   el('text', {x: NB / 2 + 2, y: X0 + i * T + T / 2, class: 'nfila'}, numeros, i + 1);
   el('text', {x: X0 + (N - 1 - i) * T + T / 2, y: NB / 2 + 2}, numeros, i + 1);
 }
@@ -202,28 +202,8 @@ for (const k of [ID])
 // una lectura de esta tablilla se abre en la ficha; una de la otra, allí
 const aLectura = (ref, texto, [k, l] = ref || []) => !ref ? texto : k === ID ? `<button type="button" class="enlace" data-lectura="${l}">${texto}</button>`
   : `<a class="enlace" href="?t=${k}&l=${l}">${texto}</a>`;
-// el significado de un Nombre y lo que aporta a su planeta y a cada una de sus cartas
-const vinculo = (x, k, titulo, rol) => `<p class="rel">${aLectura(lecturaDe[k], titulo)}` +
-  `${rol ? ` <span class="nota">(${rol})</span>` : ''}${x.rel?.[k] ? `. ${x.rel[k]}` : ''}</p>`;
-// las letras del Nombre con su elemento en Ibn ʿArabī (capítulo 2) y la línea que da el del Nombre (generar.py, datos_letras)
-function lasLetras(x) {
-  if (!x.letras_txt) return '';
-  return `<h3>Las letras</h3><p class="elems" lang="ar" dir="rtl">` +
-    x.elementos.map(([l, e]) => `<span class="elem"><b>${l}</b><small lang="es" dir="ltr">${e}</small></span>`).join('') + '</p>' +
-    `<p class="datos">${x.letras_datos}</p><div class="significado">${x.letras_txt}</div>`;
-}
-const sentido = x => (x.significado ? `<div class="significado">${x.significado}</div>` : '') + lasLetras(x) +
-  (x.planeta ? `<h3>En el cielo</h3>` + vinculo(x, x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
-  (x.cielo_prop?.length ? x.cielo_prop.map(([k, sim, t]) => `<h3>${sim ? 'En el cielo' : 'En los arcanos'} <small>(propuesta)</small></h3>` +
-    `<p class="rel"><b>${sim ? sim + ' ' : ''}${k}</b>. ${t}</p>`).join('') : '') +
-  (x.cartas.length ? `<h3>En los arcanos</h3>` +
-    x.cartas.map(([num, carta, rol]) => vinculo(x, num, `${num} · ${carta}`, rol)).join('') : '') +
-  (x.awrad?.length ? `<h3>En los <i>Awrād</i> de Ibn ʿArabī</h3><p class="rel">` +
-    x.awrad.map(([k, t]) => aLectura(lecturaDe[k], t)).join(' · ') + '</p>' : '') +
-  (x.jawshan?.length || x.jawshan_raiz?.length ? `<h3>En el <i>Ŷawšan al-kabīr</i></h3>` +
-    (x.jawshan?.length ? `<p class="rel">` + x.jawshan.map(([k, t]) => aLectura(lecturaDe[k], t)).join(' · ') + '</p>' : '') +
-    (x.jawshan_raiz?.length ? `<p class="rel">De su raíz: ${x.jawshan_raiz.join(' · ')}</p>` : '') : '') +
-  (x.futuhat?.length ? `<h3>En las <i>Futūḥāt</i>, capítulo 558</h3><p class="rel">${x.futuhat.join(' · ')}</p>` : '');
+// la ficha de un Nombre: ficha.js, la misma del libro web; lo que tiene lectura propia, con el botón que la abre
+const sentido = x => fichaNombre(x, {enlace: (k, t) => aLectura(lecturaDe[k], t)});
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${porN[n].num ?? n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
@@ -541,13 +521,6 @@ document.addEventListener('click', e => {
   if (b) fijar(seleccion(b));
 });
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && estado.fijo) fijar(estado.fijo); });
-// una orla de basmala (si una tablilla la trae) abre su lectura: lo que da su número, 786
-const basmalaLectura = (TABULA.lecturas || []).findIndex(x => x.titulo === TABULA.basmala_lectura);
-if (basmalaLectura >= 0 && !CAPA_RAICES) {
-  basmala.classList.add('clicable');
-  el('title', {}, basmala, 'La basmala: lo que da su número, 786');
-  basmala.addEventListener('click', () => fijar(seleccion({dataset: {lectura: `${basmalaLectura}.0`}})));
-}
 ponerFiltros();
 ponerLista();
 

@@ -5,174 +5,6 @@
      capítulo 2, §9; las raíces compartidas, su sentido del sitio de estudio del Corán. Se escribieron el 2026-12-16
      (investigacion/lecturas_particulares/). -->
 
-## Los encuentros · 7·4 · م
-
-En esta م unos Nombres acaban y otros empiezan. Acaban *al-Ḥakīm* y *al-Ḥalīm*: la sabiduría que da a cada cosa su derecho y la indulgencia que aplaza el castigo. Empiezan *al-Maŷīd*, *al-Muḥīṭ*, *al-Muḥyī* y *al-Muŷīb*: la gloria que desborda, el que abarca, el que da la vida y el que responde. *Al-Ḥamīd* pasa por el medio con su segunda letra. Se puede leer la casilla como el paso de lo que Dios tiene en sí, la sabiduría y la paciencia, a lo que sale hacia la criatura. Aquí termina también una de las dos lecturas de *bism*, la que empieza en la ب de la 5·4.
-
-## Los encuentros · 12·11 · ن
-
-Todos acaban en esta ن menos *al-Mugnī*, que la lleva en medio. Cuatro son Nombres del don: *al-Mannān* da sin que se le pida, *al-Ḥannān* se compadece, *al-Mugnī* comunica a las criaturas la riqueza del Rico y *al-Muḥsin* hace el bien. Con ellos terminan *al-Matīn*, la firmeza que no vacila, y *al-Bāṭin*, lo oculto. El don, en esta ن, se apoya en algo firme y viene de lo que no se ve. En la respuesta del Profeta a Gabriel, la beneficencia es adorar a Dios como si se le viera: el Benevolente y el Oculto acaban en la misma letra.
-
-## Los encuentros · 6·4 · ي
-
-Es la casilla de la petición respondida. *Al-Muŷīb* responde a quien lo invoca. *Al-Ḥayiyy*, según el hadiz de Salmān, siente pudor de devolver vacías las manos que el siervo alza hacia Él. *Al-Sajī* da en la medida de lo que necesita aquel a quien da, y su dádiva responde siempre a una petición, de palabra o de estado. En la presencia de *al-Ḥasīb*, a quien se encomienda a Dios, Él le basta. *Al-Ḥayiyy* y *al-Muḥyī* son de la raíz de la vida. *Al-Muḥyī*, *al-Muḥīṭ* y *al-Muŷīb* llegan aquí desde la م de la 7·4, la casilla de debajo.
-
-## Los encuentros · 9·17 · ق
-
-La ق es la primera letra de la cercanía (*qurb*) y del poder (*qudra*), y aquí se juntan las dos. *Al-Qadīr* empieza en esta casilla, la que señala su valor, sobre la ق que habían puesto antes *al-Qarīb* y *al-Raqīb*. En la presencia de la cercanía, Ibn ʿArabī distingue a *al-Qarīb*, que desciende hasta el cielo más bajo, de *al-Aqrab*, que está con nosotros dondequiera que estemos; *al-Raqīb* vela desde esa cercanía. *Al-Ṣādiq* termina aquí. La cercanía, en esta casilla, tiene poder y dice verdad.
-
-## Los encuentros · 8·17 · ر
-
-Los tres Nombres de la cercanía pasan también por esta ر, vecina de la ق de la 9·17, y aquí terminan *al-Muṣawwir* y *al-Nāṣir*. *Al-Raqīb* empieza en ella. La forma es lo que acerca: en la presencia de la cercanía, el hombre, creado según la forma de Dios, está en el extremo de la proximidad por la forma, y en el de la lejanía por su humildad y su indigencia. *Al-Muṣawwir* da esa forma; *al-Nāṣir* auxilia, y en las *Futūḥāt* es el mismo *al-Walī*, el Amigo. Aquí la cercanía se hace forma y ayuda.
-
-## Los encuentros · 16·14 · ف
-
-*Al-Laṭīf* acaba en esta ف y *al-Fāliq*, el último Nombre que se traza, empieza en ella. Lo sutil obra dentro, por vías que no se ven: en las *Futūḥāt*, la sutileza solo gobierna donde hay creación. *Al-Fāliq* hiende el grano y el hueso del dátil por la planta que llevan dentro. En esta letra termina lo que crece oculto y empieza lo que lo abre. La puso *al-Ḥāfiẓ*, que preserva, y pasan por ella *al-Kāfī* y *al-Kafīl*, que proveen: la semilla está guardada y provista antes de abrirse.
-
-## Los encuentros · 4·14 · ر
-
-Cuatro de los cinco acaban en esta ر, y los cinco hablan del rango del hombre ante Dios. *Al-Mukarrim* ennobleció a los hijos de Adán, creados a imagen de Dios. Ibn ʿArabī lee *al-Ḍārr* por las coesposas (*ḍarratān*): nadie disputó a Dios su rango más que aquel a quien hizo existir sobre su forma. *Al-Mutakabbir* guarda la altivez, que solo le pertenece a Él, y *al-Witr* es el impar, que no se empareja con nada. Entre la nobleza dada y el rango que no se comparte está *al-Gafūr*, que cubre.
-
-## Los encuentros · 8·12 · ب
-
-Aquí termina el paso de *al-Rabb*, que baja desde la ر de la 7·11, y desde aquí sube *al-Barr* por el mismo paso. Al-Tilimsānī deriva *rabb* de una palabra que significa poner en buen estado, la de la crianza (*tarbiya*), y tres de los Nombres de la casilla son maneras de hacerlo. *Al-Ŷabbār* recompone lo quebrado, como se compone un hueso. *Al-Bāʿiṯ*, que empieza también aquí, quita el dique para que el agua corra y revive los corazones muertos. *Al-Mubīn* aclara lo que no estaba claro. El descenso del Señor llega a esta ب y encuentra en ella lo que cría.
-
-## Los encuentros · 16·9 · ي
-
-En esta ي terminan *al-Qāḍī* y *al-Qawiyy*, el juicio y la fuerza, y pasan *al-ʿAzīz*, *al-Qayyūm* y *al-Rašīd*. Aquí la fuerza viene con su medida. Para Meyer y sus coautores, *al-Qawiyy* es también la fuerza para no usar el poder. En las *Futūḥāt*, *al-ʿAzīz* es el límite que distingue cada cosa de las demás. En el *Kašf*, *al-Rašīd* hace lo que conviene, cuando conviene y como conviene. El juez que decide se apoya en *al-Qayyūm*, que se mantiene en pie mientras las cosas van y vienen.
-
-## Los encuentros · 11·9 · ن
-
-Esta ن reúne los Nombres de la protección. *Al-Muʾmin* y *al-Muhaymin* son de la misma raíz, la de dar seguridad, y terminan aquí; *al-Muhaymin* es además el testigo que custodia. *Al-Māniʿ* defiende, como la fortaleza que nadie toma. Junto a ellos pasan *al-Mannān*, que da sin que se le pida, y *al-Ḥannān*, que se compadece; los dos siguen hasta la otra ن, la de la 12·11. Meyer y sus coautores reúnen a varios de estos Nombres bajo la protección divina, y aquí la protección y el don comparten letra.
-
-## Los encuentros · 4·8 · م
-
-Es una casilla del saber y la cuenta. *Al-ʿAlīm* termina en ella, y por esta م acaba también una de las lecturas de *qalam*, el cálamo, que escribe con las letras del que sabe. *Al-Muḥṣī* empieza aquí, en la casilla que señala su valor: en las *Futūḥāt*, su estación es la del escriba de la Presencia divina, y ese escriba es el registro claro. En la misma casilla están la muerte, con *al-Mumīt*, la belleza, con *al-Ŷamīl*, y el extravío, con *al-Muḍill*, que empieza aquí también por su valor. El registro lo guarda todo, también la muerte y el extravío.
-
-## Los encuentros · 7·5 · ح
-
-Tres Nombres de la forma *faʿīl* salen de esta ح: *al-Ḥalīm*, que empieza en la casilla que señala su valor, y *al-Ḥakīm* y *al-Ḥasīb*, que saltan hasta ella. Son tres maneras de tratar la falta. *Al-Ḥasīb* la asienta en la cuenta, como en un libro, sin que nada se pierda. *Al-Ḥakīm* da a cada cosa su derecho, como el médico que devuelve la proporción. *Al-Ḥalīm* aplaza el castigo sin desatender al siervo. *Al-Muḥīṭ* y *al-Muḥyī* pasan por aquí entre la م de la 7·4 y la ي de la 6·4: la cuenta queda dentro de lo que abarca y da vida.
-
-## Los encuentros · 6·3 · ي
-
-*Al-Ḥamīd* y *al-Maŷīd*, la alabanza y la gloria, comparten esta ي, igual que la م de la 7·4 y la د de la 7·2. Aquí se les juntan tres Nombres de lo que se alaba: la vida, con *al-Muḥyī*, que termina en ella; el pudor, con *al-Ḥayiyy*, de la misma raíz que la vida; y lo bueno, con *al-Ṭayyib*, que es también lo puro y lo grato al gusto. En la presencia de *al-Ḥamīd*, todo elogio vuelve a Dios, porque Él hizo existir las cualidades que se alaban en la criatura. La alabanza está aquí rodeada de lo que la merece.
-
-## Los encuentros · 7·2 · د
-
-Los cinco terminan en esta د, y casi todos riman de dos en dos. *Al-Ḥamīd* y *al-Maŷīd* van juntos al final de la aleya 11:73. *Al-Māŷid* y *al-Wāŷid* tienen la misma forma, y *al-Māŷid* comparte raíz con *al-Maŷīd*: la eminencia sin especificar y la misma eminencia vista en detalle. Entre las dos parejas acaba *al-Aḥad*, el Único, el uno sin segundo. Sulamī lee la د como la letra de la permanencia (*dawām*), sin principio ni fin. La gloria, la alabanza y el hallazgo acaban donde acaba el Único.
-
-## Los encuentros · 9·18 · ا
-
-*Al-Aqrab* empieza en esta alif, y los otros tres la llevan en segundo lugar, en la forma *fāʿil*. Los cuatro dicen la ayuda que llega de cerca. *Al-Nāṣir* auxilia; *al-Rāfiʿ* eleva a los seres por las estaciones espirituales y los acerca a Dios; *al-Ṣādiq* dice verdad, y nadie es más veraz que Dios en su palabra. *Al-Aqrab* está con nosotros dondequiera que estemos, más cerca que la vena yugular, y desde esa cercanía auxilia, eleva y cumple lo que dice.
-
-## Los encuentros · 15·17 · ر
-
-*Al-Rāziq* y *al-Razzāq*, la forma simple y la intensiva del que provee, valen lo mismo y empiezan los dos en esta ر, la casilla que señala su valor. *Al-Raḥmān* salta diez posiciones y empieza también aquí. Al-Tilimsānī pone el sustento bajo *al-Raḥmān*: proveer es una manera de su misericordia. En la misma ر termina *al-Qahhār*, cuyo fuego es para Meyer y sus coautores el amor que abrasa el corazón. Donde acaba la fuerza que vence empiezan la misericordia y el sustento.
-
-## Los encuentros · 7·15 · ي
-
-En esta ي lo grande llega a lo pequeño. *Al-Ḏāriʾ*, que termina aquí, multiplica a las criaturas sobre la tierra. *Al-Ḥafīẓ* guarda cuanto hay en los cielos y en la tierra, hasta la partícula más diminuta. *Al-Raḥīm*, para Meyer y sus coautores, se manifiesta en un número ilimitado de cosas finitas y alcanza a todos los seres sin excepción. Con ellos pasa *al-ʿAẓīm*, la magnificencia que se hace sentir hasta en los huesos. El Magnífico llega a cada una de las criaturas que el Multiplicador hace crecer en número.
-
-## Los encuentros · 17·14 · ا
-
-Entre esta alif y la ف de la 16·14 hay un paso que tres Nombres dan: *al-Ḥāfiẓ* y *al-Kāfī* suben de la alif a la ف, y *al-Fāliq* baja de la ف a la alif. El que preserva y el que basta van en un sentido; el que hiende, en el otro. Guardar y abrir se cruzan en el mismo paso. Por la alif pasa también *Mālik al-Mulk*, con el artículo de su segunda palabra: las dos cosas ocurren dentro del reino, cuyas cosas, para Meyer y sus coautores, van y vienen sin salir nunca de las manos de Dios.
-
-## Los encuentros · 8·14 · ر
-
-*Al-Raḥīm* empieza en esta ر, la casilla que señala su valor, y en ella terminan *al-Nūr* y *al-Ŷabbār*. La Luz llega aquí subiendo, por la única recta vertical que sube en la tablilla, y aquí empieza la misericordia. Para al-Tilimsānī, *al-Ŷabbār* es un Nombre de misericordia cuando *ŷabr* se entiende como recomponer lo quebrado. *Al-Ḏāriʾ*, que multiplica a las criaturas, comparte con *al-Raḥīm* esta casilla y la ي de la 7·15. La luz y la reparación desembocan aquí en la misericordia.
-
-## Los encuentros · 17·13 · ي
-
-Aquí terminan *al-Mutaʿālī*, que puso esta ي, y *al-Kāfī*. El Sublime está más alto que lo más alto: en el *Kašf*, cuando se le atribuye una incomparabilidad verdadera, se eleva por encima de ella. El Suficiente basta a la creación entera, que, según al-Tilimsānī, lo proclama con su estado, la alta y la baja, la parte y el todo. El que está por encima de todo y el que basta a todo terminan en la misma letra. *Al-Kafīl* y *al-Laṭīf* dan en sentidos contrarios el paso entre esta ي y la ف de la 16·14.
-
-## Los encuentros · 5·13 · م
-
-Se puede leer como una sucesión. *Al-Mumtaḥin* examina los corazones, como en la aleya de los que Dios probó para la piedad. *Al-ʿĀlim* conoce lo oculto. *Al-Mufḍil* favorece según la disposición de cada uno, porque los seres no están igualmente preparados. *Al-Mukarrim* ennoblece a los hijos de Adán. Dos empiezan en esta م, el que examina y el que favorece, y dos terminan, el que conoce y el que ennoblece: la prueba y el favor salen de la misma letra en que acaban el saber y la nobleza.
-
-## Los encuentros · 17·12 · ل
-
-*Mālik al-Mulk* y *al-Mutaʿālī* llegan juntos a esta ل desde la alif de la 17·11, por el mismo paso y en el mismo sentido. El Dueño del Reino sostiene todas las manifestaciones del universo; el Sublime, para Meyer y sus coautores, lleva al caminante de la inmanencia a la trascendencia. El reino y lo que está por encima de él andan aquí a la par. En la misma ل termina *al-Kafīl* y empieza *al-Laṭīf*: la garantía del sustento da paso a la sutileza que obra dentro de las cosas.
-
-## Los encuentros · 10·12 · ع
-
-La palabra *ʿayn* nombra el ojo y el manantial. En esta ع terminan *al-Samīʿ*, que sale del centro de la tablilla, y *al-Nāfiʿ*, cuya raíz es también lavar los ojos con agua: según Meyer y sus coautores, sana el ojo del corazón, y con *al-Samīʿ* el corazón se vuelve oído. *Al-Bāʿiṯ* quita el dique para que el agua corra, y *al-Musaʿʿir* fija el precio de los sustentos, que solo Dios conoce. Se juntan en ella el oído, el ojo limpio y el agua que corre, con la medida de lo que se da.
-
-## Los encuentros · 3·11 · ا
-
-*Al-Ājir*, el Último, empieza en esta alif, y los otros tres pasan por ella. Los cuatro hablan del regreso. *Al-Tawwāb* se vuelve hacia el que se arrepiente cada vez que este vuelve. *Al-Qābiḍ* recoge: en las *Futūḥāt*, recoge las limosnas de sus siervos y las hace crecer para ellos. *Al-Wāqī* protege por medio de las cosas, como la ropa guarda del calor. Todo vuelve al Último, que acoge lo que regresa, lo recoge y lo guarda en el trayecto. *Al-Tawwāb* y *al-Wāqī* se juntan también en la و de la 2·10.
-
-## Los encuentros · 17·10 · د
-
-Los cuatro se pueden leer como un camino. *Al-Muqtadir* pone a cada uno en un sendero concreto hacia Dios y le da firmeza para recorrerlo. *Al-Rašīd* lo encamina sin error. *Al-Muqaddim* hace avanzar las cosas en el tiempo, y una forma de su raíz es dar un paso al frente, un pie delante del otro. *Al-Ṣamad* es el apoyo en que se refugia todo el que necesita algo. *Al-Muqaddim* y *al-Muqtadir* comparten además tres casillas. *Al-Rašīd* y *al-Ṣamad* terminan en esta د: la guía y el apoyo, al final del camino.
-
-## Los encuentros · 11·10 · ا
-
-Entre esta alif y la ن de la 11·9 hay un paso que tres Nombres dan en sentidos contrarios: *al-Mannān* y *al-Ḥannān* van de la ن a la alif, y *al-Māniʿ* va de la alif a la ن. El que da sin que se le pida y el que se compadece van en un sentido; el que retiene, en el otro. Ibn ʿArabī pone la denegación del lado del que recibe, porque la liberalidad divina es absoluta. Con ellos pasa *al-Gāfir*, que cubre la falta; de los perdonados, su siervo es el menos velado. El don y la defensa comparten un paso, y el perdón pasa a su lado.
-
-## Los encuentros · 2·10 · و
-
-Tres de estos Nombres hablan de volver. *Al-Tawwāb* se vuelve hacia el que vuelve a Él. Una variante de la raíz de *al-Quddūs*, según Meyer y sus coautores, significa volver a casa, a la propia aldea. La de *al-Muʾajjir* significa dar un paso atrás hacia la fuente de todo ser, y en su nombre esta و es el soporte de la hamza. *Al-Wāqī*, que empieza aquí, protege al que hace el camino. Es la letra de la vuelta: a Dios, a casa y al origen, con el Defensor al lado.
-
-## Los encuentros · 4·9 · ي
-
-Esta ي y la م de al lado, la 4·8, forman un paso que tres Nombres comparten: *al-Mumīt* y *al-Ŷamīl* van de la م a la ي, y *al-ʿAlīm*, de la ي a la م. La muerte y la belleza dan el mismo paso, en el mismo sentido. Para Meyer y sus coautores, cada muerte que Dios envía acerca al amante al Amado; y Dios es bello y ama la belleza. El saber recorre el paso al revés. *Al-Wāqī* termina aquí. Se puede leer la casilla como el paso de la muerte hacia la belleza, sabido por el que Sabe y guardado por el Defensor.
-
-## Los encuentros · 12·8 · ي
-
-Aquí terminan *al-Mubtalī* y *al-Mubdiʾ*, cuya hamza escribe esta ي. *Al-Mubdiʾ* y *al-Muʿīd*, el comienzo y la vuelta, son la única pareja de contrarios que se toca en la tablilla, y se tocan aquí y en la د de la 13·7, que recorren en sentidos contrarios. *Al-Badīʿ* origina lo que no tiene precedente. Entre el comienzo y la vuelta está *al-Mubtalī*: para al-Tilimsānī, la prueba es que la existencia manifieste lo que manifiesta para que se distingan las manifestaciones más perfectas. Lo creado empieza, se prueba y vuelve, y las tres cosas pasan por esta ي.
-
-## Los encuentros · 11·8 · ع
-
-*Al-ʿAllām* empieza en esta ع, la casilla que señala su valor, y *al-Badīʿ* y *al-Māniʿ* terminan en ella. Los cuatro tocan lo que cada cosa tiene de propio. En las *Futūḥāt*, la originación de *al-Badīʿ* es el aspecto particular por el que una cosa se distingue de las demás. Por *al-ʿAllām*, todo existente tiene un rostro particular hacia quien lo hizo existir. *Al-Muʿīd* vuelve a hacer existir semejantes, sin devolver lo que se fue, y *al-Māniʿ*, en el *Kašf*, retiene a los posibles en su estado. Lo propio de cada cosa queda sabido, guardado y sin repetirse.
-
-## Los encuentros · 10·8 · م
-
-Tres Nombres salen de esta م: *al-Muʾmin*, *al-Mannān* y *al-Muʿīd*; *al-Muhaymin* pasa por ella con su penúltima letra. *Al-Muʾmin*, *al-Muhaymin* y *al-Mannān*, la seguridad, la custodia y el don, comparten también la ن de la 11·9. *Al-Muʿīd* toma otro camino, por la ع de la 11·8. Para Meyer y sus coautores, *al-Muʾmin* da una confianza libre de temor, y *al-Muʿīd*, que acoge a todos en su retorno a la fuente, ayuda a vencer el miedo a la muerte. La seguridad y el regreso salen de la misma letra.
-
-## Los encuentros · 13·7 · د
-
-Aquí acaba *al-Muʿīd*, en la د por la que *al-Mubdiʾ* pasa hacia la ي de la 12·8: los dos recorren el mismo paso en sentidos contrarios, como la ida y la vuelta de un camino. *Al-Badīʿ* pasa también, con su segunda letra. Con ellos está *al-ʿAdl*. En las *Futūḥāt*, la justicia es la inclinación, y desde esa presencia creó Dios el mundo: se inclinó desde la necesidad hacia la posibilidad, e inclinó a los posibles hacia la existencia. La justicia está en el punto donde se cruzan el comienzo, la originación y la vuelta.
-
-## Los encuentros · 17·6 · م
-
-Tres Nombres empiezan en esta م, *al-Malik*, *al-Mawlā* y *al-Muzakkī*, sobre la letra que había puesto *al-Ŷāmiʿ*. Son el rey y los suyos. El Rey sostiene en sus manos todo lo que hay; el Patrono es auxiliador, vecino y señor de quien lo invoca; el Purificador purifica a quien quiere; el que Reúne congrega las partes en un todo. *Al-Mawlā* y *al-Ŷāmiʿ* tienen además el mismo sello. En las *Futūḥāt*, el nombre propio de David como Polo es ʿAbd al-Malik, y el de Muḥammad, ʿAbd al-Ŷāmiʿ (*Fut.* II 571): los dos se juntan en esta م.
-
-## Los encuentros · 12·6 · ب
-
-Es una casilla del comienzo. Empiezan aquí *al-Badīʿ*, que da existencia a lo que no tiene precedente, y *al-Bāsiṭ*, que es la única fuente de la expansión. *Al-Mubdiʾ*, que hace que algo empiece por primera vez, pasa con su segunda letra. Con ellos está *al-Mubtalī*: lo que empieza y se expande se pone a prueba. La ب es también la primera letra del Corán, la de la basmala. *Al-Badīʿ*, *al-Mubdiʾ* y *al-Mubtalī* vuelven a juntarse en la ي de la 12·8, donde se les une *al-Muʿīd*.
-
-## Los encuentros · 15·5 · ل
-
-La ل de esta casilla es la última de *ŷalāl*, la majestad, en *Ḏū l-Ŷalāl wa-l-Ikrām*, y en ella está también el artículo de *Ḏū l-Ṭawl*, el Poseedor de la Gracia, que la puso. Por la misma letra pasan *al-Walī* y *al-Mawlā*, de la raíz *w-l-y*, la de la cercanía: el amigo más cercano y el patrono, que para al-Tilimsānī es auxiliador, vecino y señor. La majestad y la intimidad comparten aquí una letra, y el que posee la gracia es el que está al lado.
-
-## Los encuentros · 8·5 · ي
-
-*Al-Ḥakīm* y *al-Ḥalīm* comparten tres de sus cuatro casillas: empiezan en la ح de la 7·5, pasan por esta ي y terminan en la م de la 7·4. Aquí se les juntan dos Nombres de quien lleva los asuntos de otro: *al-Wakīl*, en quien se confía todo, y *al-Wālī*, que termina en esta casilla y atiende los asuntos sin interrupción. En las *Futūḥāt*, el que juzga por la pasión deja de ser gobernador. Los cuatro componen el buen gobierno: confiar, gobernar, ordenar con sabiduría y esperar con indulgencia.
-
-## Los encuentros · 4·5 · ي
-
-Tres Nombres terminan en esta ي, *al-ʿAlī*, *al-Muḥṣī* y *al-Muʿṭī*, y *al-Jabīr* pasa por ella. Es la altura que ve lo pequeño. Para Meyer y sus coautores, el Altísimo es como el sol, que debe llegar a su cenit para iluminarlo todo; *al-Jabīr* penetra en los parajes más secretos de la tierra; *al-Muḥṣī* conoce cada cabello de la cabeza. *Al-Muʿṭī* acaba en la misma letra: para ellos, el don de Dios está detrás de todos los acontecimientos, y lo que se ve y se cuenta es también lo que se da.
-
-## Los encuentros · 5·4 · ب
-
-Aquí terminan *al-Ḥasīb*, *al-Muŷīb* y *al-Ṭayyib*, y empieza una de las dos lecturas de *bism* de la tablilla, que baja hasta la م de la 7·4. La casilla junta la cuenta y la respuesta. *Al-Ḥasīb* asienta cada cosa en su libro, y *al-Jabīr* conoce lo íntimo por la prueba. *Al-Ṭayyib* separa lo bueno de lo malo, y un hadiz dice que Dios es bueno y solo acepta lo bueno. *Al-Muŷīb* responde a cada petición en la medida de su autenticidad. Lo que se pide se cuenta, se prueba, se separa y se responde.
-
-## Los encuentros · 11·2 · ل
-
-Tres de los cuatro son Nombres del rigor: el apresamiento doloroso, la humillación y la cuenta rápida. El cuarto es *al-Jāliq*, que puso esta ل antes que ellos. En las *Futūḥāt*, Dios creó la creación desde la presencia de *al-Muḏill*, que termina aquí, y Adán obtuvo el rango de la nobleza por la postración ante él. Al-Tilimsānī lee *al-Sarīʿ al-Ḥisāb* por la cuenta que sale de los siervos mismos. La creación se ve aquí desde su cuenta: el que crea es el que pide cuentas, y la humillación está en el principio.
-
-## Los encuentros · Los que más tocan
-
-Los dos Nombres que más tocan son Nombres de una relación de ida y vuelta. En la forma de *al-Ḥamīd*, Ibn ʿArabī lee los dos sentidos: «es el que alaba y el alabado» (*Fut.* IV 286). *Al-Muŷīb* responde a quien lo llama, y su presencia se llama también de la pasividad, porque el que la tiene «permanece siempre pasivo» (*Fut.* IV 255); para Ibn ʿArabī no hay cercanía mayor que la de esa relación. La alabanza y la respuesta son lo que más se cruza en la tablilla, y los dos se encuentran en la 7·4, la casilla de los siete Nombres.
-
-## Los encuentros · Los solitarios
-
-En una figura hecha de cruces, estos tres no se apoyan en ningún otro Nombre, y cada uno se puede leer por su sentido. *Al-Ḥaqq* es lo verdadero, que no necesita apoyo; su sello es un solo paso recto, el más corto posible, y no se parece a ningún otro. *Al-Mursil* envía, y el que manda el mensaje no va con él. *Al-Rafīq* es, para Ibn ʿArabī, «hermano de *al-Ṣāḥib* en la significación» (*Fut.* IV 277), y su sello es el mismo que el de *al-Qarīb*: acompañar es estar cerca sin tocar.
-
-## Los encuentros · Los que caben sin ocupar sitio
-
-Estos Nombres se escriben enteros con letras que ya estaban: se leen en la tablilla sin añadirle una casilla. Entre ellos está *Allāh*, cuyas cuatro letras son todas de *al-Ilāh al-Wāḥid*, y *al-Fāliq*, el último que se traza, que abre lo que ya hay. Están también *al-Awwal*, el Primero, y *al-Ājir*, el Último; *al-Bāṭin*, el Oculto, y *al-Laṭīf*, el Sutil; *al-Ẓāhir*, el Manifiesto, no está. Son una presencia sin lugar propio, escrita en las letras de los demás.
-
 ## Las parejas · al-Raḥmān · al-Raḥīm
 
 *Al-Raḥmān*, el Omnicompasivo, es la misericordia general, la que da la existencia y comprende todas las cosas; *al-Raḥīm*, el Misericordioso, la misericordia ceñida, la que se queda con quien la recibe y lo acompaña. Para al-Tilimsānī, la forma de *al-Raḥīm* intensifica: el primero nombra la perfección de la misericordia, y el segundo, su perfección superlativa. Ibn ʿArabī los lee como un solo Nombre compuesto, porque la misericordia de Dios con sus siervos es de dos clases: la de pura gracia, que hizo manifestarse el mundo y lo sustenta entero, y la obligatoria, que tiene un objeto propio (*Fut.* IV 200).
@@ -213,105 +45,17 @@ Estos Nombres se escriben enteros con letras que ya estaban: se leen en la tabli
 
 *Al-Muntaqim*, el que Restablece, es para Meyer et al. el principio de reciprocidad, que devuelve a cada uno lo que arrojó al mundo; *al-ʿAfuww*, el que Borra, perdona sin dejar rastro, como el viento que borra las huellas en la arena. Los dos buscan el equilibrio: el primero, desde lo más bajo, los instintos; el segundo, desde lo más alto, las heridas del corazón. Los reúne *al-ʿAdl*, el Justo, que los pone en los dos platillos de una balanza (Meyer et al., 2011, cap. 7). Sus valores suman 786, el de la basmala: 630 el que Restablece y 156 el que Borra.
 
-## Las parejas · al-Māniʿ · al-Muʿṭī
-
-*Al-Muʿṭī*, el que Concede, es para Meyer et al. la causa de todas las causas, el don que está detrás de todo lo que ocurre; *al-Māniʿ*, el Defensor, la protección que hace inexpugnable una fortaleza. Recitados juntos dan «una suerte de estabilización entre la fortificación y la apertura» (Meyer et al., 2011, n.º 89). Ibn ʿArabī les da una sola presencia, la del don y la denegación, y pone la denegación del lado de quien recibe: «Sabe que la presencia de la denegación eres tú, pues la liberalidad divina es absoluta» (*Fut.* IV 310). Dios retiene la lluvia para que el siervo la pida, y ese retener es también un don.
-
 ## Las parejas · al-Ḍārr · al-Nāfiʿ
 
 *Al-Ḍārr*, el que Daña, es para Meyer et al. la fuente de lo que percibimos como perjuicio, la ceguera que no sabe sacar provecho de los dones; *al-Nāfiʿ*, el que Beneficia, la fuente de lo provechoso, el agua que lava el ojo del corazón. Meyer et al. repasan las aleyas que nombran juntos el daño y el beneficio, y en todas aparece el Rey o el Dueño del Reino: por eso los reúnen *al-Malik*, el Rey, y *Mālik al-Mulk*, el Dueño del Reino. Para ellos, todas las cosas están en las manos de Dios (Meyer et al., 2011, cap. 7). Para al-Tilimsānī, todo daño es un beneficio, incluso la muerte, porque los cadáveres fertilizan la tierra.
-
-## Las parejas · al-Ŷalīl · al-Ŷamīl
-
-*Al-Ŷalīl*, el Majestuoso, es el poder que se manifiesta en todo; *al-Ŷamīl*, el Bello, la belleza que todo lo penetra. De sus raíces toman nombre las dos grandes clases de Nombres, los de la majestad (*ŷalāl*) y los de la belleza (*ŷamāl*), que en árabe difieren en una letra: جلال y جمال. Ibn ʿArabī hace de la majestad la presencia de los contrarios: «todo lo grande es *ŷalīl* y todo lo ínfimo es *ŷalīl*, pues pertenece a los términos opuestos» (*Fut.* IV 251). En la presencia de la belleza trae el hadiz «En verdad, Dios es bello y ama la belleza» (*Fut.* IV 269), y enseña que Dios creó el mundo según la forma de su belleza.
 
 ## Las parejas · Las cuatro esquinas del Trono
 
 Las dos parejas del versículo forman un cuarteto que Meyer et al., siguiendo a Ibn ʿArabī, llaman las cuatro esquinas del Trono, y piden invocar los cuatro juntos. Al contemplarlos, «cobras conciencia del punto inmóvil y eterno en el centro que no es primero ni último, no es manifiesto ni inmanifiesto, y carece de principio y de fin» (Meyer et al., 2011, n.º 75). Ibn ʿArabī cita, junto a esta aleya, la respuesta de al-Jarrāz a quien le preguntó cómo había conocido a Dios: «Por reunir Él los dos opuestos» (*Fut.* IV 251). En el capítulo 198 va más lejos: «el Exterior es la entidad del Interior, del Primero y del Último» (*Fut.* II 476).
 
-## Los mundos y las clases · La Inmensidad
-
-Ibn ʿArabī llama a este mundo el de la grandeza (*ʿaẓama*), al que Abū Ṭālib al-Makkī daba el nombre de *ŷabarūt* (*Fut.* I 58). Sus dos letras, la hāʾ y la hamza, salen de lo más hondo de la garganta. En el capítulo 178 «están junto al corazón, y son las primeras letras de la garganta, antes bien, letras del pecho» (*Fut.* II 352): con ellas empieza el suspiro. En el Aliento del capítulo 198 son las dos primeras: la hamza da el Cálamo y la hāʾ, la Tabla. En la tablilla, las siete casillas son de la hāʾ, la letra con que empieza *huwa*, «Él».
-
-## Los mundos y las clases · El Malakūt
-
-La ḥāʾ, la jāʾ, la ʿayn y la gayn, el resto de la garganta, son del *Malakūt*, el mundo superior. En el capítulo 2 salen de las mismas esferas: «Del movimiento de ochenta y ocho esferas existen solo el frío y la sequedad» (*Fut.* I 52), y de ellas, estas cuatro. Las hace girar la segunda esfera, en once mil años. En el Aliento del capítulo 198 dan, por su orden, la Naturaleza, la sustancia polvorienta, el Cuerpo universal y la Figura: lo que hay entre la Tabla y el Trono, la materia del mundo y su primera forma. En la tablilla, la ḥāʾ tiene 15 casillas, la ʿayn 13, la jāʾ 5 y la gayn 4.
-
-## Los mundos y las clases · El mundo intermedio
-
-Son las dieciocho letras en que interviene la lengua, de la qāf, en su raíz, a la ṯāʾ, en su punta. Ibn ʿArabī lo llama, con la mayoría de sus compañeros, «el mundo de la omnipotencia» (*Fut.* I 58), el *Ŷabarūt*, el de en medio; en el capítulo 464 dice de la lām que es de él «porque es del medio» (*Fut.* IV 90). En el Aliento del capítulo 198, estas dieciocho letras dan todo lo que va del Trono a los animales: el Escabel, las dos esferas, los siete cielos, los cuatro elementos y los tres reinos. En la tablilla ocupan más de la mitad de las casillas.
-
-## Los mundos y las clases · El Mulk
-
-La bāʾ, la mīm y la wāw salen de los labios, las últimas de la boca. Ibn ʿArabī las pone en «el mundo inferior, que es el mundo del reino visible y del testimonio» (*Fut.* I 58). En el Aliento del capítulo 198 cierran la serie: la bāʾ da los genios; la mīm, el hombre, y la wāw, la asignación de los rangos. En la tablilla, la mīm tiene 35 casillas, más que ninguna otra salvo la alif, y abre 43 de los 166 Nombres; la wāw tiene 18 y la bāʾ, 15.
-
-## Los mundos y las clases · La mezcla de lo sensible y lo intermedio
-
-Ibn ʿArabī da a la fāʾ un mundo para ella sola, «el mundo mezclado entre el mundo del testimonio y el intermedio» (*Fut.* I 58). Su articulación lo explica: su punto es «el interior del labio inferior y las puntas de los incisivos superiores» (*Fut.* I 74), el labio, que es del *Mulk*, contra los dientes, donde se articulan las letras del mundo intermedio. Cuando cuenta tres mundos, la fāʾ es de los labios, «el mundo del reino y lo manifiesto» (*Fut.* I 732). En el Aliento del capítulo 198 da los ángeles, con *al-Qawiyy*, el Fuerte.
-
-## Los mundos y las clases · Las débiles
-
-Son la alif y, cuando alargan una vocal, la wāw y la yāʾ. Ibn ʿArabī las pone en un mundo propio, el que se asemeja a lo que no está dentro de nosotros ni fuera (*Fut.* I 58). La tablilla no lleva vocales, y en ella una wāw o una yāʾ largas no se distinguen de las consonantes; por eso esta clase se queda con la alif, la letra con más casillas. Ibn ʿArabī la pone aparte de todas: «El alif no es una letra para quien ha olido algo de las realidades» (*Fut.* I 65).
-
-## Los mundos y las clases · Las catorce letras sueltas
-
-Son las que abren veintinueve suras, como *alif-lām-mīm*. Ibn ʿArabī las cuenta entre «Las selectas que están un grado por encima de las comunes» (*Fut.* I 58). En el capítulo 383 se las da a los catorce hombres que guardan el mundo, el Polo, los dos imanes, los cuatro pilares y los siete sustitutos: «Y tienen, de las letras del alfabeto, las letras de los comienzos de las suras» (*Fut.* III 519). En la tablilla ocupan dos tercios de las casillas, y las cinco letras con más casillas, la alif, la mīm, la yāʾ, la rāʾ y la lām, son de ellas.
-
-## Los mundos y las clases · Las seis comunes
-
-La ŷīm, la ḍād, la jāʾ, la ḏāl, la gayn y la šīn no abren ni cierran ninguna sura y no están en la basmala. Ibn ʿArabī les da el tramo del medio de la Vía: son «de medio del camino», «porque el Corán es el camino recto» (*Fut.* I 83). Las seis llevan punto. En el Aliento del capítulo 198 dan la Figura, el Cuerpo universal, la esfera sin astros, la de las mansiones, el segundo cielo y los animales. En la tablilla tienen una casilla de cada diez.
-
-## Los mundos y las clases · Con punto
-
-El nombre árabe del alfabeto, *ḥurūf al-muʿŷam*, dice que las letras llevan puntos, y en su raíz está también lo oscuro: «Se llaman así porque su sentido es oscuro (uʿǧimat) para quien las examina» (*Fut.* I 52). Ibn ʿArabī lee los puntos. La gayn es una ʿayn, «ojo» y «esencia», velada por un punto, y واجد, el que Encuentra, y واحد, el Uno, se distinguen por el punto de la ج. En la tablilla, la ʿayn está en trece casillas y la gayn, en cuatro. La šīn y la ṯāʾ llevan tres puntos; la tāʾ, la qāf y la yāʾ, dos.
-
-## Los mundos y las clases · Sin punto
-
-Son la alif, la ḥāʾ, la dāl, la rāʾ, la sīn, la ṣād, la ṭāʾ, la ʿayn, la kāf, la lām, la mīm, la hāʾ y la wāw. Once de ellas están entre las catorce letras sueltas que abren las suras; las otras tres de esas catorce, la yāʾ, la qāf y la nūn, tienen punto. De las cinco letras con más casillas, cuatro no lo tienen: la alif, la mīm, la rāʾ y la lām. Se puede leer así: la tablilla está escrita sobre todo con letras sin velo, las mismas que abren las suras.
-
-## Las letras en las Futūḥāt · Siete esferas · la Presencia divina
-
-Ibn ʿArabī da tres letras a la Presencia divina por tres realidades suyas: «la esencia, el atributo y el vínculo entre la esencia y el atributo» (*Fut.* I 53). La zāy y la lām son cálidas y secas, y la alif tiene las cuatro naturalezas. En la principal, la alif tiene 40 casillas, la lām 24 y la zāy 4: por letra, ningún rango tiene más sitio. *Azal* se lee en la tablilla de casilla en casilla cuatro veces, y las cuatro pasan por la ز de la 18·5, en el camino de *al-Muzakkī*, el Purificador: es la única ز que tiene a su lado una alif y una lām.
-
-## Las letras en las Futūḥāt · Ocho esferas · el hombre
-
-El hombre tiene, como la Presencia divina, tres letras: «por estar hecho según la forma, le correspondieron tres, como a Él» (*Fut.* I 53); se distingue de ella por la materia de sus letras. La nūn escrita es medio círculo; si la alif imaginada que es su diámetro se levanta, aparecen la lām y la zāy, y así «la nūn, considerada de este modo, te da la eternidad sin comienzo del hombre» (*Fut.* I 53). En la ṣād y la ḍād es más completa, «porque en ellas el círculo está completo» (*Fut.* I 54). En la tablilla, las tres suman 19 casillas, el rango con menos.
-
-## Las letras en las Futūḥāt · Nueve esferas · los genios
-
-Los genios, que son de fuego, tienen cuatro letras. Ibn ʿArabī lo explica por las cuatro direcciones por las que Iblīs promete venir a los hombres, «por delante y por detrás, por su derecha y por su izquierda» (Corán 7:17; *Fut.* I 53): «Sus realidades se agotaron, y no les quedó una quinta con la que buscar un grado mayor» (*Fut.* I 53). Son dos parejas de la misma figura, que distingue el punto: ع y غ, س y ش. En la tablilla, la ʿayn tiene 13 casillas, la sīn 11, la šīn 8 y la gayn 4.
-
-## Las letras en las Futūḥāt · Diez esferas · los ángeles
-
-A los ángeles les quedan las dieciocho letras restantes. Ibn ʿArabī saca el número de multiplicar los tres grados del testimonio por los seis que reúnen la Presencia divina y la humana: «el resultado es dieciocho, que es la existencia del ángel» (*Fut.* I 54). El ángel está entre las dos: de las nueve esferas del Verdadero salen hilos sutiles hacia las nueve del hombre, y vuelven, y «el ángel es esa reunión y surge allí» (*Fut.* I 54). En la tablilla, estas letras ocupan dos casillas de cada tres. Una de ellas, la fāʾ, da los ángeles en el Aliento del capítulo 198.
-
 ## Las letras en las Futūḥāt · Los Nombres de la alif
 
 La estación de la alif es la de la reunión, y entre sus Nombres está *al-Ŷāmiʿ*, el que Reúne. Ibn ʿArabī le da *Allāh* y la subsistencia por sí, y reparte los demás en Nombres de los actos, de *al-Mubdiʾ*, el que Inicia, a *al-Nāfiʿ*, el que Beneficia, y Nombres de la esencia, de *al-Rabb* a *al-Ḥaqq*. «De los grados le corresponden todos» (*Fut.* I 65). Dieciocho de los treinta llevan una alif entre sus letras, y dieciséis la llevan por su forma, la del que hace (*fāʿil* o *faʿʿāl*), como *al-Jāliq*, *al-Bāsiṭ* o *al-Wahhāb*.
-
-## Las letras en las Futūḥāt · Los Nombres de la hamza
-
-La hamza «corta a veces y une» (*Fut.* I 65): es el golpe de la garganta que detiene el aliento. Ibn ʿArabī le da los Nombres de la alif, la wāw y la yāʾ, las tres letras que le sirven de soporte en la escritura, y cinco suyos, los de la fuerza: dos de la raíz del dominio, *al-Qahhār* y *al-Qāhir*; dos de la del poder, *al-Muqtadir* y *al-Qādir*, y *al-Qawiyy*, el Fuerte. El mismo poema dice de ella: «Es el tiempo (*dahr*), de rango inmenso» (*Fut.* I 65), y *al-Dahr*, el Tiempo, está en la lista. Su naturaleza es cálida y seca, y su elemento, el fuego.
-
-## Kun, kawn y huwa · kawn
-
-*Kawn*, el ser que resulta de la orden, empieza en una ك del camino de *al-Šakūr*, el Muy Agradecido, que en el Aliento del capítulo 198 es el Nombre que produce la kāf. Sigue por la و siguiente del mismo camino y acaba en la ن que comparten *al-Mubīn*, el Clarificador, y *al-Nāfiʿ*, el que Beneficia. En las respuestas a al-Tirmiḏī, la wāw de *kun* no se ve: al encontrarse con la nūn sin vocal, «la wāw se calificó de lo oculto, y no se manifestó» (*Fut.* II 123). En *kawn* queda escrita, y es la misma و de una de las lecturas de *huwa*.
-
-## Kun, kawn y huwa · huwa · 1
-
-Aquí *huwa* sale del principio de *al-Wahhāb*, el Dador, leído al revés: su camino empieza en la و de la 5·1 y sigue a la ه de la 4·2, y *huwa* va de la ه a la و. La 5·1 es la casilla del valor 14, donde empiezan *al-Wahhāb* y *al-Wāŷid*, el que Encuentra, que valen lo mismo. En el capítulo 558, *al-Wāŷid* es el Nombre de la presencia de *kun*: aquel «a quien nada se le resiste» (*Fut.* IV 292). La ه es también la primera letra de *al-Hādī*, el Guía, y la última de *al-Jalīfa*, el Lugarteniente.
-
-## Kun, kawn y huwa · huwa · 2
-
-La ه es la de *al-Muhaymin*, el Custodio, en la 8·9, y la و es la última letra de *al-Šakūr*, el Muy Agradecido, y de *al-ʿAfuww*, el que Borra, en la 7·10: la misma و por la que pasa *kawn*. En las respuestas a al-Tirmiḏī, la wāw que *kun* oculta «se adhirió a la ipseidad», y por eso *huwa*, «Él», es lo oculto (*Fut.* II 123). En la tablilla, la و de *kawn* es también la de *huwa*: «Él» y lo creado se tocan en una letra.
-
-## Kun, kawn y huwa · huwa · 3
-
-La ه es la de *al-Muhaymin*, el Custodio, la misma de la lectura anterior, y la و es la que comparten *al-Muʾmin*, el que Da Seguridad, y *al-Ilāh al-Wāḥid*, el Dios Único, en la 9·8. *Al-Muhaymin* y *al-Muʾmin* van seguidos en el Corán (59:23), y este libro los deriva de una misma raíz, أ م ن, la de la seguridad y la fe. En la tablilla comparten dos casillas, la 10·8 y la 11·9. *Huwa* se lee entre los dos.
-
-## Kun, kawn y huwa · huwa · 4
-
-Esta empieza en la ه de *Allāh*, la última de sus cuatro letras, que comparte con *al-Ilāh al-Wāḥid*, el Dios Único, en la 10·7. Para Ibn ʿArabī, *Allāh* tiene una wāw que alarga la hāʾ y que «no tiene huella en la escritura» (*Fut.* I 104), y si a la palabra se le quitan las dos lām y la alif, «queda *hū*, que es tu dicho *huwa*» (*Fut.* IV 498). La tablilla escribe *Allāh* sin esa wāw, y *huwa* la toma de la casilla vecina, la 9·8: la wāw de *al-Wāḥid*.
 
 ## El Aliento del Misericordioso · ء · al-Badīʿ
 
@@ -340,14 +84,6 @@ La Figura (*šakl*) es la traba: *šikāl* es la cuerda con que se traba la pata
 ## El Aliento del Misericordioso · ق · al-Muḥīṭ
 
 El Trono es el mayor de los cuerpos y abarca el mundo entero: «el Trono abarcó el mundo por su redondez» (*Fut.* II 436), y la redondez se ve en todo lo que abarca, hasta en los minerales, las plantas y los animales. Lo produce *al-Muḥīṭ*, el Abarcador, y en él se asienta el Compasivo por causa del Aliento del Compasivo. Su letra es la qāf, que sale de la raíz de la lengua. El capítulo 2 dice de ella: «El secreto de la perfección de la *qāf* está en su cabeza» (*Fut.* I 67), el círculo con su punto.
-
-## El Aliento del Misericordioso · ك · al-Šakūr
-
-El Escabel está dentro del Trono «como un anillo arrojado en un desierto» (*Fut.* II 437), y es el lugar de los dos pies de la tradición. Desde él «se divide la palabra divina en juicio [normativo] e información» (*Fut.* II 437), y por él se distinguen el Verdadero y la creación. Lo produce *al-Šakūr*, el Muy Agradecido, con la kāf, y es de los cinco Nombres de la serie que llevan en sus letras la que producen: شكور. En la tablilla, *kawn* empieza en una kāf de su camino.
-
-## El Aliento del Misericordioso · ج · al-Ganī
-
-La esfera sin astros, la atlas, es la de los signos del zodiaco: lisa, «sin astro en ella, de partes semejantes» (*Fut.* II 437), y «no se conoce a su movimiento comienzo ni fin» (*Fut.* II 437). De su giro salen los días: una vuelta es un día, y cada uno de los siete lo determina un atributo divino. La produce *al-Ganī*, el Rico, que se ayuda en ella del nombre el Tiempo, *al-Dahr*, que está también en la lista. Su letra es la ŷīm. El primer día empezó con el primer grado de Géminis, y es el domingo, *al-aḥad*, «el primero».
 
 ## El Aliento del Misericordioso · ش · al-Muqaddir
 
@@ -401,10 +137,6 @@ Con *al-Mumīt*, el que da la Muerte, sale lo que aparece en la tierra, con la �
 
 Con *al-ʿAzīz*, el Inexpugnable, salen los minerales y la ẓāʾ. Los minerales son siete, como los cielos, los planetas, las tierras y los días. El Nombre les dio lo suyo: «influyó en ellos poder e inaccesibilidad» (*Fut.* II 460), y por eso la transformación, que cambia deprisa a los otros nacidos, apenas los toca: las piedras cambian al cabo de mucho tiempo. En la tablilla, la ẓāʾ es de las letras con menos sitio: tres casillas.
 
-## El Aliento del Misericordioso · ث · al-Razzāq
-
-Con *al-Razzāq*, el que Provee, salen las plantas y la ṯāʾ. El capítulo explica la forma intensiva del Nombre «por la diversidad de los sustentos» (*Fut.* II 462): lo que alimenta a un animal puede no convenir a otro, y lo que mata no es sustento. De ahí saca un consejo: pedir con el Nombre propio de lo que se pide. El que dice «¡Oh Allah, susténtame!» pide, por su estado, al Sustentador. La ṯāʾ, como la ẓāʾ, tiene tres casillas en la tablilla.
-
 ## El Aliento del Misericordioso · ذ · al-Muḏill
 
 Con *al-Muḏill*, el que Humilla, salen los animales y la ḏāl. El capítulo parte de la aleya «Y se los hemos hecho dóciles» (Corán 36:72; *Fut.* II 465), *ḏallalnāhā*, de la raíz del Nombre: su juicio en el mundo es el sometimiento de unas criaturas a otras. Ibn ʿArabī distingue dos sometimientos: el animal sirve al hombre por humillación, y el hombre sirve al animal cuando le da de beber, lo alimenta y lo cuida. *Al-Muḏill* lleva en sus letras la que produce, la ذ.
@@ -417,157 +149,9 @@ Con *al-Qawiyy*, el Fuerte, salen los ángeles y la fāʾ. El capítulo cita a l
 
 Con *al-Laṭīf*, el Sutil, salen los genios y la bāʾ. El Corán dice que ven a los hombres desde donde no se los ve (7:27), y así «los describió con la sutileza» (*Fut.* II 466). Están hechos de llama de fuego mezclado con humedad, y son «una creación entre los ángeles y los humanos» (*Fut.* II 466): tienen un rostro hacia los espíritus de luz y otro hacia nosotros. Lo sutil del Nombre está también en el demonio, que corre en el hombre como la sangre, sin que se le sienta.
 
-## El Aliento del Misericordioso · م · al-Ŷāmiʿ
-
-Con *al-Ŷāmiʿ*, el que Reúne, salen el hombre y la mīm. «El nombre que reúne es Allah» (*Fut.* II 468): para formar a Adán, Dios reunió Sus dos manos, «le dio todas las realidades del mundo, y se le manifestó en todos los nombres» (*Fut.* II 468). El hombre es el espíritu del mundo, y si se separara de él, el mundo moriría. En el capítulo 2, el poder de la mīm se ve también en el hombre. *Al-Ŷāmiʿ* lleva la mīm en sus letras, y en la tablilla la mīm tiene 35 casillas.
-
 ## El Aliento del Misericordioso · و · Rafīʿ al-daraŷāt
 
 El último Nombre de la serie, *Rafīʿ al-daraŷāt*, el Alto en los grados, Dueño del Trono, se orienta a determinar los grados y no a hacerlos existir, «porque son relaciones que no se califican de existencia» (*Fut.* II 469). El grado más alto es el del que no necesita de nada, y ese es de Dios; en el mundo, el más alto es el del Hombre perfecto, que necesita de todas las cosas, porque todo se creó para él. Su letra es la wāw, de los labios, con la que se cierra la serie.
-
-## Los parientes por el número · 14
-
-*Al-Wahhāb*, el Dador, da sin esperar nada a cambio, como la nube que llueve sobre todo; *al-Wāŷid*, el que Encuentra, es el Nombre de la estación en que al siervo no le falta nada, porque sabe guardado junto a Dios lo que necesita. Los dos valen catorce. El número junta un don visto desde sus dos lados: el que da y el que halla. Meyer et al. recuerdan que la raíz de *al-Wāŷid* es la de la existencia (*wuŷūd*) y la del éxtasis (*waŷd*).
-
-## Los parientes por el número · 20
-
-*Al-Hādī*, el Guía, y *al-Wadūd*, el Amoroso, valen veinte. El Guía muestra el camino; el Amoroso es, para Meyer et al., la manifestación más íntima del amor divino, y al-Tilimsānī lo lee como el que ama: Dios ama a sus siervos rectos, y su amor precede al de ellos. La guía es una forma de ese amor que se adelanta. Meyer et al. sacan de la raíz de *al-Wadūd* la estaca de la tienda, que la sujeta al suelo, y dan *al-Hādī* a quien está listo para poner en práctica lo que ha comprendido.
-
-## Los parientes por el número · 62
-
-*Al-Bāṭin*, el Oculto, y *al-Ḥamīd*, el Alabado, valen sesenta y dos. Para Meyer et al., cada ave conoce su propio modo de alabar y cada átomo dice *al-ḥamdu li-llāh* a su manera; el Corán dice que no hay cosa que no glorifique a Dios con su alabanza, y que los hombres no entienden esa glorificación (17:44). La alabanza de las cosas es una alabanza oculta: el Alabado es alabado donde no se oye.
-
-## Los parientes por el número · 66
-
-*Allāh* y *al-Wakīl*, el Fiduciario, valen sesenta y seis: en toda la lista, solo el Fiduciario vale lo que Dios. El Corán los junta en la frase de los creyentes amenazados, que respondieron que Dios les bastaba y que es el mejor Fiduciario (3:173). Para Meyer et al., quien confía por entero en Dios es como el lactante que solo sabe volverse al pecho de su madre. En esta aritmética, la confianza vale lo mismo que Aquel en quien se confía.
-
-## Los parientes por el número · 68
-
-*Al-Ḥakam*, el Juez, y *al-Muḥyī*, el que da la Vida, valen sesenta y ocho, y los dos juntos, 136, el valor de *al-Muʾmin*, el que Da Seguridad. El Juez es, para Meyer et al., la sabiduría que discierne y separa lo real de lo transitorio, y al-Tilimsānī ve su realidad en los jueces y hasta en el jardinero que arranca la mala hierba. El que da la Vida es la única causa de la vida, y el *Kašf* llama vivificador a quien vivifica una tierra yerma o, por la reflexión, su propia alma.
-
-## Los parientes por el número · 86
-
-Tres Nombres valen ochenta y seis, y los tres dicen la unicidad. *Al-Ilāh al-Wāḥid*, el Dios Único, es el solo que merece ser adorado. *Al-Badīʿ*, el Originador, crea sin modelo, y de lo que origina se exige que no tenga semejante para quien lo originó (*Fut.* IV 315). *Al-Mawlā*, el Patrono, es para al-Tilimsānī el Auxiliador, el Vecino y el Señor, con un dominio sin dualidad. El número dice lo único de tres maneras: en la adoración, en la obra y en el amparo.
-
-## Los parientes por el número · 117
-
-*Al-Muʿizz*, el que Ennoblece, y *al-Wāqī*, el que Preserva, valen ciento diecisiete. *Al-Muʿizz* comparte raíz con *al-ʿAzīz*, el Inexpugnable, y en las *Futūḥāt* hace del siervo un recinto inexpugnable frente a quien le disputa su estación. *Al-Wāqī* protege por medio de las cosas: del hambre por el que Provee, de la enfermedad por el Sanador, del Fuego por el que Da Seguridad (al-Tilimsānī, §83). La dignidad es aquí una muralla, y ennoblecer, una manera de defender.
-
-## Los parientes por el número · 129
-
-*Al-Laṭīf*, el Sutil, y *al-Muʿṭī*, el que Concede, valen ciento veintinueve, y al-Tilimsānī acerca los dos a la guía. Lee a *al-Muʿṭī* en la aleya según la cual Dios dio a cada cosa su creación y luego la guió (Corán 20:50): su primer don es la receptividad. Y une a *al-Laṭīf* con el Guía, que guía con dulzura, como el aroma o el agua fresca. Se puede leer el número común como el del don que llega por vías que no se ven, como la sombra que, según Ibn ʿArabī, se extiende y se contrae sin que se vea su movimiento.
-
-## Los parientes por el número · 141
-
-Ciento cuarenta y uno valen dos Nombres del saber, *al-ʿĀlim*, el Conocedor, y *al-ʿAllām*, el Conocedor Supremo, escritos con las mismas letras, y *al-Mannān*, el Munífico, el del favor gratuito. Ibn ʿArabī enseña que todo existente tiene un rostro vuelto hacia quien lo hizo existir, y que por él Dios le da una ciencia que solo ese existente tiene. El trío hace de la ciencia un favor: el Munífico, que según al-Tilimsānī da las formas de la existencia y renueva sin cesar lo dado, da también el saber.
-
-## Los parientes por el número · 156
-
-*Al-ʿAfuww*, el que Borra, y *al-Qayyūm*, el Subsistente, valen ciento cincuenta y seis, y cada uno, sumado a *al-Muntaqim*, el que Restablece, da 786, el valor de la basmala. Meyer et al. comparan a *al-ʿAfuww* con el viento que borra las huellas en la arena como si nadie hubiera pasado, y dicen de *al-Qayyūm* que las cosas van y vienen y Él permanece en pie. Lo que se borra es la huella; lo que queda es el que subsiste.
-
-## Los parientes por el número · 202
-
-*Al-Barr*, el Bondadoso, y *al-Rabb*, el Señor, valen doscientos dos y se escriben con las mismas dos letras en orden inverso: بر y رب. Al-Tilimsānī deriva *al-Rabb* de una palabra que significa poner en buen estado y lo une a la crianza (*tarbiya*), que es un beneficio que llega al siervo; de *al-Barr* dice que hace el bien por su misericordia. El parentesco dice que el señorío es crianza, y criar, hacer el bien.
-
-## Los parientes por el número · 209
-
-*Al-Dahr*, el Tiempo, y *al-Muqsiṭ*, el Equitativo, valen doscientos nueve, once veces diecinueve. *Al-Dahr* entra en la lista por el hadiz en que el Profeta prohibió injuriar al tiempo a un hombre que lo culpaba de no haberle dado lo que deseaba. *Al-Muqsiṭ* es, para Meyer et al., la causa de que los dones se repartan con justicia aunque el reparto no lo parezca, y lo dan contra el sentimiento de injusticia ante la vida. Quien se queja del tiempo se queja de un reparto, y el reparto es equitativo.
-
-## Los parientes por el número · 298
-
-*Al-Raḥmān*, el Omnicompasivo, y *al-Ṣabūr*, el Paciente, valen doscientos noventa y ocho. Para Meyer et al., el Paciente no actúa con prisa: perdona o aplaza el juicio, y lleva las cosas a término. Ibn ʿArabī trae la tradición: «No hay nadie más paciente ante la ofensa que Dios» (*Fut.* IV 317), porque puede apresar y no apresa. Se puede leer el número común como el del tiempo que la misericordia se da: la paciencia es la misericordia que espera, y así la misericordia precede a la ira.
-
-## Los parientes por el número · 306
-
-*Al-Qahhār*, el que Todo lo Vence, y *al-Qāhir*, el Dominador, son la forma intensiva y la simple de una raíz, valen trescientos seis y se escriben con las mismas letras. Ibn ʿArabī los distingue por la medida de la resistencia: el siervo en quien la contienda contra Dios abunda se llama ʿAbd al-Qahhār, y aquel en quien escasea, ʿAbd al-Qāhir. «La coerción divina se oculta al ocultarse la contienda y se manifiesta al manifestarse la contienda» (*Fut.* IV 216). Al-Tilimsānī da a *al-Qāhir* un primer sentido de misericordia: la que domina a la ira.
-
-## Los parientes por el número · 308
-
-*Al-Rāziq* y *al-Razzāq*, los dos el que Provee, son la forma simple y la intensiva de la raíz del sustento, y valen trescientos ocho. Al-Tilimsānī define el primero en una palabra, el que da, y tiene por enfática la forma del segundo. Meyer et al. leen el sustento en un adagio: quien saca el agua y riega cada día sus palmeras obtiene los dátiles. Ibn ʿArabī saca la regla de toda provisión: quien crea una cosa la provee, y «todo proveedor es provisto» (*Fut.* IV 220).
-
-## Los parientes por el número · 312
-
-*Al-Qarīb*, el Cercano, y *al-Raqīb*, el Vigilante, valen trescientos doce y se escriben con las mismas cuatro letras en otro orden. Dios está más cerca que la vena yugular, porque por Él oímos, vemos y queremos; la presencia del Vigilante es la única que avisa de que Dios está con el siervo por su esencia, dondequiera que esté. Para vigilar hay que estar cerca. El más dichoso, dice Ibn ʿArabī, vigila a su Señor «con la misma vigilancia con que su Señor lo vigila a él» (*Fut.* IV 254).
-
-## Los parientes por el número · 911
-
-*Al-Ḏāriʾ*, el Multiplicador, y *al-Qāḍī*, el que Decreta, valen novecientos once. El primero es el Nombre de la aleya que dice que Dios multiplicó a los hombres sobre la tierra, y al-Tilimsānī lo pone entre los Nombres de la existencia, después del Creador, el Hacedor y el Formador. El segundo es aquel cuyo decreto se acata, y su juicio da a cada mineral, planta, animal y hombre lo que le corresponde. Los dos entran en la lista por las autoridades que recoge al-Tilimsānī: al primero solo lo cuenta Ibn Barraŷān; al segundo, al-Bayhaqī e Ibn Barraŷān.
-
-## Los parientes por el número · 1100
-
-*Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, y *al-Mugnī*, el que Enriquece, valen mil cien. La munificencia (*ikrām*) es para Meyer et al. una forma intensiva de *al-Karīm*, el Generoso: la generosidad incondicional y amorosa de Dios. *Al-Mugnī* comunica a las criaturas la riqueza de *al-Ganī*, el Rico, y para al-Tilimsānī solo el que no necesita libera de la necesidad. Ibn ʿArabī dice del enriquecer: «Cuando te enriquece, te ha alejado en el colmo de la cercanía; y cuando te empobrece, te ha acercado en el colmo de la lejanía» (*Fut.* IV 308).
-
-## Los parientes por el número · 1281
-
-*Al-Gaffār*, el que Perdona sin cesar, y *al-Gāfir*, el que Perdona, son la forma intensiva y la simple de la raíz del perdón, que es la de cubrir; valen mil doscientos ochenta y uno y se escriben con las mismas letras. En las *Futūḥāt* comparten con *al-Gafūr*, el Perdonador, la presencia de dejar caer los velos, y se distinguen por el grado: entre los perdonados, el siervo de *al-Gāfir* es el menos velado, y el de *al-Gaffār* está en medio (*Fut.* IV 214–215).
-
-## Los ecos · al-Awwal
-
-*Al-Awwal*, el Primero, es el Nombre que más veces se lee fuera de su camino. Diez de sus doce ecos pasan por letras de los Nombres que empiezan por *Ḏū*: *Ḏū l-Faḍl*, el Dueño del Favor, *Ḏū l-Ṭawl*, el Poseedor de la Gracia, *Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, y *Ḏū l-Maʿāriŷ*, el Señor de las Vías de Ascensión. Otro va por las letras de *al-Ilāh al-Wāḥid* y de *Allāh*. Y otro empieza en una letra de *al-Ājir*, el Último, y pasa por *al-Muʾajjir*, el que Retrasa. El Primero está también en las letras del final.
-
-## Los ecos · al-Ḥayy
-
-*Al-Ḥayy*, el Viviente, se escribe con dos letras, ح y ي, en una esquina de la tablilla, y casi no toca a otros Nombres. Sus nueve ecos están en letras ajenas: dos, dentro de los caminos de *al-Muḥyī*, el que da la Vida, y de *al-Ḥayiyy*, el Pudoroso, que llevan sus dos letras seguidas; los otros, en letras de *al-Ḥakīm*, el Sabio, *al-Ḥalīm*, el Indulgente, *al-Raḥīm*, el Misericordioso, *al-Ḥafīẓ*, el Guardián, y otros. Es la figura de lo que dice el capítulo 558: «Es *al-Muḥyī* únicamente porque la vida de las cosas procede del desbordamiento del Nombre *al-Ḥayy*» (*Fut.* IV 289).
-
-## Los ecos · al-Bāriʾ
-
-*Al-Bāriʾ*, el Hacedor, se lee ocho veces más. Uno de sus ecos sale de la ب de *al-Mubdiʾ*, el que Inicia, y *al-Badīʿ*, el Originador; otro, de la ب de *al-Bāʿiṯ*, el que Resucita, y sigue por *al-Ḏāriʾ*, el Multiplicador, que al-Tilimsānī cuenta entre los Nombres de la existencia justo después del Creador, el Hacedor y el Formador. Dos pasan por la 12·4, la casilla que señala el 786, con *al-Sarīʿ al-Ḥisāb*, el Rápido en el Cómputo. El Nombre del hacer se repite entre los del comienzo, la vuelta y la multiplicación, y con *al-Bāʿiṯ* suma lo que la basmala.
-
-## Los ecos · Ḏū l-Ṭawl
-
-*Ḏū l-Ṭawl*, el Poseedor de la Gracia, se lee siete veces más sin salir de su sitio: sus ecos son variantes de su propio camino, que cambian una o varias casillas por otras vecinas con la misma letra, y todos pasan por letras de *Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia. *Ṭawl* es la abundancia, el favor que Dios da a quien quiere, y al-Tilimsānī enumera lo que comprende, de la sumisión y la fe a la lugartenencia. La abundancia rebosa así en su propio lugar.
-
-## Los ecos · Sin ecos
-
-Estos Nombres se leen una sola vez: sus letras, en su orden, no se encuentran seguidas en ningún otro lugar de la tablilla. La mayoría tiene cuatro letras, y entre ellos están ocho de los once Nombres de siete letras o más. Está *al-Bāṭin*, el Oculto, mientras que *al-Ẓāhir*, el Manifiesto, tiene un eco. Está *al-Ilāh al-Wāḥid*, el Dios Único. Y está *al-Quddūs*, el Santo, cuyo nombre dice lo apartado de toda asociación. Lo que esta lista nombra tiene en la figura un solo sitio.
-
-## Figuras de los sellos · La Luz sube
-
-El sello de *al-Nūr* son dos pasos rectos hacia arriba: un rayo. La aleya de la luz dice que Dios es la luz de los cielos y de la tierra, y el sello va de abajo arriba, de la tierra al cielo. En las *Futūḥāt*, la luz es dos: la de la existencia, que ahuyenta la tiniebla de la nada, y la del conocimiento, que ahuyenta la de la ignorancia. Las dos llevan de lo que no es a lo que es, y de lo que no se sabe a lo que se sabe. El rayo acaba en la ر de la 8·14, donde empieza *al-Raḥīm*.
-
-## Figuras de los sellos · Los que bajan
-
-Los sellos de *al-ʿAfuww* y *al-Ganī* son el mismo: dos pasos rectos hacia abajo. Son dos maneras de dar que vienen de arriba. En las *Futūḥāt*, *ʿafw* dice en la lengua a la vez lo poco y lo mucho: Dios da lo que la necesidad exige y luego aumenta el don por pura gracia. *Al-Ganī*, para Meyer y sus coautores, es la fuente de todo ser, que da el ser a lo que carece de él. El perdón y la riqueza caen sobre quien no los tiene, y el sello los dibuja igual.
-
-## Figuras de los sellos · El Señor y el Bondadoso
-
-*Al-Rabb* y *al-Barr* valen lo mismo, 202, y en la tablilla son un mismo paso, entre la ر de la 7·11 y la ب de la 8·12. Un hadiz dice que el Señor desciende cada noche al cielo más bajo y pregunta quién lo llama, para responderle, y su sello es ese descenso. Al-Tilimsānī deriva *rabb* de la crianza (*tarbiya*), y en árabe la *birr*, de la raíz de *al-Barr*, nombra también el trato debido a quien te crió. Por ese paso, la crianza baja y la bondad sube.
-
-## Figuras de los sellos · El Señor y el Viviente
-
-*Al-Rabb* y *al-Ḥayy* tienen el mismo sello: un solo paso en diagonal, hacia abajo. El del Viviente baja desde la 1·1, la primera casilla de la tablilla, donde empieza la lectura. Ibn ʿArabī da al Viviente el rango del Señor: en el capítulo 4 de las *Futūḥāt*, *al-Ḥayy* encabeza los siete Nombres madre, y «El Viviente es el señor de los señores y de los señoreados: es el imán» (*Fut.* I 100). La vida desciende como desciende el Señor, en un solo paso.
-
-## Figuras de los sellos · Los que se cruzan a sí mismos
-
-En estos sellos, dos pasos son las diagonales de un mismo cuadrado, y el trazo se ata en una X. Cuatro tienen cuatro letras y la misma figura, girada o reflejada, que cabe entera en un cuadrado de dos por dos. *Al-Wāsiʿ*, el Inmenso, se pliega y se abraza. *Al-Kāfī*, el Suficiente, y *al-Ṭāhir*, el Puro, se cierran sobre sí, como lo que no necesita de otro ni se mezcla con él. *Al-Mubīn* se ata en la ن de la 8·11, donde acaba la única lectura de *kawn*, lo creado: lo que aclara se anuda sobre lo creado. Los otros dos se atan sobre las letras de otro Nombre.
-
-## Figuras de los sellos · El Dios Único y Allāh
-
-La X del Dios Único está en la juntura de sus dos palabras: un trazo es el último paso de *ilāh*, de la ل a la ه, y el otro, el artículo de *al-Wāḥid*. El camino de *Allāh* pasa por tres de esas cuatro casillas, y su sello, un dintel, descansa sobre la X. La profesión de fe va de *ilāh*, dios, a *Allāh*. En la tablilla, el nudo con que la unidad se ata a sí misma está escrito con las letras de *Allāh*, y se puede leer así: la unidad, al volver sobre sí, encuentra a Dios.
-
-## Figuras de los sellos · El designio y la medida
-
-El sello de *al-Muqtadir* tiene forma de pez: un cuerpo y una cola que se cruzan. Las cuatro casillas del cruce dan las letras de *al-Muqaddir*, y de las de *al-Muqtadir* solo queda fuera la ت. Los dos Nombres son de la raíz del poder y la medida, *q-d-r*. Ibn ʿArabī distingue el poder de *al-Muqtadir* del de *al-Qādir*: «Dios crea con instrumento, y así es *al-Muqtadir*; y crea sin instrumento, y así es *Qādir*» (*Fut.* IV 297). *Al-Muqaddir* lo determinó todo con precisión. En la X, el designio que se cumple queda atado a la medida que lo determina.
-
-## Figuras de los sellos · La inclinación
-
-El sello de *al-ʿAdl* sube un paso y baja otro. Para Meyer y sus coautores, el Justo pone cuanto existe en un verdadero equilibrio, y equilibra incluso el equilibrio; Ibn ʿArabī define la justicia como la inclinación hacia uno de los dos lados que exige el juicio recto. El sello dibuja las dos cosas a la vez: se inclina, y se inclina a un lado y al otro en la misma medida. Es el único sello de esa forma en la tablilla: la justicia no tiene, en ella, figura semejante.
-
-## Figuras de los sellos · La vuelta
-
-El sello de *al-Tawwāb* traza tres lados de un rombo y queda a un paso de donde empezó. En las *Futūḥāt*, el arrepentimiento tiene tres movimientos: Dios se vuelve primero hacia el siervo y le concede volverse contrito; el siervo vuelve; y Dios vuelve a él con la aceptación. Se pueden leer así los tres lados. El cuarto, el que cerraría la figura, queda por trazar, como queda abierta la vuelta siguiente: el Nombre es el que siempre vuelve.
-
-## Figuras de los sellos · El primero
-
-*Al-Ṣāḥib* es el primer Nombre que se traza, y da sus pasos sobre la tablilla vacía: sube en diagonal, sube recto y gira a un lado. Es el sello de *al-Bāriʾ*, que en la imagen de Meyer y sus coautores recorta las piezas que el Creador ha medido, y el de *al-Muqaddim*, cuya raíz es dar un paso al frente, un pie delante del otro. El Compañero viene de la súplica del Profeta al salir de viaje: «Tú eres el Compañero en el viaje» (*Fut.* IV 267). Se puede leer así: el primero de la tablilla tiene la forma del que empieza a hacer y del que echa a andar.
-
-## Figuras de los sellos · La cercanía y la compañía
-
-*Al-Qarīb* y *al-Rafīq* tienen el mismo sello: sube, cruza y baja, tres lados de un cuadrado, y acaba en la casilla vecina de la primera sin cerrarse sobre ella. En la tablilla son los dos extremos del contacto: *al-Qarīb* comparte sus cuatro casillas con *al-Raqīb*, y *al-Rafīq* no toca a ningún Nombre. Ibn ʿArabī hace de *al-Rafīq* el hermano de *al-Ṣāḥib*, el Compañero. La misma figura dice la cercanía y la compañía, y su forma es estar al lado sin tocarse.
-
-## Figuras de los sellos · El Preservador y el Uno
-
-*Al-Ḥāfiẓ* y *al-Wāḥid* tienen el mismo sello: sube en diagonal, sube recto, baja en diagonal y acaba junto a la casilla de donde salió, en una figura casi cerrada. Para Meyer y sus coautores, el Uno es el único presente en lo múltiple. Al-Tilimsānī pone bajo *al-Ḥāfiẓ* la luz en que se formó el universo, un sustrato que nunca vuelve a la nada y subsiste en las formas que perecen. En la figura común, guardar es mantener uno lo que cambia de forma.
 
 ## El cielo · Sin planeta
 
@@ -601,65 +185,9 @@ La noche que lleva al martes, día de Marte, tiene dos mitades, una por letra, u
 
 Las notas de dos manuscritos cuentan su origen: dos hombres de porte imponente, vestidos de blanco, se la dieron a Ibn ʿArabī en un retiro, y se llama la Oración del Desvelamiento. Los editores piensan en Moisés y Aarón, o en Aarón y Juan, los profetas del martes. Pide imponencia ante los enemigos y luz en el corazón. Invoca a *al-Muʿṭī*, el que Concede, y a *al-Mukarrim*, el Ennoblecedor, y al final vuelve la pareja de la víspera del lunes: «¡Oh Viviente! ¡Oh Subsistente por Sí!» (Beneito y Hirtenstein, 2000).
 
-## La semana · Víspera del miércoles · ا س
-
-El miércoles, día de Mercurio y de Jesús, es para Ibn ʿArabī el día de la Luz y el centro de la semana, y su víspera lleva la alif, la letra de la Esencia. Empieza por el Nombre que reúne a los demás: «Tu Nombre es señor de los Nombres» (Beneito y Hirtenstein, 2000). Pide ver la unidad de lo exterior y lo interior, y de sus siete Nombres, los dos que llevan la alif son esa pareja: *al-Ẓāhir*, el Manifiesto, y *al-Bāṭin*, el Oculto. Es también la noche de *al-Nūr*, la Luz, a quien llama «¡Oh Luz de la luz!».
-
-## La semana · Mañana del miércoles
-
-La mañana de Jesús es una oración de perdón y de amparo, con alusiones a la sura de los Profetas. Su centro es una letanía, de «¡Oh Perdonador! ¡Oh Velador!» a «¡Oh Paz Sin Tacha e Ilimitada!», que vuelve luego en peticiones, una por Nombre: «Perdóname, vélame y presérvame» (Beneito y Hirtenstein, 2000). Siete de sus Nombres están en ella, de *al-Gaffār*, el que Perdona sin cesar, a *al-Salām*, la Paz, con *al-Ḥafīẓ*, el Guardián, y *al-Nāfiʿ*, el que Beneficia, entre ellos. Cerca del final dice las palabras de Jonás en el vientre del pez (21:87).
-
-## La semana · Víspera del jueves · ب ث
-
-La noche que lleva al jueves, día de Júpiter, trata de las causas: Dios es «el autor de las causas y su ordenador», y el siervo pide ver su orden, de la primera a la última (Beneito y Hirtenstein, 2000). Es la única víspera en que todos sus Nombres llevan una letra de su noche, la bāʾ, y *al-Bāʿiṯ*, el que Resucita, lleva las dos. *Al-Badīʿ*, el Originador, y *al-Bāqī*, el que Permanece, se reparten el principio y el fin: «oh Originador Sin Tacha, por todo comienzo», «oh Eternamente Perdurable, por todo final». El cuarto es *al-Rabb*, el Señor.
-
-## La semana · Mañana del jueves
-
-La mañana de Moisés es la oración que más Nombres de la lista invoca. Pide la extinción en la contemplación, la de Moisés ante el monte, y repite como estribillo «¡No hay más dios que Tú!». Cerca del final junta siete en una sola llamada: «¡Oh Primero, oh Último! ¡Oh Manifiesto, oh Oculto! ¡Oh Luz, oh Verdad, oh Evidentísimo!» (Beneito y Hirtenstein, 2000). Son *al-Awwal*, *al-Ājir*, *al-Ẓāhir*, *al-Bāṭin*, *al-Nūr*, *al-Ḥaqq* y *al-Mubīn*. Al principio están *al-Wāḥid*, el Uno, y *al-Aḥad*, el Único: «eres el Uno, el Único».
-
 ## La semana · Víspera del viernes · ج خ
 
 La noche que lleva al viernes, día de Venus y de la reunión (*ŷumʿa*), es la de los contrarios que Dios junta: «Tú reúnes los contrarios complementarios, pues Tú eres el Majestuoso, el Bello» (Beneito y Hirtenstein, 2000). La pareja, *al-Ŷalīl*, el Majestuoso, y *al-Ŷamīl*, el Bello, lleva la ŷīm de su noche; la jāʾ está en *al-Jāliq*, el Creador, y en *al-Jabīr*, el Conocedor de lo íntimo. Pide la lugartenencia, la *jilāfa*, otra palabra de jāʾ; nombra al final a *al-Jabīr* y a *al-Baṣīr*, el que Ve, y cierra con el Garante de la apertura, *al-Wakīl*.
-
-## La semana · Mañana del viernes
-
-La mañana de José es la única cuyo modo de invocar es *rabb*: «Oh Señor mío», «Señor de señores», «Señor de todos los seres». Es una oración de la escritura: pide bañarse en la alif de la Esencia y llenarse del Punto «para que pueda proveer tinta a las letras de las cosas creadas», y que en la tabla de su mente se inscriba el secreto «oculto entre la kāf y la nūn» (Beneito y Hirtenstein, 2000). Cierra con una serie de vocativos donde están seis de sus Nombres, de *al-Nūr*, la Luz, a *al-Rabb*, el Señor.
-
-## La semana · Víspera del sábado · د ص
-
-La noche que lleva al sábado, día de Saturno, pide permanencia y conocimiento. La dāl es la de *dāma*, perdurar, y la oración empieza: «Tu Subsistencia perdura por siempre» (Beneito y Hirtenstein, 2000). Los cuatro Nombres que llevan sus letras llegan juntos al final, en «el Uno, el Único, el Singular, el Sostén Universal»: *al-Wāḥid*, *al-Aḥad*, *al-Fard* y *al-Ṣamad*, que lleva las dos. Antes pasan *al-ʿAlīm*, el que Sabe, *al-ʿAllām*, el Conocedor Supremo, y *Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia.
-
-## La semana · Mañana del sábado
-
-La mañana de Abraham, modelo de la hospitalidad, empieza, tras una aleya, con siete alabanzas en el séptimo día. Según las notas de los editores, recorren la acogida del huésped, de la entrada en la presencia del Amigo a la comida, la bebida y el vestido: «¡Alabado sea Dios, que me ha admitido en el jardín de la Compasión de Dios!» (Beneito y Hirtenstein, 2000). De las catorce, es la que menos Nombres de la lista invoca, y los dos van juntos cerca del final: «Él es la más clara Verdad», *al-Ḥaqq*, la Verdad, y *al-Mubīn*, el Clarificador.
-
-## Los elementos en las Futūḥāt · El fuego
-
-En el capítulo 2 son de fuego, por su elemento mayor, la bāʾ, la zāy, la yāʾ, la kāf, la lām, la sīn, la rāʾ y la hamza: las cálidas y secas, y dos con otro elemento menor, la yāʾ, de agua, y la lām, de tierra. Ninguna de ellas es de fuego para al-Būnī, y las dos cuentas dan al fuego las mismas 116 casillas: en al-Būnī, sobre todo por la alif y la mīm; en las *Futūḥāt*, por la yāʾ, la rāʾ y la lām. La hamza no tiene casilla propia.
-
-## Los elementos en las Futūḥāt · El aire
-
-Son del aire la wāw, la ʿayn, la ṣād, la jāʾ y la ḏāl: las cálidas y húmedas, y la jāʾ, que tiene la cabeza fría y seca y el cuerpo cálido y húmedo. La ʿayn no nombra su elemento, y se le da el aire por su naturaleza. La wāw y la ṣād son de aire también para al-Būnī. En la principal, el aire es el elemento con menos casillas en este reparto, aunque Ibn ʿArabī dice de las letras que «en el elemento del aire está su soberanía» (*Fut.* II 123).
-
-## Los elementos en las Futūḥāt · El agua
-
-Son de agua la ḥāʾ, la ṭāʾ, la fāʾ, la qāf, la šīn, la ḍād, la ẓāʾ y la gayn: las frías y húmedas, y tres con dos elementos. La qāf es de agua y de fuego a partes iguales; la ẓāʾ y la fāʾ, de agua y de aire. La qāf y la ẓāʾ son de agua también para al-Būnī. Con al-Būnī, el agua es el elemento con menos casillas; en las *Futūḥāt* tiene más que el aire. Las dos de la garganta, la ḥāʾ y la gayn, son de agua aquí y de tierra en al-Būnī.
-
-## Los elementos en las Futūḥāt · La tierra
-
-Son de tierra la ŷīm, la dāl, la hāʾ, la mīm, la nūn, la tāʾ y la ṯāʾ: las frías y secas, y dos con otro elemento menor, la ŷīm, de fuego, y la hāʾ, de aire. De la hāʾ dice que «Su naturaleza es fría, seca, cálida y húmeda, como Mercurio» (*Fut.* I 66). Solo la dāl es de tierra también para al-Būnī. La mīm, con 35 casillas, es de tierra aquí y de fuego en al-Būnī, y en los dos capítulos de Ibn ʿArabī es la letra del hombre: su poder se ve en el hombre, y en el Aliento lo produce.
-
-## Los elementos en las Futūḥāt · La alif, sin elemento
-
-En su entrada del capítulo 2 la alif no tiene elemento: Ibn ʿArabī la pone aparte de las letras. Al principio del capítulo, donde las letras salen de las esferas, tiene las cuatro naturalezas y toma la de su lugar: «con lo cálido es cálido, con lo húmedo húmedo, con lo frío frío y con lo seco seco, según los mundos que lo rodean» (*Fut.* I 52). Al-Būnī la pone en el fuego, por ser la primera del abŷad, y como es la letra que más se repite en los Nombres, 83 veces de 699, pesa en el elemento de muchos de ellos.
-
-## Los elementos en las Futūḥāt · Donde coinciden
-
-Son las casillas de las cinco letras que tienen el mismo elemento en los dos repartos: la qāf, con 16, y la ẓāʾ, con 3, de agua; la wāw, con 18, y la ṣād, con 7, de aire, y la dāl, con 15, de tierra. Ninguna es de fuego: las dos cuentas dan al fuego 116 casillas, y no comparten ninguna. En la tablilla, una casilla de cada seis tiene el mismo elemento para Ibn ʿArabī y para al-Būnī.
-
-## Los elementos en las Futūḥāt · Los Nombres en que coinciden
-
-Son dieciséis: ocho de fuego, seis de tierra y dos de aire, y ninguno de agua. En ellos el reparto de Ibn ʿArabī y el de al-Būnī dan, por la cuenta de las letras, el mismo elemento. Algunos coinciden por las mismas letras: *al-Muṣawwir* es de aire en los dos repartos por la ṣād y la wāw, que coinciden, y *al-Raʾūf*, por las dos wāw de su escritura. Otros, por letras distintas: *al-Raḥmān* es de tierra en al-Būnī por la rāʾ y la ḥāʾ, y en las *Futūḥāt* por la mīm y la nūn; *al-Salām* es de fuego por la alif y la mīm en uno, y por la sīn y la lām en el otro.
 
 ## Los 99 · Los encuentros · 6·5 · ي
 

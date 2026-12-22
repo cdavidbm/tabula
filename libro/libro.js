@@ -89,7 +89,7 @@ function abrirNombre(tr, desde) {
     const d = DATOS.nombres[tr];
     if (!d) return;
     const [n, ar, glosa, valor, en99, q] = d;
-    // lo corto, enseguida; la ficha entera (la de la tablilla) llega con fichas.json, que se pide una vez
+    // lo corto, enseguida; la ficha entera (la de la tablilla, de ../ficha.js) llega con fichas.json, que se pide una vez
     abrir(`<h3>${esc(tr)}</h3><div class="cab-n"><span class="sello" aria-hidden="true"></span><p class="ar" lang="ar" dir="rtl">${ar}</p></div>` +
       `<p>${glosa ? esc(glosa[0].toUpperCase() + glosa.slice(1)) + ' · ' : ''}vale ${valor} · ` +
       `<a class="ir" href="../tablilla.html?${q}">${en99 ? 'verlo en la tablilla' : 'su ficha'} →</a></p><div class="ficha-n"></div>`, desde);
@@ -98,7 +98,8 @@ function abrirNombre(tr, desde) {
       const f = F && F[tr];
       if (!f || hoja.hidden || cuerpo.dataset.tr !== tr) return;
       $('.sello', cuerpo).innerHTML = f.c ? sello(f.c, f.k) : '';
-      $('.ficha-n', cuerpo).innerHTML = f.h;
+      $('.ficha-n', cuerpo).innerHTML = (f.porque ? `<p class="rel">${f.porque}</p>` : '') +
+        fichaNombre(f, {h: 'h4', enlace: (k, t, destacado) => destacado ? `<b>${t}</b>` : t});
     });
 }
 const TR = Object.fromEntries(Object.entries(DATOS.nombres).map(([tr, v]) => [v[0], tr]));   // n → tr
@@ -144,7 +145,7 @@ function cerrarPantalla() { if (pantalla) { const b = pantalla.desde; pantalla.r
 /* ── Las escenas ── */
 const S = 10;   // lado de una casilla en el dibujo
 function dibujar(id, op = {}) {
-  const t = DATOS.tablillas[id], L = t.lado, M = t.orla.length || t.basmala.length ? 1.7 * S : .4 * S, W = L * S + 2 * M;
+  const t = DATOS.tablillas[id], L = t.lado, M = t.orla.length ? 1.7 * S : .4 * S, W = L * S + 2 * M;
   const c = (r, k) => [M + (k + .5) * S, M + (r + .5) * S];
   const svg = el('svg', {viewBox: `0 0 ${W} ${W}`, class: 'tab', role: 'img'});
   const zoom = el('g', {class: 'zoom'}, svg);
@@ -158,7 +159,7 @@ function dibujar(id, op = {}) {
     const [x, y] = c(r, k), e = el('text', {x, y: y + .3, 'font-size': S * .58, 'stroke-width': S * .13}, letras);
     e.textContent = l; porC[r + ',' + k] = e;
   }));
-  const lados = t.orla.length ? t.orla : t.basmala.length ? [t.basmala, t.basmala, t.basmala, t.basmala] : [];
+  const lados = t.orla;
   if (lados.length) {   // la orla, en una sola vuelta: arriba, la izquierda, abajo, la derecha
     const g = el('g', {class: 'orla-b'}, zoom), ext = M - .85 * S;
     lados.forEach((lado, s) => lado.forEach((l, i) => {
@@ -554,7 +555,7 @@ const VIVAS = {
       item.className = 'mini';
       if (d.ids.length > 1) item.innerHTML = `<a class="tit" href="../tablilla.html?t=${id}">${esc(t.corto)} · ${t.lado} × ${t.lado}</a>`;
       const fig = dibujar(id);
-      if (id !== 'principal' && !d.limpia) for (const [n, [cam, color]] of Object.entries(t.nombres)) {
+      if (!d.limpia) for (const [n, [cam, color]] of Object.entries(t.nombres)) {
         const [x, y] = fig.c(...cam[0]);
         el('circle', {cx: x, cy: y, r: S * .17, fill: `var(--c${color})`}, fig.extra);
         el('text', {x: x - S * .26, y: y - S * .3, class: 'num-n', fill: `var(--c${color})`}, fig.extra).textContent = n;

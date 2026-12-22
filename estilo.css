@@ -89,20 +89,14 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 }
 #tabla, .trazado { width: 100%; max-width: min(100%, 58vh); max-width: min(100%, 58dvh); margin: 0 auto; }
 #tabla { display: block; height: auto; }
-/* dar la vuelta a la tablilla de arriba abajo: se va de canto y la otra cara llega del otro lado */
-#tabla.se-va { transition: transform .28s ease-in; transform: perspective(2400px) rotateX(90deg); }
-#tabla.llega { animation: llega .28s ease-out; }
-@keyframes llega { from { transform: perspective(2400px) rotateX(-90deg); } }
-@media (prefers-reduced-motion: reduce) { #tabla.llega { animation: none; } }
 
 /* la tablilla */
 .orla { fill: none; stroke: var(--rojo); stroke-width: 2; }
 .orla.fina { stroke-width: .7; }
 .campo { fill: var(--hoja); }
 .rejilla line { stroke: var(--regla); stroke-width: .8; }
-.reticula line { stroke: var(--tinta, currentColor); stroke-width: 2; opacity: .45; }
 .borde { fill: none; stroke: var(--tinta); stroke-width: 1.4; }
-.basmala text { font-family: var(--arabe); font-size: 26px; fill: var(--rojo); text-anchor: middle; dominant-baseline: central; }
+.orla-letras text { font-family: var(--arabe); font-size: 26px; fill: var(--rojo); text-anchor: middle; dominant-baseline: central; }
 .numeros text { font-family: var(--latin); font-variant-numeric: lining-nums; font-size: 16px; fill: var(--tinta-3); text-anchor: middle; dominant-baseline: central; }
 .numeros .nfila { text-anchor: middle; }
 
@@ -252,7 +246,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 }
 .lectura { flex-direction: column; align-items: flex-start; gap: 0; padding: .55rem .9rem .55rem 1.4rem; font-size: .97rem; font-style: normal; }
 .lectura small { font-style: normal; line-height: 1.3; }
-.nota { color: var(--tinta-3); font-style: italic; }
+.nota, .papel { color: var(--tinta-3); font-style: italic; }
 .figura { width: 14px; height: 14px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.7;
   stroke-linejoin: round; stroke-linecap: round; vertical-align: -2px; }
 .enlace { font: inherit; color: var(--rojo); background: none; border: 0; padding: .15rem 0; cursor: pointer;
@@ -317,7 +311,7 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
   .lamina { position: relative; z-index: auto; padding: .6rem .6rem .4rem; border-radius: 3px; box-shadow: var(--sombra); }
   #tabla, .trazado { max-width: none; }
   #tabla { max-height: calc(100vh - 3rem); }
-  .basmala text { font-size: 24px; }
+  .orla-letras text { font-size: 24px; }
   .numeros text { font-size: 12px; }
   .nombre line { stroke-width: 3.8; }
   .enfoque .nombre.activo line { stroke-width: 8; }
@@ -361,9 +355,6 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 .caminos polyline.traza { fill: none; stroke: var(--rojo); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; opacity: .38; }
 /* la nota de una casilla señalada (esquinas, centro, el 786) */
 .nota-casilla { margin: .3rem 0 .6rem; padding: .5rem .7rem; border-left: 3px solid var(--rojo); background: color-mix(in srgb, var(--rojo) 6%, transparent); }
-/* la orla de la basmala abre su lectura */
-.basmala.clicable { cursor: pointer; }
-.basmala.clicable:hover text { fill: var(--tinta); }
 .indice .busca-n { margin: -.35rem 0 0 .9rem; font-size: .82rem; font-style: italic; color: var(--tinta-2); }
 .indice .busca-n:empty { display: none; }
 

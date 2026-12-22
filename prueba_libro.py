@@ -45,10 +45,10 @@ f.addEventListener('load', async () => {
       for (const q of ps_) {
         W.scrollTo(0, q.getBoundingClientRect().top + W.scrollY - W.innerHeight * .4); W.libroEscenas();
         await espera(80);
-        const l = (q.textContent.match(/\(([\u0600-\u06FF])/) || [])[1], g = fija.querySelector('.letra-grande');
+        const l = (q.textContent.match(/\\(([\u0600-\u06FF])/) || [])[1], g = fija.querySelector('.letra-grande');
         if (g && l && g.textContent.trim() === l) n++;
         if (/undefined|NaN|null/.test(fija.textContent)) vacios++;
-        const m = W.getComputedStyle(q).backgroundColor.match(/rgba?\(([^)]+)\)/), a = m ? +(m[1].split(',')[3] ?? 1) : 0;
+        const m = W.getComputedStyle(q).backgroundColor.match(/rgba?\\(([^)]+)\\)/), a = m ? +(m[1].split(',')[3] ?? 1) : 0;
         if (a < 1) opaca = 'MAL';
       }
       out.push(`letras=${n}/${ps_.length} vacios=${vacios} opaca=${opaca}`);
@@ -145,7 +145,7 @@ f.addEventListener('load', async () => {
         const otro = bs.find(b => b.getAttribute('aria-expanded') === 'false');
         otro?.click();
         const ol = otro?.closest('li').querySelector('ol.secciones');
-        const otroOk = !!ol && !ol.hidden && otro.getAttribute('aria-expanded') === 'true' && /\d\d\.html#s1$/.test(ol.querySelector('a')?.getAttribute('href') || '');
+        const otroOk = !!ol && !ol.hidden && otro.getAttribute('aria-expanded') === 'true' && /\\d\\d\\.html#s1$/.test(ol.querySelector('a')?.getAttribute('href') || '');
         ok = bs.length === 18 && actOk && otroOk;
         h.querySelector('.cerrar').click();
         // al abrir el ☰, el capítulo de la página queda a la vista (en la mitad de arriba de la hoja); tocar una de sus

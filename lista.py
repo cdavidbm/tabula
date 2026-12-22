@@ -1,7 +1,7 @@
 # Los datos de la lista de los Nombres (las «Lecturas» de la tablilla y libro/datos.html): lee arte/datos.js (ya generado), el Apéndice G de Nomina Dei y los textos
 # a mano de arte/significados/, lo comprueba todo y escribe arte/lista.js. Se rehace después de generar.py:
 #   python3 arte/lista.py
-import json, os, re, sys, unicodedata
+import json, os, re, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, os.path.join(AQUI, '..', 'investigacion', 'lista'))
@@ -81,6 +81,19 @@ def secciones(nombre):
     return list(zip(partes[1::2], partes[2::2]))
 
 
+# la presentación de cada agrupación de la lista: «## La lista · …» de significados/tablilla.md (las de las lecturas las lee
+# generar.py; esta, aquí). Un salto de línea solo es un espacio
+FIJO = {t.strip()[len('La lista · '):]: re.sub(r'(?<!\n)\n(?!\n)', ' ', c.strip()) for t, c in secciones('tablilla.md')
+        if t.startswith('La lista · ')}
+USADOS_FIJO = set()
+
+
+def fijo(clave):
+    """Un texto de una línea: solo la cursiva."""
+    USADOS_FIJO.add(clave)
+    return re.sub(r'\*([^*\n]+)\*', r'<i>\1</i>', FIJO[clave])
+
+
 def familias(P):
     """El sistema de las familias de Physicians, de familias.md."""
     porTr = {x['tr']: x['n'] for x in P['nombres']}
@@ -104,8 +117,7 @@ def familias(P):
         grupos.append({'titulo': titulo, 'cap': int(cap), 'texto': html(texto + f' (Meyer et al., 2011, cap. {cap}.)'),
                        'nombres': sorted(miembros, key=lambda m: m['n']), 'aparte': aparte})
     return {'id': 'familias', 'titulo': 'Familias de Meyer et al.',
-            'nota': 'Las familias de Nombres de Meyer, Hyde, Muqaddam y Kahn (<i>Physicians of the Heart</i>, caps. 6–24). Los que el capítulo trata '
-                    'van con borde entero; los que añade este libro, con borde a trazos y su razón.', 'grupos': grupos}
+            'nota': fijo('Familias de Meyer et al.'), 'grupos': grupos}
 
 
 def semejantes(P):
@@ -118,10 +130,9 @@ def semejantes(P):
         grupos.append(grupo(titulo, miembros, html(texto)))
     en = {m['n'] for g in grupos for m in g['nombres']}
     grupos.append(grupo('Sin semejante cercano', [x['n'] for x in P['nombres'] if x['n'] not in en],
-                        html('Los que no tienen en la lista un Nombre de sentido cercano. Varios tienen un contrario, '
-                             'que es otra relación: el que contrae y el que expande, el que da la vida y el que da la muerte.')))
+                        html(fijo('Sin semejante cercano'))))
     return {'id': 'semejantes', 'titulo': 'Semejantes',
-            'nota': 'Nombres de sentido cercano y lo que distingue a cada uno, según las fuentes.', 'grupos': grupos}
+            'nota': fijo('Semejantes'), 'grupos': grupos}
 
 
 def cuentas(P, T):
@@ -159,9 +170,7 @@ def forma(P, R):
                             nota={n: pat[n] for n in ns} if k == 'otros' else None))
     hechos = {t.split(' · ')[0] for t, _ in secciones('formas.md')}
     assert hechos - {'otros', 'sin'} == {p for p in c if c[p] > 1}, ('formas.md', hechos ^ {p for p in c if c[p] > 1})
-    return ({'id': 'forma', 'titulo': 'Forma', 'nota': 'El molde de cada Nombre (su patrón, <i>wazn</i>): las letras de su '
-             'raíz puestas <i>f ʿ l</i> sobre su palabra, por las reglas de la gramática clásica para las raíces débiles '
-             'y dobles; cotejado con el Corpus Árabe Coránico donde el Nombre es lema del Corán.', 'grupos': grupos},
+    return ({'id': 'forma', 'titulo': 'Forma', 'nota': fijo('Forma'), 'grupos': grupos},
             {str(n): p for n, p in pat.items()})
 
 
@@ -224,7 +233,7 @@ def las_cifras(P, T):
     orden = sorted(NC, key=lambda x: -tal[x['tr']])
     top = [x for x in orden if tal[x['tr']] >= tal[orden[4]['tr']]]
     out.append({'id': 'coran', 'titulo': 'En el Corán', 'texto':
-        f"<p>Se cuenta en cuántas aleyas escribe el Corán cada Nombre tal cual, dicho de Dios; la ficha de cada uno las da "
+        "<p>Se cuenta en cuántas aleyas escribe el Corán cada Nombre tal cual, dicho de Dios; la ficha de cada uno las da "
         + (f"todas, menos la de los {len(N) - len(NC)} del capítulo 558 de las <i>Futūḥāt</i>, que el sitio de estudio del Corán no tiene. "
            f"De los otros {len(NC)}, " if len(NC) < len(N) else f"todas. De los {len(NC)}, ")
         + f"{sum(1 for k in tal.values() if not k)} no salen nunca tal cual; de ellos, {len(ninguna)} tampoco con otra palabra "
@@ -292,7 +301,7 @@ def las_cifras(P, T):
     fa = Counter(x['familia'] for x in N)
     con = sum(1 for x in N if x['grupo'])
     out.append({'id': 'sellos', 'titulo': 'Los sellos', 'texto':
-        f"<p>El sello es la figura del camino, paso a paso. Por cómo dobla el trazo: "
+        "<p>El sello es la figura del camino, paso a paso. Por cómo dobla el trazo: "
         + y([f"{fa[f]} {f}" for f in FAMILIAS]) + f". {con} comparten su figura con otro, salvo un giro, un espejo o el "
         f"sentido de la marcha, en {len(P['grupos'])} grupos de semejantes (el mayor, de "
         f"{max(len(g['nombres']) for g in P['grupos'])}); {len(N) - con} son únicos.</p>",
@@ -360,8 +369,7 @@ def construir(P, T, P99):
             m['nota'] = ('raíz del sitio de estudio del Corán' if m['n'] in del_sitio else
                          'raíz fijada por este libro (capítulo 558)' if m['n'] in FU else '')
     raiz += [grupo('Raíces de un solo Nombre', solos, nota={n: R[n] + marca(n) for n in solos}),
-             grupo('Raíz pendiente', rz.get(None, []), 'Compuestos a los que ni este libro ni el '
-                   'sitio de estudio del Corán dan raíz.')]
+             grupo('Raíz pendiente', rz.get(None, []), fijo('Raíz pendiente'))]
     pl = por(lambda x: (T[x['tr']]['planeta'] or [None])[0])
     el = por(lambda x: T[x['tr']]['elemento'])
     cartas = {}
@@ -376,24 +384,19 @@ def construir(P, T, P99):
             {'id': 'alfabetico', 'titulo': 'Alfabético', 'nota': '', 'grupos': [grupo('', [x['n'] for x in N])]},
             familias(P),
             semejantes(P),
-            {'id': 'raiz', 'titulo': 'Raíz', 'nota': 'La raíz de cada Nombre. Las que vienen del sitio de estudio del Corán '
-             '(Corpus Árabe Coránico) van marcadas, y también las de los doce del capítulo 558, que fija este libro. '
-             'En <i>al-Muhaymin</i> el sitio dice <span lang="ar">ه م ن</span>; aquí se sigue '
-             '<span lang="ar">أ م ن</span>.', 'grupos': raiz},
+            {'id': 'raiz', 'titulo': 'Raíz', 'nota': fijo('Raíz'), 'grupos': raiz},
             forma(P, R)[0],
-            {'id': 'planeta', 'titulo': 'Planeta', 'nota': 'El reparto de los planetas (capítulo 5, §1, del libro).',
+            {'id': 'planeta', 'titulo': 'Planeta', 'nota': fijo('Planeta'),
              'grupos': [grupo(p, pl[p]) for p in PLANETAS] + [grupo('Sin planeta', pl.get(None, []))]},
-            {'id': 'elemento', 'titulo': 'Elemento', 'nota': 'El elemento de cada Nombre (capítulo 5, §2, del libro): el que '
-             'predomina en sus letras, con el elemento mayor de cada una en Ibn ʿArabī; si empatan, el menor; luego, el reparto '
-             'de al-Būnī, y, si también empatan, el de su sentido.',
+            {'id': 'elemento', 'titulo': 'Elemento', 'nota': fijo('Elemento'),
              'grupos': [grupo(e.capitalize(), el[e]) for e in ELEMENTOS]},
-            {'id': 'carta', 'titulo': 'Carta', 'nota': 'Los arcanos, con el papel de cada Nombre en su carta (capítulo 8, §6, del libro).',
+            {'id': 'carta', 'titulo': 'Carta', 'nota': fijo('Carta'),
              'grupos': [grupo(t, v, nota=v) for (_, t), v in sorted(cartas.items())] + [grupo('Sin carta', sin_carta)]},
-            {'id': 'valor', 'titulo': 'Valor', 'nota': 'De menor a mayor valor en el <i>abŷad</i>.',
+            {'id': 'valor', 'titulo': 'Valor', 'nota': fijo('Valor'),
              'grupos': [dict(grupo(t, []), nombres=[{'n': n, 'propuesta': False, 'nota': ''} for n in
                         sorted(cifras.get(k, []), key=lambda n: (N[n - 1]['valor'], n))])
                         for k, t in ((2, 'Decenas'), (3, 'Centenas'), (4, 'Millares')) if cifras.get(k)]},
-            {'id': 'letras_n', 'titulo': 'Número de letras', 'nota': 'Con la ortografía de la regla 1.',
+            {'id': 'letras_n', 'titulo': 'Número de letras', 'nota': fijo('Número de letras'),
              'grupos': [grupo(f'{k} letras', nl[k]) for k in sorted(nl)]},
         ],
         'raiz': {str(n): r for n, r in R.items()}, 'raiz_sitio': del_sitio, 'forma': forma(P, R)[1],
@@ -401,6 +404,7 @@ def construir(P, T, P99):
     }
     explicar(out['sistemas'])
     out['completos'] = completos(out['sistemas'], R, N)
+    assert USADOS_FIJO == set(FIJO), f'significados/tablilla.md: apartados sin uso: {sorted(set(FIJO) - USADOS_FIJO)}'
     return out
 
 
@@ -493,9 +497,9 @@ def explicar(sistemas):
 
 
 def citas_sin_fuente(*archivos):
-    """Las citas «…» de los textos que no están en el corpus local: el del libro (verificacion/citas.py) más Physicians
+    """Las citas «…» de los textos que no están en el corpus local: el del libro (scripts/citas.py) más Physicians
     en español, al-Tilimsānī y Agrippa en español. Las cortas (menos de 12 caracteres) no se buscan."""
-    sys.path.insert(0, os.path.join(AQUI, '..', 'investigacion', 'reescritura', '00_investigacion', 'verificacion'))
+    sys.path.insert(0, os.path.join(AQUI, '..', 'scripts'))
     import citas as C
     import glob
     B = os.path.normpath(os.path.join(AQUI, '..', '..', '..')) + os.sep   # la biblioteca, como en fuentes.py
