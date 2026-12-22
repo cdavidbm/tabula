@@ -45,6 +45,21 @@ if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // la principal y la de
           ...g.fuera.filter(([, nota]) => nota).map(([i, nota]) => [`f${i}`, nota])]),
         ...(g.fuera.length && {fuera: g.fuera.map(([i]) => i), fuera_t: 'Fuera de esta tablilla:'})}))});
   }
+  // en la de los 99, al final de todas, los que no están en ella, por dónde están (2026-12-22, a petición del usuario)
+  if (ID === 'noventa' && TABULA.fuera.length) {
+    const de = sec => TABULA.fuera.flatMap((x, i) => x.seccion === sec ? [i] : []);
+    TABULA.lecturas.push({titulo: 'Fuera de esta tablilla', grupo: 'lista',
+      texto: 'Los Nombres de la lista entera que no tienen camino en esta tablilla, por dónde están: los de la extensión, los ' +
+        'del umbral que invoca el <i>Ŷawšan al-kabīr</i> y los que el Corán dice de Dios tal cual.',
+      items: [['En la extensión', 'extension', 'Los de la lista que no están entre los noventa y nueve de la tradición. Tienen ' +
+                'su camino en la extensión, la tablilla de 19 × 19, con los noventa y nueve.'],
+              ['En el umbral: del Ŷawšan', 'umbral', 'Palabras del <i>Ŷawšan al-kabīr</i> de raíz que no está en la lista. ' +
+                'Esperan casilla: la búsqueda que intenta trazarlas en la extensión con los otros sigue en marcha.'],
+              ['En el umbral: del Corán', 'coran', 'Los que el Corán dice de Dios tal cual y no estaban en la lista ni en el ' +
+                'umbral. También esperan casilla en la extensión.']]
+        .map(([titulo, sec, largo]) => ({titulo, ns: [], nota: `${de(sec).length} Nombres`, largo: `<p>${largo}</p>`,
+          fuera: de(sec), fuera_t: 'Sus Nombres:'}))});
+  }
 }
 const N = TABULA.lado, nombres = CAPA_RAICES ? [] : TABULA.nombres;
 // la orla: la basmala en cada lado (la principal) o una sucesión por lado (la de los 99: las solares y las lunares)
