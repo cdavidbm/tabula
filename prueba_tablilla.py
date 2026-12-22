@@ -125,7 +125,7 @@ def main():
         lec = TAB['noventa']['lecturas']
         h2 = lambda q: re.sub(r'<[^>]+>', '', (re.search(r'<h2[^>]*>(.*?)</h2>', abre[q][0]) or [None, ''])[1])
         tit = lambda q: re.sub(r'<[^>]+>', '', (lambda i, j: lec[i]['items'][j]['titulo'])(*map(int, q.split('=')[-1].split('.'))))
-        bien99 = ([x['titulo'] for x in lec[:7]] == SIETE and len(lec) == 19 and all(x.get('cap') for x in lec)
+        bien99 = ([x['titulo'] for x in lec[:7]] == SIETE and len(lec) == 21 and all(x.get('cap') for x in lec)
                   and all(h2(q) == tit(q) for q in L99))
         res += ' lecturas99=' + ('bien' if bien99 else f'MAL{[(h2(q), tit(q)) for q in L99]}')
         malos = {q: e for q, (_, e) in abre.items() if e}

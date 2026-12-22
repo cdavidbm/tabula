@@ -823,6 +823,36 @@ def ficha_letra(l):
 
 LETRAS = {l: ficha_letra(l) for l in ORD_AB}
 
+# ---- las mansiones de la Luna (2026-12-22, a petición del usuario; libro, cap. 8, §8): datos/mansiones.json, de
+# investigacion/mansiones/mansiones.py. Cada mansión con su Nombre en Ibn ʿArabī (cap. 198) y los que propone el libro por su
+# sentido [P], encendidos si están en la tablilla; su letra y su juicio en al-Būnī
+MANS = json.load(open(os.path.join(AQUI, '..', 'datos', 'mansiones.json'), encoding='utf-8'))['mansiones']
+_JUICIO = {'propicia': 'propicia', 'mixta': 'mixta', 'maligna': 'maligna', '—': 'sin juicio'}
+
+
+def mansiones_de(ntr_):
+    """Las veintiocho mansiones en una tablilla (ntr_: transliteración → n de sus Nombres)."""
+    fuera = lambda t: '' if t in ntr_ else ' (no está en esta tablilla)'
+    items = []
+    for m in MANS:
+        ia, b_ = m['ibn_arabi'], m['buni']
+        ns = [ntr_[t] for t in [ia['tr']] + [x['tr'] for x in m['propuesta']] if t in ntr_]
+        nota = (f"<i>{m['tr']}</i>, {m['sentido']} ({m['estrellas']}). Ibn ʿArabī le da la <bdi lang=\"ar\">{ia['letra']}</bdi> "
+                f"y {i_(ia['tr'])}{fuera(ia['tr'])}, el Nombre que produce {ia['grado']}. En al-Būnī, la "
+                f"<bdi lang=\"ar\">{b_['letra']}</bdi>, {_JUICIO[b_['juicio']]}: {b_['uso']}.")
+        largo = ''.join(f"<p>{i_(x['tr'])}{fuera(x['tr'])}: {x['razon']}</p>" for x in m['propuesta'])
+        items.append(it_libro(f"{m['n']} · {m['tr']}", ns, nota, largo=largo))
+    return {'titulo': 'Las mansiones de la Luna', 'cap': 8,
+            'texto': ('La Luna se aloja cada noche en una de las veintiocho mansiones. Ibn ʿArabī da a cada una un Nombre, '
+                      'una letra y un grado del mundo; al-Būnī, una letra del <i>abŷad</i> y un juicio. Con ellos, los '
+                      'Nombres que el libro le propone por su sentido, cada uno con su razón.'),
+            'items': items}
+
+
+assert len(MANS) == 28 and [m['ibn_arabi']['letra'] for m in MANS] == list(ALF.ALIENTO)
+mansiones_lect = mansiones_de(ntr)
+assert sum(1 for it in mansiones_lect['items'] if MANS[mansiones_lect['items'].index(it)]['ibn_arabi']['tr'] in ntr) == 27
+
 # ---- la explicación propia de cada entrada de las lecturas (petición del usuario, 2026-12-16: «la explicación es genérica
 # para todos los miembros de una categoría»): a mano, en significados/lecturas.md, «## Lectura · entrada» (la entrada como
 # se lee, sin marcas); en la de los 99, «## Los 99 · Lectura · entrada» si difiere. Las letras del alfabeto toman su entrada
@@ -831,7 +861,7 @@ LETRAS = {l: ficha_letra(l) for l in ORD_AB}
 EXPL = {re.sub(r'\s+', ' ', t): c for t, c in apartados('lecturas.md').items()}
 DE_SU_TABLILLA = {'Los encuentros', 'Los parientes por el número', 'Los ecos'}
 EXENTAS = {'Las esquinas y el centro', 'La Tabla y el Cálamo', 'El registro claro', 'Las rimas del número', 'La basmala, 786',
-           'El Ŷawšan al-kabīr', 'En el umbral'}
+           'El Ŷawšan al-kabīr', 'En el umbral', 'Las mansiones de la Luna', 'Las coordenadas de la orla'}
 sin_marcas = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s)).strip()
 from comprobar import esta as _esta, VICIOS as _VICIOS
 
@@ -891,7 +921,7 @@ CAPS = {'Los encuentros': 15, 'Las parejas': 16, 'Los parientes por el número':
 for s in datos['lecturas']:
     s['cap'] = CAPS[s['titulo']]
 por_titulo = {s['titulo']: s for s in datos['lecturas'] + [esquinas, tabla_calamo, rimas, basmala, sellos_lect, kun_lect, semana_lect,
-                                                           jawshan_lect, umbral_lect,
+                                                           jawshan_lect, umbral_lect, mansiones_lect,
                                                            registro, letras_fut, elem_fut, alfabeto_lect, mundos_lect, aliento_lect]}
 datos['lecturas'] = [por_titulo[t] for t in ('Los encuentros', 'Las esquinas y el centro', 'Las parejas', 'La Tabla y el Cálamo',
                                              'El registro claro', 'El alfabeto', 'Los mundos y las clases',
@@ -899,7 +929,7 @@ datos['lecturas'] = [por_titulo[t] for t in ('Los encuentros', 'Las esquinas y e
                                              'Los parientes por el número', 'Las rimas del número', 'La basmala, 786', 'Los ecos',
                                              'Figuras de los sellos', 'El cielo', 'La semana', 'Los arcanos',
                                              'Los elementos en las Futūḥāt',
-                                             'El Ŷawšan al-kabīr', 'En el umbral')]   # al final: los índices ?l=i.j no cambian
+                                             'El Ŷawšan al-kabīr', 'En el umbral', 'Las mansiones de la Luna')]   # al final: los índices ?l=i.j no cambian
 # los apartados de la lista de lecturas (docs/2026-12-13-lecturas-indice-portada-diseno.md): las que se leen casilla a
 # casilla (las letras) y las de los Nombres; las agrupaciones de lista.js son el tercero («La lista agrupada», tabla.js)
 DE_LETRAS = {'El alfabeto', 'Los mundos y las clases', 'Las letras en las Futūḥāt', 'El Aliento del Misericordioso',
@@ -1523,7 +1553,46 @@ def lecturas_libro99(T, info):
                           | {'clave': 'jawshan-compuestos'},
                           it_libro('Los que no invoca', ns_(*fuera9),
                                    f'{len(fuera9)} de los noventa y nueve: ni solos ni al frente de un compuesto')]}
-    return [esquinas9, tabla9, mundos9, letras9, kun_9, aliento9, rimas9, basmala9, sellos9, semana9, elem9, jawshan9], notas
+    # las coordenadas de la orla (cap. 6, §4; 2026-12-22): cada casilla entre la solar de su columna y la lunar de su fila
+    # (la orla lleva abajo y a la derecha las mismas letras); las que dan una raíz del Corán, leídas columna-casilla-fila o al revés
+    sol9 = lambda q: info['orla'][0][L9 - 1 - q[1]]
+    lun9 = lambda q: info['orla'][1][q[0]]
+    RCL = {r['letras']: r for r in json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_coranicas.json'), encoding='utf-8'))['raices']}
+    def raiz9(q):
+        a_, b2 = sol9(q) + G9[q[0]][q[1]] + lun9(q), lun9(q) + G9[q[0]][q[1]] + sol9(q)
+        return a_ if a_ in RCL else b2 if b2 in RCL else None
+    todas = [(f, c) for f in range(L9) for c in range(L9)]
+    con_raiz = sorted((q for q in todas if raiz9(q)), key=lambda q: (q[0], L9 - q[1]))
+    art = cel9('1·13')
+    assert len(con_raiz) == 37 and (lun9(art), sol9(art), G9[art[0]][art[1]]) == ('ا', 'ل', 'ب') and trs(art) == ['al-Bāʿiṯ']
+    assert raiz9(cel9('4·5')) == 'روح' and raiz9(cel9('6·7')) == 'سبع' and cam9('al-Wakīl')[0] == cel9('4·5')
+    SOL_, LUN_ = set(info['orla'][0]), set(info['orla'][1])
+    coord9 = {'titulo': 'Las coordenadas de la orla', 'cap': 6,
+              'texto': ('Cada columna lleva arriba y abajo la misma letra solar, y cada fila la misma lunar a los dos lados: cada '
+                        'casilla queda entre una solar y una lunar. Al-Būnī une las dos clases a las mansiones de la Luna: '
+                        'catorce sobre la tierra y catorce debajo. Con la letra de la casilla son tres letras, y en treinta y '
+                        'siete casillas hacen una raíz del Corán; el azar daría treinta y ocho.'),
+              'items': [item('Las solares', [], 'Las catorce que se asimilan a la <i>l</i> del artículo, arriba y abajo de la '
+                             'orla; al-Būnī las cuenta con las catorce mansiones que aparecen sobre la tierra.')
+                        | {'celdas': [list(q) for q in todas if G9[q[0]][q[1]] in SOL_]},
+                        item('Las lunares', [], 'Las catorce con que la <i>l</i> se oye, a los lados de la orla.')
+                        | {'celdas': [list(q) for q in todas if G9[q[0]][q[1]] in LUN_]},
+                        item('1·13 · La casilla del artículo', ns_('al-Bāʿiṯ'),
+                             f"La fila de la ا y la columna de la ل: las letras del artículo, el que la tablilla no escribe. "
+                             f"Aquí está la ب de <i>bism</i> y aquí empieza {ig('al-Bāʿiṯ')}, el Nombre que en el Aliento "
+                             "del Misericordioso produce la Tabla Preservada.") | {'celdas': [list(art)]}]
+                       + [item(f'<bdi lang="ar">{raiz9(q)}</bdi> · {co9(q)}', pasan9(q),
+                               f"Columna <bdi lang=\"ar\">{sol9(q)}</bdi>, casilla <bdi lang=\"ar\">{G9[q[0]][q[1]]}</bdi>, "
+                               f"fila <bdi lang=\"ar\">{lun9(q)}</bdi>: {RCL[raiz9(q)]['sentido']}.") | {'celdas': [list(q)]}
+                          for q in con_raiz]}
+    assert '4·5' not in notas and '6·7' not in notas
+    notas['1·13'] += (" Es también la coordenada del artículo: la fila de la ا y la columna de la ل.")
+    notas['4·5'] = f"<b>Rūḥ.</b> Entre la ر de su columna y la ح de su fila, una و: <i>rūḥ</i>, el espíritu. Aquí empieza {ig('al-Wakīl')}."
+    notas['6·7'] = (f"<b>Sabʿ.</b> Entre la س de su columna y la ع de su fila, una ب: <i>sabʿ</i>, siete. Pasan {ig('al-Qābiḍ')}, "
+                    f"y {ig('al-Mutakabbir')}.")
+    mans9 = mansiones_de(n9)
+    return [esquinas9, tabla9, mundos9, letras9, kun_9, aliento9, rimas9, basmala9, sellos9, semana9, elem9, jawshan9,
+            coord9, mans9], notas
 
 
 # la de los 99: las siete lecturas de lecturas_de (sus índices ?l=0.j a ?l=6.j no cambian) y, al final, las del libro
@@ -1532,7 +1601,7 @@ for s in TABLILLAS['noventa']['lecturas']:
     s['cap'] = {**CAPS, 'El alfabeto': 2}[s['titulo']]
 _nuevas, TABLILLAS['noventa']['notas'] = lecturas_libro99(TABLILLAS['noventa'], NOV)
 for s in _nuevas:
-    s['grupo'] = 'letras' if s['titulo'] in DE_LETRAS else 'nombres'
+    s['grupo'] = 'letras' if s['titulo'] in DE_LETRAS | {'Las coordenadas de la orla'} else 'nombres'
 TABLILLAS['noventa']['lecturas'] += _nuevas
 explicar(TABLILLAS['noventa']['lecturas'], 'Los 99 · ')
 _sobran = {k for k in EXPL if not k.startswith('Por ')} - USADAS
