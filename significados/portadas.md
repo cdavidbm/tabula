@@ -109,8 +109,8 @@ entrada: Los Nombres de cada casilla van en el orden en que se trazaron: el prim
 
 ## d
 
-gigante: ٢٦٥
-entrada: Los de la extensión no tienen casilla; cada uno tiene su ficha en la web.
+gigante: ١٦٦
+entrada: No tienen casilla; cada uno tiene su ficha en la web.
 
 ## e
 
@@ -118,10 +118,5 @@ gigante: ٢٠٠٠٠
 entrada: En negrita, p < 0,05: el grupo está más junto de lo esperable.
 
 ## f
-
-gigante: الجوشن
-entrada: Tiene cien secciones y 1001 invocaciones.
-
-## g
 
 entrada: Las obras citadas en el libro, reunidas de las referencias de cada capítulo.

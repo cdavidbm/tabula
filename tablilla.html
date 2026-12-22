@@ -17,12 +17,12 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
   <h1>La tabla de los Nombres de Dios</h1>
   <p class="sub" id="sub"></p>
   <p class="sub"><a href="libro/" style="color: var(--rojo)">El libro</a></p>
-  <nav class="tablillas" id="tablillas" aria-label="Las tablillas"></nav>
 </header>
 <main class="obra">
   <figure class="lamina">
     <svg id="tabla" role="img" aria-labelledby="tabla-titulo"><title id="tabla-titulo">La tabla principal, lado A, con la basmala alrededor y el camino de cada Nombre</title></svg>
     <div class="trazado">
+      <nav class="capas" aria-label="Capas de la tablilla"><a href="?">Los Nombres</a><a href="?t=raices99">Las raíces del Corán</a></nav>
       <button type="button" id="solo" aria-pressed="false" title="Sin él, solo las letras: los caminos aparecen al pasar por una letra o al elegir un color o una familia">Caminos</button>
     </div>
     <div id="globo" class="globo" hidden></div>

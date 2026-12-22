@@ -74,9 +74,9 @@ def paginas():
     return out
 
 
-# «Algunos datos» (datos.html, que no sale de un .md) es el último apéndice del libro web, el H (decisión del usuario,
-# 2026-12-16; era el G hasta que entró el del Ŷawšan, 2026-12-21)
-DATOS = ('datos', None, 'H', 'Algunos datos', 'apendice')
+# «Algunos datos» (datos.html, que no sale de un .md) es el último apéndice del libro web, el G (decisión del usuario,
+# 2026-12-16; fue el H mientras hubo un apéndice del Ŷawšan, 2026-12-21 y 22)
+DATOS = ('datos', None, 'G', 'Algunos datos', 'apendice')
 
 
 def portadas():

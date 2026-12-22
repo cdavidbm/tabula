@@ -343,37 +343,17 @@ document.getElementById('modos').addEventListener('click', e => {
 });
 
 document.querySelector('h1').textContent = TABULA.titulo;
-if (TABULA.aleya) {   // en lugar del subtítulo, la aleya 2:115
-  const sub = document.getElementById('sub');
-  sub.classList.add('aleya');
-  sub.textContent = `«${TABULA.aleya.es}» (${TABULA.aleya.ref})`;
-} else document.getElementById('sub').textContent = TABULA.sub;
 document.getElementById('pie').textContent = TABULA.pie;
 document.title = `Tabula Nominum · ${TABULA.titulo[0].toLowerCase()}${TABULA.titulo.slice(1)}`;
 document.getElementById('tabla-titulo').textContent = `${TABULA.titulo}, con el camino de cada Nombre`;
 document.querySelector('[data-modo=lecturas]').hidden = !TABULA.lecturas;
-// todas las tablillas, para pasar de una a otra, en dos niveles: arriba las familias; debajo, las de la familia abierta
-{
-  const FAMILIAS = [
-    ['Los 99', [['noventa', 'Los Nombres'], ['raices99', 'Las raíces del Corán']]],
-  ].map(([f, ks]) => [f, ks.filter(([k]) => k.startsWith('raices') || TABLILLAS[k])]);   // solo las que generar.py trae
-  const actual = CAPA_RAICES ? 'raices99' : ID;
-  const url = k => k === 'noventa' ? '?' : `?t=${k}`;
-  const corto = (k, r) => r || TABLILLAS[k].corto;
-  const abierta = FAMILIAS.find(([, ks]) => ks.some(([k]) => k === actual)) || FAMILIAS[0];
-  const nav = document.getElementById('tablillas');
-  nav.innerHTML = '<div class="familias">' + FAMILIAS.map(f => {
-    const [nombre, ks] = f, aqui = f === abierta;
-    return `<a href="${url(aqui ? actual : ks[0][0])}"${aqui ? ' aria-current="true"' : ''}>${nombre}</a>`;
-  }).join('') + '</div>' + (abierta[1].length > 1 ? '<div class="hermanas">' + abierta[1].map(([k, r]) =>
-    `<a href="${url(k)}"${k === actual ? ' aria-current="page"' : ''}>${corto(k, r)}</a>`).join('') + '</div>' : '');
-}
+// las dos capas de la tablilla, junto a «Caminos»: los Nombres y las raíces del Corán
+document.querySelector(`.capas a[href="${CAPA_RAICES ? '?t=raices99' : '?'}"]`).setAttribute('aria-current', 'page');
 // la capa de las raíces: sus títulos, y sus datos (raices.js, 730 kB) y su código, solo cuando se piden
 if (CAPA_RAICES) {
   document.body.classList.add('capa-raices');
   document.title = 'Tabula Nominum · las raíces del Corán en la tablilla';
   document.querySelector('h1').textContent = 'Las raíces del Corán en la tablilla';
-  document.getElementById('sub').classList.remove('aleya');
   document.getElementById('sub').textContent = 'Otra capa de la tablilla de los 99: ' +
     'las raíces de tres letras del Corán que se leen en ella, de casilla en casilla, como en una sopa de letras.';
   document.getElementById('pie').textContent = 'Una raíz se lee letra a letra en tres casillas vecinas, también en diagonal; ' +

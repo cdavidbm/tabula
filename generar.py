@@ -576,7 +576,7 @@ semana_lect = {'titulo': 'La semana', 'cap': 8,
                'items': [it_oracion(SEM.ORACION[k]) for k in ['apertura'] + [f'{m}-{d}' for d in SEM.DIAS for m in ('vispera', 'manana')]]}
 assert len(semana_lect['items']) == 15 and (v_[0], v_[1], pl_[0]) == (22, 49, 7)
 
-# el Ŷawšan al-kabīr (cap. 3, §4; apéndice F; datos/jawshan.json, de investigacion/jawshan/leer.py): cada sección de
+# el Ŷawšan al-kabīr (cap. 3, §4; datos/jawshan.json, de investigacion/jawshan/leer.py): cada sección de
 # Nombres con los de la lista que invoca; los Nombres de la lista al frente de un compuesto, y los que no invoca
 JW = json.load(open(os.path.join(AQUI, '..', 'datos', 'jawshan.json'), encoding='utf-8'))
 JW_SOLO, JW_COMP = defaultdict(list), defaultdict(list)     # Nombre → secciones
@@ -624,7 +624,7 @@ jawshan_lect = {'titulo': 'El Ŷawšan al-kabīr', 'cap': 3,
                           f'que piden a Dios por Su Nombre, y ahí se invocan {len(JW_SOLO)} de los {len(nom)} Nombres de la '
                           f'lista; otros {len(set(JW_COMP) - set(JW_SOLO))} solo salen al frente de un compuesto, y '
                           f'{len(JW_FUERA)} no se invocan. Cada sección, con sus diez invocaciones: las que no están en la '
-                          f'lista, con una glosa propia (apéndice F).'),
+                          f'lista, con una glosa propia.'),
                 'items': [it_seccion(s) for s in JW['asaluka']] +
                          [it_libro('Al frente de un compuesto', [ntr[t] for t in JW_COMP],
                                    '; '.join(f'{i_(t)} (secc. {secs_(ss)})' for t, ss in sorted(JW_COMP.items())))
@@ -1065,11 +1065,6 @@ TABLILLAS['noventa'] = {
     'lado': L, 'basmala': [], 'orla': NOV['orla'], 'tablilla': NOV['tablilla'], 'alfabeto': [], 'sombra': [],
     'nombres': ns, 'fuera': [], 'secciones': {}, 'familias': FAMILIAS, 'grupos': grupos, 'clave': None,
     'corto': '99', 'titulo': 'La tabla de los Nombres de Dios',
-    # en la cabecera, en lugar del subtítulo: la aleya 2:115, en castellano (traducción propia, cotejada con el texto de
-    # Tanzil, quran-simple)
-    'aleya': {'es': 'De Dios son el oriente y el occidente: adondequiera que os volváis, allí está el rostro de Dios. '
-                    'Dios es inmenso y lo sabe todo.',
-              'ref': 'Corán 2:115'},
     'sub': f"Los 99 Nombres de la tradición en las {L * L} casillas de {L} × {L}, sin que sobre ninguna: "
            f"{NOV['letras']} letras, {NOV['cruces']} casillas compartidas",
     'vacia': 'Aquí no hay casillas vacías: por cada una pasa al menos un Nombre.',
@@ -1557,7 +1552,7 @@ def lecturas_libro99(T, info):
                           f'que piden a Dios por Su Nombre, y ahí se invocan {len(solo9)} de los noventa y nueve; <i>Mālik '
                           f'al-Mulk</i> está tal cual en la sección 34; otros {len(csolo9) - 1} solo salen al frente de un '
                           f'compuesto, y {len(fuera9)} no se invocan. Cada sección, '
-                          f'con sus diez invocaciones: las que no están entre los noventa y nueve, con su glosa (apéndice F).'),
+                          f'con sus diez invocaciones: las que no están entre los noventa y nueve, con su glosa.'),
                 'items': [it_seccion(s_, n9, 'de los noventa y nueve', umbral=False) for s_ in JW['asaluka']] +
                          [it_libro('Al frente de un compuesto', ns_(*comp9),
                                    '; '.join(f'{i_(t)} (secc. {secs_(ss)})' for t, ss in sorted(comp9.items())))
