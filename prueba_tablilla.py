@@ -95,7 +95,7 @@ f.addEventListener('load', async () => {
 SIETE = ['El alfabeto', 'Los encuentros', 'Las parejas', 'Los parientes por el número', 'Los ecos', 'El cielo', 'Los arcanos']
 L99 = ('?t=noventa&l=0.0', '?t=noventa&l=7.4', '?t=noventa&l=18.26')
 FUEGO = '?t=noventa&l=25.0'   # «Por el elemento · Fuego», la quinta agrupación de la lista, detrás de las 21 lecturas
-FUERA = '?t=noventa&l=28.1'   # «Fuera de esta tablilla · En el umbral: del Ŷawšan», la última lectura, detrás de las agrupaciones
+FUERA = '?t=noventa&l=28.0'   # «Fuera de esta tablilla · Todos», la última lectura, detrás de las agrupaciones
 _d = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
 TAB = json.loads(re.search(r'^const TABLILLAS = (.*?);$', _d, re.M | re.S)[1])
 TEXTOS = json.loads(re.search(r'^const TEXTOS = (.*?);$', _d, re.M | re.S)[1])
@@ -145,7 +145,7 @@ def main():
         de = lambda t: next(x for x in lec if x['titulo'] == t)['items']
         miembros = lambda i: [TAB['noventa']['nombres'][[x['n'] for x in TAB['noventa']['nombres']].index(n)]['tr'] for n in i['ns']] + [F9[k]['tr'] for k in i.get('fuera', [])]
         todos = {x['tr'] for x in F9} | trs99
-        elem = {t: x['elemento'] for t, x in TEXTOS.items()} | {x['tr']: x['elemento'] for x in F9 if x['seccion'] == 'coran'}
+        elem = {t: x['elemento'] for t, x in TEXTOS.items()} | {x['tr']: x['elemento'] for x in F9 if 'elemento' in x}
         con_carta = {t for t, x in TEXTOS.items() if x.get('cartas') or any(not sim for _, sim, _ in x.get('cielo_prop') or [])}
         valores = {}
         for x in TAB['noventa']['nombres'] + F9:
@@ -159,10 +159,11 @@ def main():
                  and fic.count('class="fila fuera"') > 0
                  and fic.count('class="fila fuera"') + fic.count('class="fila"') == sum(1 for t in todos if elem.get(t) == 'fuego'))
         res += ' completas99=' + ('bien' if bienF else 'MAL')
-        # al final de todas, la lectura de los que están fuera de la tablilla, por dónde están (2026-12-22, a petición del usuario)
+        # al final de todas, la lectura de los que están fuera de la tablilla (2026-12-22, a petición del usuario): todos
+        # juntos, sin repartirlos entre la extensión, el umbral y el Corán («simplemente todos estan fuera y ya»)
         fu = abre[FUERA][0].split('id="ficha"', 1)[-1]
-        bienFu = (h2(FUERA) == 'En el umbral: del Ŷawšan' and fu.count('class="fila fuera"') == 95
-                  and sum(x['seccion'] == 'extension' for x in F9) == 67 and sum(x['seccion'] == 'coran' for x in F9) == 4)
+        bienFu = (h2(FUERA) == 'Todos' and fu.count('class="fila fuera"') == 166 and {x['seccion'] for x in F9} == {'fuera'}
+                  and not re.search(r'en la extensión|en el umbral', fu + fic))
         res += ' fuera99=' + ('bien' if bienFu else f'MAL[{h2(FUERA)}, {fu.count(chr(34) + "fila fuera")}]')
         malos = {q: e for q, (_, e) in abre.items() if e}
         res += ' errores_js=' + (f'MAL{malos}' if malos else '0')

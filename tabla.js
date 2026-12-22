@@ -35,8 +35,7 @@ if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // la principal y la de
       fuera: [...g.nombres.filter(m => m.n in fuN).map(m => [fuN[m.n], papel(m)]), ...(g.fuera || []).map(([t, nota]) => [fuT[t], nota])]}))
       .filter(g => g.nombres.length || g.fuera.length);
     TABULA.lecturas.push({titulo: titulos[id], grupo: 'lista',
-      texto: sis.nota + (TABULA.fuera.length && ID === 'noventa' ? ' Con cada grupo van aparte los Nombres de la lista entera que no '
-        + 'están en esta tablilla: los de la extensión, los del umbral y los cuatro que el Corán dice de Dios tal cual.' : ''),
+      texto: sis.nota + (ID === 'noventa' ? ' Con cada grupo van aparte los Nombres que no están en esta tablilla.' : ''),
       items: grupos.map(g => ({titulo: g.titulo, ns: g.nombres.map(m => m.n),
         nota: g.fuera.length ? `${g.nombres.length} en esta tablilla; ${g.fuera.length} fuera`
           : `${g.nombres.length} Nombre${g.nombres.length === 1 ? '' : 's'}`,
@@ -45,20 +44,14 @@ if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // la principal y la de
           ...g.fuera.filter(([, nota]) => nota).map(([i, nota]) => [`f${i}`, nota])]),
         ...(g.fuera.length && {fuera: g.fuera.map(([i]) => i), fuera_t: 'Fuera de esta tablilla:'})}))});
   }
-  // en la de los 99, al final de todas, los que no están en ella, por dónde están (2026-12-22, a petición del usuario)
+  // en la de los 99, al final de todas, los que no están en ella, todos juntos (2026-12-22, a petición del usuario: «simplemente
+  // todos estan fuera y ya»), por orden alfabético, sin el artículo
   if (ID === 'noventa' && TABULA.fuera.length) {
-    const de = sec => TABULA.fuera.flatMap((x, i) => x.seccion === sec ? [i] : []);
+    const llave = t => t.replace(/^al-/, '').normalize('NFD').replace(/[^a-zA-Z ]/g, '').toLowerCase();
+    const todos = TABULA.fuera.map((x, i) => i).sort((a, b) => llave(TABULA.fuera[a].tr).localeCompare(llave(TABULA.fuera[b].tr)));
     TABULA.lecturas.push({titulo: 'Fuera de esta tablilla', grupo: 'lista',
-      texto: 'Los Nombres de la lista entera que no tienen camino en esta tablilla, por dónde están: los de la extensión, los ' +
-        'del umbral que invoca el <i>Ŷawšan al-kabīr</i> y los que el Corán dice de Dios tal cual.',
-      items: [['En la extensión', 'extension', 'Los de la lista que no están entre los noventa y nueve de la tradición. Tienen ' +
-                'su camino en la extensión, la tablilla de 19 × 19, con los noventa y nueve.'],
-              ['En el umbral: del Ŷawšan', 'umbral', 'Palabras del <i>Ŷawšan al-kabīr</i> de raíz que no está en la lista. ' +
-                'Esperan casilla: la búsqueda que intenta trazarlas en la extensión con los otros sigue en marcha.'],
-              ['En el umbral: del Corán', 'coran', 'Los que el Corán dice de Dios tal cual y no estaban en la lista ni en el ' +
-                'umbral. También esperan casilla en la extensión.']]
-        .map(([titulo, sec, largo]) => ({titulo, ns: [], nota: `${de(sec).length} Nombres`, largo: `<p>${largo}</p>`,
-          fuera: de(sec), fuera_t: 'Sus Nombres:'}))});
+      texto: 'Los Nombres que no tienen camino en esta tablilla, por orden alfabético. Cada uno abre su ficha.',
+      items: [{titulo: 'Todos', ns: [], nota: `${todos.length} Nombres`, fuera: todos, fuera_t: 'Sus Nombres:'}]});
   }
 }
 const N = TABULA.lado, nombres = CAPA_RAICES ? [] : TABULA.nombres;
@@ -198,8 +191,9 @@ const fila = (x, nota) => `<button type="button" class="fila" data-n="${x.n}" st
   `<span class="valor" title="valor abjad">${x.valor}</span></button>`;
 // los que no caben: sin camino, ni sello, ni número; no se fijan
 const filaFuera = (i, nota, x = TABULA.fuera[i]) => `<button type="button" class="fila fuera" data-fuera="${i}">` +
-  `<span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa} ` +
-  `<span class="nota">· ${[x.nota || `valor ${x.valor}, señala la ${x.senala}`, nota].filter(Boolean).join('; ')}</span></span></button>`;
+  `<span class="tr">${x.tr}</span><span class="ar" lang="ar" dir="rtl">${x.ar}</span><span class="glosa">${x.glosa}` +
+  ((n => n ? ` <span class="nota">· ${n}</span>` : '')([x.nota || (x.senala ? `valor ${x.valor}, señala la ${x.senala}` : ''), nota]
+    .filter(Boolean).join('; '))) + '</span></button>';
 // la lectura de cada planeta, de cada carta, de cada oración…, por su clave ('Sol', 'II'): [tablilla, 'i.j'], la de esta
 // tablilla si la tiene; si no, la de la extensión
 const lecturaDe = {};
@@ -520,7 +514,7 @@ function rellenar(v) {
     const x = porN[ns[0]];
     ficha.innerHTML = `<div class="cab">${sello(x, 56)}<h2>${x.tr}</h2>` +
       `<span class="grande" lang="ar" dir="rtl">${x.ar}</span></div><p>${x.glosa}</p>` + sentido(x) +
-      `<h3>En la tablilla</h3<p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
+      `<h3>En la tablilla</h3><p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
       `${coord(x.camino.at(-1))}</p>` +
       `<p class="datos">${figura(x.familia)} Sello: ${UNA[x.familia]}, ` + (x.grupo
         ? `del <button type="button" class="enlace" data-grupo="${x.grupo}">grupo ${x.grupo}</button> de semejantes` +

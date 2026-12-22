@@ -833,7 +833,7 @@ _JUICIO = {'propicia': 'propicia', 'mixta': 'mixta', 'maligna': 'maligna', '—'
 def mansiones_de(ntr_):
     """Las veintiocho mansiones en una tablilla (ntr_: transliteración → n de sus Nombres): los que no están en ella, de la
     extensión o del umbral."""
-    fuera = lambda t: '' if t in ntr_ else ' (en la extensión)' if t in ntr else ' (en el umbral)'
+    fuera = lambda t: '' if t in ntr_ else ' (fuera de esta tablilla)'
     items = []
     for m in MANS:
         ia, b_ = m['ibn_arabi'], m['buni']
@@ -1611,8 +1611,8 @@ for s in TABLILLAS['noventa']['lecturas']:
 _nuevas, TABLILLAS['noventa']['notas'] = lecturas_libro99(TABLILLAS['noventa'], NOV)
 TABLILLAS['noventa']['lecturas'] += _nuevas
 # cada categoría de los 99, completa con los 265 (2026-12-22, a petición del usuario: «para que todas las categorias esten
-# completas, aunque sus nombres no se vean en esta tablilla»): los que no están en ella (los 67 de la extensión, los 95 del
-# umbral y los 4 que el Corán dice de Dios tal cual, datos/coranicos.json) van en la lista «Fuera de esta tablilla» de
+# completas, aunque sus nombres no se vean en esta tablilla»): los 166 que no están en ella (de la lista, del Ŷawšan y los
+# cuatro que el Corán dice de Dios tal cual, datos/coranicos.json, todos por igual) van en la lista «Fuera de esta tablilla» de
 # cada entrada (`fuera`: índices de TABLILLAS['noventa']['fuera'], que abren su ficha). Las agrupaciones de la lista los
 # toman de lista.js en tabla.js. Los parientes nuevos van sin texto propio en lecturas.md (SIN_TEXTO): su nota los nombra.
 COR = json.load(open(os.path.join(AQUI, '..', 'datos', 'coranicos.json'), encoding='utf-8'))['nombres']
@@ -1621,22 +1621,20 @@ assert len(COR) == 4
 
 def completar99(T):
     en99 = {x['tr'] for x in T['nombres']}
+    # todos fuera, sin repartirlos por su fuente (el usuario, 2026-12-22: «simplemente todos estan fuera y ya»)
     F = [{'tr': x['tr'], 'ar': x['ar'], 'glosa': x['glosa'], 'valor': x['valor'], 'n': x['n'], 'senala': None, 'rc': None,
-          'seccion': 'extension', 'nota': f"en la extensión, n.º {x['n']}",
-          'porque': 'No está entre los noventa y nueve de la tradición: su camino es de la extensión.'}
+          'seccion': 'fuera', 'nota': '', 'porque': ''}
          for x in sorted(nom, key=lambda x: x['n']) if x['tr'] not in en99]
-    F += [f | {'senala': None, 'rc': None, 'nota': 'en el umbral'} for f in datos['fuera']]
+    F += [f | {'senala': None, 'rc': None, 'seccion': 'fuera', 'nota': '', 'porque': ''} for f in datos['fuera']]
     for c in COR:
         x = {'tr': c['tr'], 'ar': c['ar']}
         F.append(x | {'glosa': c['glosa'], 'valor': sum(ABJ[l] for l in letras(c['ar'])), 'elemento': elemento_y_escalon(x)[0],
-                      'cartas': [], 'senala': None, 'rc': None, 'seccion': 'coran', 'nota': 'en el umbral',
-                      'porque': f"El Corán lo dice de Dios tal cual ({', '.join(c['aleyas'])}). Espera casilla: la búsqueda "
-                                'que intenta trazarlo en la extensión con los otros sigue en marcha.'})
+                      'cartas': [], 'senala': None, 'rc': None, 'seccion': 'fuera', 'nota': '',
+                      'porque': f"El Corán lo dice de Dios tal cual: {', '.join(c['aleyas'])}."})
     assert len(F) == 166 and len(F) + len(en99) == 265 and not en99 & {x['tr'] for x in F}
     assert next(x['valor'] for x in F if x['tr'] == 'al-Akram') == 261
     T['fuera'] = F
-    T['secciones'] = {'extension': {'titulo': 'En la extensión'}, 'umbral': {'titulo': 'En el umbral'},
-                      'coran': {'titulo': 'En el umbral'}}
+    T['secciones'] = {'fuera': {'titulo': 'Fuera de esta tablilla'}}
     FI = {x['tr']: i for i, x in enumerate(F)}
     lec = {s['titulo']: s for s in T['lecturas']}
     cuenta = lambda it: f"{len(it['ns'])} en esta tablilla; {len(it.get('fuera', []))} fuera"
@@ -1694,7 +1692,7 @@ def completar99(T):
         assert i_(x['tr']) in it['titulo']
         if x['tr'] not in en99 and x['tr'] in FI:
             poner(it, [x['tr']])
-            it['nota'] = x['grado'] + '; ' + ('en la extensión' if F[FI[x['tr']]]['seccion'] == 'extension' else 'en el umbral')
+            it['nota'] = x['grado'] + '; fuera de esta tablilla'
     # las rimas: los múltiplos de diecinueve y los primos de fuera
     for it in lec['Las rimas del número']['items']:
         f_ = {'Múltiplos de diecinueve': lambda v: v % 19 == 0, 'Los primos': primo}.get(it['titulo'])
@@ -1702,8 +1700,7 @@ def completar99(T):
             poner(it, [x['tr'] for x in F if f_(x['valor'])])
     for t in ('El cielo', 'Los arcanos', 'Los parientes por el número', 'La semana', 'El Aliento del Misericordioso',
               'Las rimas del número'):
-        lec[t]['texto'] += (' Con cada entrada van aparte los Nombres de la lista entera que no están en esta tablilla: '
-                            'los de la extensión, los del umbral y los cuatro que el Corán dice de Dios tal cual.')
+        lec[t]['texto'] += ' Con cada entrada van aparte los Nombres que no están en esta tablilla.'
 
 
 completar99(TABLILLAS['noventa'])

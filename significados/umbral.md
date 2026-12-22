@@ -223,7 +223,7 @@ Con al-Būnī, cada letra es de un elemento: la م de fuego, la ل de tierra, la
 
 *Muhawwin*, el que hace Leve, es el participio de *hawwana*, segunda forma de la raíz h-w-n, que junta lo fácil y lo bajo. *Hayyin* es fácil, y repetir la creación Le es a Dios más fácil, *ahwan* (Corán 30:27); los siervos del Compasivo caminan por la tierra con sosiego, *hawnan* (Corán 25:63); y de lo leve salen *hūn*, la humillación, y *muhīn*, humillante, que acompaña al castigo. La palabra no está en el Corán. Lane, en el Suplemento, explica la segunda forma como hacerle Dios a alguien una cosa fácil y ligera, y da como sentido primero de la raíz ser bajo, vil, despreciable o débil (Lane, p. 3046).
 
-Sabzawārī la explica con una palabra: el que facilita, *musahhil* (Sabzawārī, I 84), que es también una invocación del umbral: *Musahhil*, el que Allana. En la sección 17 del *Ŷawšan* va entre *Mubayyin*, el que Aclara, y *Mumakkin*, el que Afianza.
+Sabzawārī la explica con una palabra: el que facilita, *musahhil* (Sabzawārī, I 84), que es también una invocación del *Ŷawšan*: *Musahhil*, el que Allana. En la sección 17 del *Ŷawšan* va entre *Mubayyin*, el que Aclara, y *Mumakkin*, el que Afianza.
 
 ### Las letras
 
@@ -993,7 +993,7 @@ Con al-Būnī, la م y la ف son de fuego, y la ن y la ي de aire: dos y dos, s
 
 ## Murḍī
 
-*Murḍī*, el que Satisface, es el participio de *arḍā*, contentar, de la raíz r-ḍ-w, la de estar complacido. El Corán la usa 73 veces; *riḍwān* es la complacencia, sobre todo la de Dios, y una fórmula la hace recíproca: Dios está complacido con ellos y ellos con Él (Corán 98:8). La palabra misma no sale. Lane da la cuarta forma como hacer que alguien quede complacido, contento o satisfecho, o darle aquello con que lo quede (Lane, p. 1099); así se dice, en una aleya, de los que contentan con la boca mientras su corazón se niega (Corán 9:8). Comparte raíz con *Riḍwān*, la Complacencia, que también espera casilla en el umbral. En el *Ŷawšan* va la novena de la sección 93, entre *al-Muḥyī*, el que da la Vida, y *Munŷī*, el que Salva. Sabzawārī solo cita la invocación (Sabzawārī, I 277).
+*Murḍī*, el que Satisface, es el participio de *arḍā*, contentar, de la raíz r-ḍ-w, la de estar complacido. El Corán la usa 73 veces; *riḍwān* es la complacencia, sobre todo la de Dios, y una fórmula la hace recíproca: Dios está complacido con ellos y ellos con Él (Corán 98:8). La palabra misma no sale. Lane da la cuarta forma como hacer que alguien quede complacido, contento o satisfecho, o darle aquello con que lo quede (Lane, p. 1099); así se dice, en una aleya, de los que contentan con la boca mientras su corazón se niega (Corán 9:8). Comparte raíz con *Riḍwān*, la Complacencia, otra palabra del *Ŷawšan*. En el *Ŷawšan* va la novena de la sección 93, entre *al-Muḥyī*, el que da la Vida, y *Munŷī*, el que Salva. Sabzawārī solo cita la invocación (Sabzawārī, I 277).
 
 ### Las letras
 
@@ -1099,7 +1099,7 @@ Con al-Būnī, la م y la ذ son de fuego, y la ح y la ر de tierra: dos y dos.
 
 ## Muḏakkir
 
-*Muḏakkir*, el que hace Recordar, es el participio de *ḏakkara*, amonestar, hacer recordar, de la raíz ḏ-k-r, la de tener algo presente y decirlo. El Corán usa la raíz 292 veces; *ḏikr* es el recuerdo y la invocación de Dios, y también un nombre del propio Corán. La palabra sale una vez, dicha al Profeta: que amoneste, porque él solo es uno que hace recordar (Corán 88:21). Lane da la segunda forma como hacer que alguien recuerde algo, y también exhortar y amonestar, recordar las consecuencias de los actos y lo que ablanda el corazón, con la mención de la recompensa y el castigo; dice que el verbo se usa así en esa aleya (Lane, p. 969). Comparte raíz con *Ḏākir*, el que Recuerda, otra palabra del umbral.
+*Muḏakkir*, el que hace Recordar, es el participio de *ḏakkara*, amonestar, hacer recordar, de la raíz ḏ-k-r, la de tener algo presente y decirlo. El Corán usa la raíz 292 veces; *ḏikr* es el recuerdo y la invocación de Dios, y también un nombre del propio Corán. La palabra sale una vez, dicha al Profeta: que amoneste, porque él solo es uno que hace recordar (Corán 88:21). Lane da la segunda forma como hacer que alguien recuerde algo, y también exhortar y amonestar, recordar las consecuencias de los actos y lo que ablanda el corazón, con la mención de la recompensa y el castigo; dice que el verbo se usa así en esa aleya (Lane, p. 969). Comparte raíz con *Ḏākir*, el que Recuerda, otra palabra del *Ŷawšan*.
 
 Sabzawārī la comenta junto con las dos anteriores: Dios atemoriza, previene y hace recordar, o por lo que establece la ley y las advertencias de los profetas, o por la creación y la inspiración (Sabzawārī, I 284). En el *Ŷawšan* va la octava de la sección 97, tras *Muḥaḏḏir*, el que Previene, y antes de *Musajjir*, el que Somete.
 
