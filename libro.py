@@ -501,9 +501,12 @@ def comun(pags, actual, datos):
 
 def portada_libro(pags, por):
     usados_nombres.clear()
-    datos = {'tablillas': {'principal': datos_tablilla('principal')}, 'nombres': todos_los_nombres()}
+    # la tapa: la tablilla de los 99, con su orla de letras solares y lunares (desde el 2026-12-22; el libro gira alrededor de ella)
+    datos = {'tablillas': {'noventa': datos_tablilla('noventa')}, 'nombres': todos_los_nombres()}
+    orden = [y["n"] for y in sorted(T["noventa"]["nombres"], key=lambda y: TRAZA["noventa"][y["tr"]])]
+    assert len(orden) == 99 and len(datos['tablillas']['noventa']['orla']) == 4
     escena_ = (f'<div class="escena tapa" data-tipo="aparecen"><div class="fija"></div><div class="pasos"></div>'
-               f'<script type="application/json" class="datos">{json.dumps({"tipo": "aparecen", "tab": "principal", "orden": [y["n"] for y in sorted(T["principal"]["nombres"], key=lambda y: TRAZA["principal"][y["tr"]])]})}</script></div>')
+               f'<script type="application/json" class="datos">{json.dumps({"tipo": "aparecen", "tab": "noventa", "orden": orden})}</script></div>')
     filas = []
     for (i, f, k, tit, tipo) in pags:
         po = por.get(i, {})
