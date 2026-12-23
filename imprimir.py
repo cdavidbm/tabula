@@ -38,10 +38,10 @@ assert {x['tr'] for x in DENTRO} == {x['tr'] for x in NV['nombres']} == set(COLO
 # las dos paletas: el cuadro (lapislázuli y oro) y el afiche (papel y tinta)
 PALETAS = {
     'cuadro': dict(fondo=True, letra='#f4ead2', halo='#1e3471', sol=('url(#sol)', '#ffc24a'), luna=('url(#plata)', '#cfe0ff'), rayo='url(#oro)',
-                   esquinas=True, orla_fuera=True, escala=.88, mezcla='normal', opacidad=.5, orla_op=.42,
+                   esquinas=True, orla_fuera=True, escala=.88, anillos=2, f_rayo=12.6, mezcla='normal', opacidad=.5, orla_op=.42,
                    caminos=['#4d8cff', '#ff5638', '#19d98a', '#ff5cb4', '#ffb21a', '#a46dff']),
     'afiche': dict(fondo=False, letra='#1c1610', halo='#f3ead6', sol=('url(#sol_p)', '#f2bf55'), luna=('url(#plata_p)', '#aebfd8'), rayo='#1d3466',
-                   esquinas=False, orla_fuera=False, escala=1, mezcla='multiply', opacidad=.42, orla_op=.45,
+                   esquinas=False, orla_fuera=False, escala=1, anillos=1, f_rayo=11.2, mezcla='multiply', opacidad=.42, orla_op=.45,
                    caminos=['#1f5fd6', '#e0301e', '#109c5c', '#d6388c', '#ee9600', '#7a3fd0']),
 }
 
@@ -54,7 +54,8 @@ LADO = G + 2 * B + 2 * PAD    # el panel entero
 P0 = C - LADO / 2             # su esquina
 X0 = P0 + PAD + B             # la de la cuadrícula
 R_RAYOS = 440                 # el anillo de los Nombres: cada uno, centrado en él
-F_RAYO = 11.2                   # el cuerpo de los rayos
+D_RAYOS = 21                  # con dos anillos (el cuadro, 2026-12-23, a petición del usuario: «dos anillos de 83 nombres,
+                              # pero como intercruzados»), los impares tantos más afuera y los pares tantos más adentro
 M = 34                        # con la orla por fuera: la distancia de sus letras al borde
 E0, E1 = 96, 904              # y el tramo de cada lado que ocupan
 
@@ -103,11 +104,11 @@ def defs(p):
 # las constelaciones, en la esquina de arriba a la izquierda (las otras, en espejo): las cuatro letras de Allāh, como se
 # escribe en la tablilla (ا ل ل ه), y sueltas, letras de al-Raḥmān y al-Raḥīm, que no llegan a unirse
 ALLAH = [('ا', 104, 262), ('ل', 138, 182), ('ل', 204, 132), ('ه', 285, 96)]
-SUELTAS = [('ح', 172, 90), ('م', 236, 140), ('ن', 90, 330), ('ي', 330, 88), ('ر', 150, 230)]
+SUELTAS = [('ح', 172, 90), ('م', 236, 140), ('ن', 84, 300), ('ي', 330, 88), ('ر', 150, 230)]
 # en el orden de la orla: arriba a la derecha, arriba a la izquierda, abajo a la izquierda, abajo a la derecha;
 # (espejo en x, espejo en y), y cuántos trazos de Allāh lleva cada una: ninguno, uno, dos y el Nombre entero
 ESQUINAS = [((True, False), 0), ((False, False), 1), ((False, True), 2), ((True, True), 3)]
-R_LIBRE = 430                 # ninguna estrella más cerca del centro: el anillo, reducido, acaba antes
+R_LIBRE = 440                 # ninguna estrella más cerca del centro: los dos anillos, reducidos, acaban antes
 
 
 def constelacion(espejo, trazos):
@@ -155,18 +156,20 @@ def figura(nombre):
     o.append(f'<g transform="translate({C} {C}) scale({p["escala"]}) translate(-{C} -{C})">')
 
     # los rayos: los 166 de fuera, en el orden de la lista, desde arriba y hacia la izquierda, como se escribe el árabe;
-    # todos en un solo anillo, cada uno centrado en él
+    # en un anillo, cada uno centrado en él; o en dos, alternos y entrecruzados, que siguen el orden de la lista
     textos = []
+    assert p['anillos'] in (1, 2) and len(FUERA) % p['anillos'] == 0
     for i, x in enumerate(FUERA):
         a = -90 - i * 360 / len(FUERA)
         ra = math.radians(a)
         dx = math.cos(ra)
+        r = R_RAYOS + (0 if p['anillos'] == 1 else D_RAYOS if i % 2 == 0 else -D_RAYOS)
         texto = html.escape(x['ar'])
         if dx < -1e-9:   # a la izquierda: se lee hacia fuera
-            textos.append(f'<text transform="rotate({f(a - 180)} {C} {C})" x="{f(C - R_RAYOS)}" y="{C}">{texto}</text>')
+            textos.append(f'<text transform="rotate({f(a - 180)} {C} {C})" x="{f(C - r)}" y="{C}">{texto}</text>')
         else:            # a la derecha: se lee hacia dentro, para que no quede cabeza abajo
-            textos.append(f'<text transform="rotate({f(a)} {C} {C})" x="{f(C + R_RAYOS)}" y="{C}">{texto}</text>')
-    o.append(f'<g class="rayos" fill="{p["rayo"]}" font-family="Amiri" font-size="{F_RAYO}" direction="rtl" '
+            textos.append(f'<text transform="rotate({f(a)} {C} {C})" x="{f(C + r)}" y="{C}">{texto}</text>')
+    o.append(f'<g class="rayos" fill="{p["rayo"]}" font-family="Amiri" font-size="{p["f_rayo"]}" direction="rtl" '
              f'text-anchor="middle" dominant-baseline="central">' + ''.join(textos) + '</g>')
 
     # sin panel, marco ni cuadrícula: la orla y las letras flotan sobre el fondo

@@ -569,10 +569,11 @@ def pagina_imprimir(pags):
                 f'loading="lazy" alt="{alt}"></a><figcaption>{pie} <a href="{pdf}">PDF</a>, {mb(n)}.</figcaption></figure>')
     texto = ('<p>Dos láminas de la tablilla de los noventa y nueve, para imprimir. Las dos llevan la misma figura: la tablilla, '
              'las letras sueltas sobre el fondo y los caminos en curva. Donde varios Nombres pasan por el mismo tramo, el trazo '
-             'se dibuja una vez, y donde se separan, se abre en dos curvas. Alrededor, en un anillo, los 166 Nombres de la lista que '
-             'no están en la tablilla, en el orden de la lista.</p>' +
-             lamina('cuadro', 'El cuadro: la tablilla de los noventa y nueve sobre lapislázuli, con los 166 de fuera alrededor, la orla como marco y cuatro constelaciones en las esquinas',
-                    'El cuadro, de 60 × 60 cm, en lapislázuli y oro. La orla, con las letras solares en oro y las lunares en plata, '
+             'se dibuja una vez, y donde se separan, se abre en dos curvas. Alrededor, los 166 Nombres de la lista que no están en '
+             'la tablilla, en el orden de la lista.</p>' +
+             lamina('cuadro', 'El cuadro: la tablilla de los noventa y nueve sobre lapislázuli, con los 166 de fuera en dos anillos entrecruzados, la orla como marco y cuatro constelaciones en las esquinas',
+                    'El cuadro, de 60 × 60 cm, en lapislázuli y oro. Los 166 van en dos anillos entrecruzados, uno sí y otro no. '
+                    'La orla, con las letras solares en oro y las lunares en plata, '
                     'es el marco de toda la lámina, y en las esquinas las letras son estrellas que, de una esquina a otra, se unen '
                     'hasta formar <i>Allāh</i>.') +
              lamina('afiche', 'El afiche: la misma figura en papel, con la lista de los 265 Nombres',
