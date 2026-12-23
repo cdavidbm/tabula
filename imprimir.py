@@ -12,7 +12,8 @@
 #   anillo, unas constelaciones: las letras como estrellas que, esquina tras esquina en el orden de la orla, forman la
 #   basmala, bism, Allāh, al-Raḥmān y al-Raḥīm, con sus diecinueve letras. El anillo y la tablilla, tan grandes como
 #   caben: el navegador mide que ningún Nombre del anillo toque el marco, una estrella ni la tablilla (main).
-#   afiche.pdf (A0, 84,1 × 118,9 cm): en papel, la figura con los 99 a los lados (con su sello y sus casillas) y debajo
+#   afiche.pdf (A0, 84,1 × 118,9 cm): en papel, la misma figura (desde el 2026-12-23: el usuario, «implementar esta
+#   versión en el afiche de estudio, para explicar las constelaciones que forman la basmala»), con los 99 a los lados (con su sello y sus casillas) y debajo
 #   los 166 (su árabe, cómo se lee, qué significa y dónde se encuentra), una clave de pronunciación y la leyenda;
 #   afiche.jpg, su vista previa. Los enseña el apéndice H del libro web, «Para imprimir» (libro.py).
 # Datos: build/noventa.json, build/lista.json, arte/datos.js (el color de cada camino), datos/coran_nombres.json y
@@ -36,20 +37,21 @@ FUERA = sorted((x for x in LI if not x['tradicion']), key=lambda x: x['num'])
 assert L == 14 and len(DENTRO) == 99 and len(FUERA) == 166 and len(NV['orla']) == 4
 assert {x['tr'] for x in DENTRO} == {x['tr'] for x in NV['nombres']} == set(COLOR)
 
-# el cuadro, en la lámina (la tablilla va reducida o ampliada, escala; el anillo, fuera de esa escala): los 166 en dos
+# la figura, en la lámina (la tablilla va reducida o ampliada, ESCALA; el anillo, fuera de esa escala): los 166 en dos
 # anillos (2026-12-23, a petición del usuario: «dos anillos de 83 nombres, pero como intercruzados»), los impares D_RAYOS
 # más afuera y los pares D_RAYOS más adentro; menos que el largo de un Nombre (1,8 cuerpos de mediana), para que se metan
 # uno en otro: con 3,3 cuerpos se leían en parejas
 ESCALA, R_RAYOS, F_RAYO = 1, 410, 13.4
 D_RAYOS = .55 * F_RAYO
 
-# las dos paletas: el cuadro (lapislázuli y oro) y el afiche (papel y tinta)
+# las dos paletas: el cuadro (lapislázuli y oro) y el afiche (papel y tinta); cielo: las letras de las constelaciones,
+# sus estrellas, su brillo y sus líneas
 PALETAS = {
     'cuadro': dict(fondo=True, letra='#f4ead2', halo='#1e3471', sol=('url(#sol)', '#ffc24a'), luna=('url(#plata)', '#cfe0ff'), rayo='url(#oro)',
-                   esquinas=True, orla_fuera=True, escala=ESCALA, r_rayos=R_RAYOS, d_rayos=D_RAYOS, f_rayo=F_RAYO, mezcla='normal', opacidad=.5, orla_op=.42,
+                   cielo=('url(#plata)', '#fff6dc', '#fff1c9', 'url(#oro)'), mezcla='normal', opacidad=.5, orla_op=.42,
                    caminos=['#4d8cff', '#ff5638', '#19d98a', '#ff5cb4', '#ffb21a', '#a46dff']),
     'afiche': dict(fondo=False, letra='#1c1610', halo='#f3ead6', sol=('url(#sol_p)', '#f2bf55'), luna=('url(#plata_p)', '#aebfd8'), rayo='#1d3466',
-                   esquinas=False, orla_fuera=False, escala=1, r_rayos=440, d_rayos=0, f_rayo=11.2, mezcla='multiply', opacidad=.42, orla_op=.45,
+                   cielo=('#1d3466', '#1d3466', '#c9a24e', '#a8812f'), mezcla='multiply', opacidad=.42, orla_op=.45,
                    caminos=['#1f5fd6', '#e0301e', '#109c5c', '#d6388c', '#ee9600', '#7a3fd0']),
 }
 
@@ -132,7 +134,8 @@ assert sorted(l for l, _, _ in CIELO[0][3]) == sorted({l for _, n, _, _ in CIELO
 R_LIBRE = 445                 # ninguna estrella más cerca del centro (lo fino lo mide el navegador)
 
 
-def constelacion(espejo, nombre, unidas, sueltas):
+def constelacion(p, espejo, nombre, unidas, sueltas):
+    letra, estrella, brillo, linea = p['cielo']
     pon = lambda x, y: (1000 - x if espejo[0] else x, 1000 - y if espejo[1] else y)
     estrellas = [(l, *pon(x, y), True) for l, x, y in unidas] + [(l, *pon(x, y), False) for l, x, y in sueltas]
     for k, (_, x, y, _) in enumerate(estrellas):
@@ -140,17 +143,17 @@ def constelacion(espejo, nombre, unidas, sueltas):
         assert all(math.hypot(x - x2, y - y2) > 28 for _, x2, y2, _ in estrellas[:k]), (nombre, x, y)
     o = []
     if unidas:
-        o.append(f'<path d="{recto([pon(x, y) for _, x, y in unidas])}" fill="none" stroke="url(#oro)" '
+        o.append(f'<path d="{recto([pon(x, y) for _, x, y in unidas])}" fill="none" stroke="{linea}" '
                  f'stroke-width="1.1" opacity=".8"/>')
     for l, x, y, unida in estrellas:
         r = 3 if unida else 2
-        o.append(f'<circle cx="{f(x)}" cy="{f(y)}" r="{f(r * 3.2)}" fill="#fff1c9" opacity="{".14" if unida else ".07"}"/>'
-                 f'<circle cx="{f(x)}" cy="{f(y)}" r="{f(r)}" fill="#fff6dc" opacity="{".95" if unida else ".6"}"/>'
+        o.append(f'<circle cx="{f(x)}" cy="{f(y)}" r="{f(r * 3.2)}" fill="{brillo}" opacity="{".14" if unida else ".07"}"/>'
+                 f'<circle cx="{f(x)}" cy="{f(y)}" r="{f(r)}" fill="{estrella}" opacity="{".95" if unida else ".6"}"/>'
                  f'<text x="{f(x + (-10 if espejo[0] else 10))}" y="{f(y - 9)}" opacity="{".85" if unida else ".5"}">{l}</text>')
     if nombre:
         x, y = pon(106, 102)
         o.append(f'<text x="{f(x)}" y="{f(y)}" font-size="20" opacity=".9">{nombre}</text>')
-    return (f'<g class="cielo" fill="url(#plata)" font-family="Amiri" font-weight="700" font-size="14" text-anchor="middle" '
+    return (f'<g class="cielo" fill="{letra}" font-family="Amiri" font-weight="700" font-size="14" text-anchor="middle" '
             f'dominant-baseline="central">' + ''.join(o) + '</g>')
 
 
@@ -171,40 +174,35 @@ def figura(nombre):
                  '<rect x="14" y="14" width="972" height="972" fill="none" stroke="url(#oro)" stroke-width=".5"/>')
     else:
         o.append(f'<circle cx="{C}" cy="{C}" r="500" fill="url(#halo)"/>')
-    if p['esquinas']:
-        o.extend(constelacion(*c) for c in CIELO)
+    o.extend(constelacion(p, *c) for c in CIELO)
 
     # los rayos: los 166 de fuera, en el orden de la lista, desde arriba y hacia la izquierda, como se escribe el árabe;
-    # en un anillo, cada uno centrado en él; o en dos (d_rayos), alternos y entrecruzados, que siguen el orden de la lista
+    # en dos anillos, alternos y entrecruzados, que siguen el orden de la lista
     textos = []
     for i, x in enumerate(FUERA):
         a = -90 - i * 360 / len(FUERA)
         ra = math.radians(a)
         dx = math.cos(ra)
-        r = p['r_rayos'] + (p['d_rayos'] if i % 2 == 0 else -p['d_rayos'])
+        r = R_RAYOS + (D_RAYOS if i % 2 == 0 else -D_RAYOS)
         texto = html.escape(x['ar'])
         if dx < -1e-9:   # a la izquierda: se lee hacia fuera
             textos.append(f'<text transform="rotate({f(a - 180)} {C} {C})" x="{f(C - r)}" y="{C}">{texto}</text>')
         else:            # a la derecha: se lee hacia dentro, para que no quede cabeza abajo
             textos.append(f'<text transform="rotate({f(a)} {C} {C})" x="{f(C + r)}" y="{C}">{texto}</text>')
-    o.append(f'<g class="rayos" fill="{p["rayo"]}" font-family="Amiri" font-size="{p["f_rayo"]}" direction="rtl" '
+    o.append(f'<g class="rayos" fill="{p["rayo"]}" font-family="Amiri" font-size="{F_RAYO}" direction="rtl" '
              f'text-anchor="middle" dominant-baseline="central">' + ''.join(textos) + '</g>')
-    # la tablilla (y, en el afiche, su orla), reducida o ampliada
-    o.append(f'<g transform="translate({C} {C}) scale({p["escala"]}) translate(-{C} -{C})">')
+    # la tablilla, reducida o ampliada
+    o.append(f'<g transform="translate({C} {C}) scale({ESCALA}) translate(-{C} -{C})">')
 
     # sin panel, marco ni cuadrícula: la orla y las letras flotan sobre el fondo
-    # la orla: alrededor de la tablilla o, en el cuadro, por fuera de todo, como marco; en los dos, cada lado en el orden de
-    # build/noventa.json (arriba de derecha a izquierda, a la izquierda de arriba abajo, abajo y a la derecha al revés)
-    solares, lunares, ext = [], [], B / 2 + 1
+    # la orla, por fuera de todo, como marco (desde el 2026-12-23; antes, alrededor de la tablilla), cada lado en el orden
+    # de build/noventa.json (arriba de derecha a izquierda, a la izquierda de arriba abajo, abajo y a la derecha al revés)
+    solares, lunares = [], []
     for s_, lado in enumerate(NV['orla']):
         for i, l in enumerate(lado):
             kk = (i + .5) / len(lado)
-            if p['orla_fuera']:
-                a_, b_ = E1 - kk * (E1 - E0), E0 + kk * (E1 - E0)
-                x, y = [(a_, M), (M, b_), (b_, 1000 - M), (1000 - M, a_)][s_]
-            else:
-                x, y = [(X0 + (1 - kk) * G, X0 - ext), (X0 - ext, X0 + kk * G), (X0 + kk * G, X0 + G + ext),
-                        (X0 + G + ext, X0 + (1 - kk) * G)][s_]
+            a_, b_ = E1 - kk * (E1 - E0), E0 + kk * (E1 - E0)
+            x, y = [(a_, M), (M, b_), (b_, 1000 - M), (1000 - M, a_)][s_]
             (solares if s_ % 2 == 0 else lunares).append(f'<text x="{f(x)}" y="{f(y)}">{l}</text>')
     orla = []
     for letras_, (relleno, luz) in ((solares, p['sol']), (lunares, p['luna'])):
@@ -215,8 +213,6 @@ def figura(nombre):
                         f'font-family="Amiri" font-weight="700" font-size="23" text-anchor="middle" dominant-baseline="central">{t}</g>')
         orla.append(f'<g fill="{relleno}" opacity="{p["orla_op"]}" font-family="Amiri" font-weight="700" font-size="23" '
                     f'text-anchor="middle" dominant-baseline="central">{t}</g>')
-    if not p['orla_fuera']:
-        o.extend(orla)
 
     # los caminos, curvos: cada pieza del trazo (los cabos, de una punta al medio del tramo, y los codos de cada casilla)
     # una sola vez, del color del primero que la trazó; donde dos Nombres se separan, se abren en dos curvas
@@ -243,10 +239,9 @@ def figura(nombre):
              f'dominant-baseline="central" stroke="{p["halo"]}" stroke-width="4" stroke-linejoin="round" '
              f'paint-order="stroke">' + ''.join(letras) + '</g>')
     o.append('</g>')
-    if p['orla_fuera']:
-        o.extend(orla)
-        o.append('<rect class="filete" x="57" y="57" width="886" height="886" fill="none" stroke="url(#oro)" stroke-width=".5" '
-                 'opacity=".7"/>')
+    o.extend(orla)
+    o.append('<rect class="borde" x="57" y="57" width="886" height="886" fill="none" stroke="url(#oro)" stroke-width=".5" '
+             'opacity=".7"/>')
     if p['fondo']:
         o.append('<text x="936" y="934" fill="url(#oro)" font-family="EB Garamond" font-size="6.5" letter-spacing="2.2" '
                  'text-anchor="end">TABULA NOMINUM</text>')
@@ -316,16 +311,7 @@ ESTILO_COMUN = '''
 html, body { margin: 0; }
 '''
 
-CUADRO = '''<!DOCTYPE html>
-<html lang="es"><head><meta charset="utf-8"><title>Tabula Nominum · cuadro</title>
-<style>''' + ESTILO_COMUN + '''
-@page { size: 60cm 60cm; margin: 0; }
-body { background: #050a18; display: grid; place-items: center; min-height: 100vh; }
-.figura { display: block; width: 100vmin; height: 100vmin; }
-@media print { body { background: none; min-height: 0; } .figura { width: 60cm; height: 60cm; } }
-</style></head><body>
-FIGURA
-<script>/* imprimir.py lo lee con --dump-dom: los Nombres del anillo que tocan el marco, una estrella o la tablilla */
+CHOQUES = '''<script>/* imprimir.py lo lee con --dump-dom: los Nombres del anillo que tocan el marco, una estrella o la tablilla */
 document.fonts.ready.then(() => {
   const svg = document.querySelector('svg.figura'), A = svg.getScreenCTM().inverse();
   const cuatro = (el, x0, x1, y0, y1) => { const M = A.multiply(el.getScreenCTM());
@@ -336,7 +322,7 @@ document.fonts.ready.then(() => {
   const separadas = (P, Q) => [P, Q].some(R => R.some((p, i) => { const q = R[(i + 1) % 4], nx = q.y - p.y, ny = p.x - q.x;
     const a = P.map(s => s.x * nx + s.y * ny), b = Q.map(s => s.x * nx + s.y * ny);
     return Math.max(...a) < Math.min(...b) || Math.max(...b) < Math.min(...a); }));
-  const m = svg.querySelector('.filete').getBBox(), malos = [];
+  const m = svg.querySelector('.borde').getBBox(), malos = [];
   const otros = [...[...svg.querySelectorAll('.cielo circle')].map(e => { const b = e.getBBox();
                    return ['una estrella', cuatro(e, b.x - 2, b.x + b.width + 2, b.y - 2, b.y + b.height + 2)]; }),
                  ...[...svg.querySelectorAll('.cielo text')].map(e => ['la letra ' + e.textContent, caja(e, .55, true)]),
@@ -348,7 +334,18 @@ document.fonts.ready.then(() => {
   }
   document.body.dataset.choca = malos.length; document.body.dataset.que = malos.slice(0, 12).join('; ');
 });
-</script>
+</script>'''
+
+CUADRO = '''<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Tabula Nominum · cuadro</title>
+<style>''' + ESTILO_COMUN + '''
+@page { size: 60cm 60cm; margin: 0; }
+body { background: #050a18; display: grid; place-items: center; min-height: 100vh; }
+.figura { display: block; width: 100vmin; height: 100vmin; }
+@media print { body { background: none; min-height: 0; } .figura { width: 60cm; height: 60cm; } }
+</style></head><body>
+FIGURA
+''' + CHOQUES + '''
 </body></html>
 '''
 
@@ -411,8 +408,12 @@ FIGURA
   <ol class="lado">DERECHA</ol>
 </section>
 <p class="pie-fig">En el centro, la tablilla: cada Nombre es un camino de casilla en casilla, y los caminos se cruzan donde comparten
-letra. La rodean las catorce letras solares, arriba y abajo, y las catorce lunares, a los lados. Fuera, como rayos, los Nombres que no están en la tablilla, en el orden de la lista, desde arriba y hacia la
-izquierda.</p>
+letra. Alrededor, como rayos, en dos anillos que se alternan, los Nombres que no están en la tablilla, en el orden de la lista,
+desde arriba y hacia la izquierda. Por fuera de todo, como marco, las veintiocho letras: las catorce solares, arriba y abajo,
+y las catorce lunares, a los lados. En las esquinas, las letras son estrellas, y cuatro constelaciones, en el orden de la
+orla desde arriba a la derecha, forman la basmala, la primera aleya de la primera sura: <i>bism</i>, <i>Allāh</i>,
+<i>al-Raḥmān</i> y <i>al-Raḥīm</i>, <span class="ar" lang="ar" dir="rtl">بسم الله الرحمن الرحيم</span>, con sus diecinueve
+letras. Alrededor de cada una, sueltas, otras letras de los tres Nombres.</p>
 <hr class="filete">
 <section>
   <h2>Fuera de la tablilla<small>Los 166, con su número en la lista, por orden alfabético</small></h2>
@@ -440,7 +441,8 @@ izquierda.</p>
 <script>/* imprimir.py lo lee con --dump-dom: si algo no cabe en la página, lo dice */
 document.fonts.ready.then(() => { const m = document.querySelector('.afiche');
   document.body.dataset.desborda = Math.max(0, m.scrollHeight - m.clientHeight, ...[...m.querySelectorAll('ol')].map(o => o.scrollWidth - o.clientWidth)); });
-</script></body></html>
+</script>
+''' + CHOQUES + '''</body></html>
 '''
 
 
@@ -464,11 +466,12 @@ def main():
             url[nom] = 'file://' + os.path.join(tmp, nom + '.html')
         dom = lambda u: subprocess.run(['google-chrome', '--headless=new', '--disable-gpu', '--virtual-time-budget=10000',
                                         '--dump-dom', u], capture_output=True, text=True, timeout=600, check=True).stdout
-        m = re.search(r'data-desborda="(\d+)"', dom(url['afiche']))
+        d = {nom: dom(u) for nom, u in url.items()}
+        m = re.search(r'data-desborda="(\d+)"', d['afiche'])
         assert m and m[1] == '0', f'imprimir: el afiche no cabe en la página ({m[1] if m else "sin medir"} px de más)'
-        d = dom(url['cuadro'])
-        m, que = re.search(r'data-choca="(\d+)"', d), re.search(r'data-que="([^"]*)"', d)
-        assert m and m[1] == '0', f'imprimir: en el cuadro, {m[1] if m else "sin medir"} choques: {html.unescape(que[1]) if que else ""}'
+        for nom in d:
+            m, que = re.search(r'data-choca="(\d+)"', d[nom]), re.search(r'data-que="([^"]*)"', d[nom])
+            assert m and m[1] == '0', f'imprimir: en el {nom}, {m[1] if m else "sin medir"} choques: {html.unescape(que[1]) if que else ""}'
         for nom, ventana, escala, ancho in (('cuadro', '1000,1000', '1.6', 1600), ('afiche', '3179,4494', '1', 1400)):
             chrome('--print-to-pdf=' + os.path.join(SAL, nom + '.pdf'), url[nom])
             png = os.path.join(tmp, nom + '.png')

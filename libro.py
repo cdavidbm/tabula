@@ -570,14 +570,15 @@ def pagina_imprimir(pags):
     texto = ('<p>Dos láminas de la tablilla de los noventa y nueve, para imprimir. Las dos llevan la misma figura: la tablilla, '
              'las letras sueltas sobre el fondo y los caminos en curva. Donde varios Nombres pasan por el mismo tramo, el trazo '
              'se dibuja una vez, y donde se separan, se abre en dos curvas. Alrededor, los 166 Nombres de la lista que no están en '
-             'la tablilla, en el orden de la lista.</p>' +
+             'la tablilla, en el orden de la lista, en dos anillos entrecruzados, uno sí y otro no. Por fuera de todo, como marco, '
+             'la orla: las letras solares, arriba y abajo, y las lunares, a los lados. En las esquinas, las letras son estrellas '
+             'que, una esquina tras otra, forman la basmala, <i>bism</i>, <i>Allāh</i>, <i>al-Raḥmān</i> y <i>al-Raḥīm</i>, con sus '
+             'diecinueve letras.</p>' +
              lamina('cuadro', 'El cuadro: la tablilla de los noventa y nueve sobre lapislázuli, con los 166 de fuera en dos anillos entrecruzados, la orla como marco y cuatro constelaciones en las esquinas',
-                    'El cuadro, de 60 × 60 cm, en lapislázuli y oro. Los 166 van en dos anillos entrecruzados, uno sí y otro no. '
-                    'La orla, con las letras solares en oro y las lunares en plata, '
-                    'es el marco de toda la lámina; en las esquinas, las letras son estrellas que, una esquina tras otra, forman la '
-                    'basmala, <i>bism</i>, <i>Allāh</i>, <i>al-Raḥmān</i> y <i>al-Raḥīm</i>, con sus diecinueve letras.') +
+                    'El cuadro, de 60 × 60 cm, en lapislázuli y oro, con las letras solares de la orla en oro y las lunares en plata.') +
              lamina('afiche', 'El afiche: la misma figura en papel, con la lista de los 265 Nombres',
-                    'El afiche, A0 (84,1 × 118,9 cm): la misma figura en papel, con la orla alrededor de la tablilla; a sus lados, los noventa y nueve, cada uno con su '
+                    'El afiche, A0 (84,1 × 118,9 cm): la misma figura en papel, y debajo un texto que explica la orla y las '
+                    'constelaciones; a sus lados, los noventa y nueve, cada uno con su '
                     'número en la tradición, su sello y sus casillas, y debajo los 166 de fuera, por su número en la lista. De cada '
                     'Nombre da el árabe, cómo se lee, qué significa y dónde se encuentra.') +
              '<p>Los PDF son vectoriales: se imprimen nítidos a su tamaño y a otros mayores.</p>')
