@@ -54,8 +54,9 @@ LADO = G + 2 * B + 2 * PAD    # el panel entero
 P0 = C - LADO / 2             # su esquina
 X0 = P0 + PAD + B             # la de la cuadrícula
 R_RAYOS = 440                 # el anillo de los Nombres: cada uno, centrado en él
-D_RAYOS = 21                  # con dos anillos (el cuadro, 2026-12-23, a petición del usuario: «dos anillos de 83 nombres,
-                              # pero como intercruzados»), los impares tantos más afuera y los pares tantos más adentro
+D_RAYOS = 7                   # con dos anillos (el cuadro, 2026-12-23, a petición del usuario: «dos anillos de 83 nombres,
+                              # pero como intercruzados»), los impares tantos más afuera y los pares tantos más adentro; menos que
+                              # el largo de un Nombre (22 de mediana), para que se metan uno en otro: con 21 se leían en parejas
 M = 34                        # con la orla por fuera: la distancia de sus letras al borde
 E0, E1 = 96, 904              # y el tramo de cada lado que ocupan
 
