@@ -85,9 +85,6 @@ button { font: inherit; }
 a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underline-offset: 3px; font-variant-numeric: lining-nums; }
 .nota { vertical-align: super; font-size: .68rem; line-height: 1; margin-left: 2px; padding: 2px 5px; border-radius: 9px; border: 0; cursor: pointer;
   background: var(--rojo); color: var(--hoja); }
-.marca { font-size: .62rem; letter-spacing: .04em; vertical-align: .25em; padding: 1px 4px 0; line-height: 1.2; cursor: pointer;
-  border: 1px solid var(--tinta-3); border-radius: 3px; background: transparent; color: var(--tinta-2); }
-.marca[data-m=P] { border-color: var(--rojo); color: var(--rojo); }
 .nombre { color: inherit; background: none; border: 0; padding: 0; cursor: pointer; border-bottom: 1px solid var(--oro); text-align: inherit; }
 .tabla { overflow-x: auto; margin: 0 -24px 1.2rem; padding: 0 24px; }
 .tabla table { border-collapse: collapse; font-size: .92rem; line-height: 1.35; min-width: 100%; }

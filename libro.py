@@ -1,7 +1,7 @@
 # El libro en la web (docs/2026-12-12-libro-web-diseno.md): genera arte/libro/ desde libro/*.md, los mismos archivos que
 # el PDF. Cada capítulo y apéndice, una página: su portada (arte/significados/portadas.md), su texto (pandoc), las
 # escenas marcadas en el markdown con «::: {.escena tipo=…}» (el PDF las atraviesa sin cambiar nada) y las láminas en
-# línea. Enlaza los Nombres en cursiva, las aleyas, los capítulos, las marcas y las notas. Falla si una escena, una
+# línea. Enlaza los Nombres en cursiva, las aleyas, los capítulos y las notas. Falla si una escena, una
 # portada o una cita no casa con los datos o con el texto. Uso: python3 arte/libro.py (después de generar.py).
 import html, json, os, re, subprocess, sys
 
@@ -143,8 +143,7 @@ def por_texto(h, ids):
 
 
 def nombres_y_marcas(h, usados):
-    """Las marcas [E] … [X] en negrita → botón; los Nombres en cursiva → botón con su ficha (fuera de los títulos)."""
-    h = re.sub(r'<strong>\[([EDPOX])\]</strong>', r'<button type="button" class="marca" data-m="\1">\1</button>', h)
+    """Los Nombres en cursiva → botón con su ficha (fuera de los títulos)."""
     partes_ = re.split(r'(<h[1-3][^>]*>.*?</h[1-3]>)', h, flags=re.S)
     for i in range(0, len(partes_), 2):
         def em(m):
@@ -437,7 +436,9 @@ def indice_html(pags, actual=None):
 
 def pagina(pag, pags, por):
     i, f, k, tit, tipo = pag
-    md = open(os.path.join(LIBRO, f), encoding='utf-8').read()
+    # las marcas [E] … [X] se quedan en el markdown, para auditar, y no se muestran (decisión del usuario, 2026-12-22)
+    md = re.sub(r' ?\*\*\[[EDPOX]\]\*\*|<!--.*?-->\n?', '', open(os.path.join(LIBRO, f), encoding='utf-8').read(), flags=re.S)
+    assert not re.search(r'\[[EDPOX]\]', md), f'{f}: una marca que no va en negrita'
     texto_plano = plano(md)
     ids = {p[0] for p in pags}
     usados, usadas, n_lam = set(), set(), [0]

@@ -1,5 +1,5 @@
 // El libro en la web (docs/2026-12-12-libro-web-diseno.md). Las páginas las genera arte/libro.py; esto las anima: el tema
-// (el mismo de la tablilla), la barra y el avance, las fichas que suben desde abajo (notas, marcas, Nombres, índice), las
+// (el mismo de la tablilla), la barra y el avance, las fichas que suben desde abajo (notas, Nombres, índice), las
 // láminas a pantalla completa, las escenas (la figura fija mientras pasa el texto) y la voz (como la del sitio de estudio
 // del Corán: la síntesis del propio dispositivo).
 'use strict';
@@ -50,8 +50,6 @@ if (!quieto && 'IntersectionObserver' in window) {
 
 /* ── La hoja que sube desde abajo ── */
 const hoja = $('#hoja'), cuerpo = $('.cuerpo', hoja);
-const MARCAS = {E: 'La fuente lo dice.', D: 'Se deriva de los datos o de dos fuentes.', P: 'Lo propone este libro.',
-  O: 'Viene de una fuente operativa (al-Būnī) y se usa como regla declarada.', X: 'Viene de fuera de las fuentes del libro.'};
 let quienAbrio = null;
 function abrir(html, desde) {
   cuerpo.innerHTML = html; cuerpo.dataset.tr = ''; hoja.hidden = false; hoja.scrollTop = 0; quienAbrio = desde || null;
@@ -62,16 +60,12 @@ $('.cerrar', hoja).addEventListener('click', cerrar);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { cerrar(); cerrarPantalla(); } });
 document.addEventListener('click', e => {
   const b = e.target.closest('button');
-  if (!hoja.hidden && !e.target.closest('#hoja') && !(b && b.matches('.nota, .marca, .nombre, .ind'))) cerrar();
+  if (!hoja.hidden && !e.target.closest('#hoja') && !(b && b.matches('.nota, .nombre, .ind'))) cerrar();
   if (e.target.closest('#hoja a')) cerrar();   // un enlace de la hoja (una sección de esta página) no debe quedar tapado
   if (!b) return;
   if (b.classList.contains('nota')) {
     const li = document.getElementById('fn' + b.dataset.nota);
     abrir(`<h3>Nota ${b.dataset.nota}</h3>${li ? li.innerHTML : ''}`, b);
-  } else if (b.classList.contains('marca')) {
-    abrir(`<h3>Marca ${b.dataset.m}</h3><p>${MARCAS[b.dataset.m]}</p><p style="color:var(--tinta-2);font-size:.95rem">Las marcas de evidencia: ` +
-      'E, la fuente lo dice; D, se deriva de los datos o de dos fuentes; P, lo propone este libro; O, fuente operativa; X, de fuera de las fuentes. ' +
-      'Toda lectura de la tablilla es P.</p>', b);
   } else if (b.classList.contains('nombre')) {
     abrirNombre(b.dataset.tr, b);
   } else if (b.classList.contains('ind')) {
@@ -704,7 +698,7 @@ if (sintesis && botonVoz && $('#texto') && !document.body.classList.contains('po
   let vel = 1, vozId = '';
   try { vel = +(localStorage.getItem('libro:vel') || 1); vozId = localStorage.getItem('libro:voz') || ''; } catch (e) {}
   if (!VEL.includes(vel)) vel = 1;
-  const SALTA = 'button.marca, button.nota, [lang="ar"], sup';
+  const SALTA = 'button.nota, [lang="ar"], sup';
   const limpiar = t => t.replace(/\bn\.º\s*/g, 'número ').replace(/\bn\.os\s*/g, 'números ').replace(/(\d+):(\d+)/g, '$1, $2').replace(/(\d+)·(\d+)/g, '$1 $2').replace(/§§?\s*/g, 'sección ')
     .normalize('NFD').replace(/[̀̂̄-̇̉-ͯ]/g, '').normalize('NFC')
     .replace(/\[[EDPOX]\]/g, '').replace(/[ʿʾʻʼ‘’`´]/g, '').replace(/[←↑→↓↖↗↘↙✦]/g, '').replace(/\s+([,.;:!?)])/g, '$1').replace(/\s{2,}/g, ' ').trim();

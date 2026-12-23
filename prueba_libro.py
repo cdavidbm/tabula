@@ -1,5 +1,5 @@
 # Prueba de arte/libro/ en Chrome sin cabeza: cada página carga sin errores de consola; cada escena dibuja su figura y
-# cambia al bajar; las notas, las marcas y los Nombres abren su ficha; el tema cambia; la voz (con una síntesis simulada:
+# cambia al bajar; las notas y los Nombres abren su ficha y las marcas [E]…[X] no se ven; el tema cambia; la voz (con una síntesis simulada:
 # el Chrome sin cabeza no tiene voces) recorre el texto sin leer el árabe ni las marcas y mueve las escenas.
 # Uso: python3 arte/prueba_libro.py [página …]   (sin argumentos, todas; QUIETO=1: con movimiento reducido)
 import os, re, subprocess, sys, tempfile, time
@@ -132,7 +132,7 @@ f.addEventListener('load', async () => {
     if (vivas.length || estaticas) out.push(`laminas=${vivas.length} casilla=${casilla}` + (estaticas || vacias ? ` estaticas=${estaticas} vacias=${vacias} MAL` : ''));
     const abre = sel => { const b = D.querySelector(sel); if (!b) return 'sin'; b.click(); const h = D.getElementById('hoja');
       const ok = !h.hidden && h.textContent.trim().length > 8; h.querySelector('.cerrar').click(); return ok ? 'bien' : 'MAL'; };
-    out.push(`nota=${abre('button.nota')} marca=${abre('button.marca')} nombre=${abre('button.nombre')} indice=${abre('button.ind')}`);
+    out.push(`nota=${abre('button.nota')} marca=${D.querySelector('button.marca') || /\\[[EDPOX]\\]/.test(D.body.innerText) ? 'MAL' : 'invisible'} nombre=${abre('button.nombre')} indice=${abre('button.ind')}`);
     // el índice con secciones: los 18 capítulos con su flecha; en el ☰, el capítulo de la página desplegado; otro se
     // despliega y su primera sección lleva a NN.html#s1; en la portada, la lista de capítulos también
     {
