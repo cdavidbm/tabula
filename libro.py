@@ -3,7 +3,7 @@
 # escenas marcadas en el markdown con «::: {.escena tipo=…}» (el PDF las atraviesa sin cambiar nada) y las láminas en
 # línea. Enlaza los Nombres en cursiva, las aleyas, los capítulos y las notas. Falla si una escena, una
 # portada o una cita no casa con los datos o con el texto. Uso: python3 arte/libro.py (después de generar.py).
-import html, json, os, re, subprocess, sys
+import hashlib, html, json, os, re, subprocess, sys
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 PROY = os.path.normpath(os.path.join(AQUI, '..'))
@@ -560,14 +560,18 @@ def pagina_imprimir(pags):
     imp = os.path.join(SAL, '..', 'imprimir')
     mb = lambda n: f'{os.path.getsize(os.path.join(imp, n + ".pdf")) / 1e6:.1f}'.replace('.', ',') + ' MB'
 
+    # cada enlace lleva la huella del archivo: si imprimir.py lo rehace, el navegador no se queda con la copia vieja
+    v = lambda a: hashlib.md5(open(os.path.join(imp, a), 'rb').read()).hexdigest()[:8]
+
     def lamina(n, alt, pie):
-        return (f'<figure class="impresa"><a href="../imprimir/{n}.pdf"><img src="../imprimir/{n}.jpg" '
-                f'loading="lazy" alt="{alt}"></a><figcaption>{pie} <a href="../imprimir/{n}.pdf">PDF</a>, {mb(n)}.</figcaption></figure>')
+        pdf, jpg = f'../imprimir/{n}.pdf?v={v(n + ".pdf")}', f'../imprimir/{n}.jpg?v={v(n + ".jpg")}'
+        return (f'<figure class="impresa"><a href="{pdf}"><img src="{jpg}" '
+                f'loading="lazy" alt="{alt}"></a><figcaption>{pie} <a href="{pdf}">PDF</a>, {mb(n)}.</figcaption></figure>')
     texto = ('<p>Dos láminas de la tablilla de los noventa y nueve, para imprimir. Las dos llevan la misma figura: la tablilla, '
              'las letras sueltas sobre el fondo y los caminos en curva. Donde varios Nombres pasan por el mismo tramo, el trazo '
              'se dibuja una vez, y donde se separan, se abre en dos curvas. Alrededor, en un anillo, los 166 Nombres de la lista que '
              'no están en la tablilla, en el orden de la lista.</p>' +
-             lamina('cuadro', 'El cuadro: la tablilla de los noventa y nueve sobre lapislázuli, con los 166 de fuera alrededor',
+             lamina('cuadro', 'El cuadro: la tablilla de los noventa y nueve sobre lapislázuli, con los 166 de fuera alrededor, la orla como marco y cuatro constelaciones en las esquinas',
                     'El cuadro, de 60 × 60 cm, en lapislázuli y oro. La orla, con las letras solares en oro y las lunares en plata, '
                     'es el marco de toda la lámina, y en las esquinas las letras son estrellas que, de una esquina a otra, se unen '
                     'hasta formar <i>Allāh</i>.') +
