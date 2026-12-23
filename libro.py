@@ -574,8 +574,8 @@ def pagina_imprimir(pags):
              lamina('cuadro', 'El cuadro: la tablilla de los noventa y nueve sobre lapislázuli, con los 166 de fuera en dos anillos entrecruzados, la orla como marco y cuatro constelaciones en las esquinas',
                     'El cuadro, de 60 × 60 cm, en lapislázuli y oro. Los 166 van en dos anillos entrecruzados, uno sí y otro no. '
                     'La orla, con las letras solares en oro y las lunares en plata, '
-                    'es el marco de toda la lámina; en las esquinas, las letras son estrellas: sueltas en la primera y, en las otras '
-                    'tres, unidas en los Nombres de la basmala, <i>Allāh</i>, <i>al-Raḥmān</i> y <i>al-Raḥīm</i>.') +
+                    'es el marco de toda la lámina; en las esquinas, las letras son estrellas que, una esquina tras otra, forman la '
+                    'basmala, <i>bism</i>, <i>Allāh</i>, <i>al-Raḥmān</i> y <i>al-Raḥīm</i>, con sus diecinueve letras.') +
              lamina('afiche', 'El afiche: la misma figura en papel, con la lista de los 265 Nombres',
                     'El afiche, A0 (84,1 × 118,9 cm): la misma figura en papel, con la orla alrededor de la tablilla; a sus lados, los noventa y nueve, cada uno con su '
                     'número en la tradición, su sello y sus casillas, y debajo los 166 de fuera, por su número en la lista. De cada '

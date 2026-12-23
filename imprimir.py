@@ -9,8 +9,8 @@
 #   cuadro.pdf (60 × 60 cm, vectorial): lapislázuli y oro, para enmarcar; cuadro.jpg, su vista previa. Desde el
 #   2026-12-23 (el usuario: «que las 28 letras son algo incluso externo a los nombres, y que podrían formar muchos
 #   nombres»), la orla es el marco de toda la lámina, por fuera del anillo, y en las esquinas, entre el marco y el
-#   anillo, unas constelaciones: las letras como estrellas, sueltas en la primera esquina de la orla y, en las otras,
-#   unidas en los tres Nombres de la basmala, Allāh, al-Raḥmān y al-Raḥīm. El anillo y la tablilla, tan grandes como
+#   anillo, unas constelaciones: las letras como estrellas que, esquina tras esquina en el orden de la orla, forman la
+#   basmala, bism, Allāh, al-Raḥmān y al-Raḥīm, con sus diecinueve letras. El anillo y la tablilla, tan grandes como
 #   caben: el navegador mide que ningún Nombre del anillo toque el marco, una estrella ni la tablilla (main).
 #   afiche.pdf (A0, 84,1 × 118,9 cm): en papel, la figura con los 99 a los lados (con su sello y sus casillas) y debajo
 #   los 166 (su árabe, cómo se lee, qué significa y dónde se encuentra), una clave de pronunciación y la leyenda;
@@ -107,23 +107,27 @@ def defs(p):
 
 
 # las constelaciones, una en cada esquina, en el orden de la orla (arriba a la derecha, arriba a la izquierda, abajo a la
-# izquierda, abajo a la derecha), como se lee la basmala: las letras de sus tres Nombres, sueltas, y luego, unidas,
-# Allāh, al-Raḥmān y al-Raḥīm, como se escriben en la tablilla (sin el artículo), cada uno con su nombre, como en un atlas
-# del cielo, y alrededor, sueltas, letras de los otros dos (el usuario, 2026-12-23). Las posiciones, como si cada una
-# estuviera arriba a la izquierda; (espejo en x, espejo en y) la lleva a su esquina
+# izquierda, abajo a la derecha), como se lee la basmala: bism, Allāh, al-Raḥmān y al-Raḥīm, con sus diecinueve letras
+# (también los artículos), cada palabra con su nombre, como en un atlas del cielo; alrededor, sueltas, letras de los
+# otros Nombres, y en la primera, las de los tres (el usuario, 2026-12-23). Las posiciones, como si cada una estuviera
+# arriba a la izquierda; (espejo en x, espejo en y) la lleva a su esquina
 CIELO = [
-    ((True, False), None, [], [('ا', 96, 236), ('ل', 130, 175), ('ه', 186, 118), ('ر', 252, 88), ('ح', 160, 90),
-                               ('م', 90, 165), ('ن', 112, 112), ('ي', 222, 96)]),
+    ((True, False), 'بسم', [('ب', 96, 236), ('س', 140, 190), ('م', 150, 130)],
+     [('ا', 300, 84), ('ل', 252, 88), ('ه', 200, 112), ('ر', 166, 82), ('ح', 88, 160), ('م', 84, 300), ('ن', 190, 165),
+      ('ي', 84, 200)]),
     ((False, False), 'الله', [('ا', 92, 250), ('ل', 120, 175), ('ل', 175, 122), ('ه', 250, 92)],
      [('ر', 170, 78), ('ح', 300, 84), ('ن', 84, 300)]),
-    ((False, True), 'الرحمن', [('ر', 250, 86), ('ح', 196, 128), ('م', 140, 140), ('ن', 92, 212)],
-     [('ا', 150, 190), ('ي', 300, 84), ('ه', 84, 300)]),
-    ((True, True), 'الرحيم', [('ر', 88, 262), ('ح', 130, 205), ('ي', 150, 138), ('م', 232, 96)],
+    ((False, True), 'الرحمن', [('ا', 300, 84), ('ل', 248, 96), ('ر', 200, 130), ('ح', 150, 128), ('م', 112, 168),
+                               ('ن', 90, 240)],
+     [('ا', 150, 190), ('ي', 170, 80), ('ه', 84, 310)]),
+    ((True, True), 'الرحيم', [('ا', 84, 300), ('ل', 108, 244), ('ر', 150, 205), ('ح', 146, 148), ('ي', 198, 118),
+                              ('م', 262, 92)],
      [('ه', 95, 140), ('ن', 300, 84), ('ا', 84, 180)]),
 ]
 _letras = {x['ar']: x['letras'] for x in LI}
-assert [n for _, n, _, _ in CIELO[1:]] == ['الله', 'الرحمن', 'الرحيم']
-assert all([l for l, _, _ in u] == _letras[n] for _, n, u, _ in CIELO[1:])
+assert [n for _, n, _, _ in CIELO] == ['بسم', 'الله', 'الرحمن', 'الرحيم']
+assert [l for _, _, u, _ in CIELO for l, _, _ in u] == json.load(open(os.path.join(PROY, 'datos', 'basmala.json'), encoding='utf-8'))
+assert all([l for l, _, _ in u][-len(_letras[n]):] == _letras[n] for _, n, u, _ in CIELO[1:])   # y los tres Nombres
 assert sorted(l for l, _, _ in CIELO[0][3]) == sorted({l for _, n, _, _ in CIELO[1:] for l in _letras[n]})
 R_LIBRE = 445                 # ninguna estrella más cerca del centro (lo fino lo mide el navegador)
 
