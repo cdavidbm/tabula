@@ -11,6 +11,9 @@ const ID = 'noventa';
 let alTocarCasilla = null;  // en la capa de las raíces, lo que hace un toque en una casilla (lo pone raices_capa.js)
 const TABULA = TABLILLAS[ID];
 for (const x of [...TABULA.nombres, ...TABULA.fuera]) Object.assign(x, TEXTOS[x.tr]);
+// los que no están en la tablilla, por orden alfabético, sin el artículo: su lectura y el final de «Por color» y «Por sello»
+const llaveAlfa = t => t.replace(/^al-/, '').normalize('NFD').replace(/[^a-zA-Z ]/g, '').toLowerCase();
+const FUERA_ALFA = TABULA.fuera.map((x, i) => i).sort((a, b) => llaveAlfa(TABULA.fuera[a].tr).localeCompare(llaveAlfa(TABULA.fuera[b].tr)));
 const DEL = {fuego: 'del fuego', aire: 'del aire', agua: 'del agua', tierra: 'de la tierra'};
 // los apartados de las lecturas (generar.py, GRUPO99)
 const APARTADOS = [['letras', 'Las letras'], ['lugares', 'Los lugares'], ['numero', 'El número'], ['cielo', 'El cielo'],
@@ -48,8 +51,7 @@ if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // con solo sus Nombres
   // en la de los 99, al final de todas, los que no están en ella, todos juntos (2026-12-22, a petición del usuario: «simplemente
   // todos estan fuera y ya»), por orden alfabético, sin el artículo
   if (TABULA.fuera.length) {
-    const llave = t => t.replace(/^al-/, '').normalize('NFD').replace(/[^a-zA-Z ]/g, '').toLowerCase();
-    const todos = TABULA.fuera.map((x, i) => i).sort((a, b) => llave(TABULA.fuera[a].tr).localeCompare(llave(TABULA.fuera[b].tr)));
+    const todos = FUERA_ALFA;
     TABULA.lecturas.push({titulo: 'Fuera de esta tablilla', grupo: 'lista',
       texto: 'Los Nombres que no tienen camino en esta tablilla, por orden alfabético. Cada uno abre su ficha.',
       items: [{titulo: 'Todos', ns: [], nota: `${todos.length} Nombres`, fuera: todos, fuera_t: 'Sus Nombres:'}]});
@@ -236,6 +238,8 @@ const unicos = f => nombres.filter(x => x.familia === f && !x.grupo).map(x => x.
 const claves = x => [`c${x.color}`, `f:${x.familia}`, x.grupo ? 't:semejantes' : 't:unicos'];
 const llano = t => t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652ʿʾ'’\-\s]/g, '').toLowerCase();
 const pajar = Object.fromEntries(nombres.map(x => [x.n, llano(`${x.tr} ${x.glosa || ''} ${x.ar}`) + '|' + llano(x.tr.replace(/^al-/, ''))]));
+const pajarFuera = TABULA.fuera.map(x => llano(`${x.tr} ${x.glosa || ''} ${x.ar}`) + '|' + llano(x.tr.replace(/^al-/, '')));
+const casaFuera = i => !estado.busca || (/^\d+$/.test(estado.busca) ? TABULA.fuera[i].valor === +estado.busca : pajarFuera[i].includes(estado.busca));
 function casa(n) {  // el Nombre casa con lo buscado: un número busca el número o el valor exactos; si no, el texto
   const q = estado.busca;
   if (!q || estado.modo === 'lecturas') return true;
@@ -260,18 +264,26 @@ function aplicarFiltros() {
   svg.classList.toggle('solo-letras', !estado.caminos && !estado.elegidos.size);   // «Caminos» o algo elegido
   for (const li of lista.querySelectorAll('li[data-n]')) li.hidden = !seVe(li.dataset.n);
   for (const li of lista.querySelectorAll('li[data-miembros]')) li.hidden = !li.dataset.miembros.split(',').some(seVe);
-  const n = estado.busca && estado.modo !== 'lecturas' ? nombres.filter(x => casa(x.n)).length : null;
+  // los de fuera no tienen color ni sello: con un filtro elegido no se ven; la búsqueda los filtra como a los demás
+  for (const li of lista.querySelectorAll('li[data-fuera-li]')) li.hidden = estado.elegidos.size > 0 || !casaFuera(+li.dataset.fueraLi);
+  const cab = lista.querySelector('li[data-fuera-cab]');
+  if (cab) cab.hidden = !lista.querySelector('li[data-fuera-li]:not([hidden])');
+  const n = estado.busca && estado.modo !== 'lecturas' ? nombres.filter(x => casa(x.n)).length + FUERA_ALFA.filter(casaFuera).length : null;
   buscaN.textContent = n === null ? '' : n ? `${n} Nombre${n === 1 ? '' : 's'}` : 'Ningún Nombre casa con lo buscado.';
 }
 
 // la lista: en orden, o (por sello) por familias, cada grupo de semejantes con su número y al final los únicos,
-// como en las láminas XVI–XIX
+// como en las láminas XVI–XIX; en las dos, al final, los que no están en la tablilla, cada uno con su ficha (2026-12-23, a
+// petición del usuario: «para que puedan consultarse sus fichas fácilmente también desde esas pestañas»)
+const listaFuera = () => CAPA_RAICES || !FUERA_ALFA.length ? '' :
+  `<li class="cabeza" data-fuera-cab="1">Fuera de esta tablilla <small>${FUERA_ALFA.length}</small></li>` +
+  FUERA_ALFA.map(i => `<li data-fuera-li="${i}">${filaFuera(i)}</li>`).join('');
 function ponerLista() {
   if (estado.modo === 'colores') {
-    // en las otras, primero la tablilla misma, que se abre en la ficha; los de fuera se leen en sus lecturas
+    // primero la tablilla misma, que se abre en la ficha
     lista.innerHTML = `<li><button type="button" class="titulo lectura" data-intro="1">` +
       `${TABULA.titulo}<small>${TABULA.sub}</small></button></li>` +
-      nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('');
+      nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('') + listaFuera();
   } else if (estado.modo === 'lecturas') {
     // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta; en tres apartados y,
     // dentro, por capítulo; cada una guarda su índice en los datos (las direcciones ?l=i.j no cambian)
@@ -298,7 +310,7 @@ function ponerLista() {
       if (u.length) h += `<li data-miembros="${u}"><button type="button" class="titulo" data-unicos="${f}">` +
         `Únicos <small>${u.length}</small></button></li>` + u.map(n => `<li data-n="${n}">${fila(porN[n])}</li>`).join('');
     }
-    lista.innerHTML = h;
+    lista.innerHTML = h + listaFuera();
   }
   aplicarFiltros();
   pintar();

@@ -23,7 +23,9 @@ f.addEventListener('load', async () => {
   try {
     await espera(500);
     const lista = D.getElementById('lista'), caja = D.getElementById('ficha-caja');
-    const filas = [...lista.querySelectorAll('.fila:not(.fuera)')], umbral = lista.querySelectorAll('.fila.fuera').length;   // los del umbral, en su lectura
+    const filas = [...lista.querySelectorAll('.fila:not(.fuera)')], fuera0 = lista.querySelectorAll('.fila.fuera').length;   // los de fuera, al final
+    const nFuera = W.eval('TABLILLAS').noventa.fuera.length;
+    const fuera_v = () => [...lista.querySelectorAll('.fila.fuera')].filter(b => !b.closest('li').hidden).length;
     const donde = () => { const r = lista.getBoundingClientRect(); return [Math.round(r.top), Math.round(r.height), Math.round(filas[3].getBoundingClientRect().top)]; };
     const antes = donde(), altos = new Set(), mueve = [], vistos = new Set();
     // por Nombres de ficha corta y larga, como quien baja el ratón por la lista
@@ -45,14 +47,16 @@ f.addEventListener('load', async () => {
     const apagados = chips.every(c => c.getAttribute('aria-pressed') === 'false');
     caminos.click(); const todos = vistos_t(); caminos.click(); const otra_vez = vistos_t();
     const c0 = chips[0], n0 = +c0.querySelector('small').textContent;
-    c0.click(); const con_uno = [vistos_t(), filas_v()];
+    c0.click(); const con_uno = [vistos_t(), filas_v()], fuera_con_uno = fuera_v();
     chips[1].click(); const n1 = +chips[1].querySelector('small').textContent, con_dos = vistos_t();
-    chips[1].click(); c0.click(); const sin_ninguno = [vistos_t(), filas_v()];
+    chips[1].click(); c0.click(); const sin_ninguno = [vistos_t(), filas_v()], fuera_sin = fuera_v();
     out.push(`sin_play=${sin_play ? 'bien' : 'MAL'} al_abrir=${al_abrir}${al_abrir ? ' MAL' : ''} filtros_apagados=${apagados ? 'bien' : 'MAL'} ` +
              `caminos=${todos}/${otra_vez}${todos === filas.length && !otra_vez ? '' : ' MAL'} ` +
              `un_color=${con_uno}${con_uno[0] === n0 && con_uno[1] === n0 ? '' : ' MAL'} dos=${con_dos}${con_dos === n0 + n1 ? '' : ' MAL'} ` +
              `ninguno=${sin_ninguno}${!sin_ninguno[0] && sin_ninguno[1] === filas.length ? '' : ' MAL'}`);
-    out.push(`umbral_en_lista=${umbral}${umbral === 0 ? '' : ' MAL'} filas=${filas.length} fichas=${vistos.size}${vistos.size < 40 ? ' MAL' : ''} ` +
+    // los de fuera no tienen color ni sello: con un filtro no se ven, y sin él, sí (2026-12-23)
+    out.push(`fuera_en_lista=${fuera0}${fuera0 === nFuera && nFuera ? '' : ' MAL'} fuera_con_filtro=${fuera_con_uno}${fuera_con_uno ? ' MAL' : ''} ` +
+             `fuera_sin_filtro=${fuera_sin}${fuera_sin === nFuera ? '' : ' MAL'} filas=${filas.length} fichas=${vistos.size}${vistos.size < 40 ? ' MAL' : ''} ` +
              `mueve=${mueve.length ? mueve.slice(0, 5).join(',') + ' MAL' : 0} ficha_debajo=${debajo ? 'bien' : 'MAL'} ` +
              `alto_ficha=${altos.size === 1 ? 'fijo' : 'cambia MAL'}`);
     // los Awrād: la ficha de un Nombre que se invoca en ellos lleva su línea, y el enlace abre la lectura «La semana»
@@ -66,6 +70,21 @@ f.addEventListener('load', async () => {
     // la ficha de una casilla da su letra en las Futūḥāt; una lectura de casillas (sin Nombres) las enciende
     D.querySelector('#tabla .casillas rect').dispatchEvent(new W.MouseEvent('click', {bubbles: true})); await espera(50);
     const fut = /Futūḥāt de Ibn ʿArabī, la .* es de .*; en al-Būnī, de/.test(D.getElementById('ficha').textContent);
+    // los de fuera, al final de «Por color» y de «Por sello» (2026-12-23, a petición del usuario): la búsqueda los filtra y
+    // cada uno abre su ficha
+    const busca = D.getElementById('busca');
+    busca.value = 'Allah'; busca.dispatchEvent(new W.Event('input')); await espera(30);
+    const f_vis = [...lista.querySelectorAll('.fila.fuera')].filter(b => !b.closest('li').hidden);
+    const allah = f_vis.find(b => /^Allāh/.test(b.textContent));
+    busca.value = ''; busca.dispatchEvent(new W.Event('input')); await espera(30);
+    allah?.click(); await espera(50);
+    const ficha_allah = D.querySelector('#ficha h2')?.textContent || '';
+    D.querySelector('[data-modo="sellos"]').click(); await espera(50);
+    const lis = [...lista.querySelectorAll(':scope > li')], f_sello = lista.querySelectorAll('.fila.fuera').length;
+    const al_final = lis.length > nFuera && lis.slice(-nFuera).every(li => li.querySelector('.fila.fuera'));
+    D.querySelector('[data-modo="colores"]').click(); await espera(50);
+    out.push(`fuera_busca=${f_vis.length}${allah && f_vis.length < nFuera ? '' : ' MAL'} fuera_ficha=${/Allāh/.test(ficha_allah) ? 'bien' : 'MAL'} ` +
+             `fuera_sello=${f_sello}${f_sello === nFuera && al_final ? '' : ' MAL'}`);
     [...D.querySelectorAll('button')].find(b => b.textContent.trim() === 'Lecturas')?.click(); await espera(50);
     const siete = [...D.querySelectorAll('button[data-lectura]')].find(b => /Siete esferas/.test(b.textContent));
     siete?.click(); await espera(50);
