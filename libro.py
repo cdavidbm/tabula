@@ -563,14 +563,16 @@ def pagina_imprimir(pags):
     def lamina(n, alt, pie):
         return (f'<figure class="impresa"><a href="../imprimir/{n}.pdf"><img src="../imprimir/{n}.jpg" '
                 f'loading="lazy" alt="{alt}"></a><figcaption>{pie} <a href="../imprimir/{n}.pdf">PDF</a>, {mb(n)}.</figcaption></figure>')
-    texto = ('<p>Dos láminas de la tablilla de los noventa y nueve, para imprimir. Las dos llevan la misma figura: la tablilla con su '
-             'orla, las letras sueltas sobre el fondo y los caminos en curva. Donde varios Nombres pasan por el mismo tramo, el trazo '
+    texto = ('<p>Dos láminas de la tablilla de los noventa y nueve, para imprimir. Las dos llevan la misma figura: la tablilla, '
+             'las letras sueltas sobre el fondo y los caminos en curva. Donde varios Nombres pasan por el mismo tramo, el trazo '
              'se dibuja una vez, y donde se separan, se abre en dos curvas. Alrededor, en un anillo, los 166 Nombres de la lista que '
              'no están en la tablilla, en el orden de la lista.</p>' +
              lamina('cuadro', 'El cuadro: la tablilla de los noventa y nueve sobre lapislázuli, con los 166 de fuera alrededor',
-                    'El cuadro, de 60 × 60 cm, en lapislázuli y oro: la orla lleva las letras solares en oro y las lunares en plata.') +
+                    'El cuadro, de 60 × 60 cm, en lapislázuli y oro. La orla, con las letras solares en oro y las lunares en plata, '
+                    'es el marco de toda la lámina, y en las esquinas las letras son estrellas que, de una esquina a otra, se unen '
+                    'hasta formar <i>Allāh</i>.') +
              lamina('afiche', 'El afiche: la misma figura en papel, con la lista de los 265 Nombres',
-                    'El afiche, A0 (84,1 × 118,9 cm): la misma figura en papel; a sus lados, los noventa y nueve, cada uno con su '
+                    'El afiche, A0 (84,1 × 118,9 cm): la misma figura en papel, con la orla alrededor de la tablilla; a sus lados, los noventa y nueve, cada uno con su '
                     'número en la tradición, su sello y sus casillas, y debajo los 166 de fuera, por su número en la lista. De cada '
                     'Nombre da el árabe, cómo se lee, qué significa y dónde se encuentra.') +
              '<p>Los PDF son vectoriales: se imprimen nítidos a su tamaño y a otros mayores.</p>')
