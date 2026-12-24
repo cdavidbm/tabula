@@ -434,7 +434,19 @@ def ficha_letra(l):
     return (f'<b>{nombre}</b>, que vale {ALF.VALOR[l]}: '
             f'{MUNDO_TXT[ALF.MUNDO[l]]}' + (f', {clase}' if clase else '') + f', {PUNTOS_TXT[ALF.PUNTOS.get(l, 0)]}. ' +
             (f'En el Aliento del Misericordioso la produce {i_(x["tr"])}, con {x["grado"]}. ' if x else
-             'No está en la serie del Aliento: «no es una letra». ') + letra_fut(l))
+             'No está en la serie del Aliento: «no es una letra». ') + letra_fut(l) + nombres_cap2(l))
+
+
+# los Nombres de cada letra en el cap. 2 de las Futūḥāt: los que Marconi da en azul en su anexo 4 (datos/nombres_letras_cap2.json,
+# de investigacion/futuhat/marconi/anexo4.py), sobre la lista del Inšāʾ al-dawāʾir
+NL2 = json.load(open(os.path.join(AQUI, '..', 'datos', 'nombres_letras_cap2.json'), encoding='utf-8'))['letras']
+assert set(sum(NL2.values(), [])) <= set(_LJ), 'nombres_letras_cap2.json: un Nombre que no está en la lista'
+
+
+def nombres_cap2(l):
+    ns = NL2.get(l)
+    return (f' En el capítulo 2, Ibn ʿArabī le da {len(ns)} Nombres, dichos o deducidos de sus elementos simples (Marconi, 2022, '
+            f'anexo 4): {y_([i_(t) for t in ns])}.') if ns else ''
 
 
 LETRAS = {l: ficha_letra(l) for l in ORD_AB}
