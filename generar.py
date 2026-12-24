@@ -622,6 +622,40 @@ for p_, (_, enc) in zip(_PRES, _ENC):
     for n_ in (p_['encabezado'] or [h['n'] for h in p_['tabula']]) + p_['tambien']:
         TEXTOS[_NTR[n_]].setdefault('futuhat', []).append(f"{tit}, IV {p_['pagina']}")
 assert sum('futuhat' in v for v in TEXTOS.values()) >= 100, 'faltan presencias en las fichas'
+# La presencia de las presencias (cap. 558, §100, IV 322–326): por qué es Dios cada uno de los Nombres que nombra, en una
+# frase de Ibn ʿArabī; si la suya es larga, hasta su primer punto y coma (los Nombres de una pareja la comparten)
+_C558 = open(os.path.join(AQUI, '..', 'investigacion', 'futuhat', 'fuente', 'es', 'cap558.md'), encoding='utf-8').read()
+_P100 = _C558[_C558.index('*Allāh* desde el punto de vista de Su ipseidad'):_C558.index('Así pues, esto es parte de lo que ha otorgado la presencia de las presencias')]
+_P100 = _P100.replace(_P100[_P100.index(' Y mientras ponía por escrito este capítulo'):_P100.index('*al-Ḥayy* (el Viviente)')], ' ')   # una digresión
+_pag = int(re.findall(r'\[IV (\d+)\]', _C558[:_C558.index(_P100[:60])])[-1])
+_trozos = re.split(r'(?:; |\. )(?=\*(?:al-|Allāh)[^*]{0,40}\*)', _P100)
+for tr_ in _trozos:
+    pag_, _pag = _pag, int((re.findall(r'\[IV (\d+)\]', tr_) or [_pag])[-1])
+    cab = re.match(r'(\*[^*]+\*(?: \([^)]*\))?(?:(?:, | y )\*[^*]+\*(?: \([^)]*\))?)*)', tr_)   # «*A* (glosa) y *B* (glosa)»
+    corto = re.sub(r' ?\[IV \d+\]', '', tr_.strip().rstrip('.'))
+    if len(corto) > 320:
+        corto = corto[:corto.find('; ', len(cab[1]) + 40)] + ' […]' if '; ' in corto[len(cab[1]) + 40:] else corto
+    for n_ in re.findall(r'\*([^*]+)\*', cab[1]):
+        if n_ in TEXTOS and 'futuhat100' not in TEXTOS[n_]:
+            TEXTOS[n_]['futuhat100'] = f'{html(corto, False)} (IV {pag_})'
+assert sum('futuhat100' in v for v in TEXTOS.values()) >= 95, 'faltan Nombres de la presencia de las presencias'
+# El Kašf al-maʿnā, en la traducción de Beneito (1996): la dependencia, la realización y, donde el significado no la da, la
+# adopción de cada Nombre (investigacion/beneito_tesis/fuente/es/kasf.md, copia limpia de la tesis, con su página)
+_KASF = open(os.path.join(AQUI, '..', 'investigacion', 'beneito_tesis', 'fuente', 'es', 'kasf.md'), encoding='utf-8').read()
+for num_, nombres_, cuerpo_ in re.findall(r'^## (\S+) · ([^\n]+)\n\n(.+?)(?=^## |\Z)', _KASF, re.M | re.S):
+    glosa_ = (re.match(r'\*(.+)\*\n', cuerpo_) or [''] * 2)[1]   # Allāh no lleva glosa
+    secs = [[t, p, html(x, False)] for t, p, x in
+            re.findall(r'^\*\*(Dependencia|Realización(?: y adopción)?|Adopción)\*\* \((pp?\. [^)]+)\)\. (.+)$', cuerpo_, re.M)]
+    assert len(secs) == ('\n' + cuerpo_).count('\n**'), f'Kašf {num_}: un apartado sin forma'
+    for n_ in nombres_.split(', '):
+        TEXTOS[n_]['kasf'] = {'n': num_, 'glosa': glosa_, 'secs': secs}
+assert sum('kasf' in v for v in TEXTOS.values()) == 99, 'el Kašf trae a Allāh y a los 99 salvo al-Aḥad'
+# El K. al-ʿAbādila: los capítulos cuyo título lleva el Nombre («ʿAbd Allāh b. [un profeta o un santo] b. ʿAbd [el Nombre]»),
+# de la lista de Beneito (1996, pp. 510–516; datos/abadila.json, de investigacion/beneito_tesis/abadila/abadila.py)
+for c_ in json.load(open(os.path.join(AQUI, '..', 'datos', 'abadila.json'), encoding='utf-8'))['capitulos']:
+    if c_['tr']:
+        TEXTOS[c_['tr']].setdefault('abadila', []).append(f"cap. {c_['n']}: {c_['titulo']} (p. {c_['pagina']})")
+assert sum('abadila' in v for v in TEXTOS.values()) == 101, 'el ʿAbādila: 101 Nombres de la lista'
 contra_tr = {por[a]['tr']: por[b]['tr'] for a, b in contrario.items()}
 
 

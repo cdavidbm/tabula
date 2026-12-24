@@ -1,6 +1,6 @@
 // La ficha de un Nombre, la misma en la tablilla (tabla.js) y en el libro web (libro/libro.js): el significado, las letras
 // con su elemento en Ibn ʿArabī (generar.py, datos_letras), el cielo y los arcanos (con lo que el Nombre aporta a cada
-// uno), las propuestas, los Awrād, el Ŷawšan y el capítulo 558 de las Futūḥāt. x trae los campos de TEXTOS (datos.js, de
+// uno), las propuestas, los Awrād, el Ŷawšan, el capítulo 558 de las Futūḥāt (y su presencia de las presencias), el Kašf y el ʿAbādila. x trae los campos de TEXTOS (datos.js, de
 // generar.py); h es la etiqueta de los títulos; enlace(k, texto, destacado) dice qué hacer con lo que tiene lectura propia
 // (en la tablilla, un botón que la abre; destacado, el planeta y las cartas).
 function fichaNombre(x, {h = 'h3', enlace = (k, t) => t} = {}) {
@@ -19,5 +19,10 @@ function fichaNombre(x, {h = 'h3', enlace = (k, t) => t} = {}) {
     (x.jawshan?.length || x.jawshan_raiz?.length ? tit('En el <i>Ŷawšan al-kabīr</i>') +
       (x.jawshan?.length ? '<p class="rel">' + x.jawshan.map(([k, t]) => enlace(k, t)).join(' · ') + '</p>' : '') +
       (x.jawshan_raiz?.length ? `<p class="rel">De su raíz: ${x.jawshan_raiz.join(' · ')}</p>` : '') : '') +
-    (x.futuhat?.length ? tit('En las <i>Futūḥāt</i>, capítulo 558') + `<p class="rel">${x.futuhat.join(' · ')}</p>` : '');
+    (x.futuhat?.length || x.futuhat100 ? tit('En las <i>Futūḥāt</i>, capítulo 558') +
+      (x.futuhat?.length ? `<p class="rel">${x.futuhat.join(' · ')}</p>` : '') +
+      (x.futuhat100 ? `<p class="rel">En la presencia de las presencias: ${x.futuhat100}</p>` : '') : '') +
+    (x.kasf ? tit('En el <i>Kašf al-maʿnā</i>', ` <small>(n.º ${x.kasf.n})</small>`) + (x.kasf.glosa ? `<p class="rel"><i>${x.kasf.glosa}</i></p>` : '') +
+      x.kasf.secs.map(([t, p, s]) => `<p class="rel"><b>${t}.</b> ${s} (Ibn ʿArabī, 1224/1996, ${p})</p>`).join('') : '') +
+    (x.abadila?.length ? tit('En el <i>Kitāb al-ʿAbādila</i>') + `<p class="rel">${x.abadila.join(' · ')}; según Beneito Arias (1996)</p>` : '');
 }
