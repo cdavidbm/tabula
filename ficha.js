@@ -22,7 +22,8 @@ function fichaNombre(x, {h = 'h3', enlace = (k, t) => t} = {}) {
     (x.futuhat?.length || x.futuhat100 ? tit('En las <i>Futūḥāt</i>, capítulo 558') +
       (x.futuhat?.length ? `<p class="rel">${x.futuhat.join(' · ')}</p>` : '') +
       (x.futuhat100 ? `<p class="rel">En la presencia de las presencias: ${x.futuhat100}</p>` : '') : '') +
-    (x.kasf ? tit('En el <i>Kašf al-maʿnā</i>', ` <small>(n.º ${x.kasf.n})</small>`) + (x.kasf.glosa ? `<p class="rel"><i>${x.kasf.glosa}</i></p>` : '') +
+    (x.kasf ? tit('En el <i>Kašf al-maʿnā</i>', ` <small>(n.º ${x.kasf.n})</small>`) + `<p class="rel"><small>El tratado de Ibn ʿArabī sobre los Nombres (Damasco, 1224), en la edición y traducción de Beneito Arias (1996): de cada uno, la dependencia del siervo, la realización y la adopción o revestimiento.</small></p>` +
+      (x.kasf.glosa ? `<p class="rel"><i>${x.kasf.glosa}</i></p>` : '') +
       x.kasf.secs.map(([t, p, s]) => `<p class="rel"><b>${t}.</b> ${s} (Ibn ʿArabī, 1224/1996, ${p})</p>`).join('') : '') +
     (x.abadila?.length ? tit('En el <i>Kitāb al-ʿAbādila</i>') + `<p class="rel">${x.abadila.join(' · ')}; según Beneito Arias (1996)</p>` : '');
 }
