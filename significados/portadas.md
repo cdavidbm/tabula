@@ -85,7 +85,7 @@ entrada: Ibn ʿArabī caracteriza los siete cielos, en el capítulo 371, por lo 
 ## 09
 
 gigante: ٤
-entrada: Los Nombres de Dios no son de ningún elemento.
+entrada: Los Nombres de Dios no tienen elemento por sí; lo tienen sus letras
 
 ## 18
 
