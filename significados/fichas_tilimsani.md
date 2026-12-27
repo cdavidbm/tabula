@@ -288,7 +288,7 @@ Queda el segundo sentido, que se entiende según el avance del caminante. Los de
 
 ## al-Hādī
 
-Los tres sabios cuentan a *al-Hādī* entre los Nombres, y aparece en la sura de las Alturas: aquel a quien Dios guía está bien guiado (Corán 7:178). Al-Tilimsānī le dedicó seis cuadernillos en su comentario de la Fātiḥa, al explicar la petición del camino recto (Corán 1:5).
+Los tres sabios cuentan a *al-Hādī* entre los Nombres, y aparece en la sura de las Alturas: aquel a quien Dios guía está bien guiado (Corán 7:178). Al-Tilimsānī le dedicó seis cuadernillos en su comentario de la Fātiḥa, al explicar la petición del camino recto (Corán 1:6).
 
 Por el Guía llega el mensaje de Dios, como ya dijo al hablar de *al-Mursil*, el que Envía. La guía se ve en cada grado de la comunidad: la sumisión, la fe, la excelencia y la quietud, que es mantenerse recto y descansar en ello (Corán 11:112). Incluye las obras obligatorias y las voluntarias, por las que Dios llega a amar al siervo. Entonces, según el hadiz, Dios es el oído con que oye y la vista con que ve. El sufismo, que es adoptar los rasgos de los Nombres, es una de esas obras. Todos oyen y ven por Dios, pero «ser elegido es que se te permita verlo con tus propios ojos» (§66.2).
 
@@ -348,11 +348,11 @@ La alabanza vuelve a Dios por cada una de sus perfecciones, y como estas no tien
 
 Dios no ve en las criaturas más que seres que Le alaban, con su ser y con su estado. Existir ya es una perfección, y el que existe alaba con su existencia a quien se la dio, como una cualidad alaba a aquello que califica. Pero, mirado más a fondo, es Dios mismo quien alaba y agradece en todo lo que Le manifiesta. Él alaba a su propia Esencia.
 
-De ahí sale un tercer sentido: Dios alaba a sus siervos. La forma *ḥamīd*, alabado, toma entonces el sentido de *ḥāmid*, el que alaba. Con este Nombre termina al-Tilimsānī los treinta y cuatro Nombres de la sura de la Vaca. Para lo demás remite a su comentario de la aleya que abre el Corán: «Alabado sea Dios, Señor de los mundos» (Corán 1:1).
+De ahí sale un tercer sentido: Dios alaba a sus siervos. La forma *ḥamīd*, alabado, toma entonces el sentido de *ḥāmid*, el que alaba. Con este Nombre termina al-Tilimsānī los treinta y cuatro Nombres de la sura de la Vaca. Para lo demás remite a su comentario de la aleya que abre el Corán: «Alabado sea Dios, Señor de los mundos» (Corán 1:2).
 
 ## al-Ḥannān
 
-Solo al-Bayhaqī cuenta a *al-Ḥannān* entre los Nombres divinos. Aparece en la aleya sobre Juan: «le dimos el juicio siendo niño, y una ternura venida de Nosotros, y pureza» (Corán 19:13). Que venga «de Nosotros» no obliga a que sea una cualidad de Dios; pero quien conoce por experiencia la unidad divina refiere a Dios todo lo que viene de alguien.
+Solo al-Bayhaqī cuenta a *al-Ḥannān* entre los Nombres divinos. Aparece en la aleya sobre Juan: «le dimos el juicio siendo niño, y una ternura venida de Nosotros, y pureza» (Corán 19:12–13). Que venga «de Nosotros» no obliga a que sea una cualidad de Dios; pero quien conoce por experiencia la unidad divina refiere a Dios todo lo que viene de alguien.
 
 La ternura es misericordia, de grados sin fin. Dios creó cien partes de misericordia, guardó noventa y nueve para la otra vida y dio una a este mundo, con la que los seres se compadecen. El útero está unido a *al-Raḥmān*, el Omnicompasivo, como un parentesco de madre.
 
@@ -454,7 +454,7 @@ A *al-Hādī*, el Guía, porque los caminos de la guía son sutiles. La suavidad
 
 ## al-Malik
 
-Al-Bayhaqī, al-Gazālī e Ibn Barraŷān cuentan *al-Malik* entre los Nombres divinos. Aparece primero en «*Rey del Día del Juicio*» (Corán 1:3). Allí va unido a ese día, pero en otra aleya va solo y con sentido absoluto (Corán 59:23). Deriva de *mulk*, la realeza. Quienes leen *mālik*, dueño, lo derivan de la propiedad. Según al-Bagawī, Muḥammad ibn Yazīd prefería leer «Rey», por la aleya que pregunta de quién es hoy la realeza (Corán 40:16).
+Al-Bayhaqī, al-Gazālī e Ibn Barraŷān cuentan *al-Malik* entre los Nombres divinos. Aparece primero en «*Rey del Día del Juicio*» (Corán 1:4). Allí va unido a ese día, pero en otra aleya va solo y con sentido absoluto (Corán 59:23). Deriva de *mulk*, la realeza. Quienes leen *mālik*, dueño, lo derivan de la propiedad. Según al-Bagawī, Muḥammad ibn Yazīd prefería leer «Rey», por la aleya que pregunta de quién es hoy la realeza (Corán 40:16).
 
 Hoy este Rey cae bajo *al-Bāṭin*, el Oculto, porque la otra vida está oculta; el día de la resurrección caerá bajo *al-Ẓāhir*, el Manifiesto. Parece lejano de *al-Awwal*, el Primero, porque este dice lo que va antes y el Rey del Juicio, lo que viene después. Pero en Dios no hay tiempo: pasado y futuro Le son presentes, y la resurrección ya está ante Él.
 
@@ -464,7 +464,7 @@ A los que caen bajo la venganza, la misma manifestación los desgarra, porque no
 
 ## Mālik al-Mulk
 
-De los tres sabios que al-Tilimsānī consulta, al-Gazālī y al-Bayhaqī cuentan este Nombre entre los de Dios; Ibn Barraŷān no lo menciona en su comentario. Aparece por primera vez en la sura de la familia de ʿImrān: «Di: “Oh Dios, Dueño del Reino”» (Corán 3:26). Es el Rey del reino último, este mundo y el otro: el Corán llama a Dios Rey y Dueño del Día del Juicio (Corán 1:3).
+De los tres sabios que al-Tilimsānī consulta, al-Gazālī y al-Bayhaqī cuentan este Nombre entre los de Dios; Ibn Barraŷān no lo menciona en su comentario. Aparece por primera vez en la sura de la familia de ʿImrān: «Di: “Oh Dios, Dueño del Reino”» (Corán 3:26). Es el Rey del reino último, este mundo y el otro: el Corán llama a Dios Rey y Dueño del Día del Juicio (Corán 1:4).
 
 Este Nombre pertenece al saber exterior, porque supone que el dueño es distinto de lo que posee. Pero todo lo que alguien posee es, en realidad, de Dios. Cuando alguien dice que algo es suyo, el que tiene velo oye hablar a una criatura, y el que no lo tiene oye hablar a Dios: el que habla es uno solo. A un hombre del camino le preguntaron qué limosna debía por cuarenta ovejas, y respondió: «¿Según quién, nosotros o vosotros? Según nosotros, se lo debes todo a Dios».
 
@@ -670,9 +670,9 @@ Solo Ibn Barraŷān menciona a *al-Mumtaḥin*. Aparece en la sura de los Aposen
 
 ## al-Muntaqim
 
-Al-Bayhaqī, al-Gazālī e Ibn Barraŷān, los tres sabios que al-Tilimsānī consulta, cuentan este Nombre entre los de Dios. Es el primer Nombre de la sura de la familia de ʿImrān: «Dios es Excelso, Dueño de la venganza» (Corán 3:4). La venganza es castigo. Es un Nombre de la majestad y pertenece por sí mismo a *Allāh*. A *al-Raḥmān*, el Omnicompasivo, solo le toca de modo indirecto, porque la misericordia excluye la venganza.
+Los tres sabios que al-Tilimsānī consulta cuentan este Nombre entre los de Dios. Es el primer Nombre de la sura de la familia de ʿImrān: «Dios es Excelso, Dueño de la venganza» (Corán 3:4). Al-Tilimsānī lo lee por el sentido de su raíz, la venganza, que es castigo. Es un Nombre de la majestad y pertenece por sí mismo a *Allāh*. A *al-Raḥmān*, el Omnicompasivo, solo le toca de modo indirecto, porque la misericordia excluye la venganza.
 
-Por misericordia, *al-Raḥmān* da a alguien más fuerza. Esa fuerza le lleva a enfrentarse a los violentos y a los opresores, a aplicar las penas o a vencer en la lucha. Su venganza nace de la misericordia que recibió. Así se entienden las guerras, y también los choques de las fuerzas de la naturaleza: las olas, los vientos, las fieras, los peces que se devoran, los terremotos, y hasta el dolor de la imaginación y del pensamiento.
+Por misericordia, *al-Raḥmān* da a alguien más fuerza. Esa fuerza le lleva a enfrentarse a los violentos y a los opresores, a aplicar las penas o a vencer en la lucha. Su venganza nace de la misericordia que recibió. Así se entienden las guerras, y también los choques de las fuerzas de la naturaleza: las olas, los vientos, las fieras, los terremotos, y hasta el dolor del pensamiento.
 
 Cada partícula se mueve con el permiso de Dios. Lo agradable viene de su bondad, y lo desagradable, de su venganza. La venganza es de la majestad, la bondad es de la belleza, y gozar de las dos es de la perfección. Por eso el caminante que goza incluso en el dolor y la enfermedad está preparado para que Dios se le revele según la perfección.
 
@@ -892,7 +892,7 @@ El maestro da este Nombre en el retiro a quienes estorban las confusiones de los
 
 ## al-Rabb
 
-Al-Bayhaqī e Ibn Barraŷān cuentan *al-Rabb* entre los Nombres divinos; al-Gazālī no lo menciona. Aparece en la Apertura: «*Alabado sea Dios, Señor de los mundos*» (Corán 1:1). Viene de una palabra que significa sanear, y está cerca de *tarbiya*, la crianza.
+Al-Bayhaqī e Ibn Barraŷān cuentan *al-Rabb* entre los Nombres divinos; al-Gazālī no lo menciona. Aparece en la Apertura: «*Alabado sea Dios, Señor de los mundos*» (Corán 1:2). Viene de una palabra que significa sanear, y está cerca de *tarbiya*, la crianza.
 
 Es uno de los nombres de la existencia y toca sobre todo a *al-Raḥmān*. Criar es un beneficio de existencia que llega al siervo: *al-Raḥmān*, cuando desciende a criar, es *al-Rabb*. Cada existente se cría a la medida exacta de lo que necesita. Si la crianza excede esa medida, deja de ser crianza y se vuelve su contrario. Entonces remite a *Allāh*, porque ya no hay crianza, y a *al-Rabb* solo indirectamente, porque empezó siendo crianza.
 
@@ -920,11 +920,11 @@ Esta invocación corrige, en el retiro, a quien exagera la humildad en sus maner
 
 ## al-Raḥīm
 
-Al-Bayhaqī, al-Gazālī e Ibn Barraŷān coinciden en que *al-Raḥīm* es un Nombre divino. Aparece en la Apertura (Corán 1:1–2) y deriva de *raḥma*, la misericordia; su forma árabe expresa un énfasis intenso. *Al-Raḥmān* dice la misericordia perfecta; *al-Raḥīm*, la más perfecta. Hay misericordia mientras en quien la contempla queda un rastro de oposición: es la estación del conocimiento. Sin ese rastro, el que contempla se pierde en lo contemplado: es la omnicompasión, la estación de la parada, donde el caminante se detiene. Más allá está la de *al-Raḥīm*, la estación de la realización. En él entran, en cierto modo, los nombres de su misma forma, como *al-ʿAlīm*, *al-Qadīr* y *al-Samīʿ*.
+Al-Bayhaqī, al-Gazālī e Ibn Barraŷān coinciden en que *al-Raḥīm* es un Nombre divino. Aparece en la Apertura (Corán 1:2–3) y deriva de *raḥma*, la misericordia; su forma árabe expresa un énfasis intenso. *Al-Raḥmān* dice la misericordia perfecta; *al-Raḥīm*, la más perfecta. Hay misericordia mientras en quien la contempla queda un rastro de oposición: es la estación del conocimiento. Sin ese rastro, el que contempla se pierde en lo contemplado: es la omnicompasión, la estación de la parada, donde el caminante se detiene. Más allá está la de *al-Raḥīm*, la estación de la realización. En él entran, en cierto modo, los nombres de su misma forma, como *al-ʿAlīm*, *al-Qadīr* y *al-Samīʿ*.
 
 ## al-Raḥmān
 
-Al-Bayhaqī, al-Gazālī e Ibn Barraŷān coinciden en que *al-Raḥmān* es un Nombre divino, y viene de la misericordia. En la sura de la Apertura aparece en «*Alabado sea Dios, Señor de los mundos, el Omnicompasivo*» (Corán 1:1–2). Como *Allāh*, solo se dice de Dios. A Musaylima, el falso profeta, se le llamó el omnicompasivo de al-Yamāma, pero siempre unido a ese lugar; dicho solo, el Nombre no admite equívoco. La mayoría de los nombres caen bajo él.
+Al-Bayhaqī, al-Gazālī e Ibn Barraŷān coinciden en que *al-Raḥmān* es un Nombre divino, y viene de la misericordia. En la sura de la Apertura aparece en «*Alabado sea Dios, Señor de los mundos, el Omnicompasivo*» (Corán 1:2–3). Como *Allāh*, solo se dice de Dios. A Musaylima, el falso profeta, se le llamó el omnicompasivo de al-Yamāma, pero siempre unido a ese lugar; dicho solo, el Nombre no admite equívoco. La mayoría de los nombres caen bajo él.
 
 Lo propio de *al-Raḥmān* es un movimiento sin principio ni fin, que no se interrumpe. De él nacen todas las formas, las del espíritu, las de la imaginación y las de los sentidos, en especies sin número. Se mueve por sí mismo, y por eso su movimiento no cesa. Lo que aún no existe en acto se ata a *Allāh*; su existencia efectiva, a *al-Raḥmān*.
 
@@ -1102,7 +1102,7 @@ Más arriba está la *wilāya* de quienes contemplan los nombres, los siervos qu
 
 Solo al-Bayhaqī cuenta a *al-Wāqī* entre los Nombres divinos. Al-Tilimsānī cita una aleya de la sura del Trueno, «no tendrán quien los proteja de Dios» (Corán 13:34), y advierte que no prueba que sea un Nombre de Dios. Lo prueba otra: «Dios los protegió del mal de aquel día» (Corán 76:11). Puede significar lo mismo que *al-Ḥāfiẓ* y *al-Ḥafīẓ*.
 
-Los vestidos que protegen del calor y de la violencia (Corán 16:81) protegen por Dios: vienen de su generosidad, y su fuerza es la suya (Corán 2:165). Dios protege del hambre como *al-Rāziq*, el que Da el Sustento; de la humillación, como *al-Muʿizz*, el que Ennoblece; de la enfermedad, como *al-Šāfī*, el Sanador. Las murallas protegen por *al-Māniʿ*, el Defensor. Con su perdón apaga la ira. Es *al-Nūr*, la Luz, y los males son tinieblas; su misericordia va antes que su ira.
+Los vestidos que protegen del calor y de la violencia (Corán 16:81) protegen por Dios: vienen de su generosidad, y su fuerza es la suya (Corán 2:165). Dios protege del hambre como *al-Rāziq*, el que Da el Sustento; de la humillación, como *al-Muʿizz*, el que Ennoblece; de la enfermedad, como *al-Šāfī*, el Sanador. Las murallas protegen por *al-Māniʿ*, el que Impide. Con su perdón apaga la ira. Es *al-Nūr*, la Luz, y los males son tinieblas; su misericordia va antes que su ira.
 
 El mal acaba llevando al bien, que no tiene fin. Por eso el Profeta decía: «Me refugio en Ti de Ti». Dios protege de todo aquello de lo que uno se refugia en Él.
 

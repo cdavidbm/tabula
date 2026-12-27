@@ -99,7 +99,7 @@ En el reparto de al-Būnī, la م y la alif son de fuego, la ت y la ن de aire,
 
 Lane la explica con esas dos aleyas: no habrá quien lo rechace, o quien defienda de él (Lane, p. 892). Al principio de la raíz recoge una distinción: *dafʿ* es apartar una cosa antes de que llegue, y *rafʿ*, quitarla cuando ya ha llegado (Lane, p. 890).
 
-Sabzawārī solo completa la invocación: Dios es el que aparta toda desgracia y toda calamidad (Sabzawārī, I 63). En la sección 9 del *Ŷawšan*, cuyas diez palabras terminan en *-iʿ*, va entre *al-Māniʿ*, el Defensor, y *al-Rāfiʿ*, el que Eleva.
+Sabzawārī solo completa la invocación: Dios es el que aparta toda desgracia y toda calamidad (Sabzawārī, I 63). En la sección 9 del *Ŷawšan*, cuyas diez palabras terminan en *-iʿ*, va entre *al-Māniʿ*, el que Impide, y *al-Rāfiʿ*, el que Eleva.
 
 ### Las letras
 

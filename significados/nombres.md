@@ -1210,7 +1210,7 @@ En el reparto de al-Būnī, con un elemento por letra, predomina el aire, con la
 
 ### Las letras
 
-*Al-Māniʿ* tiene cuatro letras, y cada una pertenece a uno de los cuatro rangos en que Ibn ʿArabī reparte las letras según las esferas de que proceden. La م (m) es de los ángeles; la ا (alif), de la Presencia divina; la ن (n), del hombre, y la ع (ʿ), de los genios. La raíz m-n-ʿ es la de impedir y defender: el Defensor es el que no deja pasar. La forma *fāʿil*, la del que hace la acción, pone tras la م una alif, una de las diez letras de aumento. Es la letra que nunca lleva vocal: «El *alif* no admite vocal», dice Ibn ʿArabī, y por eso «solo queda conocerlo por la negación de los atributos» (*Fut.* I 61), es decir, por lo que no es. En la voz, la م lleva una a, que la alif alarga, y la ن, una i.
+*Al-Māniʿ* tiene cuatro letras, y cada una pertenece a uno de los cuatro rangos en que Ibn ʿArabī reparte las letras según las esferas de que proceden. La م (m) es de los ángeles; la ا (alif), de la Presencia divina; la ن (n), del hombre, y la ع (ʿ), de los genios. La raíz m-n-ʿ es la de impedir y defender: el que Impide es el que no deja pasar. La forma *fāʿil*, la del que hace la acción, pone tras la م una alif, una de las diez letras de aumento. Es la letra que nunca lleva vocal: «El *alif* no admite vocal», dice Ibn ʿArabī, y por eso «solo queda conocerlo por la negación de los atributos» (*Fut.* I 61), es decir, por lo que no es. En la voz, la م lleva una a, que la alif alarga, y la ن, una i.
 
 La م y la ن son de tierra. La ع, cálida y húmeda, es del aire, y de ella dice su poema: «No se vuelve nunca hacia otro que su Dios» (*Fut.* I 66). La alif no tiene elemento. Con dos letras de tierra frente a una de aire, el Nombre es de la tierra.
 
@@ -1226,7 +1226,7 @@ La raíz ʿ-ṭ-w es la de dar. Su cuarta forma, *aʿṭā*, es conceder, y su p
 
 Cada letra tiene un elemento distinto: la م es de tierra; la ع, de aire; la ط, de agua, y la ي tiene el fuego como elemento principal. De la ط dice su poema que guarda cinco secretos, entre ellos «la luz en el fuego, y el hombre en el ángel» (*Fut.* I 70). Los cuatro elementos empatan. En el empate deciden los elementos secundarios: el de la ي es el agua, y el Nombre es del agua.
 
-En el reparto de al-Būnī, con un elemento por letra, la م y la ط son de fuego, la ع de tierra y la ي de aire: predominaría el fuego. Es la misma mezcla que la de su contrario, *al-Māniʿ*, el Defensor. Lo cálido, que se expande hacia fuera, se leería como el dar.
+En el reparto de al-Būnī, con un elemento por letra, la م y la ط son de fuego, la ع de tierra y la ي de aire: predominaría el fuego. Es la misma mezcla que la de su contrario, *al-Māniʿ*, el que Impide. Lo cálido, que se expande hacia fuera, se leería como el dar.
 
 - **Júpiter:** Es el don en Júpiter, el planeta de la generosidad y el otorgar: el primero de sus dones es la capacidad de recibir.
 

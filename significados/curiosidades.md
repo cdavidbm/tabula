@@ -69,7 +69,7 @@ Las 19 letras de la basmala, *bismi llāhi l-raḥmāni l-raḥīm*, suman 786. 
 
 ## esquinas · Las cuatro esquinas
 
-En la primera casilla, la 1·1, arriba a la derecha, hay una <bdi lang="ar">م</bdi> y pasan tres Nombres: *al-Muqsiṭ*, el Equitativo; *al-Muḏill*, el que Humilla; y *al-Māniʿ*, el Defensor. En la 14·1, abajo a la derecha, la casilla cero desde la que se cuentan todas las demás, hay una <bdi lang="ar">ي</bdi> de *al-Jabīr*, el Conocedor de lo íntimo. En la 1·14 hay una <bdi lang="ar">ع</bdi> de *al-Samīʿ*, el que Oye, y en la 14·14, la última esquina, una <bdi lang="ar">س</bdi> de *al-Quddūs*, el Santo.
+En la primera casilla, la 1·1, arriba a la derecha, hay una <bdi lang="ar">م</bdi> y pasan tres Nombres: *al-Muqsiṭ*, el Equitativo; *al-Muḏill*, el que Humilla; y *al-Māniʿ*, el que Impide. En la 14·1, abajo a la derecha, la casilla cero desde la que se cuentan todas las demás, hay una <bdi lang="ar">ي</bdi> de *al-Jabīr*, el Conocedor de lo íntimo. En la 1·14 hay una <bdi lang="ar">ع</bdi> de *al-Samīʿ*, el que Oye, y en la 14·14, la última esquina, una <bdi lang="ar">س</bdi> de *al-Quddūs*, el Santo.
 
 ## centro · Las cuatro casillas del centro
 
