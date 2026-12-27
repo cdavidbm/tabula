@@ -71,6 +71,18 @@ f.addEventListener('load', async () => {
     const atras = caja.querySelector('.atras'), con_atras = !atras.hidden;
     atras.click(); await espera(50);
     out.push(`atras=${con_atras && /al-Hādī/.test(D.querySelector('#ficha h2')?.textContent || '') ? 'bien' : 'MAL'}`);
+    // las relaciones (2026-12-27): en la ficha de al-Ḥayy, «3 aleyas» abre «Las parejas del Corán», y en «En las lecturas de
+    // la tablilla», «1 · El Viviente» abre «Las madres de los Nombres»
+    const hayy = filas.find(b => /al-Ḥayy/.test(b.textContent));
+    hayy.click(); await espera(50);
+    const aleyas = [...D.querySelectorAll('#ficha .enlace')].find(e => e.textContent === '3 aleyas');
+    aleyas?.click(); await espera(50);
+    const corN = D.querySelector('#ficha h2')?.textContent || '';
+    caja.querySelector('.atras').click(); await espera(50);
+    const madre = [...D.querySelectorAll('#ficha .enlace[data-lectura]')].find(e => e.textContent === '1 · El Viviente');
+    madre?.click(); await espera(50);
+    const madN = D.querySelector('#ficha h2')?.textContent || '';
+    out.push(`relaciones=${/al-Ḥayy.*al-Qayyūm/.test(corN) && /El Viviente/.test(madN) ? 'bien' : `MAL[${corN}|${madN}]`}`);
     // la ficha de una casilla da su letra en las Futūḥāt; una lectura de casillas (sin Nombres) las enciende
     D.querySelector('#tabla .casillas rect').dispatchEvent(new W.MouseEvent('click', {bubbles: true})); await espera(50);
     const fut = /Futūḥāt de Ibn ʿArabī, la .* es de .*; en al-Būnī, de/.test(D.getElementById('ficha').textContent);
@@ -119,10 +131,11 @@ f.addEventListener('load', async () => {
 # la de los 99: las siete de antes (índices 0 a 6) y, de las del libro, la primera y la última
 SIETE = ['El alfabeto', 'Los encuentros', 'Las parejas', 'Los parientes por el número', 'Los ecos', 'El cielo', 'Los arcanos']
 L99 = ('?t=noventa&l=0.0', '?t=noventa&l=7.4', '?t=noventa&l=18.26')
-FUEGO = '?t=noventa&l=25.0'   # «Por el elemento · Fuego», la quinta agrupación de la lista, detrás de las 21 lecturas
-FUERA = '?t=noventa&l=28.0'   # «Fuera de esta tablilla · Todos», la última lectura, detrás de las agrupaciones
 _d = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
 TAB = json.loads(re.search(r'^const TABLILLAS = (.*?);$', _d, re.M | re.S)[1])
+_NL = len(TAB['noventa']['lecturas'])   # las lecturas de datos.js; detrás, las agrupaciones de la lista y «Fuera de esta tablilla»
+FUEGO = f'?t=noventa&l={_NL + 4}.0'   # «Por el elemento · Fuego», la quinta agrupación de la lista
+FUERA = f'?t=noventa&l={_NL + 7}.0'   # «Fuera de esta tablilla · Todos», la última lectura, detrás de las agrupaciones
 TEXTOS = json.loads(re.search(r'^const TEXTOS = (.*?);$', _d, re.M | re.S)[1])
 
 
@@ -157,7 +170,7 @@ def main():
         lec = TAB['noventa']['lecturas']
         h2 = lambda q: re.sub(r'<[^>]+>', '', (re.search(r'<h2[^>]*>(.*?)</h2>', abre[q][0]) or [None, ''])[1])
         tit = lambda q: re.sub(r'<[^>]+>', '', (lambda i, j: lec[i]['items'][j]['titulo'])(*map(int, q.split('=')[-1].split('.'))))
-        bien99 = ([x['titulo'] for x in lec[:7]] == SIETE and len(lec) == 21 and all(x.get('cap') for x in lec)
+        bien99 = ([x['titulo'] for x in lec[:7]] == SIETE and len(lec) == 24 and all(x.get('cap') for x in lec)
                   and all(h2(q) == tit(q) for q in L99))
         res += ' lecturas99=' + ('bien' if bien99 else f'MAL{[(h2(q), tit(q)) for q in L99]}')
         # los cinco apartados de la de los 99 (2026-12-22): en cada uno, por capítulo y sección; tabla.js los conoce todos
@@ -166,7 +179,7 @@ def main():
         bienAp99 = ({x.get('grupo') for x in lec} == {'letras', 'lugares', 'numero', 'cielo', 'lista'}
                     and all(f"['{g}', " in js for g in ('lugares', 'numero', 'cielo'))
                     and orden('cielo') == ['El cielo', 'La semana', 'Los arcanos', 'Las mansiones de la Luna']
-                    and orden('letras')[0] == 'El alfabeto' and orden('lista') == ['El Ŷawšan al-kabīr'])
+                    and orden('letras')[0] == 'El alfabeto' and orden('lista') == ['El Ŷawšan al-kabīr', 'Las madres de los Nombres', 'Lo que enlazan las fuentes', 'Las parejas del Corán'])
         res += ' apartados99=' + ('bien' if bienAp99 else f"MAL{sorted({str(x.get('grupo')) for x in lec})}")
         # cada categoría de los 99, completa con los 265 (2026-12-22, a petición del usuario): los que no están en ella van
         # en su lista «Fuera de esta tablilla» (los 67 de la extensión, los 95 del umbral y los 4 del Corán)

@@ -99,7 +99,7 @@ function abrirNombre(tr, desde, volver) {
       $('.sello', cuerpo).innerHTML = f.c ? sello(f.c, f.k) : '';
       const otro = t => `<button type="button" class="nombre" data-tr="${esc(t)}"><i>${esc(t)}</i></button>`;
       $('.ficha-n', cuerpo).innerHTML = fichaNombre(f, {h: 'h4', enlace: (k, t, destacado) => destacado ? `<b>${t}</b>` : t,
-        nombre: otro, coran: enElCoran(tr, f.coran || null, SITIO) || enElCoranUmbral(f, SITIO),
+        nombre: otro, lectura: (r, t) => `<a href="../tablilla.html?t=noventa&l=${r}">${t}</a>`, coran: enElCoran(tr, f.coran || null, SITIO) || enElCoranUmbral(f, SITIO),
         tablilla: f.toca ? `<p class="rel">Se cruza con: ${f.toca.map(otro).join(' · ')}</p>` : f.porque ? `<p class="rel">${f.porque}</p>` : ''});
     });
 }

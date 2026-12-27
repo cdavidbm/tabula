@@ -596,3 +596,115 @@ Los dos tienen la misma hechura: un adjetivo del molde *faʿīl*, de cuatro letr
 ## Por el número de letras · 16 letras
 
 *Ḏū l-Ŷalāl wa-l-Ikrām*, el Poseedor de la Majestad y la Munificencia, es el Nombre más largo de la lista y el único de tres palabras, unidas por la conjunción *wa-*. Vale 1100, lo mismo que *al-Mugnī*, el que Enriquece. Ninguna carta del tarot lo tiene, porque ninguna reúne en un atributo la majestad y la honra (capítulo 8, §7). En la tablilla se cruza con ocho Nombres. En los *Awrād* se invoca la víspera del sábado, con la aleya «Bendito sea el Nombre de tu Señor, Señor de Majestad y Generosidad» (Beneito y Hirtenstein, 2000).
+
+## Las parejas del Corán · al-Gafūr · al-Raḥīm
+
+La pareja que más se repite en el Corán. Suele cerrar la aleya que deja una salida: quien come lo prohibido forzado por el hambre no carga con culpa (2:173), quien cesa en la guerra encuentra a Dios dispuesto a perdonar (2:192). *Al-Gafūr*, el Perdonador, cubre la falta; *al-Raḥīm*, el Misericordioso, sigue dando después. El perdón quita lo malo y la misericordia añade lo bueno. Juntos dicen que Dios no se queda en no castigar.
+
+## Las parejas del Corán · al-ʿAzīz · al-Ḥakīm
+
+*Al-ʿAzīz*, el Inexpugnable, es la fuerza que nadie vence; *al-Ḥakīm*, el Sabio, pone cada cosa en su sitio. Juntos dicen una fuerza que sabe lo que hace. Abren varias suras con la misma frase: todo lo que hay en los cielos y en la tierra glorifica a Dios, y Él es el Inexpugnable, el Sabio (57:1, 59:1, 61:1). También cierran la lista de Nombres del final de la sura de la Concentración (59:24).
+
+## Las parejas del Corán · al-ʿAlīm · al-Ḥakīm
+
+Saber y obrar con sabiduría. *Al-ʿAlīm*, el que Sabe, conoce cada cosa; *al-Ḥakīm*, el Sabio, decide con ese saber. La pareja cierra muchas normas, como las del reparto de la herencia (4:11): la regla viene de quien sabe lo que conviene a cada uno. Los ángeles la dicen ante Adán, cuando confiesan que solo saben lo que Dios les ha enseñado (2:32).
+
+## Las parejas del Corán · al-Samīʿ · al-ʿAlīm
+
+*Al-Samīʿ*, el que Oye, escucha lo que se dice y lo que se pide; *al-ʿAlīm*, el que Sabe, conoce también lo que no se dice. Por eso la pareja acompaña a menudo una súplica. Abraham e Ismael la dicen al levantar los cimientos de la Casa: que Dios acepte su obra, porque Él oye y sabe (2:127). Oír es saber lo que llega; saber abarca lo que no llega a decirse.
+
+## Las parejas del Corán · al-ʿAzīz · al-Raḥīm
+
+En la sura de los Poetas, esta pareja es un estribillo: cierra la historia de cada profeta, de Moisés a Šuʿayb, con la misma frase, tu Señor es el Inexpugnable, el Misericordioso (26:9, 26:68, 26:104, 26:122). Casi todos los relatos acaban con un pueblo castigado y unos pocos salvados. *Al-ʿAzīz*, el Inexpugnable, es la fuerza que nadie detiene; *al-Raḥīm*, el Misericordioso, salva a los que creen. Las dos cosas pasan en la misma historia.
+
+## Las parejas del Corán · al-Ganī · al-Ḥamīd
+
+*Al-Ganī*, el Rico, no necesita nada; *al-Ḥamīd*, el Alabado, merece la alabanza. La pareja suele cerrar una aleya sobre dar. Cuando el Corán pide limosna de lo bueno, recuerda que Dios es Rico y Alabado (2:267): lo que se da no Le hace falta, y aun así lo agradece. Quien niega no Le quita nada, porque es Rico; quien alaba no Le añade nada, porque ya es Alabado.
+
+## Las parejas del Corán · al-Samīʿ · al-Baṣīr
+
+Oír y ver. *Al-Samīʿ*, el que Oye, y *al-Baṣīr*, el que Ve, dicen que nada se Le escapa, ni lo que suena ni lo que se muestra. Cierra la aleya del viaje nocturno (17:1) y la frase que niega toda semejanza: nada es como Él, y Él es el que Oye, el que Ve (42:11). En la misma aleya Dios no se parece a nada y oye y ve; los teólogos discutieron largo sobre cómo se juntan las dos cosas.
+
+## Las parejas del Corán · al-Tawwāb · al-Raḥīm
+
+*Al-Tawwāb*, el que siempre Vuelve, acoge una y otra vez al que se arrepiente; *al-Raḥīm*, el Misericordioso, lo cubre de bien. La pareja aparece por primera vez con Adán: recibe unas palabras de su Señor y Dios vuelve a él, porque es el que siempre Vuelve, el Misericordioso (2:37). En árabe, volverse a Dios y que Dios se vuelva al siervo se dicen con la misma raíz.
+
+## Las parejas del Corán · al-Raʾūf · al-Raḥīm
+
+Dos formas de la ternura. *Al-Raʾūf*, el Benevolente, es la compasión que evita el daño; *al-Raḥīm*, el Misericordioso, la que da el bien. La pareja cierra la aleya del cambio de alquibla: Dios no iba a dejar que se perdiera la fe de los que rezaban hacia Jerusalén, porque es Benevolente y Misericordioso (2:143). Y la que dice que Dios se volvió hacia el Profeta y hacia los que lo siguieron en la hora difícil (9:117).
+
+## Las parejas del Corán · al-Qawiyy · al-ʿAzīz
+
+*Al-Qawiyy*, el Fuerte, tiene la fuerza; *al-ʿAzīz*, el Inexpugnable, no se deja vencer. La pareja dice el poder sin resquicio. Sale cuando el Corán promete ayuda a quien ayuda a Dios (22:40) y cuando reprocha a los que adoran ídolos, que no estiman a Dios en lo que vale (22:74). Frente a los dioses que no pueden crear ni una mosca, Dios es Fuerte e Inexpugnable.
+
+## Las parejas del Corán · al-Wāsiʿ · al-ʿAlīm
+
+*Al-Wāsiʿ*, el Inmenso, lo abarca todo; *al-ʿAlīm*, el que Sabe, conoce todo lo que abarca. La pareja cierra la aleya de la faz de Dios: a Dios pertenecen el Oriente y el Occidente, y adondequiera que uno se vuelva allí está Su faz (2:115). También la del grano que da siete espigas de cien granos (2:261): Dios multiplica a quien quiere, porque es Inmenso y sabe a quién dar.
+
+## Las parejas del Corán · al-Gafūr · al-Ḥalīm
+
+*Al-Gafūr*, el Perdonador, cubre la falta; *al-Ḥalīm*, el Indulgente, no se apresura a castigar. La pareja cierra aleyas sobre faltas leves o sin intención: Dios toma en cuenta lo que el corazón se propone, y deja pasar los juramentos dichos sin pensar (2:225). El Indulgente espera, y el Perdonador perdona cuando llega el arrepentimiento.
+
+## Las parejas del Corán · al-Raḥmān · al-Raḥīm
+
+Las dos misericordias de la basmala (1:1), de la misma raíz, *r-ḥ-m*. *Al-Raḥmān*, el Omnicompasivo, alcanza a todo lo que existe; *al-Raḥīm*, el Misericordioso, a los que creen, según la lectura más extendida. Abren cada sura menos una, y la carta de Salomón a la reina de Saba empieza con ellas (27:30). Este libro las trata en «Las parejas», como dos Nombres de una raíz.
+
+## Las parejas del Corán · al-Wāḥid · al-Qahhār
+
+*Al-Wāḥid*, el Uno, no tiene par; *al-Qahhār*, el que Todo lo Vence, somete todo lo que se le opone. La pareja dice que la unidad se impone. José la dice en la cárcel: ¿qué es mejor, señores diversos o Dios, el Uno, el que Todo lo Vence? (12:39). Y vuelve el día del juicio, cuando se pregunta de quién es el reino y la respuesta es esta pareja (40:16).
+
+## Las parejas del Corán · al-ʿAzīz · al-ʿAlīm
+
+La pareja del orden del cielo. Después de describir cómo Dios hiende el alba, hace de la noche reposo y pone el sol y la luna a su cuenta, el Corán dice: esa es la determinación del Inexpugnable, el que Sabe (6:96). La misma frase cierra el curso del sol hacia su lugar de reposo (36:38). La fuerza mueve los astros y el saber les pone la medida.
+
+## Las parejas del Corán · al-Jabīr · al-Baṣīr
+
+*Al-Jabīr*, el Conocedor de lo íntimo, sabe lo que hay por dentro; *al-Baṣīr*, el que Ve, ve lo que se muestra. Juntos ven al siervo entero, por dentro y por fuera. La pareja cierra la aleya de la provisión: Dios da en abundancia o con medida a quien quiere, porque conoce y ve a Sus siervos (17:30).
+
+## Las parejas del Corán · al-Laṭīf · al-Jabīr
+
+*Al-Laṭīf*, el Sutil, llega a lo más fino sin que se Le vea; *al-Jabīr*, el Conocedor de lo íntimo, sabe lo que está escondido. La vista no Lo alcanza y Él alcanza la vista, porque es el Sutil, el Conocedor (6:103). Luqmān lo explica a su hijo con un grano de mostaza escondido en una roca, en los cielos o en la tierra: Dios lo sacará a la luz (31:16).
+
+## Las parejas del Corán · al-ʿAlī · al-Kabīr
+
+*Al-ʿAlī*, el Altísimo, está por encima de todo; *al-Kabīr*, el Grande, es mayor que todo. La pareja suele cerrar una comparación con lo que se adora fuera de Dios: Dios es la Verdad, y lo que invocan fuera de Él es vano (22:62, 31:30). Por encima y más grande: ninguna altura ni grandeza Le hace sombra.
+
+## Las parejas del Corán · al-ʿAfuww · al-Gafūr
+
+*Al-ʿAfuww*, el que Borra, quita la falta como si no hubiera sido; *al-Gafūr*, el Perdonador, la cubre. La pareja cierra aleyas que alivian una norma: quien no encuentra agua para purificarse puede hacerlo con tierra limpia (4:43). Borrar va más lejos que cubrir: la falta cubierta sigue ahí, y la borrada ya no está.
+
+## Las parejas del Corán · al-ʿAlīm · al-Jabīr
+
+*Al-ʿAlīm*, el que Sabe, conoce todo; *al-Jabīr*, el Conocedor de lo íntimo, lo que está escondido dentro. La pareja cierra la aleya de las cinco cosas que solo Dios sabe: la hora, la lluvia, lo que hay en el vientre materno, lo que uno ganará mañana y la tierra en que morirá (31:34). Y la que dice que el más noble ante Dios es el más piadoso (49:13): eso solo lo sabe quien ve por dentro.
+
+## Las parejas del Corán · al-ʿAlīm · al-Qadīr
+
+Saber y poder. *Al-ʿAlīm*, el que Sabe, conoce; *al-Qadīr*, el Todopoderoso, puede. La pareja cierra aleyas sobre las edades del hombre: Dios crea en debilidad, da fuerza y vuelve a la debilidad y a la vejez (30:54), y hay quien llega a una edad en que ya no sabe nada después de haber sabido (16:70). Dios da hijas, hijos o ninguno, porque sabe y puede (42:50).
+
+## Las parejas del Corán · al-Ḥakīm · al-Jabīr
+
+*Al-Ḥakīm*, el Sabio, decide con justicia; *al-Jabīr*, el Conocedor de lo íntimo, sabe lo que cada cosa lleva dentro. La pareja presenta el Libro: sus aleyas fueron afirmadas y luego expuestas en detalle por un Sabio, Conocedor (11:1). Y dice el dominio sobre los siervos (6:18): manda quien sabe por dentro a quién manda.
+
+## Las parejas del Corán · al-Gafūr · al-Šakūr
+
+*Al-Gafūr*, el Perdonador, cubre las faltas; *al-Šakūr*, el Muy Agradecido, agradece el bien y lo multiplica. Con lo malo, perdón; con lo bueno, gratitud. La pareja la dicen los que entran en el Paraíso: alabado sea Dios, que ha alejado de nosotros la tristeza; nuestro Señor es Perdonador, Agradecido (35:34).
+
+## Las parejas del Corán · al-ʿAlīm · al-Ḥalīm
+
+*Al-ʿAlīm*, el que Sabe, conoce la falta; *al-Ḥalīm*, el Indulgente, no se apresura a castigarla. La pareja junta un saber completo y una paciencia que no se cansa: sabe y espera. Cierra una de las aleyas de la herencia (4:12) y la que promete a los emigrados un lugar que les complazca (22:59).
+
+## Las parejas del Corán · al-ʿAzīz · al-Gaffār
+
+*Al-ʿAzīz*, el Inexpugnable, no se deja vencer; *al-Gaffār*, el que Perdona sin cesar, perdona una y otra vez. La pareja junta la fuerza y el perdón: el que puede castigar es el que perdona. Cierra la aleya de la noche que se enrolla sobre el día y del sol y la luna sometidos (39:5), y la llamada a la salvación que hace un creyente ante el Faraón (40:42).
+
+## Las parejas del Corán · al-ʿAzīz · al-Ḥamīd
+
+*Al-ʿAzīz*, el Inexpugnable, y *al-Ḥamīd*, el Alabado: la fuerza que merece alabanza. La pareja dice adónde lleva el Libro: a sacar a los hombres de las tinieblas a la luz, al camino del Inexpugnable, el Alabado (14:1). En la sura de las Constelaciones, los de la fosa son castigados solo por creer en Él (85:8).
+
+## Las parejas del Corán · al-Ḥayy · al-Qayyūm
+
+*Al-Ḥayy*, el Viviente, y *al-Qayyūm*, el Subsistente, que se sostiene por sí y sostiene todo. Abren la aleya del Trono: Dios, no hay dios sino Él, el Viviente, el Subsistente; no Le toma ni la somnolencia ni el sueño (2:255). Ibn ʿArabī los pone juntos en el capítulo 558, y al-Tilimsānī y Meyer et al. también los enlazan. *Al-Ḥayy* es además el primero de las siete madres de los Nombres.
+
+## Las parejas del Corán · Una o dos veces
+
+Las parejas que el Corán dice una o dos veces. Muchas salen de la cadena del final de la sura de la Concentración, donde los Nombres van uno tras otro, de *al-Malik* a *al-Mutakabbir* (59:23) y de *al-Jāliq* a *al-Muṣawwir* (59:24). Otras son las cuatro de la sura del Hierro: el Primero y el Último, el Manifiesto y el Oculto (57:3), que son las cuatro esquinas del Trono de «Las parejas».

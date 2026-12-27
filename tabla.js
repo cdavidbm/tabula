@@ -210,7 +210,8 @@ const fDeTr = Object.fromEntries(TABULA.fuera.map((x, i) => [x.tr, i]));
 const aNombre = tr => nDeTr[tr] ? cruce(nDeTr[tr]) : fDeTr[tr] !== undefined
   ? `<button type="button" class="cruce" data-fuera="${fDeTr[tr]}"><i>${tr}</i></button>` : `<i>${tr}</i>`;
 const sentido = (x, coran, tablilla) => fichaNombre(x, {enlace: (k, t) => aLectura(lecturaDe[k], t), nombre: aNombre,
-  cercanos: (typeof LISTA !== 'undefined' && LISTA.cercanos?.[x.tr]) || [], coran, tablilla});
+  cercanos: (typeof LISTA !== 'undefined' && LISTA.cercanos?.[x.tr]) || [], coran, tablilla,
+  lectura: (r, t) => aLectura(['noventa', r], t)});
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${porN[n].num ?? n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');

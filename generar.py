@@ -492,7 +492,7 @@ EXPL = {re.sub(r'\s+', ' ', t): c for t, c in apartados('lecturas.md').items()}
 DE_SU_TABLILLA = {'Los encuentros', 'Los parientes por el número', 'Los ecos'}
 SIN_TEXTO = set()   # (lectura, entrada) que van sin texto propio en lecturas.md: los parientes nuevos de la de los 99
 EXENTAS = {'Las esquinas y el centro', 'La Tabla y el Cálamo', 'Las rimas del número', 'La basmala, 786', 'El Ŷawšan al-kabīr',
-           'Las mansiones de la Luna', 'Las coordenadas de la orla'}
+           'Las mansiones de la Luna', 'Las coordenadas de la orla', 'Lo que enlazan las fuentes', 'Las madres de los Nombres'}
 sin_marcas = lambda s: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', s)).strip()
 from comprobar import esta as _esta, VICIOS as _VICIOS
 
@@ -1237,6 +1237,100 @@ for s in TABLILLAS['noventa']['lecturas']:
     s['cap'] = {**CAPS, 'El alfabeto': 2}[s['titulo']]
 _nuevas, TABLILLAS['noventa']['notas'] = lecturas_libro99(TABLILLAS['noventa'], NOV)
 TABLILLAS['noventa']['lecturas'] += _nuevas
+# ---- las relaciones entre Nombres (2026-12-27, a petición del usuario: «examinar todas esas agrupaciones y ver si quizás haya
+# otras interconexiones que podamos sugerir y proponer»; investigacion/relaciones/): las parejas que el Corán dice seguidas
+# (datos/parejas_coran.json), las que enlazan las fuentes (datos/enlaces_fuentes.json) y las madres de los Nombres de Ibn
+# ʿArabī (datos/madres.json). Cada entrada lleva en `trs` todos sus Nombres de la lista: completar99 pone aparte los de fuera.
+PCOR = json.load(open(os.path.join(AQUI, '..', 'datos', 'parejas_coran.json'), encoding='utf-8'))['parejas']
+ENL = json.load(open(os.path.join(AQUI, '..', 'datos', 'enlaces_fuentes.json'), encoding='utf-8'))['parejas']
+MAD = json.load(open(os.path.join(AQUI, '..', 'datos', 'madres.json'), encoding='utf-8'))
+CARTA = {num: carta for num, carta, _ in arcanos}
+y_ = lambda xs: ', '.join(xs[:-1]) + ' y ' + xs[-1] if len(xs) > 1 else xs[0]
+clave_par = lambda lectura, a, b: f'{lectura} · {a} · {b}'
+
+
+def relaciones99(T):
+    por_tr = {x['tr']: x for x in T['nombres']}
+    cas = {x['tr']: {tuple(p) for p in x['camino']} for x in T['nombres']}
+    ns_ = lambda ts: [por_tr[t]['n'] for t in ts if t in por_tr]
+
+    def comun(a, b):
+        """Lo que dos Nombres comparten en los repartos del libro (planeta, carta) y su distancia en la tablilla."""
+        xa, xb, out = TEXTOS.get(a, {}), TEXTOS.get(b, {}), []
+        if xa.get('planeta') and xa['planeta'] == xb.get('planeta'):
+            out.append(f"los dos de {xa['planeta'][0]}")
+        cs = [c[0] for c in xa.get('cartas', []) if c[0] in {d[0] for d in xb.get('cartas', [])}]
+        if cs:
+            out.append('los dos en ' + y_([f'{c} · {CARTA[c]}' for c in cs]))
+        if a in cas and b in cas:
+            d = min(max(abs(p[0] - q[0]), abs(p[1] - q[1])) for p in cas[a] for q in cas[b])
+            out.append('en la tablilla comparten casilla' if not d else f"en la tablilla, a {d} paso{'s' * (d != 1)}")
+        return out
+
+    refs = lambda rs: ', '.join(rs[:6]) + (', …' if len(rs) > 6 else '')
+    cor3 = [p for p in PCOR if p['veces'] >= 3]
+    resto = [p for p in PCOR if p['veces'] < 3]
+    corán = {'titulo': 'Las parejas del Corán', 'cap': 16,
+             'texto': escrito('Las parejas del Corán', parejas=len(PCOR), tres=len(cor3), una=sum(p['veces'] == 1 for p in PCOR)),
+             'items': [item(f"{i_(p['a'])} · {i_(p['b'])}", ns_((p['a'], p['b'])),
+                            '; '.join([f"Juntos en {p['veces']} aleyas: {refs(p['aleyas'])}"] + comun(p['a'], p['b'])))
+                       | {'trs': [p['a'], p['b']], 'clave': clave_par('corán', p['a'], p['b'])} for p in cor3] +
+                      [item('Una o dos veces', ns_(dict.fromkeys(t for p in resto for t in (p['a'], p['b']))),
+                            '; '.join(f"{i_(p['a'])} y {i_(p['b'])} ({', '.join(p['aleyas'])})" for p in resto))
+                       | {'trs': list(dict.fromkeys(t for p in resto for t in (p['a'], p['b'])))}]}
+    donde_ = lambda c: f"Ibn ʿArabī ({c['donde']})" if c['autor'] == 'Ibn ʿArabī' else c['autor']
+    enl2 = [p for p in ENL if len(p['autores']) >= 2]
+
+    def frases(p):
+        vistas, out = set(), []
+        for c in p['citas']:
+            if (c['autor'], c['donde']) not in vistas:
+                vistas.add((c['autor'], c['donde']))
+                out.append(f"<p><b>{donde_(c)}</b>, sobre {i_(c['de'])}: {html(c['frase'], False)}</p>")
+        return ''.join(out)
+    contra_ = {frozenset((por[a]['tr'], por[b]['tr'])) for a, b in contrario.items()}
+    fuentes = {'titulo': 'Lo que enlazan las fuentes', 'cap': 14,
+               'texto': escrito('Lo que enlazan las fuentes', parejas=len(ENL), dos=len(enl2),
+                                tres=sum(len(p['autores']) == 3 for p in ENL)),
+               'items': [item(f"{i_(p['a'])} · {i_(p['b'])}", ns_((p['a'], p['b'])),
+                              '; '.join([f"Los enlazan {y_(p['autores'])}"] +
+                                        (['contrarios en Meyer et al. («Las parejas»)'] if frozenset((p['a'], p['b'])) in contra_ else []) +
+                                        comun(p['a'], p['b'])))
+                         | {'trs': [p['a'], p['b']], 'clave': clave_par('fuentes', p['a'], p['b']), 'largo': frases(p)} for p in enl2]}
+    fuera_l = MAD['fuera_de_la_lista']
+    madres = {'titulo': 'Las madres de los Nombres', 'cap': 14,
+              'texto': escrito('Las madres de los Nombres'),
+              'items': [item(m['titulo'], ns_(m['nombres']), m['nota'])
+                        | {'trs': [t for t in m['nombres'] if t not in fuera_l], 'clave': f"madres · {m['titulo']}",
+                           'otros': [[t, fuera_l[t]] for t in m['nombres'] if t in fuera_l]} for m in MAD['madres']]}
+    assert len(madres['items']) == 11 and all(t in TEXTOS or t in fuera_l or t == 'Allāh' for m in MAD['madres'] for t in m['nombres'])
+    return [corán, fuentes, madres]
+
+
+TABLILLAS['noventa']['lecturas'] += relaciones99(TABLILLAS['noventa'])
+# en la ficha, en «Nombres cercanos»: con quién lo dice el Corán seguido, quién lo enlaza en las fuentes y, si es una de las
+# madres, las otras. Cada fila: [cómo, dónde, [Nombre o [Nombre, nota, clave de su entrada]…], clave de la entrada]
+_cor, _enl = defaultdict(list), defaultdict(list)
+for p_ in PCOR:
+    for a_, b_ in ((p_['a'], p_['b']), (p_['b'], p_['a'])):
+        _cor[a_].append([b_, f"{p_['veces']} aleya{'s' * (p_['veces'] != 1)}", clave_par('corán', p_['a'], p_['b']) if p_['veces'] >= 3 else ''])
+for p_ in ENL:
+    for a_, b_ in ((p_['a'], p_['b']), (p_['b'], p_['a'])):
+        _enl[a_].append([b_, y_(p_['autores']), clave_par('fuentes', p_['a'], p_['b']) if len(p_['autores']) >= 2 else ''])
+_JT = defaultdict(list)   # tr → filas; los cuatro del Corán sin ficha en TEXTOS las llevan en su entrada de fuera (abajo)
+for t_ in sorted(set(_cor) | set(_enl)):
+    if _cor[t_]:
+        _JT[t_].append(['Juntos en el Corán, uno tras otro', '', _cor[t_]])
+    if _enl[t_]:
+        _JT[t_].append(['Lo enlazan las fuentes', '', sorted(_enl[t_], key=lambda r: -r[1].count(',') - r[1].count(' y '))])
+for m_ in MAD['madres']:
+    for t_ in m_['nombres']:
+        if t_ not in MAD['fuera_de_la_lista']:
+            _JT[t_].append(['Entre las madres de los Nombres', m_['titulo'].split(' · ')[-1],
+                            [u for u in m_['nombres'] if u != t_ and u not in MAD['fuera_de_la_lista']], f"madres · {m_['titulo']}"])
+for t_, fs_ in _JT.items():
+    if t_ in TEXTOS:
+        TEXTOS[t_].setdefault('juntos', []).extend(fs_)
 # cada categoría de los 99, completa con los 265 (2026-12-22, a petición del usuario: «para que todas las categorias esten
 # completas, aunque sus nombres no se vean en esta tablilla»): los 166 que no están en ella (de la lista, del Ŷawšan y los
 # cuatro que el Corán dice de Dios tal cual, datos/coranicos.json, todos por igual) van en la lista «Fuera de esta tablilla» de
@@ -1333,6 +1427,13 @@ def completar99(T):
     for t in ('El cielo', 'Los arcanos', 'Los parientes por el número', 'La semana', 'El Aliento del Misericordioso',
               'Las rimas del número'):
         lec[t]['texto'] += ' Con cada entrada van aparte los Nombres que no están en esta tablilla.'
+    # las relaciones entre Nombres (relaciones99): los de fuera de cada entrada
+    for s_ in T['lecturas']:
+        for it in s_['items']:
+            if 'trs' in it:
+                fu_ = [t for t in it.pop('trs') if t not in en99]
+                assert all(t in FI for t in fu_), [t for t in fu_ if t not in FI]
+                poner(it, fu_)
 
 
 completar99(TABLILLAS['noventa'])
@@ -1346,11 +1447,17 @@ GRUPO99 = {'El alfabeto': ('letras', 0), 'Los mundos y las clases': ('letras', 2
            'Las esquinas y el centro': ('lugares', 3), 'Las parejas': ('lugares', 3),
            'Los parientes por el número': ('numero', 2), 'Las rimas del número': ('numero', 3), 'La basmala, 786': ('numero', 7),
            'El cielo': ('cielo', 4), 'La semana': ('cielo', 5), 'Los arcanos': ('cielo', 6), 'Las mansiones de la Luna': ('cielo', 8),
-           'El Ŷawšan al-kabīr': ('lista', 4)}
+           'El Ŷawšan al-kabīr': ('lista', 4), 'Las madres de los Nombres': ('lista', 3), 'Lo que enlazan las fuentes': ('lista', 4),
+           'Las parejas del Corán': ('lista', 8)}
 assert set(GRUPO99) == {s['titulo'] for s in TABLILLAS['noventa']['lecturas']}, 'GRUPO99 no cubre las lecturas de los 99'
 for s in TABLILLAS['noventa']['lecturas']:
     s['grupo'], s['sec'] = GRUPO99[s['titulo']]
 explicar(TABLILLAS['noventa']['lecturas'], 'Los 99 · ')
+# las aleyas que cita el texto de cada pareja del Corán son de las suyas
+for it in next(s for s in TABLILLAS['noventa']['lecturas'] if s['titulo'] == 'Las parejas del Corán')['items']:
+    _ps = [p for p in PCOR if f"{i_(p['a'])} · {i_(p['b'])}" == it['titulo']] or PCOR
+    _no = set(re.findall(r'\b\d+:\d+\b', it['largo'])) - {r for p in _ps for r in p['aleyas']}
+    assert not _no, f"lecturas.md, Las parejas del Corán · {sin_marcas(it['titulo'])}: aleyas que no son de la pareja: {_no}"
 _sobran = {k for k in EXPL if not k.startswith('Por ')} - USADAS
 assert not _sobran, f'lecturas.md: apartados sin entrada: {sorted(_sobran)[:5]}'
 # las tablillas de los planetas, de los elementos y la elemental se archivaron el 2026-12-13 (decisión del usuario:
@@ -1380,6 +1487,22 @@ for k, t in TEXTO_FIJO.items():   # sus citas, en el corpus (no lo es el nombre 
         assert len(c) < 12 or c == 'Fuera de esta tablilla' or _esta(c), f'significados/tablilla.md, {k}: cita que no está en el corpus: «{c[:100]}»'
     for v in _VICIOS:
         assert not re.search(v, t, re.I), f'significados/tablilla.md, {k}: estilo: {re.search(v, t, re.I)[0]}'
+# en qué lecturas de la tablilla está cada Nombre (2026-12-27, a petición del usuario: «la ficha de lecturas y las fichas de
+# cada nombre tendrían que actualizarse en correspondencia»): la ficha da todas, cada una con el botón que la abre
+_pn = {x['n']: x['tr'] for x in TABLILLAS['noventa']['nombres']}
+_LT = defaultdict(list)
+for i_s, s_ in enumerate(TABLILLAS['noventa']['lecturas']):
+    for j_, it in enumerate(s_['items']):
+        for t_ in dict.fromkeys([_pn[n] for n in it['ns']] + [TABLILLAS['noventa']['fuera'][k]['tr'] for k in it.get('fuera', [])]):
+            _LT[t_].append([f'{i_s}.{j_}', s_['titulo'], it['titulo']])
+for t_, ls_ in _LT.items():
+    if t_ in TEXTOS:
+        TEXTOS[t_]['lecturas'] = ls_
+# los que no tienen ficha en TEXTOS (los cuatro del Corán, pendientes): sus filas y sus lecturas, en su entrada de fuera
+for x_ in TABLILLAS['noventa']['fuera']:
+    if x_['tr'] not in TEXTOS:
+        x_.update({k: v for k, v in (('juntos', _JT.get(x_['tr'])), ('lecturas', _LT.get(x_['tr']))) if v})
+assert all(TEXTOS[t].get('lecturas') for t in _pn.values()), 'un Nombre de la tablilla sin lectura'
 with open(os.path.join(AQUI, 'datos.js'), 'w', encoding='utf-8') as f:
     f.write('// Generado por generar.py a partir de ../build/noventa.json y lista.json: '
             'no se edita a mano.\n')

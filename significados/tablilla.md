@@ -189,6 +189,25 @@ La raíz de cada Nombre. Las que vienen del sitio de estudio del Corán (Corpus 
 las de los doce del capítulo 558, que fija este libro. En *al-Muhaymin* el sitio dice <span lang="ar">ه م ن</span>;
 aquí se sigue <span lang="ar">أ م ن</span>.
 
+## Las madres de los Nombres
+
+Ibn ʿArabī cuenta siete Nombres de los que dependen todos los demás para que exista el mundo, «los señores de los
+nombres», y los ordena por rango (*Fut.* I 100). En el capítulo 293 los reduce a cuatro y les da las cuatro naturalezas;
+en el 69, cuenta tres madres en el Corán. Tres de los siete no están en la lista; van nombrados en su entrada.
+
+## Lo que enlazan las fuentes
+
+Dos Nombres que una fuente enlaza al hablar de uno de ellos: Ibn ʿArabī (el capítulo 558 y el *Kašf*), al-Tilimsānī o
+Meyer et al. Se leen en los textos de las fichas, sin contar los que ya comparten presencia o entrada del *Kašf*. Son
+{parejas} parejas; aquí van las {dos} que enlazan dos autores o los tres ({tres}), con lo que dice cada uno. Las demás
+están en la ficha de cada Nombre.
+
+## Las parejas del Corán
+
+Dos Nombres que el Corán dice seguidos, como dos atributos de lo mismo: *ġafūrun raḥīm*, *al-ʿazīzu al-ḥakīm*. Muchas
+cierran la aleya. Son {parejas}; aquí va cada una de las {tres} que se repiten tres veces o más, y las demás juntas ({una}
+se dicen una sola vez). Con cada pareja, si comparten planeta o carta y su distancia en la tablilla.
+
 ## La lista · Planeta
 
 El reparto de los planetas (capítulo 5, §1, del libro).

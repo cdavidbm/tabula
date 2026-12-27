@@ -178,6 +178,8 @@ f.addEventListener('load', async () => {
       const h = D.getElementById('hoja'), ok = (h.querySelector('.sello svg') || /no está en la tablilla/.test(h.querySelector('.ficha-n').textContent))
         && h.querySelector('.ficha-n').textContent.length > 100;
       out.push(`ficha=${ok ? 'bien' : 'MAL'}`);
+      // sus lecturas de la tablilla (2026-12-27): cada una, un enlace a su entrada en la de los 99
+      out.push(`lecturas=${h.querySelector('.ficha-n a[href^="../tablilla.html?t=noventa&l="]') ? 'bien' : 'MAL'}`);
       // de una ficha a otra (un Nombre que se cruza o cercano), y ← vuelve a la primera
       const t1 = h.querySelector('h3').textContent, otro = h.querySelector('.ficha-n button.nombre'), at = h.querySelector('.atras');
       if (otro) {

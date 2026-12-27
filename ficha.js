@@ -5,9 +5,10 @@
 // el Ŷawšan, el ʿAbādila). Cada apartado se pliega; el primero va abierto. x trae los campos de TEXTOS (datos.js, de
 // generar.py). Opciones: h, la etiqueta de los títulos; enlace(k, texto, destacado), qué hacer con lo que tiene lectura
 // propia (en la tablilla, un botón que la abre); nombre(tr), el enlace a la ficha de otro Nombre; cercanos, los grupos de
-// la lista (LISTA.cercanos, de lista.py); coran y tablilla, el html de esos dos apartados, que pinta quien llama.
+// la lista (LISTA.cercanos, de lista.py); coran y tablilla, el html de esos dos apartados, que pinta quien llama;
+// lectura(ref, texto), el enlace a la entrada 'i.j' de una lectura de la tablilla de los 99 (x.lecturas).
 function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}</i>`, cercanos = x.cercanos || [],
-                         coran = '', tablilla = ''} = {}) {
+                         coran = '', tablilla = '', lectura = (r, t) => t} = {}) {
   let primero = true;
   const sec = (titulo, cuerpo) => {
     if (!cuerpo) return '';
@@ -18,7 +19,11 @@ function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}<
   const vinculo = (k, titulo, rol) => `<p class="rel">${enlace(k, titulo, true)}` +
     `${rol ? ` <span class="papel">(${rol})</span>` : ''}${x.rel?.[k] ? `. ${x.rel[k]}` : ''}</p>`;
   const fuente = t => `<p class="fuente">${t}</p>`;
-  const nombres = ts => ts.map(nombre).join(' · ');
+  // un Nombre, o [Nombre, nota, clave de la lectura que lo trae]: la nota abre esa lectura
+  const nombres = ts => ts.map(t => typeof t === 'string' ? nombre(t)
+    : nombre(t[0]) + (t[1] ? ` <span class="papel">(${t[2] ? enlace(t[2], t[1]) : t[1]})</span>` : '')).join(' · ');
+  const porLectura = {};
+  for (const [r, l, e] of x.lecturas || []) (porLectura[l] ||= []).push(lectura(r, e));
   const juntos = [...(x.contrario ? [['Su contrario, en Meyer et al.', '', [x.contrario]]] : []), ...(x.juntos || []), ...cercanos];
   return (x.significado ? `<div class="significado">${x.significado}</div>` : '') +
     sec('En las <i>Futūḥāt</i>, capítulo 558', (x.futuhat || []).map(([t, p, s]) =>
@@ -37,7 +42,8 @@ function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}<
       x.elementos.map(([l, e]) => `<span class="elem"><b>${l}</b><small lang="es" dir="ltr">${e}</small></span>`).join('') + '</p>' +
       `<p class="datos">${x.letras_datos}</p><div class="significado">${x.letras_txt}</div>`) +
     sec('En el Corán', coran) +
-    sec('Nombres cercanos', juntos.map(([et, g, ts]) => `<p class="rel"><b>${et}</b>${g ? ` (${g})` : ''}: ${nombres(ts)}</p>`).join('')) +
+    sec('Nombres cercanos', juntos.map(([et, g, ts, k]) => `<p class="rel"><b>${k ? enlace(k, et) : et}</b>${g ? ` (${g})` : ''}` +
+      `${ts.length ? `: ${nombres(ts)}` : ''}</p>`).join('')) +
     sec('En la tablilla', tablilla) +
     sec('En el cielo y en los arcanos', (x.planeta ? vinculo(x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
       (x.cartas || []).map(([num, carta, rol]) => vinculo(num, `${num} · ${carta}`, rol)).join('') +
@@ -45,5 +51,6 @@ function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}<
     sec('En los <i>Awrād</i> de Ibn ʿArabī', x.awrad?.length && '<p class="rel">' + x.awrad.map(([k, t]) => enlace(k, t)).join(' · ') + '</p>') +
     sec('En el <i>Ŷawšan al-kabīr</i>', (x.jawshan?.length ? '<p class="rel">' + x.jawshan.map(([k, t]) => enlace(k, t)).join(' · ') + '</p>' : '') +
       (x.jawshan_raiz?.length ? `<p class="rel">De su raíz: ${x.jawshan_raiz.join(' · ')}</p>` : '')) +
-    sec('En el <i>Kitāb al-ʿAbādila</i>', x.abadila?.length && `<p class="rel">${x.abadila.join(' · ')}; según Beneito Arias (1996)</p>`);
+    sec('En el <i>Kitāb al-ʿAbādila</i>', x.abadila?.length && `<p class="rel">${x.abadila.join(' · ')}; según Beneito Arias (1996)</p>`) +
+    sec('En las lecturas de la tablilla', Object.entries(porLectura).map(([l, es]) => `<p class="rel"><b>${l}</b>: ${es.join(' · ')}</p>`).join(''));
 }

@@ -531,7 +531,7 @@ def portada_libro(pags, por):
 
 # lo que pinta ../ficha.js (la ficha de la tablilla) de los campos de TEXTOS
 FICHA = ('significado', 'letras_txt', 'elementos', 'letras_datos', 'planeta', 'rel', 'cielo_prop', 'cartas', 'awrad', 'jawshan',
-         'jawshan_raiz', 'futuhat', 'futuhat100', 'kasf', 'til', 'meyer', 'juntos', 'contrario', 'coran_u', 'abadila')
+         'jawshan_raiz', 'futuhat', 'futuhat100', 'kasf', 'til', 'meyer', 'juntos', 'contrario', 'coran_u', 'abadila', 'lecturas')
 
 
 def fichas():
@@ -543,7 +543,7 @@ def fichas():
     fuera = {x['tr']: x for x in T['noventa']['fuera']}
     por_n = {x['n']: x['tr'] for x in T['noventa']['nombres']}
     for x in LI:
-        t, y = TEXTOS.get(x['tr'], {}), en99.get(x['tr'], {})
+        t, y = TEXTOS.get(x['tr']) or fuera.get(x['tr'], {}), en99.get(x['tr'], {})   # los cuatro del Corán, sin TEXTOS
         out[x['tr']] = {k: t[k] for k in FICHA if t.get(k)} | {'c': y.get('camino'), 'k': y.get('color')} | \
             ({'toca': [por_n[n] for n in y['toca']]} if y else {'porque': fuera[x['tr']]['porque']}) | \
             ({'coran': CORAN['nombres'][x['tr']]} if x['tr'] in CORAN['nombres'] else {}) | \
