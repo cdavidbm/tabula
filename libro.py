@@ -489,7 +489,7 @@ def pagina(pag, pags, por):
 
 def comun(pags, actual, datos):
     return (f'<div class="hoja-baja" id="hoja" role="dialog" aria-label="Ficha" hidden><button type="button" class="atras" aria-label="Volver a la ficha anterior" hidden>←</button><button type="button" class="cerrar" aria-label="Cerrar">×</button><div class="cuerpo"></div></div>\n'
-            f'<template id="t-indice"><h3>Índice</h3><p class="volver"><a href="index.html">El libro</a> · <a href="../tablilla.html">La tablilla</a></p>'
+            f'<template id="t-indice"><h3>Índice</h3><p class="volver"><a href="index.html">El libro</a> · <a href="../tablilla.html">La tablilla</a> · <a href="../grafo.html">El mapa de los Nombres</a></p>'
             f'{indice_html(pags, actual)}</template>\n'
             f'<script type="application/json" id="datos-libro">{json.dumps(datos, ensure_ascii=False, separators=(",", ":"))}</script>\n'
             f'<script>const SITIO = {json.dumps(SITIO)};</script>\n<script src="../ficha.js"></script>\n<script src="../coran.js"></script>\n<script src="libro.js"></script>\n')
@@ -524,6 +524,7 @@ def portada_libro(pags, por):
     return (cabeza('El libro') + '<body class="pagina-libro portada-libro">\n' + barra('Tabula Nominum') +
             f'<header class="portada tapa-libro">{escena_}<div class="titulos"><p class="num">Tabula Nominum</p><h1>La tabla de los Nombres de Dios</h1>'
             f'<div class="filete"></div><p class="botones"><a class="destacado" href="../tablilla.html">La tablilla</a>'
+            f'<a href="../grafo.html">El mapa de los Nombres</a>'
             f'</p></div><p class="baja" aria-hidden="true">Desliza</p></header>'
             f'<main class="texto indice-libro" id="texto">{"".join(cuerpo)}</main>\n' + comun(pags, None, datos) + '</body>\n</html>\n')
 
