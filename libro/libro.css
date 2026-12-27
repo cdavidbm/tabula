@@ -223,6 +223,15 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
 .hoja-baja .sello:empty { display: none; }
 .hoja-baja h4 { margin: 1.3rem 0 .4rem; font-weight: normal; font-variant: small-caps; letter-spacing: .08em; color: var(--rojo); font-size: 1rem; }
 .hoja-baja .ficha-n p { margin: 0 0 .7rem; }
+/* los apartados de la ficha (../ficha.js): se pliegan; el título lleva su signo */
+.ficha-sec > summary { list-style: none; cursor: pointer; }
+.ficha-sec > summary::-webkit-details-marker { display: none; }
+.ficha-sec > summary > h4 { position: relative; padding-right: 1.2rem; }
+.ficha-sec > summary > h4::after { content: '+'; position: absolute; right: 0; font-variant: normal; color: var(--tinta-2); }
+.ficha-sec[open] > summary > h4::after { content: '−'; }
+.hoja-baja .fuente { color: var(--tinta-2); font-size: .92rem; font-style: italic; }
+.hoja-baja .aleyas-coran summary { cursor: pointer; color: var(--rojo); }
+.hoja-baja .en-el-coran a { color: var(--rojo); }
 .hoja-baja .elems { display: flex; justify-content: center; gap: 16px; margin: .3rem 0 .5rem; }
 .hoja-baja .elem { display: flex; flex-direction: column; align-items: center; }
 .hoja-baja .elem b { font-family: var(--arabe); font-size: 1.7rem; font-weight: normal; line-height: 1.5; }

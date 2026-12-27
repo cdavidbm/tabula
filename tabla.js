@@ -205,7 +205,12 @@ for (const k of [ID])
 const aLectura = (ref, texto, [k, l] = ref || []) => !ref ? texto : k === ID ? `<button type="button" class="enlace" data-lectura="${l}">${texto}</button>`
   : `<a class="enlace" href="?t=${k}&l=${l}">${texto}</a>`;
 // la ficha de un Nombre: ficha.js, la misma del libro web; lo que tiene lectura propia, con el botón que la abre
-const sentido = x => fichaNombre(x, {enlace: (k, t) => aLectura(lecturaDe[k], t)});
+const nDeTr = Object.fromEntries(nombres.map(x => [x.tr, x.n]));
+const fDeTr = Object.fromEntries(TABULA.fuera.map((x, i) => [x.tr, i]));
+const aNombre = tr => nDeTr[tr] ? cruce(nDeTr[tr]) : fDeTr[tr] !== undefined
+  ? `<button type="button" class="cruce" data-fuera="${fDeTr[tr]}"><i>${tr}</i></button>` : `<i>${tr}</i>`;
+const sentido = (x, coran, tablilla) => fichaNombre(x, {enlace: (k, t) => aLectura(lecturaDe[k], t), nombre: aNombre,
+  cercanos: (typeof LISTA !== 'undefined' && LISTA.cercanos?.[x.tr]) || [], coran, tablilla});
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${porN[n].num ?? n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
@@ -441,10 +446,10 @@ function rellenar(v) {
   const {ns, casilla} = v;
   if (v.fuera !== undefined) {
     const x = TABULA.fuera[v.fuera];
-    ficha.innerHTML = `<div class="cab"><h2>${x.tr}</h2><span class="grande" lang="ar" dir="rtl">${x.ar}</span></div>` +
-      `<p>${x.glosa}</p>` + sentido(x) + enElCoranUmbral(x) +
-      `<h3>${TABULA.secciones[x.seccion]?.titulo || 'Fuera de la tablilla'}</h3><p class="datos">Valor ${x.valor}` +
-      `${x.senala ? `: señala la ${x.senala}, marcada` : ''}. ${x.porque}</p>`;
+    ficha.innerHTML = `<div class="cab"><h2>${x.tr}</h2><span class="grande" lang="ar" dir="rtl">${x.voc || x.ar}</span></div>` +
+      `<p>${x.glosa}</p>` + sentido(x, enElCoran(x.tr) || enElCoranUmbral(x),
+        `<p class="datos">${TABULA.secciones[x.seccion]?.titulo || 'Fuera de la tablilla'}. Valor ${x.valor}` +
+        `${x.senala ? `: señala la ${x.senala}, marcada` : ''}. ${x.porque}</p>`);
   } else if (v.intro) {
     ficha.innerHTML = intro();
   } else if (v.lectura) {
@@ -476,8 +481,8 @@ function rellenar(v) {
   } else if (ns.length === 1) {
     const x = porN[ns[0]];
     ficha.innerHTML = `<div class="cab">${sello(x, 56)}<h2>${x.tr}</h2>` +
-      `<span class="grande" lang="ar" dir="rtl">${x.ar}</span></div><p>${x.glosa}</p>` + sentido(x) +
-      `<h3>En la tablilla</h3><p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
+      `<span class="grande" lang="ar" dir="rtl">${x.voc || x.ar}</span></div><p>${x.glosa}</p>` + sentido(x, enElCoran(x.tr),
+      `<p class="datos">Valor ${x.valor} · ${x.camino.length} casillas, de la ${coord(x.camino[0])} a la ` +
       `${coord(x.camino.at(-1))}</p>` +
       `<p class="datos">${figura(x.familia)} Sello: ${UNA[x.familia]}, ` + (x.grupo
         ? `del <button type="button" class="enlace" data-grupo="${x.grupo}">grupo ${x.grupo}</button> de semejantes` +
@@ -486,8 +491,7 @@ function rellenar(v) {
       `<p class="datos">${x.ecos.length ? `Se lee ${x.ecos.length} ${x.ecos.length === 1 ? 'vez' : 'veces'} más fuera de su ` +
         `camino: sus ecos, a trazos.` : 'No se lee fuera de su camino.'}</p>` +
       relacionados('Se cruza con', x.toca) + relacionados('Vale lo mismo', parientes(x)) +
-      relacionados('Su contrario', x.contrario ? [x.contrario] : []) +
-      (x.toca.length ? '' : `<p class="datos">No comparte casilla con ningún otro.</p>`) + enElCoran(x.tr);
+      (x.toca.length ? '' : `<p class="datos">No comparte casilla con ningún otro.</p>`));
   } else {
     ficha.innerHTML = intro() + `<p class="ayuda">Pasa el cursor por una casilla para ver ` +
       `qué Nombres la escriben, o por un Nombre de la lista para seguir su camino y sus ecos. Un clic lo deja fijo; otro ` +

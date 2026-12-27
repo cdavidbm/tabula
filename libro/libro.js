@@ -82,9 +82,9 @@ document.addEventListener('click', e => {
 function abrirNombre(tr, desde) {
     const d = DATOS.nombres[tr];
     if (!d) return;
-    const [n, ar, glosa, valor, en99, q] = d;
+    const [n, ar, glosa, valor, en99, q, voc] = d;
     // lo corto, enseguida; la ficha entera (la de la tablilla, de ../ficha.js) llega con fichas.json, que se pide una vez
-    abrir(`<h3>${esc(tr)}</h3><div class="cab-n"><span class="sello" aria-hidden="true"></span><p class="ar" lang="ar" dir="rtl">${ar}</p></div>` +
+    abrir(`<h3>${esc(tr)}</h3><div class="cab-n"><span class="sello" aria-hidden="true"></span><p class="ar" lang="ar" dir="rtl">${voc || ar}</p></div>` +
       `<p>${glosa ? esc(glosa[0].toUpperCase() + glosa.slice(1)) + ' · ' : ''}vale ${valor} · ` +
       `<a class="ir" href="../tablilla.html?${q}">${en99 ? 'verlo en la tablilla' : 'su ficha'} →</a></p><div class="ficha-n"></div>`, desde);
     cuerpo.dataset.tr = tr;
@@ -92,8 +92,10 @@ function abrirNombre(tr, desde) {
       const f = F && F[tr];
       if (!f || hoja.hidden || cuerpo.dataset.tr !== tr) return;
       $('.sello', cuerpo).innerHTML = f.c ? sello(f.c, f.k) : '';
-      $('.ficha-n', cuerpo).innerHTML = (f.porque ? `<p class="rel">${f.porque}</p>` : '') +
-        fichaNombre(f, {h: 'h4', enlace: (k, t, destacado) => destacado ? `<b>${t}</b>` : t});
+      const otro = t => `<button type="button" class="nombre" data-tr="${esc(t)}"><i>${esc(t)}</i></button>`;
+      $('.ficha-n', cuerpo).innerHTML = fichaNombre(f, {h: 'h4', enlace: (k, t, destacado) => destacado ? `<b>${t}</b>` : t,
+        nombre: otro, coran: enElCoran(tr, f.coran || null, SITIO) || enElCoranUmbral(f, SITIO),
+        tablilla: f.toca ? `<p class="rel">Se cruza con: ${f.toca.map(otro).join(' · ')}</p>` : f.porque ? `<p class="rel">${f.porque}</p>` : ''});
     });
 }
 const TR = Object.fromEntries(Object.entries(DATOS.nombres).map(([tr, v]) => [v[0], tr]));   // n → tr

@@ -183,18 +183,16 @@ AWRAD_ES = llano_cita(' '.join(open(f, encoding='utf-8').read() for f in sorted(
     AQUI, '..', 'investigacion', 'siete_dias', 'fuente', 'es', '*.md')))))
 textos = {llano(t): c for t, c in apartados('nombres.md').items()}
 assert set(textos) == {llano(x['tr']) for x in nom}, 'nombres.md: un apartado por cada Nombre de la lista'
-# el significado: su glosa, las de los otros, las citas en el corpus, la página de su presencia del cap. 558, estilo y largo
+# desde el 2026-12-26 nombres.md no lleva el significado de cada Nombre: lo dan las síntesis de sus fuentes (más abajo)
 sys.path.insert(0, os.path.join(AQUI, '..', 'investigacion', 'significados', 'reescritura'))
-from comprobar import fallos as _fallos, significado as _significado
-_mal = {t: f for t, c in apartados('nombres.md').items() if (f := _fallos(t, _significado(c)))}
-assert not _mal, f'nombres.md: {_mal}'
 TXT = {}   # lo que se lee de cada Nombre de la lista: TEXTOS
 for x in nom:
     x = x | {'planeta': planeta.get(llano(x['tr']))}
     k = llano(x['tr'])
     x['cartas'] = de_carta.get(k, [])
     sig, _, let = re.split(r'^- \*\*', textos[k], maxsplit=1, flags=re.M)[0].partition('### Las letras')
-    x['significado'] = html(sig)
+    assert not sig.strip(), f"nombres.md, {x['tr']}: el significado ya no va aquí (arte/significados/fichas_*.md)"
+    x['significado'] = ''
     # las letras como se trazan, con su elemento en Ibn ʿArabī (el mayor y el menor; la alif, ninguno), y el elemento del
     # Nombre por los cuatro escalones (capítulo 5, §2); el texto, primero Ibn ʿArabī y luego al-Būnī (_CL.fallos_letras)
     x['elementos'] = [[l, ' y '.join(MAYOR[l]) or 'ninguno'] for l in letras(x['ar'])]
@@ -612,6 +610,17 @@ for w in UMB:
 # encabezado o, si el encabezado no nombra ninguno de la lista, la de su siervo, y la de los otros siervos que nombra
 # (`tambien`: los que no encabezan ninguna; cap. 15, §1); su título, de la traducción, y su página
 _PRES = json.load(open(os.path.join(AQUI, '..', 'investigacion', 'futuhat', 'cap558', 'presencias.json'), encoding='utf-8'))
+# las síntesis de las fuentes (2026-12-26, a petición del usuario: «analiza, redacta, identifica lo esencial, sintetiza, no
+# omitas nada, pero haz honor a la información fuente»; investigacion/fichas/ENCARGO.md): el capítulo 558 por presencia,
+# al-Tilimsānī y Meyer et al. por Nombre, a mano en significados/fichas_*.md; las comprueba investigacion/fichas/comprobar.py
+_sf = _ilu.spec_from_file_location('comprobar_fichas', os.path.join(AQUI, '..', 'investigacion', 'fichas', 'comprobar.py'))
+_CF = _ilu.module_from_spec(_sf); _sf.loader.exec_module(_CF)
+SINT = {f_: _CF.apartados(os.path.join(AQUI, 'significados', f'fichas_{f_}.md')) for f_ in ('futuhat', 'tilimsani', 'meyer')}
+for f_, ap_ in SINT.items():
+    _mal = {k: e for k, t in ap_.items() if (e := _CF.fallos(f_, k, t, os.path.join(AQUI, 'significados', f'fichas_{f_}.md'))[0])}
+    assert not _mal, f'significados/fichas_{f_}.md: {_mal}'
+assert set(SINT['futuhat']) == {str(i) for i in range(len(_PRES))}, 'fichas_futuhat.md: una síntesis por presencia'
+assert set(SINT['tilimsani']) == set(_CF.X.TIL_DE), f"fichas_tilimsani.md: faltan {set(_CF.X.TIL_DE) - set(SINT['tilimsani'])}"
 _ENC = re.findall(r'^## (\d+)\. (.+)$', open(os.path.join(AQUI, '..', 'investigacion', 'futuhat', 'fuente', 'es', 'cap558.md'),
                                              encoding='utf-8').read(), re.M)
 assert [int(k) for k, _ in _ENC] == list(range(len(_PRES))), 'la traducción y presencias.json no tienen las mismas presencias'
@@ -619,8 +628,11 @@ _NTR = {x['n']: x['tr'] for x in nom}
 for p_, (_, enc) in zip(_PRES, _ENC):
     tit = re.search(r'la presencia[^(]*\([^)]*\)', enc, re.I)[0]
     tit = re.sub(r'\*(.+?)\*', r'<i>\1</i>', tit[0].upper() + tit[1:])
-    for n_ in (p_['encabezado'] or [h['n'] for h in p_['tabula']]) + p_['tambien']:
-        TEXTOS[_NTR[n_]].setdefault('futuhat', []).append(f"{tit}, IV {p_['pagina']}")
+    ip_ = _PRES.index(p_)
+    a_, b_ = _CF.X.PRESENCIAS[ip_]['paginas']
+    for n_ in (p_['encabezado'] or [h['n'] for h in p_['tabula']]) + p_['tambien']:   # los de `tambien`, sin la síntesis
+        TEXTOS[_NTR[n_]].setdefault('futuhat', []).append(
+            [tit, f'IV {a_}–{b_}' if b_ > a_ else f'IV {a_}', '' if n_ in p_['tambien'] else html(SINT['futuhat'][str(ip_)])])
 assert sum('futuhat' in v for v in TEXTOS.values()) >= 100, 'faltan presencias en las fichas'
 # La presencia de las presencias (cap. 558, §100, IV 322–326): por qué es Dios cada uno de los Nombres que nombra, en una
 # frase de Ibn ʿArabī; si la suya es larga, hasta su primer punto y coma (los Nombres de una pareja la comparten)
@@ -639,8 +651,7 @@ for tr_ in _trozos:
         if n_ in TEXTOS and 'futuhat100' not in TEXTOS[n_]:
             TEXTOS[n_]['futuhat100'] = f'{html(corto, False)} (IV {pag_})'
 assert sum('futuhat100' in v for v in TEXTOS.values()) >= 95, 'faltan Nombres de la presencia de las presencias'
-# El Kašf al-maʿnā, en la traducción de Beneito (1996): la dependencia, la realización y, donde el significado no la da, la
-# adopción de cada Nombre (investigacion/beneito_tesis/fuente/es/kasf.md, copia limpia de la tesis, con su página)
+# El Kašf al-maʿnā, en la traducción de Beneito (1996): la dependencia, la realización y la adopción de cada Nombre (investigacion/beneito_tesis/fuente/es/kasf.md, copia limpia de la tesis, con su página)
 _KASF = open(os.path.join(AQUI, '..', 'investigacion', 'beneito_tesis', 'fuente', 'es', 'kasf.md'), encoding='utf-8').read()
 for num_, nombres_, cuerpo_ in re.findall(r'^## (\S+) · ([^\n]+)\n\n(.+?)(?=^## |\Z)', _KASF, re.M | re.S):
     glosa_ = (re.match(r'\*(.+)\*\n', cuerpo_) or [''] * 2)[1]   # Allāh no lleva glosa
@@ -650,6 +661,8 @@ for num_, nombres_, cuerpo_ in re.findall(r'^## (\S+) · ([^\n]+)\n\n(.+?)(?=^##
     for n_ in nombres_.split(', '):
         TEXTOS[n_]['kasf'] = {'n': num_, 'glosa': glosa_, 'secs': secs}
 assert sum('kasf' in v for v in TEXTOS.values()) == 99, 'el Kašf trae a Allāh y a los 99 salvo al-Aḥad'
+assert all(any('dopción' in t for t, _, _ in v['kasf']['secs']) for v in TEXTOS.values() if 'kasf' in v), \
+    'cada entrada del Kašf, con su adopción (investigacion/fichas/pasar.py)'
 # El K. al-ʿAbādila: los capítulos cuyo título lleva el Nombre («ʿAbd Allāh b. [un profeta o un santo] b. ʿAbd [el Nombre]»),
 # de la lista de Beneito (1996, pp. 510–516; datos/abadila.json, de investigacion/beneito_tesis/abadila/abadila.py)
 for c_ in json.load(open(os.path.join(AQUI, '..', 'datos', 'abadila.json'), encoding='utf-8'))['capitulos']:
@@ -657,6 +670,28 @@ for c_ in json.load(open(os.path.join(AQUI, '..', 'datos', 'abadila.json'), enco
         TEXTOS[c_['tr']].setdefault('abadila', []).append(f"cap. {c_['n']}: {c_['titulo']} (p. {c_['pagina']})")
 assert sum('abadila' in v for v in TEXTOS.values()) == 101, 'el ʿAbādila: 101 Nombres de la lista'
 contra_tr = {por[a]['tr']: por[b]['tr'] for a, b in contrario.items()}
+for t_, ss_ in _CF.X.TIL_DE.items():   # al-Tilimsānī: su sección (Ḏū l-Ŷalāl wa-l-Ikrām, dos) y su síntesis
+    TEXTOS[t_]['til'] = {'secs': f'§{ss_[0]}' if len(ss_) == 1 else f'§§{ss_[0]}–{ss_[-1]}', 's': html(SINT['tilimsani'][t_])}
+# Meyer et al.: su número (el de los extractos, «### PH N»; Allāh no lleva) y su síntesis
+_PH = {e.split(' · ', 1)[1].split(' (', 1)[0]: int(m.group(1)) for e in re.split(r'\n## ', open(os.path.join(
+    AQUI, '..', 'investigacion', 'significados', 'fuentes_nombres.md'), encoding='utf-8').read())[1:] if (m := re.search(r'### PH (\d+)', e))}
+assert len(_PH) == 99 and set(SINT['meyer']) == set(_PH) | {'Allāh'}, f"fichas_meyer.md: {set(_PH) ^ (set(SINT['meyer']) - {'Allāh'})}"
+for t_, s_ in SINT['meyer'].items():
+    TEXTOS[t_]['meyer'] = {'n': _PH.get(t_), 's': html(s_)}
+# los que la tradición pone juntos: en una entrada del Kašf, en una presencia del capítulo 558; y su contrario en Meyer et al.
+for num_, nombres_ in re.findall(r'^## (\S+) · ([^\n]+)$', _KASF, re.M):
+    ns_ = nombres_.split(', ')
+    for n_ in ns_ if len(ns_) > 1 else []:
+        TEXTOS[n_].setdefault('juntos', []).append(['En la misma entrada del <i>Kašf</i>', f'n.º {num_}', [m for m in ns_ if m != n_]])
+for p_ in _PRES:
+    ns_ = [h['tr'] for h in p_['tabula']]
+    for n_ in ns_ if len(ns_) > 1 else []:
+        TEXTOS[n_].setdefault('juntos', []).append(['En la misma presencia del capítulo 558', f"IV {p_['pagina']}", [m for m in ns_ if m != n_]])
+for t_, c_ in contra_tr.items():
+    TEXTOS[t_]['contrario'] = c_
+# el árabe con sus vocales, para la cabecera de la ficha (datos/vocales.json, de investigacion/fichas/vocalizar.py)
+# (va en cada Nombre de la tablilla y de fuera, al escribir datos.js: los cuatro del Corán no tienen TEXTOS)
+VOCALES = json.load(open(os.path.join(AQUI, '..', 'datos', 'vocales.json'), encoding='utf-8'))
 
 
 def caminos_de(ns, grid):
@@ -1345,6 +1380,10 @@ for k, t in TEXTO_FIJO.items():   # sus citas, en el corpus (no lo es el nombre 
 with open(os.path.join(AQUI, 'datos.js'), 'w', encoding='utf-8') as f:
     f.write('// Generado por generar.py a partir de ../build/noventa.json y lista.json: '
             'no se edita a mano.\n')
+    _todos = [x for t_ in TABLILLAS.values() for x in t_['nombres'] + t_.get('fuera', [])]
+    assert {x['tr'] for x in _todos} == set(VOCALES), {x['tr'] for x in _todos} ^ set(VOCALES)
+    for x in _todos:
+        x['voc'] = VOCALES[x['tr']]
     f.write('const TABLILLAS = ' + json.dumps(TABLILLAS, ensure_ascii=False) + ';\n')
     f.write('const TEXTOS = ' + json.dumps(TEXTOS, ensure_ascii=False) + ';\n')
     f.write('const LETRAS = ' + json.dumps(LETRAS, ensure_ascii=False) + ';\n')

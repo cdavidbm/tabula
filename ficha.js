@@ -1,29 +1,48 @@
-// La ficha de un Nombre, la misma en la tablilla (tabla.js) y en el libro web (libro/libro.js): el significado, las letras
-// con su elemento en Ibn ʿArabī (generar.py, datos_letras), el cielo y los arcanos (con lo que el Nombre aporta a cada
-// uno), las propuestas, los Awrād, el Ŷawšan, el capítulo 558 de las Futūḥāt (y su presencia de las presencias), el Kašf y el ʿAbādila. x trae los campos de TEXTOS (datos.js, de
-// generar.py); h es la etiqueta de los títulos; enlace(k, texto, destacado) dice qué hacer con lo que tiene lectura propia
-// (en la tablilla, un botón que la abre; destacado, el planeta y las cartas).
-function fichaNombre(x, {h = 'h3', enlace = (k, t) => t} = {}) {
-  const tit = (t, extra = '') => `<${h}>${t}${extra}</${h}>`;
+// La ficha de un Nombre, la misma en la tablilla (tabla.js) y en el libro web (libro/libro.js). Desde el 2026-12-26, a
+// petición del usuario, en este orden: lo que dice cada fuente (el capítulo 558 de las Futūḥāt, el Kašf al-maʿnā en la
+// traducción de Beneito, al-Tilimsānī y Meyer et al., en síntesis fieles: arte/significados/fichas_*.md), las letras, el
+// Corán, los Nombres cercanos, la tablilla, y la propuesta del libro y las otras obras (el cielo, los arcanos, los Awrād,
+// el Ŷawšan, el ʿAbādila). Cada apartado se pliega; el primero va abierto. x trae los campos de TEXTOS (datos.js, de
+// generar.py). Opciones: h, la etiqueta de los títulos; enlace(k, texto, destacado), qué hacer con lo que tiene lectura
+// propia (en la tablilla, un botón que la abre); nombre(tr), el enlace a la ficha de otro Nombre; cercanos, los grupos de
+// la lista (LISTA.cercanos, de lista.py); coran y tablilla, el html de esos dos apartados, que pinta quien llama.
+function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}</i>`, cercanos = x.cercanos || [],
+                         coran = '', tablilla = ''} = {}) {
+  let primero = true;
+  const sec = (titulo, cuerpo) => {
+    if (!cuerpo) return '';
+    const abre = primero ? ' open' : '';
+    primero = false;
+    return `<details class="ficha-sec"${abre}><summary><${h}>${titulo}</${h}></summary>${cuerpo}</details>`;
+  };
   const vinculo = (k, titulo, rol) => `<p class="rel">${enlace(k, titulo, true)}` +
     `${rol ? ` <span class="papel">(${rol})</span>` : ''}${x.rel?.[k] ? `. ${x.rel[k]}` : ''}</p>`;
+  const fuente = t => `<p class="fuente">${t}</p>`;
+  const nombres = ts => ts.map(nombre).join(' · ');
+  const juntos = [...(x.contrario ? [['Su contrario, en Meyer et al.', '', [x.contrario]]] : []), ...(x.juntos || []), ...cercanos];
   return (x.significado ? `<div class="significado">${x.significado}</div>` : '') +
-    (x.letras_txt ? tit('Las letras') + `<p class="elems" lang="ar" dir="rtl">` +
+    sec('En las <i>Futūḥāt</i>, capítulo 558', (x.futuhat || []).map(([t, p, s]) =>
+        fuente(`${t}, ${p}`) + (s ? `<div class="significado">${s}</div>` : '')).join('') +
+      (x.futuhat100 ? `<p class="rel">En la presencia de las presencias: ${x.futuhat100}</p>` : '')) +
+    sec('En el <i>Kašf al-maʿnā</i>', x.kasf && fuente(`El tratado de Ibn ʿArabī sobre los Nombres (Damasco, 1224), en la ` +
+        `edición y traducción de Beneito Arias (1996), n.º ${x.kasf.n}: de cada uno, la dependencia del siervo, la realización ` +
+        `y la adopción o revestimiento.`) + (x.kasf.glosa ? `<p class="rel"><i>${x.kasf.glosa}</i></p>` : '') +
+      x.kasf.secs.map(([t, p, s]) => `<p class="rel"><b>${t}.</b> ${s} (Ibn ʿArabī, 1224/1996, ${p})</p>`).join('')) +
+    sec('En al-Tilimsānī', x.til && fuente(`Su comentario de los Nombres del Corán (al-Tilimsānī, ca. 1291/2023, ${x.til.secs}), ` +
+        `en síntesis.`) + `<div class="significado">${x.til.s}</div>`) +
+    sec('En Meyer et al.', x.meyer && fuente(`<i>Physicians of the Heart</i> (Meyer et al., 2011${x.meyer.n ? `, n.º ${x.meyer.n}` : ''}), ` +
+        `en síntesis.`) + `<div class="significado">${x.meyer.s}</div>`) +
+    sec('Las letras', x.letras_txt && `<p class="elems" lang="ar" dir="rtl">` +
       x.elementos.map(([l, e]) => `<span class="elem"><b>${l}</b><small lang="es" dir="ltr">${e}</small></span>`).join('') + '</p>' +
-      `<p class="datos">${x.letras_datos}</p><div class="significado">${x.letras_txt}</div>` : '') +
-    (x.planeta ? tit('En el cielo') + vinculo(x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
-    (x.cielo_prop?.length ? x.cielo_prop.map(([k, sim, t]) => tit(sim ? 'En el cielo' : 'En los arcanos', ' <small>(propuesta)</small>') +
-      `<p class="rel"><b>${sim ? sim + ' ' : ''}${k}</b>. ${t}</p>`).join('') : '') +
-    (x.cartas?.length ? tit('En los arcanos') + x.cartas.map(([num, carta, rol]) => vinculo(num, `${num} · ${carta}`, rol)).join('') : '') +
-    (x.awrad?.length ? tit('En los <i>Awrād</i> de Ibn ʿArabī') + '<p class="rel">' + x.awrad.map(([k, t]) => enlace(k, t)).join(' · ') + '</p>' : '') +
-    (x.jawshan?.length || x.jawshan_raiz?.length ? tit('En el <i>Ŷawšan al-kabīr</i>') +
-      (x.jawshan?.length ? '<p class="rel">' + x.jawshan.map(([k, t]) => enlace(k, t)).join(' · ') + '</p>' : '') +
-      (x.jawshan_raiz?.length ? `<p class="rel">De su raíz: ${x.jawshan_raiz.join(' · ')}</p>` : '') : '') +
-    (x.futuhat?.length || x.futuhat100 ? tit('En las <i>Futūḥāt</i>, capítulo 558') +
-      (x.futuhat?.length ? `<p class="rel">${x.futuhat.join(' · ')}</p>` : '') +
-      (x.futuhat100 ? `<p class="rel">En la presencia de las presencias: ${x.futuhat100}</p>` : '') : '') +
-    (x.kasf ? tit('En el <i>Kašf al-maʿnā</i>', ` <small>(n.º ${x.kasf.n})</small>`) + `<p class="rel"><small>El tratado de Ibn ʿArabī sobre los Nombres (Damasco, 1224), en la edición y traducción de Beneito Arias (1996): de cada uno, la dependencia del siervo, la realización y la adopción o revestimiento.</small></p>` +
-      (x.kasf.glosa ? `<p class="rel"><i>${x.kasf.glosa}</i></p>` : '') +
-      x.kasf.secs.map(([t, p, s]) => `<p class="rel"><b>${t}.</b> ${s} (Ibn ʿArabī, 1224/1996, ${p})</p>`).join('') : '') +
-    (x.abadila?.length ? tit('En el <i>Kitāb al-ʿAbādila</i>') + `<p class="rel">${x.abadila.join(' · ')}; según Beneito Arias (1996)</p>` : '');
+      `<p class="datos">${x.letras_datos}</p><div class="significado">${x.letras_txt}</div>`) +
+    sec('En el Corán', coran) +
+    sec('Nombres cercanos', juntos.map(([et, g, ts]) => `<p class="rel"><b>${et}</b>${g ? ` (${g})` : ''}: ${nombres(ts)}</p>`).join('')) +
+    sec('En la tablilla', tablilla) +
+    sec('En el cielo y en los arcanos', (x.planeta ? vinculo(x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
+      (x.cartas || []).map(([num, carta, rol]) => vinculo(num, `${num} · ${carta}`, rol)).join('') +
+      (x.cielo_prop || []).map(([k, sim, t]) => `<p class="rel"><b>${sim ? sim + ' ' : ''}${k}</b> <span class="papel">(propuesta)</span>. ${t}</p>`).join('')) +
+    sec('En los <i>Awrād</i> de Ibn ʿArabī', x.awrad?.length && '<p class="rel">' + x.awrad.map(([k, t]) => enlace(k, t)).join(' · ') + '</p>') +
+    sec('En el <i>Ŷawšan al-kabīr</i>', (x.jawshan?.length ? '<p class="rel">' + x.jawshan.map(([k, t]) => enlace(k, t)).join(' · ') + '</p>' : '') +
+      (x.jawshan_raiz?.length ? `<p class="rel">De su raíz: ${x.jawshan_raiz.join(' · ')}</p>` : '')) +
+    sec('En el <i>Kitāb al-ʿAbādila</i>', x.abadila?.length && `<p class="rel">${x.abadila.join(' · ')}; según Beneito Arias (1996)</p>`);
 }

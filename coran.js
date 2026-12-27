@@ -1,11 +1,10 @@
-// Dónde dice el Corán cada Nombre (CORAN, en datos.js; de ../datos/coran_nombres.json): el bloque «En el Corán» de su
-// tarjeta, en la tablilla (tabla.js). Las aleyas, su raíz, su cuadrado mágico y su cúfico
+// Dónde dice el Corán cada Nombre (CORAN, en datos.js; de ../datos/coran_nombres.json): el apartado «En el Corán» de su
+// ficha (ficha.js le pone el título), en la tablilla (tabla.js) y en el libro web (libro.js, que pasa sus datos de fichas.json). Las aleyas, su raíz, su cuadrado mágico y su cúfico
 // enlazan al sitio de estudio del Corán, que los tiene para cada Nombre.
 'use strict';
-function enElCoran(tr) {
-  const d = CORAN.nombres[tr];
+function enElCoran(tr, d = CORAN.nombres[tr], S = CORAN.sitio) {
   if (!d) return '';
-  const S = CORAN.sitio, fuera = 'target="_blank" rel="noopener"';
+  const fuera = 'target="_blank" rel="noopener"';
   const aleya = (s, a, b = a, t = `${s}:${a}${b > a ? `–${b}` : ''}`) =>
     `<a href="${S}/sura/${String(s).padStart(3, '0')}/#v${a}" ${fuera}>${t}</a>`;
   const lista = txt => txt.split(' ').map(x => aleya(...x.split(':').map(Number))).join(' · ');
@@ -30,20 +29,20 @@ function enElCoran(tr) {
   html += `<p class="datos enlaces-coran"><a href="${S}/abjad/?nombre=${d.n}" ${fuera}>Su cuadrado mágico ›</a> · ` +
     `<a href="${S}/cufico/?f=nombre&amp;n=${d.n}" ${fuera}>Su cúfico cuadrado ›</a>` +
     (d.url_raiz ? ` · <a href="${d.url_raiz}" ${fuera}>Su raíz en el Corán ›</a>` : '') + '</p>';
-  return `<section class="en-el-coran"><h3>En el Corán</h3>${html}</section>`;
+  return `<div class="en-el-coran">${html}</div>`;
 }
 
 // el de una palabra del umbral (TEXTOS[tr].coran_u): su raíz en el Corán y las aleyas en que sale tal cual
-function enElCoranUmbral(x) {
+function enElCoranUmbral(x, S = CORAN.sitio) {
   const d = x.coran_u;
   if (!d) return '';
   const fuera = 'target="_blank" rel="noopener"';
-  const aleya = r => { const [s, a] = r.split(':'); return `<a href="${CORAN.sitio}/sura/${s.padStart(3, '0')}/#v${a}" ${fuera}>${r}</a>`; };
+  const aleya = r => { const [s, a] = r.split(':'); return `<a href="${S}/sura/${s.padStart(3, '0')}/#v${a}" ${fuera}>${r}</a>`; };
   const tal = d.tal ? d.tal.split(' ') : [];
   let html = d.veces ? `<p class="datos">Su raíz, ${d.raiz}${d.sentido ? ` («${d.sentido}»)` : ''}, sale ${d.veces} veces en el ` +
     `Corán, en ${d.suras} suras.</p>` : `<p class="datos">Su raíz, ${d.raiz}, no está en el Corán.</p>`;
   if (tal.length) html += `<p class="datos">La palabra sale tal cual en ${tal.length === 1 ? 'una aleya' : `${tal.length} aleyas`}.</p>` +
     `<details class="aleyas-coran"><summary>Ver las aleyas</summary><p>${tal.map(aleya).join(' · ')}</p></details>`;
   else if (d.veces) html += '<p class="datos">La palabra misma no sale en el Corán.</p>';
-  return `<section class="en-el-coran"><h3>En el Corán</h3>${html}</section>`;
+  return `<div class="en-el-coran">${html}</div>`;
 }

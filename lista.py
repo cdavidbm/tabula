@@ -410,7 +410,34 @@ def construir(P, T, P99):
     }
     explicar(out['sistemas'])
     out['completos'] = completos(out['sistemas'], R, N)
+    out['cercanos'] = cercanos(out, N)
     assert USADOS_FIJO == set(FIJO), f'significados/tablilla.md: apartados sin uso: {sorted(set(FIJO) - USADOS_FIJO)}'
+    return out
+
+
+def cercanos(L, N):
+    """Los Nombres cercanos de cada uno, para su ficha (2026-12-26, a petición del usuario: «nombres relacionados por
+    significado o por la tradición»): los de su grupo de semejantes (por el sentido), los de su familia de Meyer et al. (si
+    lo pone allí este libro, se dice) y los de su raíz, con los 265. {tr: [[cómo, el grupo, [tr…]]…]}"""
+    tr = {x['n']: x['tr'] for x in N}
+    sis = {s_['id']: s_ for s_ in L['sistemas']}
+    out = {}
+    for id_, como in (('semejantes', 'Por el sentido'), ('familias', 'En su familia de Meyer et al.')):
+        for g in sis[id_]['grupos']:
+            if g['titulo'] == 'Sin semejante cercano':
+                continue
+            ms = [tr[m['n']] for m in g['nombres']] + [t for t, _ in g.get('fuera', [])]
+            for m in g['nombres']:
+                c = 'En su familia, por propuesta de este libro' if m['propuesta'] else como
+                if len(ms) > 1:
+                    out.setdefault(tr[m['n']], []).append([c, g['titulo'], [t for t in ms if t != tr[m['n']]]])
+    for g in L['completos']['raiz']:
+        if g['titulo'] in ('Raíces de un solo Nombre', 'Raíz pendiente'):
+            continue
+        ms = [tr[m['n']] for m in g['nombres']] + [t for t, _ in g['fuera']]
+        for t in ms:
+            out.setdefault(t, []).append(['De la misma raíz', g['titulo'], [u for u in ms if u != t]])
+    assert len(out) > 150 and all(t in out for t in ('al-Gaffār', 'al-Raḥmān')), len(out)
     return out
 
 

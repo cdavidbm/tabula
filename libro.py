@@ -16,10 +16,13 @@ def leer_datos():
     T = json.loads(re.search(r'^const TABLILLAS = (.*);$', s, re.M).group(1))
     C = json.loads(re.search(r'^const CORAN = (.*);$', s, re.M).group(1))
     X = json.loads(re.search(r'^const TEXTOS = (.*);$', s, re.M).group(1))
-    return T, C['sitio'], X
+    return T, C, X
 
 
-T, SITIO, TEXTOS = leer_datos()
+T, CORAN, TEXTOS = leer_datos()
+SITIO = CORAN['sitio']
+# los Nombres cercanos de cada uno (por el sentido, la familia, la raíz), de ../lista.js (lista.py, que corre antes)
+CERCANOS = json.loads(re.search(r'^const LISTA = (.*);$', open(os.path.join(AQUI, 'lista.js'), encoding='utf-8').read(), re.M).group(1))['cercanos']
 LI = json.load(open(os.path.join(PROY, 'build', 'lista.json'), encoding='utf-8'))['nombres']   # la lista entera, los 265
 GLOSA = {x['tr']: x['glosa'] for x in LI}
 TRAZA = {'noventa': {x['tr']: x['traza'] for x in json.load(open(os.path.join(PROY, 'build', 'noventa.json'), encoding='utf-8'))['nombres']}}
@@ -362,7 +365,8 @@ def todos_los_nombres():
     """Los 265: [n, árabe, glosa, valor, si está entre los 99, la consulta de su ficha en la tablilla (n= o f=)]."""
     en99 = {x['tr']: x['n'] for x in T['noventa']['nombres']}
     q = lambda x: f"n={en99[x['tr']]}" if x['tr'] in en99 else f"f={FUERA[x['tr']]}"
-    return {x['tr']: [en99.get(x['tr'], x.get('n')), x['ar'], GLOSA.get(x['tr'], ''), x['valor'], x['tr'] in en99, q(x)] for x in LI}
+    voc = {x['tr']: x['voc'] for x in T['noventa']['nombres'] + T['noventa']['fuera']}   # el árabe con vocales, para la cabecera
+    return {x['tr']: [en99.get(x['tr'], x.get('n')), x['ar'], GLOSA.get(x['tr'], ''), x['valor'], x['tr'] in en99, q(x), voc[x['tr']]] for x in LI}
 
 
 def datos_tablilla(tab):
@@ -488,7 +492,7 @@ def comun(pags, actual, datos):
             f'<template id="t-indice"><h3>Índice</h3><p class="volver"><a href="index.html">El libro</a> · <a href="../tablilla.html">La tablilla</a></p>'
             f'{indice_html(pags, actual)}</template>\n'
             f'<script type="application/json" id="datos-libro">{json.dumps(datos, ensure_ascii=False, separators=(",", ":"))}</script>\n'
-            f'<script>const SITIO = {json.dumps(SITIO)};</script>\n<script src="../ficha.js"></script>\n<script src="libro.js"></script>\n')
+            f'<script>const SITIO = {json.dumps(SITIO)};</script>\n<script src="../ficha.js"></script>\n<script src="../coran.js"></script>\n<script src="libro.js"></script>\n')
 
 
 def portada_libro(pags, por):
@@ -527,7 +531,7 @@ def portada_libro(pags, por):
 
 # lo que pinta ../ficha.js (la ficha de la tablilla) de los campos de TEXTOS
 FICHA = ('significado', 'letras_txt', 'elementos', 'letras_datos', 'planeta', 'rel', 'cielo_prop', 'cartas', 'awrad', 'jawshan',
-         'jawshan_raiz', 'futuhat', 'futuhat100', 'kasf', 'abadila')
+         'jawshan_raiz', 'futuhat', 'futuhat100', 'kasf', 'til', 'meyer', 'juntos', 'contrario', 'coran_u', 'abadila')
 
 
 def fichas():
@@ -537,11 +541,16 @@ def fichas():
     out = {}
     en99 = {x['tr']: x for x in T['noventa']['nombres']}
     fuera = {x['tr']: x for x in T['noventa']['fuera']}
+    por_n = {x['n']: x['tr'] for x in T['noventa']['nombres']}
     for x in LI:
         t, y = TEXTOS.get(x['tr'], {}), en99.get(x['tr'], {})
         out[x['tr']] = {k: t[k] for k in FICHA if t.get(k)} | {'c': y.get('camino'), 'k': y.get('color')} | \
-            ({} if y else {'porque': fuera[x['tr']]['porque']})
-    assert len(out) == len(PRINCIPAL) == 265 and all(v.get('significado') or v.get('porque') for v in out.values())
+            ({'toca': [por_n[n] for n in y['toca']]} if y else {'porque': fuera[x['tr']]['porque']}) | \
+            ({'coran': CORAN['nombres'][x['tr']]} if x['tr'] in CORAN['nombres'] else {}) | \
+            ({'cercanos': CERCANOS[x['tr']]} if x['tr'] in CERCANOS else {})
+    # cada uno con alguna fuente: las síntesis (el cap. 558, al-Tilimsānī, Meyer et al.), el Kašf o, los del Ŷawšan, su texto
+    sin = [t for t, v in out.items() if not any(v.get(k) for k in ('futuhat', 'kasf', 'til', 'meyer', 'significado'))]
+    assert len(out) == len(PRINCIPAL) == 265 and len(sin) == 4, sin   # los cuatro del Corán, pendientes
     return out
 
 
