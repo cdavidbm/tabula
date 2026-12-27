@@ -50,12 +50,15 @@ if (!quieto && 'IntersectionObserver' in window) {
 
 /* ── La hoja que sube desde abajo ── */
 const hoja = $('#hoja'), cuerpo = $('.cuerpo', hoja);
-let quienAbrio = null;
-function abrir(html, desde) {
-  cuerpo.innerHTML = html; cuerpo.dataset.tr = ''; hoja.hidden = false; hoja.scrollTop = 0; quienAbrio = desde || null;
+let quienAbrio = null, pila = [];   // pila: las fichas de Nombre por las que se pasó en la hoja abierta, para volver con ←
+const atras = $('.atras', hoja);
+function abrir(html, desde, seguir) {
+  if (!seguir) { pila = []; quienAbrio = desde || null; }   // seguir: de una ficha a otra, el foco vuelve al cerrar a quien abrió la primera
+  cuerpo.innerHTML = html; cuerpo.dataset.tr = ''; hoja.hidden = false; hoja.scrollTop = 0; atras.hidden = !pila.length;
   $('.cerrar', hoja).focus({preventScroll: true});
 }
-function cerrar() { if (hoja.hidden) return; hoja.hidden = true; if (quienAbrio) quienAbrio.focus({preventScroll: true}); }
+function cerrar() { if (hoja.hidden) return; hoja.hidden = true; pila = []; if (quienAbrio) quienAbrio.focus({preventScroll: true}); }
+atras.addEventListener('click', () => abrirNombre(pila.pop(), null, true));
 $('.cerrar', hoja).addEventListener('click', cerrar);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { cerrar(); cerrarPantalla(); } });
 document.addEventListener('click', e => {
@@ -79,14 +82,16 @@ document.addEventListener('click', e => {
     abrirPantalla(b);
   }
 });
-function abrirNombre(tr, desde) {
+function abrirNombre(tr, desde, volver) {
     const d = DATOS.nombres[tr];
     if (!d) return;
+    const antes = !hoja.hidden && cuerpo.dataset.tr;
+    if (antes && antes !== tr && !volver) pila.push(antes);
     const [n, ar, glosa, valor, en99, q, voc] = d;
     // lo corto, enseguida; la ficha entera (la de la tablilla, de ../ficha.js) llega con fichas.json, que se pide una vez
     abrir(`<h3>${esc(tr)}</h3><div class="cab-n"><span class="sello" aria-hidden="true"></span><p class="ar" lang="ar" dir="rtl">${voc || ar}</p></div>` +
       `<p>${glosa ? esc(glosa[0].toUpperCase() + glosa.slice(1)) + ' · ' : ''}vale ${valor} · ` +
-      `<a class="ir" href="../tablilla.html?${q}">${en99 ? 'verlo en la tablilla' : 'su ficha'} →</a></p><div class="ficha-n"></div>`, desde);
+      `<a class="ir" href="../tablilla.html?${q}">${en99 ? 'verlo en la tablilla' : 'su ficha'} →</a></p><div class="ficha-n"></div>`, desde, !!(antes || volver));
     cuerpo.dataset.tr = tr;
     pedirFichas().then(F => {
       const f = F && F[tr];

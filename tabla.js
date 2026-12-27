@@ -215,10 +215,13 @@ const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(po
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
 const caja = document.getElementById('ficha-caja'), asa = caja.querySelector('.asa'), ampliar = caja.querySelector('.ampliar');
-caja.querySelector('.cerrar').addEventListener('click', () => { estado.fijo = null; pintar(); });
+caja.querySelector('.cerrar').addEventListener('click', () => fijar(estado.fijo));
+// ← vuelve a la ficha anterior (las que se fueron dejando fijas desde que se abrió; al cerrarla, se olvidan)
+const historial = [], atras = caja.querySelector('.atras');
+atras.addEventListener('click', () => fijar(historial.pop(), true));
 // la ficha cambia de alto tirando de su borde superior; un toque en el asa la amplía o la devuelve a su alto
 let tiron = null, arrastrada = false;
-asa.addEventListener('pointerdown', e => { tiron = e.target.closest('.cerrar') ? null : e.clientY; arrastrada = false; });
+asa.addEventListener('pointerdown', e => { tiron = e.target.closest('.cerrar, .atras') ? null : e.clientY; arrastrada = false; });
 asa.addEventListener('pointermove', e => {
   if (tiron === null || (!arrastrada && Math.abs(e.clientY - tiron) < 6)) return;
   if (!arrastrada) { arrastrada = true; asa.setPointerCapture(e.pointerId); caja.classList.add('tirando'); }
@@ -380,8 +383,11 @@ function vista() {
   return estado.sobre || estado.fijo || {ns: []};
 }
 const movil = matchMedia('(max-width: 999px)'), quieto = matchMedia('(prefers-reduced-motion: reduce)');
-function fijar(v) {
-  estado.fijo = JSON.stringify(v) === JSON.stringify(estado.fijo) ? null : v;
+function fijar(v, volver) {
+  const antes = estado.fijo;
+  estado.fijo = JSON.stringify(v) === JSON.stringify(antes) ? null : v;
+  if (!estado.fijo) historial.length = 0;
+  else if (antes && !volver) historial.push(antes);
   // en el móvil, la página baja hasta que la tablilla queda fija arriba, con la ficha debajo
   const arriba = document.querySelector('.lamina').getBoundingClientRect().top;
   if (estado.fijo && movil.matches && arriba > 0) scrollBy({top: arriba, behavior: quieto.matches ? 'auto' : 'smooth'});
@@ -427,6 +433,7 @@ function pintar() {
     ampliar.setAttribute('aria-expanded', caja.classList.toggle('amplia', false));
   }
   document.body.classList.toggle('con-ficha', !!estado.fijo);
+  atras.hidden = !estado.fijo || !historial.length;
 }
 
 // el número de una casilla en la cuenta de la regla 2 (por columnas de derecha a izquierda, cada una de abajo arriba,

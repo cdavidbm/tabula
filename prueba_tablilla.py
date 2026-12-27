@@ -67,6 +67,10 @@ f.addEventListener('load', async () => {
     enlace?.click(); await espera(100);
     const semana = D.querySelector('#ficha h2')?.textContent || '';
     out.push(`awrad=${enlace ? 'bien' : 'MAL'} semana=${/víspera del domingo/i.test(semana) ? 'bien' : 'MAL'} [${semana}]`);
+    // ← vuelve a la ficha anterior (2026-12-27, a petición del usuario): de «La semana», a la de al-Hādī
+    const atras = caja.querySelector('.atras'), con_atras = !atras.hidden;
+    atras.click(); await espera(50);
+    out.push(`atras=${con_atras && /al-Hādī/.test(D.querySelector('#ficha h2')?.textContent || '') ? 'bien' : 'MAL'}`);
     // la ficha de una casilla da su letra en las Futūḥāt; una lectura de casillas (sin Nombres) las enciende
     D.querySelector('#tabla .casillas rect').dispatchEvent(new W.MouseEvent('click', {bubbles: true})); await espera(50);
     const fut = /Futūḥāt de Ibn ʿArabī, la .* es de .*; en al-Būnī, de/.test(D.getElementById('ficha').textContent);

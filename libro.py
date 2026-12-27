@@ -488,7 +488,7 @@ def pagina(pag, pags, por):
 
 
 def comun(pags, actual, datos):
-    return (f'<div class="hoja-baja" id="hoja" role="dialog" aria-label="Ficha" hidden><button type="button" class="cerrar" aria-label="Cerrar">×</button><div class="cuerpo"></div></div>\n'
+    return (f'<div class="hoja-baja" id="hoja" role="dialog" aria-label="Ficha" hidden><button type="button" class="atras" aria-label="Volver a la ficha anterior" hidden>←</button><button type="button" class="cerrar" aria-label="Cerrar">×</button><div class="cuerpo"></div></div>\n'
             f'<template id="t-indice"><h3>Índice</h3><p class="volver"><a href="index.html">El libro</a> · <a href="../tablilla.html">La tablilla</a></p>'
             f'{indice_html(pags, actual)}</template>\n'
             f'<script type="application/json" id="datos-libro">{json.dumps(datos, ensure_ascii=False, separators=(",", ":"))}</script>\n'

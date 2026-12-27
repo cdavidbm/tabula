@@ -177,7 +177,16 @@ f.addEventListener('load', async () => {
       // los de la extensión no tienen camino: su ficha lo dice, sin sello
       const h = D.getElementById('hoja'), ok = (h.querySelector('.sello svg') || /no está en la tablilla/.test(h.querySelector('.ficha-n').textContent))
         && h.querySelector('.ficha-n').textContent.length > 100;
-      out.push(`ficha=${ok ? 'bien' : 'MAL'}`); h.querySelector('.cerrar').click();
+      out.push(`ficha=${ok ? 'bien' : 'MAL'}`);
+      // de una ficha a otra (un Nombre que se cruza o cercano), y ← vuelve a la primera
+      const t1 = h.querySelector('h3').textContent, otro = h.querySelector('.ficha-n button.nombre'), at = h.querySelector('.atras');
+      if (otro) {
+        otro.click(); await espera(100);
+        const pasa = !at.hidden && h.querySelector('h3').textContent !== t1;
+        at.click(); await espera(100);
+        out.push(`atras=${pasa && h.querySelector('h3').textContent === t1 && at.hidden ? 'bien' : 'MAL'}`);
+      }
+      h.querySelector('.cerrar').click();
     }
     const t0 = D.documentElement.dataset.tema; D.getElementById('tema').click();
     out.push(`tema=${D.documentElement.dataset.tema !== t0 ? 'bien' : 'MAL'}`); D.getElementById('tema').click();

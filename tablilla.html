@@ -40,6 +40,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
     <ol class="lista" id="lista" aria-label="Los Nombres trazados"></ol>
     <section class="ficha" id="ficha-caja">
       <div class="asa">
+        <button type="button" class="atras" aria-label="Volver a la ficha anterior" hidden>←</button>
         <button type="button" class="ampliar" aria-label="Ampliar o reducir la ficha" aria-expanded="false"></button>
         <button type="button" class="cerrar" aria-label="Cerrar la ficha">×</button>
       </div>
