@@ -24,14 +24,15 @@ function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}<
     sec('En las <i>Futūḥāt</i>, capítulo 558', (x.futuhat || []).map(([t, p, s]) =>
         fuente(`${t}, ${p}`) + (s ? `<div class="significado">${s}</div>` : '')).join('') +
       (x.futuhat100 ? `<p class="rel">En la presencia de las presencias: ${x.futuhat100}</p>` : '')) +
-    sec('En el <i>Kašf al-maʿnā</i>', x.kasf && fuente(`El tratado de Ibn ʿArabī sobre los Nombres (Damasco, 1224), en la ` +
-        `edición y traducción de Beneito Arias (1996), n.º ${x.kasf.n}: de cada uno, la dependencia del siervo, la realización ` +
-        `y la adopción o revestimiento.`) + (x.kasf.glosa ? `<p class="rel"><i>${x.kasf.glosa}</i></p>` : '') +
-      x.kasf.secs.map(([t, p, s]) => `<p class="rel"><b>${t}.</b> ${s} (Ibn ʿArabī, 1224/1996, ${p})</p>`).join('')) +
+    sec('En el <i>Kašf al-maʿnā</i>', x.kasf && fuente(`El tratado de Ibn ʿArabī sobre los Nombres (Damasco, 1224), n.º ` +
+        `${x.kasf.n}, en lenguaje claro sobre la traducción de Beneito Arias (Ibn ʿArabī, 1224/1996, ${x.kasf.pags}): lo que ` +
+        `el siervo necesita de este Nombre (la dependencia), lo que el Nombre es y hace (la realización) y cómo hacerlo propio ` +
+        `(la adopción).`) + (x.kasf.glosa ? `<p class="rel"><i>${x.kasf.glosa}</i></p>` : '') +
+      `<div class="significado">${x.kasf.s}</div>`) +
     sec('En al-Tilimsānī', x.til && fuente(`Su comentario de los Nombres del Corán (al-Tilimsānī, ca. 1291/2023, ${x.til.secs}), ` +
-        `en síntesis.`) + `<div class="significado">${x.til.s}</div>`) +
+        `en lenguaje claro.`) + `<div class="significado">${x.til.s}</div>`) +
     sec('En Meyer et al.', x.meyer && fuente(`<i>Physicians of the Heart</i> (Meyer et al., 2011${x.meyer.n ? `, n.º ${x.meyer.n}` : ''}), ` +
-        `en síntesis.`) + `<div class="significado">${x.meyer.s}</div>`) +
+        `en lenguaje claro.`) + `<div class="significado">${x.meyer.s}</div>`) +
     sec('Las letras', x.letras_txt && `<p class="elems" lang="ar" dir="rtl">` +
       x.elementos.map(([l, e]) => `<span class="elem"><b>${l}</b><small lang="es" dir="ltr">${e}</small></span>`).join('') + '</p>' +
       `<p class="datos">${x.letras_datos}</p><div class="significado">${x.letras_txt}</div>`) +
