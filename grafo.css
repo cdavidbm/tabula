@@ -72,3 +72,9 @@
   #grafo { height: calc(100vh - 9rem); height: calc(100dvh - 9rem); }
   .panel { max-height: calc(100vh - 9rem); max-height: calc(100dvh - 9rem); overflow-y: auto; }
 }
+
+/* las sugerencias del buscador (buscar.js): bajo cada casilla, en el flujo de la página */
+.sugerencias { flex: none; list-style: none; margin: -.3rem 0 0; padding: .3rem 0; background: var(--hoja); border: 1px solid var(--regla); border-radius: 6px; max-height: 18rem; overflow-y: auto; }
+.sugerencias button { display: block; width: 100%; text-align: left; font: inherit; font-style: italic; color: var(--tinta); background: none; border: 0; padding: .3rem .8rem; cursor: pointer; }
+.sugerencias button small { font-style: normal; color: var(--tinta-2); }
+.sugerencias button:hover, .sugerencias button:focus-visible { background: var(--realce); outline: none; }

@@ -236,7 +236,7 @@ ampliar.addEventListener('click', () => {
 });
 const filtros = document.getElementById('filtros');
 const busca = document.getElementById('busca'), buscaN = document.getElementById('busca-n');
-busca.addEventListener('input', () => { estado.busca = llano(busca.value.trim()); aplicarFiltros(); });
+busca.addEventListener('input', () => { estado.busca = busca.value.trim(); estado.casan = buscarAqui(estado.busca); aplicarFiltros(); });
 busca.addEventListener('keydown', e => { if (e.key === 'Escape' && busca.value) { e.stopPropagation(); busca.value = ''; busca.dispatchEvent(new Event('input')); } });
 const estado = {modo: 'colores', elegidos: new Set(), caminos: false, casilla: null, rect: null, sobre: null, fijo: null, busca: ''};
 const unicos = f => nombres.filter(x => x.familia === f && !x.grupo).map(x => x.n);
@@ -245,14 +245,15 @@ const unicos = f => nombres.filter(x => x.familia === f && !x.grupo).map(x => x.
 // elegido, en las dos: dentro de un mismo tipo (color, familia, semejantes o únicos), cualquiera; entre tipos, todos.
 // Al cambiar de modo se apagan
 const claves = x => [`c${x.color}`, `f:${x.familia}`, x.grupo ? 't:semejantes' : 't:unicos'];
-const llano = t => t.normalize('NFD').replace(/[\u0300-\u036f\u064b-\u0652ʿʾ'’\-\s]/g, '').toLowerCase();
-const pajar = Object.fromEntries(nombres.map(x => [x.n, llano(`${x.tr} ${x.glosa || ''} ${x.ar}`) + '|' + llano(x.tr.replace(/^al-/, ''))]));
-const pajarFuera = TABULA.fuera.map(x => llano(`${x.tr} ${x.glosa || ''} ${x.ar}`) + '|' + llano(x.tr.replace(/^al-/, '')));
-const casaFuera = i => !estado.busca || (/^\d+$/.test(estado.busca) ? TABULA.fuera[i].valor === +estado.busca : pajarFuera[i].includes(estado.busca));
+// el texto se busca sin exigir la ortografía exacta (buscar.js), en los Nombres de la tablilla y en los de fuera
+const candidatos = [...nombres.map(x => ['n' + x.n, x]), ...TABULA.fuera.map((x, i) => ['f' + i, x])];
+const buscarEn = Buscar.preparar(candidatos.map(c => c[1]));
+const buscarAqui = q => new Set(/^\d+$/.test(q) ? [] : buscarEn(q).map(i => candidatos[i][0]));
+const casaFuera = i => !estado.busca || (/^\d+$/.test(estado.busca) ? TABULA.fuera[i].valor === +estado.busca : estado.casan.has('f' + i));
 function casa(n) {  // el Nombre casa con lo buscado: un número busca el número o el valor exactos; si no, el texto
   const q = estado.busca;
   if (!q || estado.modo === 'lecturas') return true;
-  return /^\d+$/.test(q) ? porN[n].n === +q || porN[n].valor === +q : pajar[n].includes(q);
+  return /^\d+$/.test(q) ? porN[n].n === +q || porN[n].valor === +q : estado.casan.has('n' + n);
 }
 const pasa = n => claves(porN[n]).every(k => { const del = [...estado.elegidos].filter(e => e[0] === k[0]); return !del.length || del.includes(k); });
 const seVe = n => pasa(n) && casa(n);

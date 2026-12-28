@@ -92,6 +92,13 @@ f.addEventListener('load', async () => {
     busca.value = 'Allah'; busca.dispatchEvent(new W.Event('input')); await espera(30);
     const f_vis = [...lista.querySelectorAll('.fila.fuera')].filter(b => !b.closest('li').hidden);
     const allah = f_vis.find(b => /^Allāh/.test(b.textContent));
+    // el buscador no exige la ortografía exacta (buscar.js, 2026-12-27): «jabbar» halla a al-Ŷabbār, y «khaliq», a al-Jāliq
+    const vis = () => [...lista.querySelectorAll('li[data-n], .fila.fuera')].filter(e => !(e.closest('li') || e).hidden).map(e => e.textContent);
+    busca.value = 'jabbar'; busca.dispatchEvent(new W.Event('input')); await espera(30);
+    const v1 = vis();
+    busca.value = 'khaliq'; busca.dispatchEvent(new W.Event('input')); await espera(30);
+    const v2 = vis();
+    out.push(`busca_flexible=${v1.some(t => t.includes('al-Ŷabbār')) && v1.length < 10 && v2.some(t => t.includes('al-Jāliq')) && v2.length < 10 ? 'bien' : 'MAL'}`);
     busca.value = ''; busca.dispatchEvent(new W.Event('input')); await espera(30);
     allah?.click(); await espera(50);
     const ficha_allah = D.querySelector('#ficha h2')?.textContent || '';

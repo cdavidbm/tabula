@@ -1,6 +1,6 @@
 # Prueba de arte/grafo.html (el mapa de los Nombres) en Chrome sin cabeza: dibuja los 265, abre un Nombre con sus relaciones
-# y la cuenta de distancias, halla un camino de dos pasos y dice cuando no lo hay; sin errores de consola. La portada del
-# libro lleva el botón. Uso: python3 arte/prueba_grafo.py
+# y la cuenta de distancias, halla un camino de dos pasos y dice cuando no lo hay; el buscador no exige la ortografía exacta;
+# sin errores de consola. La tablilla lleva el botón, junto a sus capas. Uso: python3 arte/prueba_grafo.py
 import os, re, subprocess, sys, tempfile, time
 from prueba_datos import abrir, libre
 
@@ -22,6 +22,13 @@ def main():
                 '?a=al-Gafūr&b=al-Muntaqim': [r'<h2>De al-Gafūr a al-Muntaqim</h2><p>Dos pasos\.', r'class="n[^"]*paso'],
                 '?a=al-Gafūr&b=Dayyān': [r'No hay camino entre los dos'],
             }
+            # el buscador no exige la ortografía exacta: sin tildes ni artículo, kh/sh/dh/th/gh, j por ŷ o por ḫ, una errata
+            for q, tr in [('hayy', 'al-Ḥayy'), ('jabbar', 'al-Ŷabbār'), ('Yabbar', 'al-Ŷabbār'), ('khaliq', 'al-Jāliq'),
+                          ('Jaliq', 'al-Jāliq'), ('ar-rahman', 'al-Raḥmān'), ('ghafur', 'al-Gafūr'), ('ash-shakur', 'al-Šakūr'),
+                          ('dhul jalal', 'Ḏū l-Ŷalāl wa-l-Ikrām'), ('mumin', 'al-Muʾmin'), ('muhaimin', 'al-Muhaymin'),
+                          ('zahir', 'al-Ẓāhir'), ('allah', 'Allāh'), ('baith', 'al-Bāʿiṯ'), ('qayyoum', 'al-Qayyūm'),
+                          ('viviente', 'al-Ḥayy'), ('الحي', 'al-Ḥayy')]:
+                casos[f'?a={q}'] = [f'<h2>{re.escape(tr)}</h2>']
             for q, pide in casos.items():
                 dom, errores = abrir(url + q, perfil)
                 n = len(re.findall(r'<g class="n', dom))
@@ -30,9 +37,9 @@ def main():
                 fallos += mal
     finally:
         srv.terminate()
-    portada = open(os.path.join(AQUI, 'libro', 'index.html'), encoding='utf-8').read()
-    if 'href="../grafo.html"' not in portada:
-        fallos.append('la portada del libro no lleva el botón del mapa'); print('MAL  portada')
+    tablilla = open(os.path.join(AQUI, 'tablilla.html'), encoding='utf-8').read()
+    if not re.search(r'<nav class="capas"[^>]*>.*<a href="grafo.html">El mapa</a>.*</nav>', tablilla):
+        fallos.append('la tablilla no lleva el botón del mapa junto a sus capas'); print('MAL  botón en la tablilla')
     print('todo bien' if not fallos else 'falla')
     sys.exit(1 if fallos else 0)
 

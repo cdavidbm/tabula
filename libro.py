@@ -524,7 +524,6 @@ def portada_libro(pags, por):
     return (cabeza('El libro') + '<body class="pagina-libro portada-libro">\n' + barra('Tabula Nominum') +
             f'<header class="portada tapa-libro">{escena_}<div class="titulos"><p class="num">Tabula Nominum</p><h1>La tabla de los Nombres de Dios</h1>'
             f'<div class="filete"></div><p class="botones"><a class="destacado" href="../tablilla.html">La tablilla</a>'
-            f'<a href="../grafo.html">El mapa de los Nombres</a>'
             f'</p></div><p class="baja" aria-hidden="true">Desliza</p></header>'
             f'<main class="texto indice-libro" id="texto">{"".join(cuerpo)}</main>\n' + comun(pags, None, datos) + '</body>\n</html>\n')
 

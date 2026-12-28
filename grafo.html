@@ -31,19 +31,19 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
     <p class="intro">Cada punto es un Nombre: llenos, los noventa y nueve de la tablilla; huecos, los de la extensión de la
       lista. Cada línea es una relación que dan las fuentes o el libro. Toca un Nombre para ver con quién se relaciona y a
       cuántos pasos queda de los demás; o busca el camino entre dos.</p>
-    <input type="search" class="busca" id="busca" list="nombres" placeholder="Buscar un Nombre" aria-label="Buscar un Nombre" autocomplete="off" spellcheck="false">
+    <input type="search" class="busca" id="busca" placeholder="Buscar un Nombre" aria-label="Buscar un Nombre" autocomplete="off" spellcheck="false">
     <form class="camino" id="camino">
       <p class="titulo-camino">¿Qué tan cerca están?</p>
-      <input type="search" id="desde" list="nombres" placeholder="Un Nombre" aria-label="Primer Nombre" autocomplete="off" spellcheck="false">
-      <input type="search" id="hasta" list="nombres" placeholder="Otro Nombre" aria-label="Segundo Nombre" autocomplete="off" spellcheck="false">
+      <input type="search" id="desde" placeholder="Un Nombre" aria-label="Primer Nombre" autocomplete="off" spellcheck="false">
+      <input type="search" id="hasta" placeholder="Otro Nombre" aria-label="Segundo Nombre" autocomplete="off" spellcheck="false">
       <button type="submit">Buscar el camino</button>
     </form>
-    <datalist id="nombres"></datalist>
     <div id="ficha" class="ficha-grafo" aria-live="polite"></div>
     <fieldset class="tipos" id="tipos"><legend>Las relaciones</legend></fieldset>
   </aside>
 </main>
 <script src="grafo_datos.js"></script>
+<script src="buscar.js"></script>
 <script src="grafo.js"></script>
 </body>
 </html>

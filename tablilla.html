@@ -16,13 +16,13 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
   <p class="rubrica">Tabula Nominum</p>
   <h1>La tabla de los Nombres de Dios</h1>
   <p class="sub" id="sub"></p>
-  <p class="sub"><a href="libro/" style="color: var(--rojo)">El libro</a> · <a href="grafo.html" style="color: var(--rojo)">El mapa de los Nombres</a></p>
+  <p class="sub"><a href="libro/" style="color: var(--rojo)">El libro</a></p>
 </header>
 <main class="obra">
   <figure class="lamina">
     <svg id="tabla" role="img" aria-labelledby="tabla-titulo"><title id="tabla-titulo">La tabla principal, lado A, con la basmala alrededor y el camino de cada Nombre</title></svg>
     <div class="trazado">
-      <nav class="capas" aria-label="Capas de la tablilla"><a href="?">Los Nombres</a><a href="?t=raices99">Las raíces del Corán</a></nav>
+      <nav class="capas" aria-label="Capas de la tablilla"><a href="?">Los Nombres</a><a href="?t=raices99">Las raíces del Corán</a><a href="grafo.html">El mapa</a></nav>
       <button type="button" id="solo" aria-pressed="false" title="Sin él, solo las letras: los caminos aparecen al pasar por una letra o al elegir un color o una familia">Caminos</button>
     </div>
     <div id="globo" class="globo" hidden></div>
@@ -53,6 +53,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <script src="lista.js"></script>
 <script src="coran.js"></script>
 <script src="ficha.js"></script>
+<script src="buscar.js"></script>
 <script src="tabla.js"></script>
 </body>
 </html>
