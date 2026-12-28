@@ -44,7 +44,7 @@
 .zoom button { width: 2.2rem; height: 2.2rem; border-radius: 50%; border: 1px solid var(--regla); background: var(--hoja); color: var(--tinta); font-size: 1.1rem; cursor: pointer; }
 
 .panel { display: flex; flex-direction: column; gap: .8rem; }
-.panel .intro { margin: 0; color: var(--tinta-2); font-size: .95rem; }
+.panel .intro { margin: .4rem 0 0; padding-top: .8rem; border-top: 1px solid var(--regla); color: var(--tinta-2); font-size: .95rem; }   /* al pie del panel: en el móvil, al final de la página */
 .panel input[type=search] { width: 100%; font: inherit; padding: .45rem .7rem; border: 1px solid var(--regla); border-radius: 999px; background: var(--hoja); color: var(--tinta); }
 .camino { display: grid; gap: .4rem; margin: 0; }
 .titulo-camino { margin: 0; color: var(--rojo); font-variant: small-caps; letter-spacing: .08em; }

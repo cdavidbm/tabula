@@ -29,10 +29,6 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
     </div>
   </figure>
   <aside class="panel">
-    <p class="intro">Cada punto es un Nombre: llenos, los noventa y nueve de la tablilla; huecos, los de la extensión de la
-      lista. Cada línea es una relación que dan las fuentes o el libro. Hay dos mapas: los 99 de la tablilla y los 265 de la
-      lista, que se eligen arriba del dibujo. Toca un Nombre para ver con quién se relaciona y a cuántos pasos queda de
-      los demás; o busca el camino entre dos.</p>
     <input type="search" class="busca" id="busca" placeholder="Buscar un Nombre" aria-label="Buscar un Nombre" autocomplete="off" spellcheck="false">
     <form class="camino" id="camino">
       <p class="titulo-camino">¿Qué tan cerca están?</p>
@@ -42,6 +38,10 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
     </form>
     <div id="ficha" class="ficha-grafo" aria-live="polite"></div>
     <fieldset class="tipos" id="tipos"><legend>Las relaciones</legend></fieldset>
+    <p class="intro">Cada punto es un Nombre: llenos, los noventa y nueve de la tablilla; huecos, los de la extensión de la
+      lista. Cada línea es una relación que dan las fuentes o el libro. Hay dos mapas: los 99 de la tablilla y los 265 de la
+      lista, que se eligen arriba del dibujo. Toca un Nombre para ver con quién se relaciona y a cuántos pasos queda de
+      los demás; o busca el camino entre dos.</p>
   </aside>
 </main>
 <script src="grafo_datos.js"></script>
