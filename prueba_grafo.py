@@ -1,5 +1,5 @@
 # Prueba de arte/grafo.html (el mapa de los Nombres) en Chrome sin cabeza: dibuja los 265, abre un Nombre con sus relaciones
-# y la cuenta de distancias, halla un camino de dos pasos y dice cuando no lo hay; el mapa de los 99 (?m=99); el buscador no exige la ortografía exacta;
+# y la cuenta de distancias, halla un camino de dos pasos y dice cuando no lo hay; el mapa de los 99, el primero (y ?m=265, el de la lista); el buscador no exige la ortografía exacta;
 # sin errores de consola. La tablilla lleva el botón, junto a sus capas. Uso: python3 arte/prueba_grafo.py
 import os, re, subprocess, sys, tempfile, time
 from prueba_datos import abrir, libre
@@ -30,6 +30,8 @@ def main():
                           ('viviente', 'al-Ḥayy'), ('الحي', 'al-Ḥayy')]:
                 casos[f'?a={q}'] = [f'<h2>{re.escape(tr)}</h2>']
             # el mapa de los 99 (?m=99): solo los de la tablilla, con su disposición; uno de fuera no se abre en él
+            casos[''] = [r'data-vista="99" aria-pressed="true"', ('oculto', 166)]
+            casos['?m=265'] = [r'data-vista="265" aria-pressed="true"', ('oculto', 0)]
             casos['?m=99&a=hayy'] = [r'<h2>al-Ḥayy</h2>', r'data-vista="99" aria-pressed="true"', ('oculto', 166)]
             casos['?m=99&a=al-Gafūr&b=al-Muntaqim'] = [r'<h2>De al-Gafūr a al-Muntaqim</h2>']
             casos['?m=99&a=Dayyān'] = [r'data-vista="99" aria-pressed="true"', ('<h2>', 0)]

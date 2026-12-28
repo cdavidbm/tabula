@@ -1,6 +1,6 @@
 // El mapa de los Nombres (grafo.html): dibuja GRAFO (grafo_datos.js, de grafo.py) y deja elegir un Nombre (sus relaciones
 // y a cuántos pasos quedan los demás) o buscar el camino más corto entre dos, con las relaciones que estén encendidas.
-// Dos mapas: los 265 de la lista y solo los 99 de la tablilla (?m=99), cada uno con su disposición, que viene calculada; aquí
+// Dos mapas: los 99 de la tablilla, el primero, y los 265 de la lista (?m=265), cada uno con su disposición, que viene calculada; aquí
 // solo se acerca, se aleja y se arrastra. ?a=Nombre (y &b=Nombre) abre uno o un camino.
 'use strict';
 const NS = 'http://www.w3.org/2000/svg', $ = id => document.getElementById(id);
@@ -8,7 +8,7 @@ const svg = $('grafo'), gA = $('aristas'), gN = $('nodos'), ficha = $('ficha');
 const N = GRAFO.nodos, A = GRAFO.aristas, n = N.length;
 const ETIQUETA = Object.fromEntries(GRAFO.tipos.map(([k, et]) => [k, et]));
 const activos = new Set(GRAFO.tipos.filter(t => t[2]).map(t => t[0]));
-const estado = {sel: null, camino: null, solo99: false};
+const estado = {sel: null, camino: null, solo99: true};
 const dentro = i => !estado.solo99 || !!N[i].t;   // el Nombre está en el mapa que se ve
 const X = i => estado.solo99 ? N[i].x99 : N[i].x, Y = i => estado.solo99 ? N[i].y99 : N[i].y;
 
@@ -201,7 +201,7 @@ function pintar() {
   lineas.forEach(l => l.classList.remove('toca', 'camino'));
   svg.classList.toggle('con-sel', estado.sel !== null);
   svg.classList.toggle('con-camino', !!estado.camino);
-  const q = new URLSearchParams(estado.solo99 ? {m: 99} : {});
+  const q = new URLSearchParams(estado.solo99 ? {} : {m: 265});
   if (estado.sel !== null) {
     const s = estado.sel, {d} = anchura(s), x = N[s];
     q.set('a', x.tr);
@@ -263,9 +263,9 @@ function verMapa(solo99) {
 document.querySelector('.vistas').addEventListener('click', e => { const b = e.target.closest('[data-vista]'); if (b) verMapa(b.dataset.vista === '99'); });
 
 addEventListener('resize', aplicar);
-{   // ?m=99, ?a=… y ?b=…
-  const Q = new URLSearchParams(location.search);
-  verMapa(Q.get('m') === '99');
+{   // ?m=…, ?a=… y ?b=…: sin m, el de los 99, salvo que se pida un Nombre de fuera de la tablilla
+  const Q = new URLSearchParams(location.search), pedidos = ['a', 'b'].map(p => buscarTodos(Q.get(p) || '')[0]).filter(i => i !== undefined);
+  verMapa(Q.get('m') === '99' || (Q.get('m') !== '265' && pedidos.every(i => N[i].t)));
   const a = buscar(Q.get('a') || ''), b = buscar(Q.get('b') || '');
   if (a >= 0 && b >= 0 && a !== b) { estado.camino = [a, b]; pintar(); encuadrar([...document.querySelectorAll('.n.paso')].map(g => +g.dataset.i).concat(a, b)); }
   else if (a >= 0) { elegir(a); encuadrar(vecindad(a)); }

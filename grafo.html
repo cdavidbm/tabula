@@ -19,8 +19,8 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 </header>
 <main class="mapa">
   <figure class="lienzo">
-    <div class="vistas" role="group" aria-label="Qué Nombres muestra el mapa"><button type="button" data-vista="265" aria-pressed="true">Los 265 de la lista</button><button type="button" data-vista="99" aria-pressed="false">Los 99 de la tablilla</button></div>
-    <svg id="grafo" role="img" aria-labelledby="grafo-titulo"><title id="grafo-titulo">Los 265 Nombres de la lista y sus relaciones</title>
+    <div class="vistas" role="group" aria-label="Qué Nombres muestra el mapa"><button type="button" data-vista="99" aria-pressed="true">Los 99 de la tablilla</button><button type="button" data-vista="265" aria-pressed="false">Los 265 de la lista</button></div>
+    <svg id="grafo" role="img" aria-labelledby="grafo-titulo"><title id="grafo-titulo">Los 99 Nombres de la tablilla y sus relaciones</title>
       <g id="aristas"></g><g id="nodos"></g></svg>
     <div class="zoom" role="group" aria-label="Acercar y alejar">
       <button type="button" data-zoom="1.5" aria-label="Acercar">+</button>
@@ -30,8 +30,8 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
   </figure>
   <aside class="panel">
     <p class="intro">Cada punto es un Nombre: llenos, los noventa y nueve de la tablilla; huecos, los de la extensión de la
-      lista. Cada línea es una relación que dan las fuentes o el libro. Hay dos mapas: los 265 de la lista y solo los 99 de
-      la tablilla, que se eligen arriba del dibujo. Toca un Nombre para ver con quién se relaciona y a cuántos pasos queda de
+      lista. Cada línea es una relación que dan las fuentes o el libro. Hay dos mapas: los 99 de la tablilla y los 265 de la
+      lista, que se eligen arriba del dibujo. Toca un Nombre para ver con quién se relaciona y a cuántos pasos queda de
       los demás; o busca el camino entre dos.</p>
     <input type="search" class="busca" id="busca" placeholder="Buscar un Nombre" aria-label="Buscar un Nombre" autocomplete="off" spellcheck="false">
     <form class="camino" id="camino">
