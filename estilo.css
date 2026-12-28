@@ -224,6 +224,7 @@ body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 .elem small { color: var(--tinta-2); font-size: .78rem; line-height: 1; font-family: var(--latin); }
 .cruces { display: flex; flex-wrap: wrap; gap: .35rem; margin-top: .3rem; }
 a.cruce { text-decoration: none; color: var(--tinta); }
+.nombres-letra { display: flex; flex-wrap: wrap; gap: .3rem; margin: .2rem 0 .8rem; }   /* los Nombres de una letra */
 .cruce {
   font: inherit; font-size: .9rem; display: inline-flex; align-items: center; gap: .3rem;
   border: 1px solid var(--regla); background: none; border-radius: 999px; padding: .3rem .7rem .35rem .5rem;

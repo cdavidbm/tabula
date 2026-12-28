@@ -212,6 +212,16 @@ const aNombre = tr => nDeTr[tr] ? cruce(nDeTr[tr]) : fDeTr[tr] !== undefined
 const sentido = (x, coran, tablilla) => fichaNombre(x, {enlace: (k, t) => aLectura(lecturaDe[k], t), nombre: aNombre,
   cercanos: (typeof LISTA !== 'undefined' && LISTA.cercanos?.[x.tr]) || [], coran, tablilla,
   lectura: (r, t) => aLectura(['noventa', r], t)});
+// las fichas de las letras («El alfabeto»; docs/2026-12-28-fichas-de-las-letras-diseno.md): sus apartados plegables, el
+// primero abierto, y en «En los Nombres» los que le da Ibn ʿArabī y los que empiezan con ella, la llevan dentro o acaban en ella
+const LISTAS_LETRA = {suyos: 'Los que le da Ibn ʿArabī en el capítulo 2 (Marconi, 2022, anexo 4)', empiezan: 'Empiezan con ella',
+  dentro: 'La llevan dentro', terminan: 'Acaban en ella'};
+const fichaLetra = it => it.secs.map(([t, h], i) => `<details class="ficha-sec"${i ? '' : ' open'}><summary><h3>${t}</h3></summary>` +
+  (t === 'En los Nombres' ? Object.entries(it.listas).filter(([, ts]) => ts.length).map(([k, ts]) =>
+    `<p class="datos">${LISTAS_LETRA[k]}: ${ts.length}${k === 'suyos' ? '' : `, ${ts.filter(t => nDeTr[t]).length} en esta tablilla`}</p>` +
+    `<p class="nombres-letra" data-lista="${k}">${ts.map(aNombre).join(' ')}</p>`).join('') : '') + h + '</details>').join('');
+const refLetra = {};   // la entrada de cada letra en «El alfabeto», para la ficha de una casilla
+(TABULA.lecturas || []).forEach((s, i) => s.items.forEach((it, j) => { if (it.letra) refLetra[it.letra] = `${i}.${j}`; }));
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${porN[n].num ?? n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
@@ -464,7 +474,7 @@ function rellenar(v) {
   } else if (v.lectura) {
     const [s, it] = lectura(v.lectura);
     ficha.innerHTML = `<div class="cab"><h2 class="recto">${it.titulo}</h2></div>` +
-      (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.nota ? `<p>${it.nota}</p>` : '') +
+      (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.secs ? fichaLetra(it) : '') + (it.nota ? `<p>${it.nota}</p>` : '') +
       `<p class="datos">${s.texto}${s.cap ? ` (capítulo ${s.cap})` : ''}</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
       (it.fuera ? `<p class="datos">${it.fuera_t || 'No caben en la tablilla:'}</p>` +
         it.fuera.map(i => filaFuera(i, it.papel?.[`f${i}`])).join('') : '') +
@@ -474,7 +484,8 @@ function rellenar(v) {
     const [r, c] = casilla;
     ficha.innerHTML = `<div class="cab"><h2>Casilla ${coord(casilla)}</h2>` +
       `<span class="grande" lang="ar">${TABULA.tablilla[r][c]}</span></div>` + notaCasilla(casilla) +
-      (LETRAS[TABULA.tablilla[r][c]] ? `<p class="datos">${LETRAS[TABULA.tablilla[r][c]]}</p>` : '') + (ns.length
+      (LETRAS[TABULA.tablilla[r][c]] ? `<p class="datos">${LETRAS[TABULA.tablilla[r][c]]}` +
+        (refLetra[TABULA.tablilla[r][c]] ? ` <button type="button" class="enlace" data-lectura="${refLetra[TABULA.tablilla[r][c]]}">La ficha de la letra</button>` : '') + '</p>' : '') + (ns.length
         ? `<p class="datos">${ns.length === 1 ? 'La escribe un Nombre' : `La comparten ${ns.length} Nombres`}:</p>` +
           ns.map(n => fila(porN[n])).join('')
         : `<p class="datos">${TABULA.vacia}</p>`);

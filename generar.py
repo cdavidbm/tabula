@@ -425,14 +425,14 @@ def aliento_de(G_, ntr_, falta=lambda t: '; no está en la lista'):
             'items': [it_aliento(x, G_, ntr_, falta) for x in ALF.ALIENTO.values()]}
 
 
-def ficha_letra(l):
+def ficha_letra(l, nombres=True):
     x = ALF.ALIENTO.get(l)
-    clase = CLASE_TXT[ALF.CLASE[l]]
+    clase = CLASE_TXT.get(ALF.CLASE.get(l), '')
     nombre = re.sub(r'^(ʿ?)(.)', lambda m: m[1] + m[2].upper(), ALF.NOMBRE[l])
-    return (f'<b>{nombre}</b>, que vale {ALF.VALOR[l]}: '
+    return (f'<b>{nombre}</b>, ' + (f'que vale {ALF.VALOR[l]}: ' if l in ALF.VALOR else 'sin valor en el número: ') +
             f'{MUNDO_TXT[ALF.MUNDO[l]]}' + (f', {clase}' if clase else '') + f', {PUNTOS_TXT[ALF.PUNTOS.get(l, 0)]}. ' +
             (f'En el Aliento del Misericordioso la produce {i_(x["tr"])}, con {x["grado"]}. ' if x else
-             'No está en la serie del Aliento: «no es una letra». ') + letra_fut(l) + nombres_cap2(l))
+             'No está en la serie del Aliento: «no es una letra». ') + letra_fut(l) + (nombres_cap2(l) if nombres else ''))
 
 
 # los Nombres de cada letra en el cap. 2 de las Futūḥāt: los que Marconi da en azul en su anexo 4 (datos/nombres_letras_cap2.json,
@@ -514,12 +514,161 @@ CAP2 = _entrada_cap2()
 assert len(CAP2) == 29, f'capítulo 2, §9: {len(CAP2)} entradas'
 USADAS = set()
 
+# ---- las fichas de las letras (2026-12-28, a petición del usuario: «ampliar las fichas de las letras, con más desarrollo
+# de significado para cada letra, mucho más… los nombres que inician con esa letra, los que tienen esa letra en el interior,
+# los que terminan… sus numeraciones, descomposición, deletreo… cómo cambia o se adapta según tenga o no las vocales»;
+# docs/2026-12-28-fichas-de-las-letras-diseno.md). Los textos, a mano en significados/letras.md («## ر», con «### Lo que
+# es», «### En los Nombres», «### Números», «### Con vocales»; y «## Lo común a las letras»), los comprueba
+# investigacion/letras_fichas/comprobar.py; lo demás se calcula aquí. Una letra sin texto abre con su entrada del cap. 2, §9.
+SECS_LETRA = ['Lo que es', 'En los Nombres', 'Números', 'Con vocales']
+TIT_SECS = {'Lo que es': 'Lo que es', 'En los Nombres': 'En los Nombres', 'Números': 'Números, deletreo y letras simples',
+            'Con vocales': 'Con vocales y sin ellas'}
+COMUN = 'Lo común a las letras'
+
+
+def textos_letras():
+    """letras.md: {letra o COMUN: {apartado: texto}} (COMUN: {'': texto})."""
+    out = {}
+    for k, c in apartados('letras.md').items():
+        pz = re.split(r'^### (.+)$', c, flags=re.M)
+        out[k] = {'': pz[0].strip()} | {t.strip(): x.strip() for t, x in zip(pz[1::2], pz[2::2])}
+    return out
+
+
+TXL = textos_letras()
+_spec = _ilu.spec_from_file_location('comprobar_letras_fichas', os.path.join(AQUI, '..', 'investigacion', 'letras_fichas', 'comprobar.py'))
+_comp_letras = _ilu.module_from_spec(_spec)
+_spec.loader.exec_module(_comp_letras)
+assert _comp_letras.main(), 'arte/significados/letras.md no pasa investigacion/letras_fichas/comprobar.py'
+assert set(TXL) <= set(ALF.ARTICULACION) | {COMUN}, f'letras.md: apartado que no es una letra: {set(TXL) - set(ALF.ARTICULACION) - {COMUN}}'
+for _l, _t in TXL.items():
+    assert _l == COMUN or (set(_t) - {''} <= set(SECS_LETRA) and 'Lo que es' in _t), f'letras.md, {_l}: apartados {list(_t)}'
+
+HAMZAS = {'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ؤ': 'و', 'ئ': 'ي', 'ء': None}
+
+
+def _sin_articulo(ar):
+    w = ar.replace(' ', '')
+    return w[2:] if w.startswith('ال') and w != 'الله' else w
+
+
+def con_hamza():
+    """Los Nombres de la lista con hamza: {tr: (posición, soporte)}; del árabe y, si no la escribe, de la transliteración."""
+    out = {}
+    for t, x in _LJ.items():
+        w = _sin_articulo(x['ar'])
+        i = next((k for k, c in enumerate(w) if c in HAMZAS), None)
+        if i is not None:
+            out[t] = ('empiezan' if i == 0 else 'terminan' if i == len(w) - 1 else 'dentro', HAMZAS[w[i]])
+        elif 'ʾ' in t:   # el árabe de la lista no la marca: su soporte, a mano
+            out[t] = ('terminan' if t.endswith('ʾ') else 'dentro', SOPORTE_SIN_MARCA[t])
+    return out
+
+
+SOPORTE_SIN_MARCA = {'Dāʾim': 'ي', 'Masʾūl': 'و'}   # el Ŷawšan los escribe دايم y مسوول
+
+
+HAMZA_N = con_hamza()
+
+
+def listas_letra(l, en99):
+    """Los Nombres de la lista (los 265) que empiezan con la letra, la llevan dentro o acaban en ella, como los escribe la
+    tablilla (sin el artículo inicial): los 99 por su número de la tradición, luego los demás por el de la lista."""
+    orden = lambda t: (t not in en99, _LJ[t].get('tradicion') or 0, _LJ[t]['num'])
+    out = {'empiezan': [], 'dentro': [], 'terminan': []}
+    for t, x in _LJ.items():
+        if l == 'ء':
+            if t in HAMZA_N:
+                out[HAMZA_N[t][0]].append(t)
+            continue
+        ls = x['letras']
+        if ls[0] == l:
+            out['empiezan'].append(t)
+        if l in ls[1:-1]:
+            out['dentro'].append(t)
+        if ls[-1] == l and len(ls) > 1:
+            out['terminan'].append(t)
+    return {'suyos': list(NL2.get(l, []))} | {k: sorted(v, key=orden) for k, v in out.items()}
+
+
+def _ordinal(n):
+    return f'{n}.ª'
+
+
+def numeros_letra(l):
+    """Lo calculado del apartado de los números: el valor, la frase de la entrada, el lugar en cada orden, el deletreo y su
+    suma, «sus letras» y las letras simples."""
+    ar = lambda x: f'<bdi lang="ar">{x}</bdi>'
+    ps = []
+    ps.append(f'En la tablilla vale {ALF.VALOR[l]}, por el abŷad de los orientales.' if l in ALF.VALOR
+              else 'La tablilla no le da valor: la escribe sobre su soporte.')
+    if l in ALF.NUMERO_CAP2:
+        f, pg = ALF.NUMERO_CAP2[l]
+        ps.append(f'Su entrada en el capítulo 2 dice: «{html(f, False)}» (<i>Fut.</i> {pg}).')
+    lugares = ([f'la {_ordinal(ALF.ORDEN.index(l) + 1)} del abŷad'] if l in ALF.ORDEN else []) + \
+              ([f'la {_ordinal(ALF.ORDEN_ALFABETO.index(l) + 1)} del alfabeto'] if l in ALF.ORDEN_ALFABETO else []) + \
+              [f'la {_ordinal(ALF.ARTICULACION.index(l) + 1)} del capítulo 2 (de la garganta a los labios)'] + \
+              ([f'la {_ordinal(ALF.ORDEN_ALIENTO.index(l) + 1)} del Aliento'] if l in ALF.ORDEN_ALIENTO else [])
+    ps.append(f'Es {y_(lugares)}.' + ('' if l in ALF.ORDEN_ALIENTO else ' No está en la serie del Aliento.'))
+    f, pg = ALF.SUS_LETRAS[l]
+    ps.append(f'Su nombre se escribe {ar(ALF.DELETREO[l])} y suma {ALF.suma_deletreo(l)}' +
+              (' (la hamza sola no suma)' if 'ء' in ALF.DELETREO[l] else '') +
+              f'. Su entrada lo dice así: «{html(f, False)}» (<i>Fut.</i> {pg}).')
+    ps.append(f'Sus letras simples (<i>basāʾiṭ</i>), según su entrada: {" ".join(ar(c) for c in ALF.BASAIT[l])}.')
+    return ''.join(f'<p>{p}</p>' for p in ps)
+
+
+def forma_letra(l, en_trs):
+    """Lo calculado del apartado de las vocales: si se une a la siguiente, si es solar o lunar; la hamza, sus soportes."""
+    ps = [] if l == 'ء' else [('No se une a la letra que la sigue: tras ella, la palabra escrita se corta.' if l in ALF.NO_UNE
+                              else 'Se une a la letra que la sigue.')]
+    if l in ALF.SOLARES:
+        ps.append('Es solar: tras el artículo, la <i>l</i> no suena y ella se dobla.')
+    elif l in ALF.LUNARES and l != 'ا':
+        ps.append('Es lunar: tras el artículo, la <i>l</i> suena.')
+    if l == 'ء':
+        sop = defaultdict(list)
+        for t in en_trs:
+            sop[HAMZA_N[t][1]].append(i_(t))
+        nom = {'ا': 'sobre la alif', 'و': 'sobre la wāw', 'ي': 'sobre la yāʾ', None: 'sola, sin soporte'}
+        ps.append('En los Nombres de la lista va ' + y_([f'{nom[k]} en {y_(v)}' for k, v in sop.items()]) + '.')
+    return ''.join(f'<p>{p}</p>' for p in ps)
+
+
+_CAP002 = os.path.expanduser("~/Biblioteca_Mc/[ISLAM] Futuhat al-Makkiyya (Ibn 'Arabi) - Sorpresa/markdown/cap_002.md")
+if os.path.exists(_CAP002):   # las frases de las entradas, tal cual en la traducción (no está en los dos equipos)
+    _c2 = re.sub(r'\[\^\d+\]|\[I \d+\] ?', '', open(_CAP002, encoding='utf-8').read())
+    for _l, (_f, _) in list(ALF.SUS_LETRAS.items()) + list(ALF.NUMERO_CAP2.items()):
+        assert _f in _c2, f'cap_002.md no dice: «{_f}»'
+
+
+def completar_alfabeto(lecturas, en99):
+    """Las fichas de «El alfabeto»: apartados, listas y la letra de cada entrada; al final, la hamza y lo común."""
+    i_alf, s = next((i, s) for i, s in enumerate(lecturas) if s['titulo'] == 'El alfabeto')
+    comun_ref = f'{i_alf}.{len(s["items"]) + 1}'
+    a_comun = f'<button type="button" class="enlace" data-lectura="{comun_ref}">{COMUN}</button>'
+    hamza = item(f'{ALF.NOMBRE["ء"]} · <bdi lang="ar">ء</bdi>', [], 'sin casilla propia: la tablilla la escribe sobre su soporte')
+    s['items'].append(hamza)
+    for it in s['items']:
+        l = it['letra'] = re.search(r'lang="ar">(.)<', it['titulo'])[1]
+        t = TXL.get(l, {})
+        it['listas'] = listas_letra(l, en99)
+        it['largo'] = f'<p class="datos">{ficha_letra(l, nombres=False)}</p>'
+        it['secs'] = [
+            [TIT_SECS['Lo que es'], html(t['Lo que es']) if 'Lo que es' in t else CAP2[l]],
+            [TIT_SECS['En los Nombres'], html(t.get('En los Nombres', ''))],
+            [TIT_SECS['Números'], numeros_letra(l) + html(t.get('Números', ''))],
+            [TIT_SECS['Con vocales'], forma_letra(l, [t for k in ('empiezan', 'dentro', 'terminan') for t in it['listas'][k]]) + html(t.get('Con vocales', '')) +
+             (f'<p>Lo que vale para todas las letras, en {a_comun}.</p>' if COMUN in TXL else '')]]
+    if COMUN in TXL:
+        s['items'].append(item(COMUN, [], 'las vocales, los números y los Nombres de cada letra') | {'largo': html(TXL[COMUN][''])})
+        assert f'{i_alf}.{len(s["items"]) - 1}' == comun_ref
+
 
 def explicar(lecturas, prefijo=''):
     for s in lecturas:
         for it in s['items']:
-            if s['titulo'] == 'El alfabeto':
-                it['largo'] = CAP2[re.search(r'lang="ar">(.)<', it['titulo'])[1]]
+            if s['titulo'] == 'El alfabeto':   # su ficha la arma completar_alfabeto
                 continue
             k = f"{s['titulo']} · {sin_marcas(it['titulo'])}"
             # en la de los 99, los encuentros, los parientes y los ecos son otros: siempre con su prefijo
@@ -1452,6 +1601,7 @@ GRUPO99 = {'El alfabeto': ('letras', 0), 'Los mundos y las clases': ('letras', 2
 assert set(GRUPO99) == {s['titulo'] for s in TABLILLAS['noventa']['lecturas']}, 'GRUPO99 no cubre las lecturas de los 99'
 for s in TABLILLAS['noventa']['lecturas']:
     s['grupo'], s['sec'] = GRUPO99[s['titulo']]
+completar_alfabeto(TABLILLAS['noventa']['lecturas'], {x['tr'] for x in TABLILLAS['noventa']['nombres']})
 explicar(TABLILLAS['noventa']['lecturas'], 'Los 99 · ')
 # las aleyas que cita el texto de cada pareja del Corán son de las suyas
 for it in next(s for s in TABLILLAS['noventa']['lecturas'] if s['titulo'] == 'Las parejas del Corán')['items']:

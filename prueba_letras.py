@@ -1,0 +1,116 @@
+# Prueba de las fichas de las letras (lectura «El alfabeto» de la tablilla de los 99; docs/2026-12-28-fichas-de-las-letras-
+# diseno.md) en Chrome sin cabeza: cuatro apartados plegables, el primero abierto; en «En los Nombres», las listas de los que
+# empiezan con la letra, la llevan dentro o acaban en ella, las mismas que se calculan aquí desde build/lista.json (al-Wadūd
+# una sola vez en «dentro» de la wāw; Mālik al-Mulk empieza con la mīm y lleva la alif dentro); un Nombre de fuera tocado
+# abre su ficha y la flecha vuelve a la letra; la hamza no apaga la tablilla; la ficha de una casilla enlaza con la de su
+# letra; ningún error.
+#   python3 arte/prueba_letras.py
+import json, os, re, subprocess, sys, tempfile, time
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'scripts'))
+from prueba_datos import libre, AQUI
+import alfabeto as A
+
+
+def esperado(l):
+    """Las listas de una letra, calculadas aparte desde build/lista.json."""
+    N = json.load(open(os.path.join(AQUI, '..', 'build', 'lista.json'), encoding='utf-8'))['nombres']
+    return {'empiezan': sorted(x['tr'] for x in N if x['letras'][0] == l),
+            'dentro': sorted(x['tr'] for x in N if l in x['letras'][1:-1]),
+            'terminan': sorted(x['tr'] for x in N if len(x['letras']) > 1 and x['letras'][-1] == l)}
+
+
+def lecturas():
+    s = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
+    i = s.index('const TABLILLAS = ') + len('const TABLILLAS = ')
+    return json.loads(s[i:s.index(';\n', i)])['noventa']['lecturas']
+
+
+SONDA = """<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0">
+<iframe id="f" src="tablilla.html" width="1400" height="900" style="border:0"></iframe><pre id="o"></pre>
+<script>
+const f = document.getElementById('f'), espera = ms => new Promise(r => setTimeout(r, ms)), R = {};
+f.addEventListener('load', async () => {
+  const W = f.contentWindow, D = W.document, errores = [];
+  W.addEventListener('error', e => errores.push(e.message));
+  const abrir = async ref => { const b = D.createElement('button'); b.dataset.lectura = ref; D.body.append(b); b.click(); b.remove(); await espera(150); };
+  const listas = () => Object.fromEntries([...D.querySelectorAll('#ficha [data-lista]')].map(p =>
+    [p.dataset.lista, [...p.querySelectorAll('button')].map(b => b.querySelector('i')?.textContent || '')]));
+  try {
+    await espera(500);
+    for (const [l, ref] of Object.entries(REFS)) {
+      await abrir(ref);
+      const secs = [...D.querySelectorAll('#ficha details.ficha-sec')];
+      R[l] = {secs: secs.length, abierto: secs[0]?.open === true && secs.slice(1).every(d => !d.open), listas: listas(),
+              svg_enfoque_vacio: D.querySelector('svg').classList.contains('enfoque') && !D.querySelector('svg .lit')};
+    }
+    // un Nombre de fuera, desde la ficha de la rāʾ, y la flecha de vuelta
+    await abrir(REFS['ر']);
+    const titulo = () => D.querySelector('#ficha h2')?.textContent;
+    const letra = titulo(), fb = D.querySelector('#ficha [data-lista] button[data-fuera]');
+    fb.click(); await espera(150);
+    const nombre = titulo();
+    D.querySelector('.atras').click(); await espera(150);
+    R.vuelta = {letra, nombre, de_nuevo: titulo(), fuera: fb.querySelector('i').textContent};
+    // la ficha de una casilla, con su enlace a la letra
+    D.querySelector('.casillas rect').dispatchEvent(new W.MouseEvent('click', {bubbles: true})); await espera(150);
+    R.casilla = !!D.querySelector('#ficha button[data-lectura]');
+    R.errores = errores;
+  } catch (e) { R.excepcion = String(e); }
+  document.getElementById('o').textContent = 'RESULTADO ' + JSON.stringify(R);
+});
+</script></body></html>"""
+
+
+def main():
+    L = lecturas()
+    i_alf = next(i for i, s in enumerate(L) if s['titulo'] == 'El alfabeto')
+    items = L[i_alf]['items']
+    pos = {it.get('letra'): j for j, it in enumerate(items)}
+    refs = {l: f'{i_alf}.{pos[l]}' for l in 'روما' if l in pos} | {'ء': f'{i_alf}.{pos.get("ء", -1)}'}
+    puerto = libre()
+    sonda = os.path.join(AQUI, '_sonda_letras.html')
+    open(sonda, 'w', encoding='utf-8').write(SONDA.replace('REFS', json.dumps(refs)))
+    srv = subprocess.Popen([sys.executable, '-m', 'http.server', str(puerto), '--bind', '127.0.0.1'], cwd=AQUI,
+                           stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+    try:
+        time.sleep(1)
+        with tempfile.TemporaryDirectory() as perfil:
+            r = subprocess.run(['google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox', f'--user-data-dir={perfil}',
+                                '--window-size=1400,1000', '--virtual-time-budget=15000', '--dump-dom',
+                                f'http://127.0.0.1:{puerto}/_sonda_letras.html'], capture_output=True, text=True, timeout=120)
+    finally:
+        srv.terminate()
+        os.remove(sonda)
+    m = re.search(r'RESULTADO (\{.*?\})</pre>', r.stdout.replace('&quot;', '"').replace('&amp;', '&'), re.S)
+    R = json.loads(m[1]) if m else {}
+    mal = []
+    if not R or 'excepcion' in R:
+        mal.append(f'la sonda no acabó: {R.get("excepcion", "sin resultado")}')
+    else:
+        for l in 'روم':
+            x = R[l]
+            if x['secs'] != 4 or not x['abierto']:
+                mal.append(f'{l}: {x["secs"]} apartados, el primero abierto: {x["abierto"]}')
+            for k, v in esperado(l).items():
+                if sorted(x['listas'].get(k, [])) != v:
+                    mal.append(f'{l}, {k}: {len(x["listas"].get(k, []))} botones; se esperan {len(v)}')
+        if R['و']['listas'].get('dentro', []).count('al-Wadūd') != 1:
+            mal.append('al-Wadūd no sale una vez en «dentro» de la wāw')
+        if 'Mālik al-Mulk' not in R['م']['listas'].get('empiezan', []) or 'Mālik al-Mulk' not in R['ا']['listas'].get('dentro', []):
+            mal.append('Mālik al-Mulk: no empieza con la mīm o no lleva la alif dentro')
+        if R['ء']['svg_enfoque_vacio'] or R['ء']['secs'] != 4:
+            mal.append(f'la hamza: {R["ء"]}')
+        v = R['vuelta']
+        if not (v['nombre'] == v['fuera'] and v['de_nuevo'] == v['letra'] != v['nombre']):
+            mal.append(f'el Nombre de fuera y la vuelta: {v}')
+        if not R['casilla']:
+            mal.append('la ficha de una casilla no enlaza con su letra')
+        if R['errores']:
+            mal.append(f'errores: {R["errores"]}')
+    print('\n'.join(mal) if mal else 'todo bien')
+    return not mal
+
+
+if __name__ == '__main__':
+    sys.exit(0 if main() else 1)
