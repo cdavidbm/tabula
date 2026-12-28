@@ -78,73 +78,86 @@ ENC = {t for t, _, e in TIPOS if e}
 PESO = {'coran': 1.4, 'contrario': 1.2, 'fuentes': 1.2, 'madres': .9, 'presencia': 1.0, 'raiz': .9, 'sentido': .8}
 aristas = [(i, j, max(PESO[k] for k in ts if k in ENC)) for (i, j), ts in ar.items() if set(ts) & ENC]
 n = len(nodos)
-grado = np.zeros(n)
-for i, j, _ in aristas:
-    grado[i] += 1; grado[j] += 1
-rng = np.random.default_rng(19)
-con = grado > 0
-vec0 = defaultdict(set)
-for i, j, _ in aristas:
-    vec0[i].add(j); vec0[j].add(i)
-comps, vistos0 = [], set()                                    # los grupos que se alcanzan entre sí
-for s0 in np.flatnonzero(con):
-    if s0 in vistos0:
-        continue
-    comp, cola0 = [s0], deque([s0]); vistos0.add(s0)
-    while cola0:
-        for v in vec0[cola0.popleft()] - vistos0:
-            vistos0.add(v); comp.append(v); cola0.append(v)
-    comps.append(sorted(comp))
-comps.sort(key=lambda c: (-len(c), c))
-C = np.array(comps[0])                                        # el grupo mayor: Fruchterman y Reingold
-pc = rng.uniform(-1, 1, (len(C), 2))
-loc = {g: k for k, g in enumerate(C)}
-dentro = [(i, j, w) for i, j, w in aristas if i in loc]
-I = np.array([loc[i] for i, _, _ in dentro]); J = np.array([loc[j] for _, j, _ in dentro]); W = np.array([w for *_, w in dentro])
-k = np.sqrt(4 / len(C))                                       # la distancia ideal en un cuadrado de lado 2
-t = .2
-for paso in range(500):
-    d = pc[:, None, :] - pc[None, :, :]
-    r = np.sqrt((d ** 2).sum(-1)) + 1e-4
-    f = (d * (k * k / r ** 2)[..., None]).sum(1)              # repulsión
-    dij = pc[J] - pc[I]
-    rij = np.sqrt((dij ** 2).sum(-1))[:, None] + 1e-4
-    tir = dij * rij / k * W[:, None]                          # atracción de las aristas
-    np.add.at(f, I, tir); np.add.at(f, J, -tir)
-    f -= pc * .25 * k                                         # un poco de gravedad, para que no se alejen los grupos sueltos
-    largo = np.sqrt((f ** 2).sum(-1))[:, None] + 1e-9
-    pc += f / largo * np.minimum(largo, t)
-    t = max(t * .99, .002)
-pos = np.zeros((n, 2))
-pos[C] = pc - pc.mean(0)
-# los grupos pequeños, en un anillo justo por fuera (cada uno, sus Nombres en un corro); los sueltos, en otro más afuera
-R1 = np.percentile(np.sqrt((pos[C] ** 2).sum(-1)), 98) * 1.15
-peq = comps[1:]
-tot = sum(len(c) + 1 for c in peq)
-acum = 0
-for c in peq:
-    a = 2 * np.pi * (acum + len(c) / 2) / tot - np.pi / 2
-    acum += len(c) + 1
-    for q, i in enumerate(c):
-        b = 2 * np.pi * q / len(c)
-        pos[i] = (R1 * np.cos(a) + .35 * k * np.cos(b), R1 * np.sin(a) + .35 * k * np.sin(b))
-sueltos = [i for i in range(n) if not con[i]]
-R2 = R1 * 1.15
-for q, i in enumerate(sueltos):
-    a = 2 * np.pi * q / max(len(sueltos), 1) - np.pi / 2
-    pos[i] = (R2 * np.cos(a), R2 * np.sin(a))
-pos = (pos - pos.min(0)) / (pos.max(0) - pos.min(0)).max() * 1000
+
+
+def disponer(miembros, aristas):
+    """La disposición de esos Nombres con las aristas entre ellos: el grupo mayor por Fruchterman y Reingold (semilla 19), los
+    grupos pequeños en un anillo justo por fuera (cada uno en un corro) y los sueltos en otro más afuera; de 0 a 1000.
+    Da las posiciones por índice y cuántos quedan sueltos."""
+    M = sorted(miembros)
+    en = set(M)
+    aristas = [(i, j, w) for i, j, w in aristas if i in en and j in en]
+    rng = np.random.default_rng(19)
+    vec0 = defaultdict(set)
+    for i, j, _ in aristas:
+        vec0[i].add(j); vec0[j].add(i)
+    comps, vistos0 = [], set()                                # los grupos que se alcanzan entre sí
+    for s0 in M:
+        if s0 in vistos0 or not vec0[s0]:
+            continue
+        comp, cola0 = [s0], deque([s0]); vistos0.add(s0)
+        while cola0:
+            for v in vec0[cola0.popleft()] - vistos0:
+                vistos0.add(v); comp.append(v); cola0.append(v)
+        comps.append(sorted(comp))
+    comps.sort(key=lambda c: (-len(c), c))
+    C = np.array(comps[0])                                    # el grupo mayor
+    pc = rng.uniform(-1, 1, (len(C), 2))
+    loc = {g: k for k, g in enumerate(C)}
+    dentro = [(i, j, w) for i, j, w in aristas if i in loc]
+    I = np.array([loc[i] for i, _, _ in dentro]); J = np.array([loc[j] for _, j, _ in dentro]); W = np.array([w for *_, w in dentro])
+    k = np.sqrt(4 / len(C))                                   # la distancia ideal en un cuadrado de lado 2
+    t = .2
+    for paso in range(500):
+        d = pc[:, None, :] - pc[None, :, :]
+        r = np.sqrt((d ** 2).sum(-1)) + 1e-4
+        f = (d * (k * k / r ** 2)[..., None]).sum(1)          # repulsión
+        dij = pc[J] - pc[I]
+        rij = np.sqrt((dij ** 2).sum(-1))[:, None] + 1e-4
+        tir = dij * rij / k * W[:, None]                      # atracción de las aristas
+        np.add.at(f, I, tir); np.add.at(f, J, -tir)
+        f -= pc * .25 * k                                     # un poco de gravedad, para que no se alejen los grupos sueltos
+        largo = np.sqrt((f ** 2).sum(-1))[:, None] + 1e-9
+        pc += f / largo * np.minimum(largo, t)
+        t = max(t * .99, .002)
+    pos = {}
+    centro = pc.mean(0)
+    for g, p in zip(C, pc):
+        pos[int(g)] = p - centro
+    R1 = np.percentile(np.sqrt(((pc - centro) ** 2).sum(-1)), 98) * 1.15
+    peq = comps[1:]
+    tot = sum(len(c) + 1 for c in peq)
+    acum = 0
+    for c in peq:
+        a = 2 * np.pi * (acum + len(c) / 2) / tot - np.pi / 2
+        acum += len(c) + 1
+        for q, i in enumerate(c):
+            b = 2 * np.pi * q / len(c)
+            pos[i] = np.array((R1 * np.cos(a) + .35 * k * np.cos(b), R1 * np.sin(a) + .35 * k * np.sin(b)))
+    sueltos = [i for i in M if not vec0[i]]
+    R2 = R1 * 1.15
+    for q, i in enumerate(sueltos):
+        a = 2 * np.pi * q / max(len(sueltos), 1) - np.pi / 2
+        pos[i] = np.array((R2 * np.cos(a), R2 * np.sin(a)))
+    P = np.array([pos[i] for i in M])
+    P = (P - P.min(0)) / (P.max(0) - P.min(0)).max() * 1000
+    return {i: P[q] for q, i in enumerate(M)}, len(sueltos)
+
+
+en99 = {x['tr']: x for x in T['nombres']}
+pos, nsueltos = disponer(range(n), aristas)                   # los 265
+pos99, nsueltos99 = disponer([i for i, t in enumerate(nodos) if t in en99], aristas)   # solo los 99 de la tablilla
 
 # los datos de cada Nombre: árabe con vocales, glosa, si está en la tablilla y cómo se abre su ficha
-en99 = {x['tr']: x for x in T['nombres']}
 num = {x['tr']: x for x in LI}
 N = [{'tr': t, 'ar': VOC.get(t) or num[t]['ar'], 'glosa': num[t]['glosa'], 'num': num[t]['num'],
       **({'t': num[t]['tradicion'], 'f': f"n={en99[t]['n']}"} if t in en99 else {'f': f'f={fuera[t][0]}'}),
-      'x': round(float(pos[i, 0]), 1), 'y': round(float(pos[i, 1]), 1)} for i, t in enumerate(nodos)]
+      'x': round(float(pos[i][0]), 1), 'y': round(float(pos[i][1]), 1),
+      **({'x99': round(float(pos99[i][0]), 1), 'y99': round(float(pos99[i][1]), 1)} if i in pos99 else {})} for i, t in enumerate(nodos)]
 E = [[i, j, [[k, ts[k]] for k in ORDEN if k in ts]] for (i, j), ts in sorted(ar.items())]
 
 # comprobaciones: los 99 están todos, las parejas del Corán y los contrarios son aristas, y casi todos se alcanzan
-assert len(N) == 265 and sum('t' in x for x in N) == 99
+assert len(N) == 265 and sum('t' in x for x in N) == 99 == sum('x99' in x for x in N)
 assert all(any(k == 'coran' for k, _ in e[2]) for e in E if (nodos[e[0]], nodos[e[1]]) in {('al-Gafūr', 'al-Raḥīm'), ('al-Raḥīm', 'al-Gafūr')})
 vec = defaultdict(set)
 for i, j, _ in aristas:
@@ -159,4 +172,5 @@ with open(os.path.join(AQUI, 'grafo_datos.js'), 'w', encoding='utf-8') as f:
     f.write('const GRAFO = ' + json.dumps({'tipos': [[t, e, s, cuenta[t]] for t, e, s in TIPOS], 'nodos': N, 'aristas': E},
                                          ensure_ascii=False, separators=(',', ':')) + ';\n')
 print(f"{len(N)} Nombres, {len(E)} aristas ({', '.join(f'{k} {v}' for k, v in cuenta.items())}); "
-      f"con las encendidas, {int(con.sum())} tienen relación, {len(sueltos)} sueltos, {len(vistos)} unidos a al-Raḥmān")
+      f"con las encendidas, {n - nsueltos} tienen relación, {nsueltos} sueltos, {len(vistos)} unidos a al-Raḥmān; "
+      f"entre los 99, {99 - nsueltos99} con relación y {nsueltos99} sueltos")

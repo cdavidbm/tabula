@@ -78,3 +78,10 @@
 .sugerencias button { display: block; width: 100%; text-align: left; font: inherit; font-style: italic; color: var(--tinta); background: none; border: 0; padding: .3rem .8rem; cursor: pointer; }
 .sugerencias button small { font-style: normal; color: var(--tinta-2); }
 .sugerencias button:hover, .sugerencias button:focus-visible { background: var(--realce); outline: none; }
+
+/* los dos mapas: los 265 de la lista y solo los 99 de la tablilla; el botón, como las capas de la tablilla */
+.vistas { position: absolute; top: .5rem; left: .5rem; display: flex; flex-wrap: wrap; gap: .4rem; z-index: 1; }
+.vistas button { font: inherit; font-size: .85rem; border: 1px solid var(--regla); border-radius: 999px; padding: .2rem .7rem .25rem;
+  background: var(--hoja); color: var(--tinta-2); cursor: pointer; }
+.vistas button[aria-pressed=true] { background: var(--tinta); border-color: var(--tinta); color: var(--hoja); }
+.n.oculto { display: none; }

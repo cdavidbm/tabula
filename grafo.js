@@ -1,13 +1,16 @@
 // El mapa de los Nombres (grafo.html): dibuja GRAFO (grafo_datos.js, de grafo.py) y deja elegir un Nombre (sus relaciones
 // y a cuántos pasos quedan los demás) o buscar el camino más corto entre dos, con las relaciones que estén encendidas.
-// La disposición viene calculada; aquí solo se acerca, se aleja y se arrastra. ?a=Nombre (y &b=Nombre) abre uno o un camino.
+// Dos mapas: los 265 de la lista y solo los 99 de la tablilla (?m=99), cada uno con su disposición, que viene calculada; aquí
+// solo se acerca, se aleja y se arrastra. ?a=Nombre (y &b=Nombre) abre uno o un camino.
 'use strict';
 const NS = 'http://www.w3.org/2000/svg', $ = id => document.getElementById(id);
 const svg = $('grafo'), gA = $('aristas'), gN = $('nodos'), ficha = $('ficha');
 const N = GRAFO.nodos, A = GRAFO.aristas, n = N.length;
 const ETIQUETA = Object.fromEntries(GRAFO.tipos.map(([k, et]) => [k, et]));
 const activos = new Set(GRAFO.tipos.filter(t => t[2]).map(t => t[0]));
-const estado = {sel: null, camino: null};
+const estado = {sel: null, camino: null, solo99: false};
+const dentro = i => !estado.solo99 || !!N[i].t;   // el Nombre está en el mapa que se ve
+const X = i => estado.solo99 ? N[i].x99 : N[i].x, Y = i => estado.solo99 ? N[i].y99 : N[i].y;
 
 // el tema, como en la tablilla
 const botonTema = $('tema');
@@ -29,19 +32,26 @@ function el(tag, attrs, padre) {
   padre.append(e);
   return e;
 }
-const lineas = A.map(([i, j]) => el('line', {x1: N[i].x, y1: N[i].y, x2: N[j].x, y2: N[j].y}, gA));
+const lineas = A.map(() => el('line', {}, gA));
 const grupos = N.map((x, i) => {
-  const g = el('g', {class: 'n' + (x.t ? ' n99' : ''), 'data-i': i, transform: `translate(${x.x} ${x.y})`}, gN);
+  const g = el('g', {class: 'n' + (x.t ? ' n99' : ''), 'data-i': i}, gN);
   el('title', {}, g).textContent = `${x.tr}, ${x.glosa}`;
   el('circle', {class: 'toque'}, g); el('circle', {class: 'punto'}, g);
   el('text', {x: 7, y: 4}, g).textContent = x.tr;
   return g;
 });
 
-// las aristas: el color, del primer tipo encendido que tienen; sin ninguno, no se ven
-const tipoDe = e => A[e][2].find(([k]) => activos.has(k));
+function colocar() {   // los Nombres y las aristas del mapa que se ve, en su sitio
+  grupos.forEach((g, i) => { g.classList.toggle('oculto', !dentro(i)); if (dentro(i)) g.setAttribute('transform', `translate(${X(i)} ${Y(i)})`); });
+  A.forEach(([i, j], e) => { if (dentro(i) && dentro(j)) for (const [a, v] of [['x1', X(i)], ['y1', Y(i)], ['x2', X(j)], ['y2', Y(j)]]) lineas[e].setAttribute(a, v); });
+}
+
+// las aristas: el color, del primer tipo encendido que tienen; sin ninguno, o con un Nombre fuera del mapa, no se ven
+const tipoDe = e => dentro(A[e][0]) && dentro(A[e][1]) ? A[e][2].find(([k]) => activos.has(k)) : undefined;
 function pintarAristas() {
   lineas.forEach((l, e) => { const t = tipoDe(e); l.setAttribute('class', t ? 'ar-' + t[0] : 'apagada'); });
+  for (const lab of $('tipos').querySelectorAll('label'))   // cuántas de cada tipo hay en este mapa
+    lab.querySelector('small').textContent = A.filter(([i, j, ts]) => dentro(i) && dentro(j) && ts.some(([k]) => k === lab.firstChild.dataset.tipo)).length;
 }
 function vecinos() {
   const V = N.map(() => []);
@@ -84,7 +94,7 @@ function acercar(f, cx = vb.x + vb.w / 2, cy = vb.y + vb.h / 2) {
   aplicar();
 }
 function encuadrar(is) {   // que se vean todos esos Nombres, con margen
-  const xs = is.map(i => N[i].x), ys = is.map(i => N[i].y), r = svg.clientWidth / svg.clientHeight || 1;
+  const xs = is.map(X), ys = is.map(Y), r = svg.clientWidth / svg.clientHeight || 1;
   const cx = (Math.min(...xs) + Math.max(...xs)) / 2, cy = (Math.min(...ys) + Math.max(...ys)) / 2;
   let w = Math.max(Math.max(...xs) - Math.min(...xs) + 160, 300), h = Math.max(Math.max(...ys) - Math.min(...ys) + 160, 300);
   if (w / h < r) w = h * r; else h = w / r;
@@ -135,7 +145,7 @@ svg.addEventListener('pointercancel', soltar);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') soltarTodo(); });
 
 // buscar un Nombre sin exigir la ortografía exacta (buscar.js), con su lista de sugerencias bajo cada casilla
-const buscarN = Buscar.preparar(N), buscar = v => buscarN(v)[0] ?? -1;
+const buscarTodos = Buscar.preparar(N), buscarN = v => buscarTodos(v).filter(dentro), buscar = v => buscarN(v)[0] ?? -1;
 function sugerir(input, alElegir) {
   const ul = document.createElement('ul');
   ul.className = 'sugerencias'; ul.hidden = true;
@@ -166,15 +176,15 @@ sugerir($('hasta'), () => {});
 $('camino').addEventListener('submit', e => {
   e.preventDefault();
   const a = buscar($('desde').value), b = buscar($('hasta').value);
-  if (a < 0 || b < 0 || a === b) { ficha.innerHTML = '<p>Escribe dos Nombres distintos de la lista.</p>'; return; }
+  if (a < 0 || b < 0 || a === b) { ficha.innerHTML = `<p>Escribe dos Nombres distintos ${estado.solo99 ? 'de los 99 de la tablilla' : 'de la lista'}.</p>`; return; }
   estado.sel = null; estado.camino = [a, b];
   pintar();
   encuadrar([...document.querySelectorAll('.n.paso')].map(g => +g.dataset.i).concat(a, b));
 });
 
 // las relaciones, encendidas o apagadas
-$('tipos').insertAdjacentHTML('beforeend', GRAFO.tipos.map(([k, et, enc, c]) =>
-  `<label><input type="checkbox" data-tipo="${k}"${enc ? ' checked' : ''}><span class="muestra ar-${k}"></span>${et}<small>${c}</small></label>`).join(''));
+$('tipos').insertAdjacentHTML('beforeend', GRAFO.tipos.map(([k, et, enc]) =>
+  `<label><input type="checkbox" data-tipo="${k}"${enc ? ' checked' : ''}><span class="muestra ar-${k}"></span>${et}<small></small></label>`).join(''));
 $('tipos').addEventListener('change', e => {
   const k = e.target.dataset.tipo;
   e.target.checked ? activos.add(k) : activos.delete(k);
@@ -191,7 +201,7 @@ function pintar() {
   lineas.forEach(l => l.classList.remove('toca', 'camino'));
   svg.classList.toggle('con-sel', estado.sel !== null);
   svg.classList.toggle('con-camino', !!estado.camino);
-  const q = new URLSearchParams();
+  const q = new URLSearchParams(estado.solo99 ? {m: 99} : {});
   if (estado.sel !== null) {
     const s = estado.sel, {d} = anchura(s), x = N[s];
     q.set('a', x.tr);
@@ -202,7 +212,7 @@ function pintar() {
       if (tipoDe(e)) lineas[e].classList.add('toca');
       for (const [k, nota] of ts) if (activos.has(k)) ((porTipo[k] ||= {})[nota] ||= []).push(i === s ? j : i);
     });
-    const cuenta = c => d.filter(c).length;
+    const cuenta = c => d.filter((v, i) => dentro(i) && c(v)).length;
     ficha.innerHTML = `<h2>${x.tr}</h2><p class="ar" lang="ar" dir="rtl">${x.ar}</p>` +
       `<p>${x.glosa}. ${x.t ? `N.º ${x.t} de la tradición: está en la tablilla.` : `De la extensión de la lista (n.º ${x.num} de 265).`}</p>` +
       `<p><a href="tablilla.html?${x.f}">Abrir su ficha</a> · <button type="button" class="nom" data-desde="${s}">Buscar un camino desde aquí</button></p>` +
@@ -237,11 +247,26 @@ ficha.addEventListener('click', e => {
   elegir(+b.dataset.i); encuadrar(vecindad(+b.dataset.i));
 });
 
-pintarAristas();
-ajustar();
+// los dos mapas: al cambiar, lo elegido sigue si está en el nuevo
+function verMapa(solo99) {
+  estado.solo99 = solo99;
+  for (const b of document.querySelectorAll('[data-vista]')) b.setAttribute('aria-pressed', (b.dataset.vista === '99') === solo99);
+  svg.classList.toggle('v99', solo99);
+  $('grafo-titulo').textContent = solo99 ? 'Los 99 Nombres de la tablilla y sus relaciones' : 'Los 265 Nombres de la lista y sus relaciones';
+  colocar(); pintarAristas();
+  if (estado.sel !== null && !dentro(estado.sel)) estado.sel = null;
+  if (estado.camino && !estado.camino.every(dentro)) estado.camino = null;
+  ajustar(); pintar();
+  if (estado.sel !== null) encuadrar(vecindad(estado.sel));
+  else if (estado.camino) encuadrar([...document.querySelectorAll('.n.paso')].map(g => +g.dataset.i));
+}
+document.querySelector('.vistas').addEventListener('click', e => { const b = e.target.closest('[data-vista]'); if (b) verMapa(b.dataset.vista === '99'); });
+
 addEventListener('resize', aplicar);
-{   // ?a=… y ?b=…
-  const Q = new URLSearchParams(location.search), a = buscar(Q.get('a') || ''), b = buscar(Q.get('b') || '');
+{   // ?m=99, ?a=… y ?b=…
+  const Q = new URLSearchParams(location.search);
+  verMapa(Q.get('m') === '99');
+  const a = buscar(Q.get('a') || ''), b = buscar(Q.get('b') || '');
   if (a >= 0 && b >= 0 && a !== b) { estado.camino = [a, b]; pintar(); encuadrar([...document.querySelectorAll('.n.paso')].map(g => +g.dataset.i).concat(a, b)); }
   else if (a >= 0) { elegir(a); encuadrar(vecindad(a)); }
 }
