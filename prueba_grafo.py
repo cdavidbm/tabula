@@ -46,7 +46,7 @@ def main():
     finally:
         srv.terminate()
     tablilla = open(os.path.join(AQUI, 'tablilla.html'), encoding='utf-8').read()
-    if not re.search(r'<nav class="capas"[^>]*>.*<a href="grafo.html">El mapa</a>.*</nav>', tablilla):
+    if not re.search(r'<nav class="capas"[^>]*>.*<a href="grafo.html">Mapa</a>.*</nav>', tablilla, re.S):
         fallos.append('la tablilla no lleva el botón del mapa junto a sus capas'); print('MAL  botón en la tablilla')
     print('todo bien' if not fallos else 'falla')
     sys.exit(1 if fallos else 0)

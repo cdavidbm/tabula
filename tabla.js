@@ -363,11 +363,11 @@ document.getElementById('modos').addEventListener('click', e => {
 });
 
 document.querySelector('h1').textContent = TABULA.titulo;
-document.getElementById('pie').textContent = TABULA.pie;
+document.getElementById('pie').innerHTML = TABULA.pie;   // lleva cursivas
 document.title = `Tabula Nominum · ${TABULA.titulo[0].toLowerCase()}${TABULA.titulo.slice(1)}`;
 document.getElementById('tabla-titulo').textContent = `${TABULA.titulo}, con el camino de cada Nombre`;
 document.querySelector('[data-modo=lecturas]').hidden = !TABULA.lecturas;
-// las dos capas de la tablilla, junto a «Caminos»: los Nombres y las raíces del Corán
+// las dos capas de la tablilla: «Nombres» y «Raíces» (las del Corán)
 document.querySelector(`.capas a[href="${CAPA_RAICES ? '?t=raices99' : '?'}"]`).setAttribute('aria-current', 'page');
 // la capa de las raíces: sus títulos, y sus datos (raices.js, 730 kB) y su código, solo cuando se piden
 if (CAPA_RAICES) {

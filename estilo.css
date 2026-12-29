@@ -147,7 +147,6 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 
 /* ---- el índice */
 .indice { display: flex; flex-direction: column; gap: .7rem; padding: .9rem .7rem 0; }
-.ayuda-tactil { display: none; margin: 0; color: var(--tinta-2); font-style: italic; font-size: .92rem; text-align: center; }
 
 .modos {
   display: grid; grid-template-columns: repeat(3, 1fr);
@@ -285,10 +284,6 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 
 .pie { max-width: 62rem; margin: 1.5rem auto 2.5rem; padding: 0 1.2rem; color: var(--tinta-2); font-size: .92rem; text-align: center; }
 
-/* sin cursor (pantallas táctiles): se toca para fijar y se toca otra vez para soltar */
-@media (hover: none) and (pointer: coarse) {
-  .ayuda-tactil { display: block; }
-}
 /* con cursor: lo que está debajo se resalta */
 @media (hover: hover) {
   .casillas rect:hover { fill: color-mix(in srgb, var(--rojo) 7%, transparent); stroke: var(--rojo); stroke-width: 1; }

@@ -5,7 +5,7 @@
 # Y la línea «En los Awrād» de la ficha abre su oración en la lectura «La semana». Todo eso, en la de los 99, la única desde el
 # 2026-12-22 (la de 19 × 19 salió del proyecto).
 # La raíz del sitio (index.html) lleva al libro, y una dirección vieja de la tablilla (index.html?n=…), a tablilla.html;
-# tablilla.html sin nada abre la de los 99 (sus 99 Nombres, sin aleya ni franja de tablillas; sus dos capas, junto a «Caminos»); las direcciones viejas de la de 19 × 19 (?t=principal,
+# tablilla.html sin nada abre la de los 99 (sus 99 Nombres, sin aleya ni franja de tablillas; los botones Mapa, Caminos, Nombres y Raíces); las direcciones viejas de la de 19 × 19 (?t=principal,
 # ?t=raices) abren la de los 99 o su capa de raíces, y su ?n= de un Nombre que no está en ella, su ficha de fuera, sin errores. La de los 99 lleva también las lecturas del libro, detrás de sus
 # siete de antes (sus ?t=noventa&l=i.j no cambian), y una dirección ?t=noventa&l=i.j abre la entrada que dice.
 #   python3 arte/prueba_tablilla.py
@@ -172,8 +172,13 @@ def main():
         allah = all('<h2>Allāh</h2>' in abre[q][0] and 'Es de la extensión de la lista (n.º 11 de 265)' in abre[q][0] for q in ('?n=9', '?t=principal&n=9'))
         res += ' viejas=' + ('los99' if h1('?n=1') == h1('?t=principal') == h1('') and '<h2>al-ʿAdl' in abre['?n=1'][0] and allah else 'MAL')
         res += ' capas=' + ('bien' if all('Las raíces del Corán' in h1(q) for q in ('?t=raices', '?t=raices99'))
-                            and re.search(r'<a href="\?" aria-current="page">Los Nombres', abre[''][0])
-                            and re.search(r'<a href="\?t=raices99" aria-current="page">Las raíces', abre['?t=raices99'][0]) else 'MAL')
+                            and re.search(r'<a href="\?" aria-current="page">Nombres', abre[''][0])
+                            and re.search(r'<a href="\?t=raices99" aria-current="page">Raíces', abre['?t=raices99'][0]) else 'MAL')
+        # los botones, en el orden que pidió el usuario; el pie, con su cursiva y sin etiquetas a la vista
+        nav = re.findall(r'<(?:a|button)[^>]*>([^<]+)<', re.search(r'<nav class="capas".*?</nav>', abre[''][0], re.S)[0])
+        res += ' botones=' + ('bien' if nav == ['Mapa', 'Caminos', 'Nombres', 'Raíces'] else f'MAL{nav}')
+        pie = re.search(r'<footer class="pie".*?</footer>', abre[''][0], re.S)[0]
+        res += ' pie=' + ('bien' if '<i>Futūḥāt</i>' in pie and '&lt;' not in pie else 'MAL')
         lec = TAB['noventa']['lecturas']
         h2 = lambda q: re.sub(r'<[^>]+>', '', (re.search(r'<h2[^>]*>(.*?)</h2>', abre[q][0]) or [None, ''])[1])
         tit = lambda q: re.sub(r'<[^>]+>', '', (lambda i, j: lec[i]['items'][j]['titulo'])(*map(int, q.split('=')[-1].split('.'))))
