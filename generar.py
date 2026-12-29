@@ -1673,9 +1673,10 @@ assert not (_mal := _CE.fallos_todos()), f'significados/etimologia.md: {_mal}'
 _ET = defaultdict(list)
 for r_, (s_, f_, ns_) in _CE.leer(_CE.TEXTO).items():
     rc_ = _CE.RC.get(r_)
+    assert rc_ or '(Corán ' not in s_ + ''.join(ns_.values()), f'{r_}: cita el Corán y no tiene recuento'
     for t_, n_ in ns_.items():
         _ET[t_].append({'r': r_, 'l': [_CE.LAT[l] for l in r_.split()], 's': html(s_), 'n': html(n_), 'f': html(f_, False),
-                        'c': f"En el Corán, la raíz sale {rc_['veces']} {'vez' if rc_['veces'] == 1 else 'veces'}, en {rc_['suras']} "
+                        'c': f"En el Corán, {'la palabra, con su plural <i>ulū</i>,' if r_ == 'ذ و' else 'la raíz'} sale {rc_['veces']} {'vez' if rc_['veces'] == 1 else 'veces'}, en {rc_['suras']} "
                              f"{'sura' if rc_['suras'] == 1 else 'suras'}." if rc_ else 'La raíz no está en el Corán.'})
 _ORD = json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_265.json'), encoding='utf-8'))
 _ET = {t_: sorted(es_, key=lambda e: _ORD[t_].index(e['r'])) for t_, es_ in _ET.items()}
