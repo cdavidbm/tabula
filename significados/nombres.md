@@ -1551,11 +1551,11 @@ En el reparto de al-Būnī, con un elemento por letra, la ش y la alif son de fu
 
 ### Las letras
 
-La raíz f-ṭ-r es la de hender y dar origen, y de ella viene *fiṭra*, la disposición original con que nace cada criatura. Ibn ʿArabī usa esa palabra cuando trata de las vocales. El origen de todas las letras es la firmeza, el no cambiar, «como la disposición original (*fiṭra*) en nosotros» (*Fut.* I 87). Las letras están quietas por naturaleza, y la vocal las mueve. En este Nombre las mueven la a larga de la ف (f) y la i de la ط (ṭ). La a se alarga con la alif (ا) de la forma *fāʿil*, la del que hace la acción, una de las diez letras de aumento. La ر (r) recibe la vocal final, que cambia según la frase.
+*Al-Fāṭir*, el Iniciador, crea abriendo: hiende lo que estaba junto y hace aparecer en ello la forma de cada cosa. El Corán lo dice siempre de los cielos y la tierra (35:1). Al-Tilimsānī lo lee de dos maneras. Por lo que se transmite, es el Creador, que hace ser lo que no era. Por el desvelamiento, es el Manifiesto, lo oculto que se muestra.
 
-La ط, fría y húmeda, es del agua, y su poema tiene el verso de «la luz en el fuego, y el hombre en el ángel» (*Fut.* I 70). En el capítulo 198, donde las letras hacen el mundo, sale con el sexto cielo, el de Jesús. La ف tiene el agua como elemento principal y el aire como secundario. La ر, cálida y seca, es del fuego. Con dos letras de agua y una de fuego, el Nombre es del agua.
+La alif que añade el molde es la letra que da esos dos Nombres: entre sus Nombres de los actos está el Creador, y entre los de la esencia, el Manifiesto (*Fut.* I 65). Cierra la ر, que en el Aliento es la letra de *al-Muṣawwir*, el Formador. En su cielo, Dios reveló «la manifestación de las formas de los espíritus, de los cuerpos y de las ciencias» (*Fut.* II 445). Hender es abrir la forma.
 
-En el reparto de al-Būnī, con un elemento por letra, tres letras son de fuego, la ف, la alif y la ط, y la ر es de tierra: predominaría el fuego. El fuego, que dilata y separa, se leería como el hender los cielos y la tierra.
+La ط y la ر no llevan puntos. De esas letras dice el capítulo 2 que «se la conoce por sí misma, por contemplación, y por su contrario, por transmisión» (*Fut.* I 83). Se pueden leer como las dos vías de al-Tilimsānī. La contemplación ve la forma abierta en Su luz; lo transmitido enseña que Dios creó lo que antes no era.
 
 ## al-Qāhir
 
@@ -1585,11 +1585,11 @@ En el reparto de al-Būnī, con un elemento por letra, la ض y la ي son de aire
 
 ### Las letras
 
-La raíz f-l-q es la de hender: el grano y el hueso del dátil, y también el alba. La forma *fāʿil*, la del que hace la acción, le añade la alif (ا), una de las diez letras de aumento, que alarga la a de la ف (f). La ل (l) lleva una i, y la ق (q) recibe la vocal final, que cambia según la frase. En la ق pone Ibn ʿArabī las cuatro cualidades a la vez: «su final es cálido y seco, y el resto, frío y húmedo» (*Fut.* I 68). En el capítulo 198, donde las letras hacen el mundo, su grado es el Trono, y de ella existen el hombre y el *ʿanqāʾ*, el ave fabulosa.
+*Al-Fāliq*, el Hendidor, abre lo cerrado para que salga lo que lleva dentro: hiende el grano y el hueso del dátil, y hiende el alba (6:95–96). Al-Tilimsānī lo extiende a sacar lo vivo de lo muerto, al sustento y a toda procreación, hasta los minerales.
 
-Por eso la ق cuenta como agua y como fuego. La ف tiene el agua como elemento principal y el aire como secundario. La ل, de la Presencia divina, tiene el fuego como principal y la tierra como secundario. Agua y fuego empatan, dos a dos, y los elementos secundarios no tocan a ninguno de los dos. Decide el reparto del párrafo siguiente: el Nombre es del fuego.
+El capítulo 2 da a cada letra un grado y un dominio entre los seres que nacen. La ف tiene el séptimo, el de los minerales. La alif, el sexto, que se ve en las plantas. La ل, según su entrada, el quinto, el de las bestias. Y de la ق existe el hombre (*Fut.* I 65–74). Leídas en orden, las letras del Nombre suben esa escala, como sube lo que sale del grano hendido.
 
-En el reparto de al-Būnī, con un elemento por letra, la ف y la alif son de fuego, la ل de tierra y la ق de agua: predominaría el fuego. El calor, que abre, se leería como el hender del grano, y la tierra y el agua, como la semilla y la humedad en que germina.
+La ق cierra. Sus letras simples son la alif, la ف, la *hamza* y la ل (*Fut.* I 68). Las tres letras que la preceden en el Nombre son de ellas. Se puede leer así: el Nombre saca afuera lo que la ق lleva dentro.
 
 - **Marte:** Es el corte que engendra, en la corte de Marte: la fuerza que hiende la semilla y el alba.
 - **IX · El Ermitaño:** Es crear la luz desde la oscuridad, como el «Hágase la luz».
@@ -1642,21 +1642,21 @@ Las dos palabras empiezan por la hamza, que la tablilla escribe sobre su alif. A
 
 ### Las letras
 
-La raíz f-ʿ-l, la de hacer, es la que usa la gramática árabe para nombrar las formas de las demás palabras: *fāʿil*, *faʿīl*, *faʿʿāl*. Este Nombre es la forma *faʿʿāl*, la intensiva, la de quien hace algo una y otra vez, dicha con sus propias letras. La forma dobla la ع (ʿ), que la tablilla escribe una vez, y añade la alif (ا), una de las diez letras de aumento. Las vocales son dos a, la de la ف (f) y la de la ع doble, que la alif alarga; la ل (l) recibe la vocal final, que cambia según la frase. Cuando trata de las vocales, Ibn ʿArabī reparte las palabras en esencia, acontecimiento y vínculo. En el acontecimiento pone lo que nombra un acto, en cualquiera de sus formas (*Fut.* I 86).
+*Al-Faʿʿāl* lleva a cabo del todo lo que quiere (11:107). Al-Tilimsānī lo pone detrás de *al-Murīd*, el que Quiere: la voluntad se inclina hacia lo querido, la cosa se deja hacer, cae el obstáculo y el acto se cumple. El molde intensivo dice que el acto llega entero a su fin.
 
-La ف tiene el agua como elemento principal y el aire como secundario, y en el capítulo 198, donde las letras hacen el mundo, sale con los ángeles. La ع, cálida y húmeda, es del aire y del rango de los genios. La ل, de la Presencia divina, tiene el fuego como principal y la tierra como secundario. Agua, aire y fuego empatan con una letra cada uno, y deciden los elementos secundarios: el de la ف, el aire, inclina la cuenta. El Nombre es del aire.
+Abre la ف. En el Aliento es la letra de *al-Qawiyy*, el Fuerte, del que nacen los ángeles, que «hacen lo que se les ordena» (66:6). En su sección, Ibn ʿArabī llama a la aspiración del creyente «el obrar más fuerte» (*Fut.* II 466). En árabe, obrar es la raíz de este Nombre.
 
-En el reparto de al-Būnī, con un elemento por letra, fuego y tierra quedan igualados, dos y dos, y las cuatro letras son secas. El fuego se leería como el impulso del acto, y la tierra, como la obra que queda acabada.
+El molde dobla la letra del medio de la raíz, y aquí esa letra es la ع. La tablilla la escribe una vez, y la voz la dice dos. El capítulo 2 dice de ella: «La *ʿayn* de las fuentes (*ʿuyūn*) es la realidad de la existenciación» (*Fut.* I 66). Entre sus Nombres está también el Fuerte. Las dos primeras letras de la raíz llevan así la fuerza que obra, y el molde repite la que hace existir.
 
 ## al-Ḥāfiẓ
 
 ### Las letras
 
-La raíz ḥ-f-ẓ es la de guardar, la misma de *al-Ḥafīẓ*, el Guardián. *Ḥāfiẓ* es su participio en la forma *fāʿil*: el que preserva, en acto. La forma pone una alif (ا) tras la primera letra, una de las diez letras de aumento. La ح (ḥ) lleva una a, que la alif alarga, y la ف (f), una i. La ظ (ẓ) recibe la vocal final, que cambia según la frase y que la tablilla no escribe. Ibn ʿArabī hace depender la alif que alarga de la letra que va delante: «el *alif* se prolonga por la existencia de la letra unida a él» (*Fut.* I 62). La alif, que por sí no admite vocal, suena aquí apoyada en la ح.
+*Al-Ḥāfiẓ*, el Preservador, guarda lo que existe para que no se pierda. Al-Tilimsānī lo lleva a la materia del mundo. Cuando una forma se deshace y otra ocupa su lugar, queda un fondo que nunca vuelve a la nada. *Al-Ḥāfiẓ* lo conserva haciendo obrar a *al-Muṣawwir*, el Formador. De *al-Ḥafīẓ*, el Guardián, solo lo separa el molde de la palabra.
 
-La alif es de la Presencia divina y no tiene elemento. Las otras tres son del rango de los ángeles y tienen el agua como elemento principal: la ح, del mundo invisible, el *Malakūt*, y la ف y la ظ, que tienen además el aire como secundario. *Al-Ḥafīẓ* tenía una y de fuego; aquí ocupa su lugar una alif, que no cuenta, y el agua queda sola, con tres letras de cuatro. El Nombre es del agua.
+Abre la ح. En el Aliento es la letra de la sustancia del Polvo, «en la que aparecieron las formas de los cuerpos» (*Fut.* II 431). Ibn ʿArabī dice que solo la forma la hace aparecer, y que la forma que sucede a otra es su semejante (*Fut.* II 432). Es el fondo que este Nombre preserva bajo las formas que cambian.
 
-En el reparto de al-Būnī, con un elemento por letra, la alif y la ف son de fuego y predominan sobre la ح, de tierra, y la ظ, de agua. El fuego acercaría el Nombre a la luz en que, para al-Tilimsānī, se formó el universo.
+La alif que añade el molde cuenta a *al-Ḥāfiẓ* entre sus Nombres, y también a *al-Muṣawwir* (*Fut.* I 65): los dos Nombres que al-Tilimsānī junta están en la misma letra. Es la alif que alarga la letra anterior. Por esa prolongación, dice el capítulo 198, todo lo que existe «tiene del Verdadero un auxilio por el que perdura» (*Fut.* II 422). *Al-Ḥafīẓ* no la escribe.
 
 - **Júpiter:** Con *al-Ḥafīẓ*, de su raíz, es la preservación en Júpiter, el planeta del ángel custodio.
 
@@ -1721,11 +1721,11 @@ En el reparto de al-Būnī, con un elemento por letra, las dos م son de fuego, 
 
 ### Las letras
 
-La raíz ḥ-n-n tiene dos letras iguales, y de ella viene *ḥanīn*, el gemido de la camella que echa de menos a su cría. La forma *faʿʿāl*, la intensiva, dobla la primera ن (n) y pone tras ella una alif (ا) que alarga la vocal, una de las diez letras de aumento. La tablilla escribe la ن doble una sola vez. Se dice primero sin vocal, cerrando la sílaba de la ح (ḥ), que lleva una a, y luego con otra a, que la alif alarga. De la alif que sigue a una letra en nombres como *lām* o *ḥāʾ* dice Ibn ʿArabī: «si no existiera, ninguna de estas letras tendría prolongación» (*Fut.* I 62). Aquí es la alif que alarga la ن.
+*Al-Ḥannān*, el Tierno, se apiada de lo creado, y toda ternura entre los seres viene de Él. Al-Tilimsānī la pone en una cadena: de la misericordia sale la ternura; de la ternura, la nostalgia; y de las dos, el amor. El que añora es un alma lejos de su patria que quiere volver.
 
-Las dos ن son de tierra y del rango del hombre, el de las ocho esferas. De la ن dice Ibn ʿArabī: «su grado es el segundo, el grado trascendente, y su dominio aparece en la Presencia divina» (*Fut.* I 70). La alif, sin elemento, es de la Presencia divina, el rango de las siete esferas, y la ح es de agua. Con dos letras de tierra frente a una de agua, el Nombre es de la tierra.
+Abre la ح, a la que corresponde «el comienzo del camino» (*Fut.* I 67). Cierra la ن, a la que corresponden el final del camino y la esencia, y cuyo dominio aparece en la Presencia divina (*Fut.* I 70). El molde la dobla, y la ن se oye tres veces y se escribe dos. El Nombre va del comienzo al final del camino, como el que vuelve.
 
-En el reparto de al-Būnī, con un elemento por letra, las dos ن son de aire y predominan, con la alif de fuego y la ح de tierra al lado. La ternura se leería como lo cálido y húmedo, lo que ablanda y acerca.
+El capítulo 2 llama a la ن solitaria. Al explicar esa palabra recuerda al Profeta en la noche de su Viaje: «en su sentimiento de soledad, se le llamó con la voz de Abū Bakr» (*Fut.* I 84). Una voz conocida consoló al que estaba solo. El Nombre de la ternura acaba en la letra del que está solo y añora.
 
 - **XI · La Fuerza:** Es el amor tierno del Padre, que enjuga cada una de nuestras lágrimas.
 - **XIV · La Templanza:** Es la ternura del amor materno del ángel custodio.
@@ -1752,11 +1752,11 @@ En el reparto de al-Būnī, con un elemento por letra, cada letra es de un eleme
 
 ### Las letras
 
-*Fatq* es descoser lo cosido. En el Corán, los cielos y la tierra eran una masa compacta y se separaron (Corán 21:30). La forma *fāʿil*, la del que hace la acción, añade a la raíz f-t-q la alif (ا), una de las diez letras de aumento. La alif alarga la a de la ف (f); la ت (t) lleva una i, y la ق (q), la vocal final, que cambia según la frase. De la ت, en medio, dice el poema de Ibn ʿArabī: «La *tāʾ* aparece a veces y se oculta» (*Fut.* I 70), y su reino son la Tabla, los cálamos y la *nūn*. En el capítulo 198, donde las letras hacen el mundo, sale con el éter y con *al-Qābiḍ*, el que Contrae.
+*Al-Fātiq*, el que Separa, abre lo que estaba unido y así da la vida: los cielos y la tierra formaban un todo, y Dios los separó (21:30). Al-Tilimsānī lo lee con su par, *al-Rātiq*, el que Une. Una forma nueva solo aparece cuando se retira la anterior, así que separar y unir son un mismo acto. Como nada está quieto, ese acto no cesa.
 
-La ف tiene el agua como elemento principal. La ت, fría y seca, es de la tierra, y la ق tiene el agua y el fuego por igual. Con dos veces agua, una tierra y una fuego, el Nombre es del agua.
+Cierra la ق. En el Aliento es la letra del Trono, que está sobre el agua. En su sección, Ibn ʿArabī cita la segunda mitad de la misma aleya: del agua creó Dios toda cosa viviente (*Fut.* II 436). Es la única aleya del Corán con la raíz de este Nombre. El poema de la ق dice además que el anhelo la dobla y pone su Misterio en una mitad y su testimonio en la otra (*Fut.* I 67): una letra partida en dos, como lo uno que se abre.
 
-En el reparto de al-Būnī, con un elemento por letra, predomina el fuego, con la ف y la alif, y descoser se leería como dilatar; la ت es de aire y la ق de agua. Frente a *al-Rātiq*, el que Une, cambia la primera letra, y con ella el elemento que manda.
+Otro verso de la ق dice: «el final de una constitución es el comienzo» (*Fut.* I 68). Es lo que lee al-Tilimsānī: cada forma nace cuando acaba la anterior, y lo que se separa empieza a ser.
 
 - **Marte:** Es la polaridad de Marte con Venus: descoser es dar vida, el corte que engendra frente al *al-Rātiq* venusino.
 - **XXII · El Mundo:** Forma con *al-Rātiq* una de las polaridades de la carta: «divide tu piedra».
@@ -1879,11 +1879,11 @@ El molde intensivo dobla la ل, que se dice dos veces y la tablilla escribe una:
 
 ### Las letras
 
-La raíz g-f-r es la de cubrir, y *al-Gāfir* es su forma más simple: *fāʿil*, la del que hace la acción, con una alif (ا) tras la غ (g), una de las diez letras de aumento. Tiene las mismas letras que *al-Gaffār*, el que Perdona sin cesar, con la alif y la ف (f) en otro orden, y otras vocales: una a larga en la غ y una i en la ف. La ر (r) recibe la vocal final, que cambia según la frase. Ibn ʿArabī dice de la ف que «Tiene con la *yāʾ* una mezcla en la existencia» (*Fut.* I 74): con las dos se escribe la preposición *fī*, «en». Aquí la ف lleva de la y solo su vocal, la i.
+*Al-Gāfir*, el que Perdona, cubre el pecado, como *al-Gaffār* y *al-Gafūr*, y lo propio suyo es el grado. Ibn ʿArabī lo dice de sus siervos: «El menos velado es aquel cuyo nombre es ʿAbd al-Gāfir, el más velado es aquel cuyo nombre es ʿAbd al-Gafūr» (*Fut.* IV 215). ʿAbd al-Gaffār queda entre los dos. Al-Tilimsānī deja esta invocación para los discípulos comunes, los que temen el castigo.
 
-La غ, fría y húmeda, es del agua y del rango de los genios; le tocan los caracteres, los estados y los carismas. La ف tiene el agua como elemento principal y el aire como secundario, y en el capítulo 198, donde las letras hacen el mundo, sale con los ángeles. La ر es del fuego. Con dos letras de agua y una de fuego, como en *al-Gaffār*, el Nombre es del agua.
+Los tres Nombres tienen la raíz غ ف ر, y los separa dónde va la alif. Aquí va justo detrás de la غ, la letra que cubre. Es una letra «santificada»: no se une a la que la sigue (*Fut.* I 84). Por eso el Nombre se escribe en dos trozos de dos letras, غا y فر. Entre el comienzo y la alif hay una sola letra. En *al-Gaffār*, la alif llega después de la ف doblada; en *al-Gafūr* no se escribe. Así se puede leer la escala de Ibn ʿArabī: el menos velado es el Nombre en que menos letras separan la cortina de la alif.
 
-En el reparto de al-Būnī, con un elemento por letra, el Nombre tiene la misma mezcla seca que *al-Gaffār*, fuego y tierra igualados. Se leería como una cubierta que delimita y no deja pasar.
+La غ es además una de las seis letras que el capítulo 2 llama comunes, porque no abren ni cierran ninguna sura (*Fut.* I 82; Marconi, 2022, n. 130). El Nombre que se da al común empieza por una de ellas.
 
 Ibn ʿArabī lee la غ como una ʿayn, «esencia» u «ojo», «velada por un punto», y la raíz de este Nombre es la de cubrir. (Beneito y Hirtenstein, notas)
 
@@ -1893,11 +1893,11 @@ Ibn ʿArabī lee la غ como una ʿayn, «esencia» u «ojo», «velada por un pu
 
 ### Las letras
 
-El Nombre tiene dos و (w), y cada una hace un papel distinto. La de *ḏū*, «dueño», va tras una u y la alarga: para Ibn ʿArabī es la w del enviado angélico. La de *ṭawl*, la largueza, de la raíz ṭ-w-l, la de la longitud, va sin vocal tras una a. Ibn ʿArabī dice que la w y la y «pueden ser despojadas de esta estación» (*Fut.* I 62), la de alargar, y esta lo está. La ط (ṭ) se come la l del artículo: se dice *ḏu ṭ-ṭawl*, sin la alif ni la ل (l), con la u de *ḏū* acortada y la ط doble. Quedan dos vocales, esa u y la a de la ط; la ل final recibe la que cambia según la frase. Las cuatro letras de delante, ذ و ا ل, son añadidas, y solo la ذ (ḏ) no es de las diez letras de aumento.
+*Ḏū l-Ṭawl*, el Poseedor de la Gracia, tiene holgura y la da a quien quiere. El Corán lo dice una vez, en 40:3, junto a la severidad en el castigo. Al-Tilimsānī explica la holgura con el favor y la lleva a lo que ese favor es para nosotros: una escala de dones, de la sumisión y la fe hasta ser representante de Dios.
 
-La ذ y las dos و son de aire; las dos ل, de la Presencia divina, dan el fuego, y la ط, fría y húmeda, es del agua. En el capítulo 198, la ط hace el sexto cielo. Con tres letras de aire, dos de fuego y una de agua, el Nombre es del aire.
+La raíz abre con la ط, que vale nueve. Ibn ʿArabī dice que con ella «haces de la *ṭāʾ* tus grados en la existencia», y que frente a ellos pones los grados de la Presencia (*Fut.* I 81). Allí conoce el que ve «los secretos de las moradas y de las estaciones espirituales» (*Fut.* I 81). La escala de dones de al-Tilimsānī empieza en esa letra.
 
-En el reparto de al-Būnī, con un elemento por letra, las siete letras dan tres de fuego, dos de aire y dos de tierra, sin agua: la misma mezcla que *Ḏū l-Faḍl*. El fuego, que predomina, se leería como la subida por los dones que enumera al-Tilimsānī, de la sumisión a la lugartenencia.
+El mismo pasaje dice que la figura de las letras no tiene letras simples, «sino defecto, completud y exceso» (*Fut.* I 81). La raíz trae las tres cosas. La ط es la letra entera de la que otras son parte, la و es media *qāf*, y la ل excede a la alif. La holgura es lo que sobra sobre lo completo, y en medio queda lo que falta: al que no tiene medios, el Corán le dice que no tiene *ṭawl* (4:25).
 
 ## al-Rafīʿ
 
@@ -1960,11 +1960,11 @@ Abre la ذ, a la que su poema llama «el guía (*imām*) que no tiene igual» (*
 
 ### Las letras
 
-*Maʿāriŷ* es un plural: las gradas por las que se sube. La forma *mafāʿil* pone una م (m) delante de la raíz ʿ-r-ŷ, la de subir, y una alif (ا) tras su primera letra; las dos son letras de aumento, de las diez que se añaden a las raíces. El Nombre tiene así dos alif, y la voz trata a cada una de un modo. La del artículo se escribe y no se pronuncia: *ḏu l-maʿāriŷ*. La de la forma va unida a la ع (ʿ) y alarga su a, que sigue a la de la م. Ibn ʿArabī las distingue así: la alif suelta no suena, y la unida alarga la vocal (*Fut.* I 61–62). Sigue la i de la ر (r), y la ج (ŷ) recibe la vocal final, que cambia según la frase. Su poema dice que la ج «eleva a quien desea unirse a ella» hasta donde miran los piadosos y los elegidos (*Fut.* I 68).
+*Ḏū l-Maʿāriŷ*, el Señor de las Vías de Ascensión, es el término de una subida por grados. Hacia Él ascienden los ángeles y el espíritu, en un día que mide cincuenta mil años (70:3–4). Para al-Tilimsānī, esas vías son grados de cercanía en el rango, no direcciones en el espacio.
 
-La ذ (ḏ), la و (w) y la ع son de aire, y la ع es del rango de los genios. La ل (l), de la Presencia divina, y la ر dan el fuego. La م y la ج dan la tierra, aunque la ج tiene el fuego como secundario. Con tres letras de aire, dos de fuego y dos de tierra, el Nombre es del aire.
+*Maʿāriŷ* es un plural de lugar: la م hace de la raíz un lugar por donde se sube, y la alif lo hace plural. La raíz ع ر ج abre y cierra con letras de movimiento torcido. Es el movimiento que lleva la aspiración «hacia la relación entre lo que es hecho ser y Quien lo hace ser» (*Fut.* I 83). Subir, en este Nombre, es una relación, como lee al-Tilimsānī.
 
-En el reparto de al-Būnī, con un elemento por letra, predomina el fuego, el elemento que sube, con cuatro de las nueve letras; la tierra tiene tres, y el aire y el agua, una cada uno.
+Cierra la ج, la única letra del Nombre que «eleva a quien se une a ella» (*Fut.* I 69). En el Aliento es la esfera sin astros, que fijó un solo día desde arriba (*Fut.* II 437). Ibn ʿArabī mide con esos días el de esta sura: trescientos sesenta días por cincuenta mil años dan «los días de la estimación del día del Dueño de las Gradas» (*Fut.* III 202). La última letra del Nombre da la medida de su día.
 
 - **V · El Papa:** Es la respiración vertical de la oración y la gracia, la triple cruz.
 - **X · La Rueda de la Fortuna:** Es la espiral que sube, frente al círculo que se cierra.
@@ -2109,11 +2109,11 @@ En el Aliento, la ق es la letra del Trono, de donde baja *al-Qarīb*. La ب, qu
 
 ### Las letras
 
-*Fard* es la raíz f-r-d tal cual, la de estar solo, en su forma más corta, sin ninguna letra añadida. Tiene una sola vocal, la a de la ف (f); la ر (r) va sin vocal y la د (d) recibe la vocal final, que cambia según la frase. Al describir las letras, Ibn ʿArabī dice si cada una es singular o binaria, solitaria o sociable, y las del Singular salen sociables. La ر y la د son binarias y sociables, y la ف tiene las dos cosas: es «singular y binaria, sociable y solitaria» (*Fut.* I 74).
+*Al-Fard*, el Singular, es Dios solo e impar, sin un par que lo preceda. El capítulo 558 lo pone en una presencia con *al-Witr* y *al-Aḥad*, y lo distingue del segundo. En lo singular y en lo impar cabe la comunidad; en la unicidad de *al-Aḥad*, no. Por eso el siervo puede ser singular, pero no uno.
 
-La ف tiene el agua como elemento principal y el aire como secundario, y en el capítulo 198, donde las letras hacen el mundo, sale con los ángeles. La ر, cálida y seca, es del fuego, y la د, fría y seca, de la tierra; su grado es el cielo de la Luna. Son tres letras de tres elementos, y el secundario de la ف, el aire, no está entre ellos. Decide el reparto del párrafo siguiente: el Nombre es de la tierra.
+Sus tres letras son la raíz, sin ninguna añadida, y el capítulo 2 clasifica las letras con esa misma raíz. En árabe llama singular a la letra cuya esfera da un solo ciclo, y binaria a la de dos (*Fut.* I 84). La ف, que abre, es la única de las tres «singular y binaria, sociable y solitaria» (*Fut.* I 74). El Nombre empieza por una letra singular que no deja de entrar en pareja.
 
-En el reparto de al-Būnī, con un elemento por letra, la ف es de fuego y la ر y la د de tierra: tres letras secas, la misma mezcla que *al-Aḥad*, el Único. Lo seco, que no se mezcla, se leería como lo singular.
+La ر y la د no se unen a la letra que las sigue. Así el Nombre se escribe en dos trozos: un par unido, فر, y una letra sola. Ibn ʿArabī dice que «lo propio de lo impar, según la regla originaria, es que lo preceda el par» (*Fut.* IV 276). La د cierra, y en el Aliento es la letra de Adán, el Hombre singular. De él dice que «esta realidad que hizo que se le llamara Hombre singular está en todo hombre» (*Fut.* II 446).
 
 - **Saturno:** Con *al-Aḥad* y *al-Witr*, es la unicidad de Saturno, el planeta del aislamiento: lo singular, sin par ni semejante.
 
