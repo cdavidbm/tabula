@@ -8,6 +8,8 @@ Al-Jallad, A. (2022a). *The religion and rituals of the nomads of pre-Islamic Ar
 
 Al-Jallad, A. (2022b). A pre-Islamic basmala: Reflections on its first epigraphic attestation and its original significance. *Jerusalem Studies in Arabic and Islam*, 52, 1–28. (Leído en el borrador de 2020)
 
+Allen, R. H. (1899). *Star-names and their meanings*. G. E. Stechert.
+
 Arjona Castro, A. (s. f.). *El Guadalquivir*. (Artículo en línea, medomed.org)
 
 al-ʿAskarī, A. H. (s. f.). *al-Furūq al-lugawiyya* (m. d. 1005). (Texto digital de OpenITI)
@@ -24,6 +26,8 @@ al-Bayhaqī, A. (s. f.). *al-Asmāʾ wa-l-ṣifāt* (m. 1066). (Texto digital de
 
 Becking, B., y Korpel, M. C. A. (2010). To create, to separate or to construct. *Journal of Hebrew Scriptures*, *10*.
 
+Beekes, R. (2009). *Etymological dictionary of Greek*. Brill.
+
 Berezkin, Y., Duvakin, E., Kharitonova, A., y Kogan, L. (2026). *Plots, motifs, and concepts of Ugaritic literature*. Open Book Publishers.
 
 Bertolini, L. (2025). A few remarks on Wisdom elements in Ugaritic epic literature and the Mesopotamian traditional lore. *Aula Orientalis*, 43(1), 137–145.
@@ -35,6 +39,8 @@ Brockelmann, C. (1908). *Grundriss der vergleichenden Grammatik der semitischen 
 Brown, F., Driver, S. R., y Briggs, C. A. (1906). *A Hebrew and English lexicon of the Old Testament* [BDB]. Houghton Mifflin. (Consultado en Sefaria, https://www.sefaria.org)
 
 Chittick, W. C. (2008). Ibn ʿArabī. En *The Stanford encyclopedia of philosophy*. https://plato.stanford.edu/entries/ibn-arabi/
+
+Coniates, N. (1984). *O city of Byzantium: Annals of Niketas Choniatēs* (H. J. Magoulias, Trad.). Wayne State University Press.
 
 Cooke, G. A. (1903). *A text-book of North-Semitic inscriptions*. Clarendon Press.
 
@@ -90,6 +96,8 @@ Goldziher, I. (1967). *Muslim studies* (vol. 1; C. R. Barber y S. M. Stern, trad
 
 Goldziher, I. (1971). *Muslim studies* (vol. 2; C. R. Barber y S. M. Stern, trads.). George Allen & Unwin.
 
+Hammond, A. (2023). The problem of the Quranic *al-ṣamad*. *Journal of the American Oriental Society*. (Leído en la versión en línea del autor)
+
 Hirschfeld, H. (1886). *Beiträge zur Erklärung des Ḳorân*. Otto Schulze.
 
 Hirschfeld, H. (1902). *New researches into the composition and exegesis of the Qoran*. Royal Asiatic Society.
@@ -102,7 +110,7 @@ Ibn al-Aṯīr, M. (s. f.). *al-Nihāya fī garīb al-ḥadīṯ wa-l-aṯar* (m
 
 Ibn al-Kalbī, H. (1952). *The book of idols* (N. A. Faris, trad.). Princeton University Press.
 
-Ibn al-Qayyim al-Ŷawziyya. (s. f.). *Ṭarīq al-hiŷratayn* (m. 1350). (Texto digital de OpenITI)
+Ibn al-Qayyim al-Ŷawziyya. (s. f.). *Ṭarīq al-hiŷratayn* y *Badāʾiʿ al-fawāʾid* (m. 1350). (Texto digital de OpenITI)
 
 Ibn ʿĀšūr, M. Ṭ. (s. f.). *al-Taḥrīr wa-l-tanwīr* (m. 1973). (Texto digital)
 
@@ -122,6 +130,8 @@ Ibn Qutayba, ʿA. (s. f.). *Kitāb al-Anwāʾ* (m. 889). (Texto digital de OpenI
 
 Ibn Sīnā. (s. f.). *al-Šifāʾ: al-Ilāhiyyāt* (m. 1037). (Texto digital de OpenITI)
 
+Ibn Taymiyya, A. (s. f.). *Maŷmūʿ al-fatāwà* (m. 1328). (Texto digital de OpenITI)
+
 Ibn Ŷinnī, ʿU. (s. f.). *al-Muḥtasab* (m. 1002). (Texto digital de OpenITI)
 
 Izutsu, T. (1964). *God and man in the Koran: Semantics of the Koranic Weltanschauung*. Keio Institute of Cultural and Linguistic Studies.
@@ -136,6 +146,8 @@ Jeffery, A. (1938). *The foreign vocabulary of the Qurʾān* (Gaekwad's Oriental
 
 Kagan, I. (2020). *The etymology of ḥoq and of ḥqq* (en hebreo). (Leído en su resumen) https://www.academia.edu/41769099/
 
+Khalil, A. (2018). *Repentance and the return to God: Tawba in early Sufism*. SUNY Press.
+
 Kiltz, D. (2012). The relationship between Arabic *Allāh* and Syriac *Allāhā*. *Der Islam*, *88*(1), 33–50.
 
 Klein, E. (1987). *A comprehensive etymological dictionary of the Hebrew language for readers of English*. Carta. (Consultado en Sefaria, https://www.sefaria.org)
@@ -149,6 +161,8 @@ Kohlberg, E. (1997). Shahīd. En *The Encyclopaedia of Islam* (2.ª ed., vol. 9,
 Lane, E. W. (1863–1893). *An Arabic-English lexicon* (8 partes). Williams and Norgate.
 
 Leslau, W. (1987). *Comparative dictionary of Geʿez (Classical Ethiopic)*. Otto Harrassowitz.
+
+Lipiński, E. (1999). *nāqam*. En G. J. Botterweck, H. Ringgren y H.-J. Fabry (Eds.), *Theological dictionary of the Old Testament* (Vol. 10, pp. 1–9). Eerdmans.
 
 Macdonald, D. B., y Calverley, E. E. (1971). Ḥaḳḳ. En *The Encyclopaedia of Islam* (2.ª ed., vol. 3, pp. 82–83). E. J. Brill.
 
@@ -198,6 +212,8 @@ al-Qurṭubī, M. (s. f.). *al-Ŷāmiʿ li-aḥkām al-Qurʾān* (m. 1273). (Tex
 
 al-Qušayrī, ʿA. (s. f.). *al-Risāla al-qušayriyya* (m. 1072). (Texto digital de OpenITI)
 
+al-Raḍī al-Astarābāḏī, M. (s. f.). *Šarḥ al-Raḍī ʿalà l-Kāfiya* (m. h. 1287). (Texto digital de OpenITI)
+
 al-Rāgib al-Iṣfahānī. (s. f.). *Mufradāt alfāẓ al-Qurʾān* (m. ca. 1108). (Texto digital de OpenITI)
 
 al-Rāzī, F. D. (s. f.). *Lawāmiʿ al-bayyināt* (m. 1210). (Texto digital de OpenITI)
@@ -207,6 +223,8 @@ Real Academia Española. (s. f.). *Diccionario de la lengua española* (23.ª ed
 Reynolds, G. S. (2018). *The Qurʾān and the Bible: Text and commentary*. Yale University Press.
 
 Robin, C. J. (2021). The Judaism of the ancient kingdom of Ḥimyar in Arabia. En *Diversity and rabbinization*. Open Book Publishers. https://doi.org/10.11647/OBP.0219
+
+Rosenthal, F. (1953). Some minor problems in the Qurʾān. En *The Joshua Starr memorial volume* (pp. 67–84). (Leído en la reimpresión de Ibn Warraq, 2002)
 
 Rosenthal, F. (1968). *A history of Muslim historiography* (2.ª ed.). E. J. Brill.
 
@@ -229,6 +247,10 @@ Sperling, S. D. (1989). Biblical *rḥm* I and *rḥm* II. *Journal of the Ancie
 Steinberger, C. (2022). *KTU 1.3*. Ugarit-Portal Göttingen.
 
 Suchard, B. D. (2025). Semitic *\*ʾilāh-* and Hebrew *ʾĕlōhīm*: From plural «gods» to singular «God». *Journal for the Study of the Old Testament*, *49*(4), 460–474. (Leído en su resumen)
+
+Suchard, B. D. (2026). Ordinal numerals as a criterion for subclassification: The case of Semitic. *Transactions of the Philological Society*, 124, 240–256.
+
+al-Suyūṭī, Ŷ. (s. f.). *al-Itqān fī ʿulūm al-Qurʾān* (m. 1505). (Texto digital de OpenITI)
 
 al-Ṭabarī, M. (s. f.). *Ŷāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān* (m. 923). (Texto digital)
 
@@ -257,6 +279,8 @@ al-Ŷurŷānī, ʿA. (s. f.). *Kitāb al-taʿrīfāt* (m. 1413). (Texto digital 
 al-Zabīdī, M. (s. f.). *Tāŷ al-ʿarūs min ŷawāhir al-Qāmūs* (m. 1790). (Texto digital de The Arabic Lexicon)
 
 al-Zamajšarī, M. (s. f.). *al-Kaššāf* y *Asās al-balāga* (m. 1144). (Textos digitales de OpenITI y de The Arabic Lexicon)
+
+al-Zawzanī, Ḥ. (s. f.). *Šarḥ al-muʿallaqāt al-sabʿ* (m. 1093). (Texto digital de OpenITI)
 
 al-Zaŷŷāŷ, I. (s. f.). *Tafsīr asmāʾ Allāh al-ḥusnà* (m. 923). (Texto digital de OpenITI)
 

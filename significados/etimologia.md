@@ -1113,3 +1113,181 @@ Fuentes: Lane (1863–1893, p. 27), al-Ŷawharī (s. f.), al-Rāgib (s. f.), al-
 ### al-Aḥad
 
 *Al-Aḥad* está en el molde *faʿal*, como *ŷabal*, monte. Al-Jaṭṭābī lo separa de *al-Wāḥid* por la cuenta: después de *wāḥid* viene el dos, y con *aḥad* la cuenta se corta. Al-Ḥalīmī dice que *al-Wāḥid* no tiene compañero, y *al-Aḥad* no tiene semejante. Para al-Qāšānī, *al-Aḥad* es la Esencia sola, y *al-Wāḥid*, la Esencia con sus muchos atributos; son lo mismo, como las gotas que uno imagina en el mar. Ibn ʿArabī añade que nadie adora a Dios por Su *aḥadiyya*, porque en ella no cabe quien adora. La palabra que en árabe sirve para decir nadie afirma aquí al Uno, y no deja sitio a un segundo.
+
+## ص م د
+
+Ibn Fāris cuenta aquí dos raíces con las mismas letras. Una es ir derecho hacia algo: *ṣamada ilayhi* es acudir a alguien. La otra es ser duro y macizo: *ṣamd* es un suelo alto y firme, y *ṣamad*, lo que no tiene hueco. De una u otra sale el *ṣamad* que se dice de un hombre, el señor a quien todos acuden y sin quien no se decide nada. El poeta Ṭarafa usa *muṣammad* en los dos sentidos: para las losas bien trabadas y para la casa noble a la que va la gente.
+
+Dos inscripciones del desierto, anteriores al islam, cuentan que un padre y su hijo sacrificaron un camello en un *ṣmd*. Al-Jallad lo identifica con el *ṣamd* de los léxicos, el alto firme. Era un lugar sólido al que se iba, y ahí se tocan las dos ideas.
+
+En hebreo, *ṣāmîd* es la tapa ajustada de una vasija (Números 19:15). La gran familia de uncir y vendar se parece mucho y suele ser otra: corresponde al árabe *ḍamada*. De ella es el hebreo *ṣemed*, la yunta de bueyes, y también el verbo con que la Biblia cuenta que Israel se unció a un dios ajeno (Números 25:3). El etiópico dice con ella la entrega a Dios. Rosenthal piensa que *al-ṣamad* pudo ser un término religioso antiguo del norte, que en tiempos del Corán ya no se entendía bien.
+
+En el Corán sale una sola vez, después de decir que Dios es Uno: *Allāhu l-ṣamad* (Corán 112:2). Los primeros comentaristas no se pusieron de acuerdo. Para Muŷāhid es el macizo, sin hueco, y para al-Šaʿbī, el que no come ni bebe. Otros lo explican por la aleya siguiente: el que no engendra ni ha sido engendrado. Al-Ḥasan entiende el que permanece cuando Sus criaturas se acaban. Al-Ṭabarī recoge todas las respuestas y se queda con lo que entendían los árabes, el señor al que se acude y que no tiene a nadie por encima.
+
+La palabra dio trabajo a los traductores. Los griegos de Bizancio la vertieron por *holósphyros*, macizo, forjado de una pieza. El musulmán que se bautizaba tenía que maldecir a ese dios macizo, hasta que en 1180 el emperador Manuel quiso quitar la fórmula, por miedo a maldecir a Dios. *Bocados de oro*, un libro castellano del siglo XIII, traduce *al-ṣamad* por el durable. El Eterno de las versiones modernas viene de una traducción francesa de 1647.
+
+Fuentes: Lane (1863–1893, p. 1727), Ibn Fāris (s. f.), al-Jalīl (s. f.), al-ʿAskarī (s. f.), al-Ṭabarī (s. f.), al-Zamajšarī (s. f.), al-Rāgib (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, II 581, IV 294–296), al-Zawzanī (s. f.), Al-Jallad (2022a, pp. 22–26), Rosenthal (1953), Hammond (2023), Coniates (1984), Jastrow (1903), Klein (1987) y Leslau (1987, p. 149).
+
+### al-Ṣamad
+
+*Al-Ṣamad* está en el molde *faʿal*. Al-Zamajšarī lo entiende como pasivo: Aquel a quien se acude, porque todos Lo necesitan y Él no necesita a nadie. Al-Ḥalīmī añade que merece que se acuda a Él, y que no lo pierde porque alguien se extravíe. Al-Gazālī ve una parte de este Nombre en la persona a quien Dios hace refugio de los demás. Al-Rāgib acepta la otra idea: no tienen hueco las piedras, por debajo del hombre, ni Dios, por encima. Ibn ʿArabī lo ve como una casa sin puerta abierta, en la que nadie tiene entrada. Las dos ideas de la raíz caben en una imagen, la de lo que está firme, no necesita nada y por eso sostiene a quien se apoya en él.
+
+## ق د ر
+
+*Qadr* es la medida de una cosa, y *qudra*, el poder de hacerla. Ibn Fāris empieza por la medida: la raíz dice hasta dónde llega cada cosa, su fondo y su término. Al-Zamajšarī une las dos ideas, porque quien puede ajusta su acto a la medida de su fuerza. *Qadr* es también el valor y el rango; *miqdār*, la cantidad, y *qadar*, el decreto de Dios. *Qaddara* es medir, calcular y disponer. Medir corto es estrechar: *qadara ʿalayhi* es dar a alguien lo justo. A la olla, *qidr*, Ibn Fāris la deja fuera de la regla. Zimmern cree que vino de lejos, del acadio *diqāru*, un cuenco redondo, por el arameo *qidrā*. Un refrán judío la hace siempre perder: si la piedra cae sobre la olla, ay de la olla; si la olla cae sobre la piedra, ay de la olla.
+
+Para la medida hay un pariente en el sur de Arabia. En sabeo, *ʾqdr* mide la cosecha de un campo, y Biella piensa que pudo ser una olla llena. El hebreo bíblico *qādar*, estar oscuro o de luto, se parece solo en las letras, y su hermana árabe es *qaḏira*, estar sucio. De esa oscuridad sacan BDB y Klein el nombre de Qedar, hijo de Ismael (Génesis 25:13), por la tez morena o por las tiendas negras.
+
+En el Corán, Dios tiene poder sobre todas las cosas (Corán 2:20), y todo lo ha creado con medida (Corán 54:49). La lluvia baja con medida (Corán 23:18), y cada valle se lleva la que le cabe (Corán 13:17). La luna tiene medidas sus casas (Corán 36:39). A David, que teje mallas, se le manda ajustar bien los anillos (Corán 34:11). Dios extiende el sustento a quien quiere, y lo mide (Corán 13:26). Los hombres, en cambio, no midieron a Dios con Su verdadera medida (Corán 6:91), es decir, no Lo honraron como merece.
+
+*Laylat al-qadr* (Corán 97:1) se ha leído de tres maneras. Es la noche en que se decreta lo de todo el año; la del valor, en que gana rango quien no lo tenía; o la de la estrechez, porque la tierra no basta para tantos ángeles. También se discute lo que pensó Jonás al marcharse enfadado (Corán 21:87). No dudó del poder de Dios, explica al-Ṭabarī: creyó que Dios no lo pondría en estrechez.
+
+Fuentes: Lane (1863–1893, p. 2494), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-Zamajšarī (s. f.), al-Ṭabarī (s. f.), al-Qurṭubī (s. f.), al-Jaṭṭābī (s. f.), al-Zaŷŷāŷ (s. f.), al-Zaŷŷāŷī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 296–297), Sinai (2023, *qadīr*), Zimmern (1915), CAD (1956–2010, vol. D, pp. 157–159), Biella (1982, p. 447), BDB (1906), Klein (1987), Jastrow (1903) y Militarev y Kogan (s. f.).
+
+### al-Qādir
+
+*Al-Qādir* está en el molde *fāʿil*, el de quien hace la acción: el que puede. Al-Gazālī lo explica por la voluntad: si quiere, hace, y si no quiere, no hace. Podría traer la Hora ahora mismo, y no la trae porque no lo quiere. En el Corán es el que puede enviar un castigo desde arriba o desde los pies (Corán 6:65). Al-Jaṭṭābī nota que a veces *qādir* vale por el que mide, como en la aleya que dice qué bien medimos (Corán 77:23).
+
+### al-Qadīr
+
+*Al-Qadīr* está en el molde *faʿīl*, el de la cualidad que permanece, y al-Zaŷŷāŷī lo tiene por más fuerte que *qādir*. Suele cerrar la aleya: tiene poder sobre todas las cosas. Al-Rāgib precisa que hace lo que quiere en la medida que pide la sabiduría, sin sobra ni falta, y que por eso solo se dice de Dios. Con el artículo aparece una vez, después de contar que el hombre pasa de la debilidad a la fuerza y vuelve a la debilidad (Corán 30:54). Sinai lo compara con el griego *pantokratōr*, el que lo domina todo.
+
+### al-Muqtadir
+
+*Al-Muqtadir* está en el molde *muftaʿil*, con una *t* añadida. Para al-Zaŷŷāŷ, esa letra refuerza, porque a más letras, más sentido. Al-Jaṭṭābī entiende un poder sin límite, y al-Ḥalīmī, el que muestra Su poder haciendo. Ibn ʿArabī lo separa de *al-Qādir*: este crea por la sola orden, y *al-Muqtadir*, por medio de las causas. La sura 54, que habla de la medida de todas las cosas, acaba con los que temen a Dios junto a un Rey *muqtadir* (Corán 54:55).
+
+### al-Muqaddir
+
+*Al-Muqaddir* está en el molde *mufaʿʿil*, el participio de *qaddara*: el que da a cada cosa su medida. En el Corán está su verbo: lo creó todo y le dio su medida (Corán 25:2). Al-Rāgib pone el ejemplo del dátil: en su hueso está medido que nazca una palmera y no un manzano. Ibn Barraŷān, según al-Tilimsānī, ve la huella de este Nombre en los geómetras, los oficios y las artes. Los otros tres Nombres de la raíz dicen el poder, y este, la medida con que llega a cada cosa.
+
+## ق د م
+
+La raíz es ir por delante. *Qadam* es el pie, y los sabios no se ponen de acuerdo en qué fue antes. Ibn Fāris cree que el pie se llama así porque con él se adelanta uno. Al-Rāgib empieza por el pie y saca de él el adelanto. Lo que va delante en el lugar va también antes en el tiempo y por encima en el rango. *Qadīm* es lo antiguo, y en teología, lo que no tiene comienzo. *Muqaddima* es la vanguardia del ejército, y de ahí el prólogo de un libro. *Iqdām* es el valor de quien avanza, y *qawādim* son las diez plumas delanteras del ala.
+
+Las lenguas hermanas unen igual el lugar y el tiempo. En hebreo, *qedem* es delante, el oriente y la antigüedad, porque quien mira a la salida del sol tiene delante el este. Detrás le queda *ʾāḥôr*, con la raíz de *al-Muʾajjir*, y un salmo junta las dos palabras: por detrás y por delante me ciñes (Salmo 139:5). El jardín de Edén está *mi-qedem* (Génesis 2:8): al oriente, para unos, y desde el principio, para otros. Un midrás llama a Dios *Qadmôn*, el Antiguo del mundo. En el poema babilónico de la creación, los dioses se sientan delante de Tiamat con la misma palabra, *qudmu*. En etiópico, el Antiguo Testamento es el *qadāmi*. Hasta Cadmo, el fenicio que fundó Tebas, se ha explicado como el de oriente. Klein lo acepta, y Beekes lo niega.
+
+En el Corán, los hombres envían por delante sus obras: mire cada alma lo que ha adelantado para mañana (Corán 59:18). Adelantar y retrasar van muchas veces juntos. Cada comunidad tiene su plazo, y no lo retrasa ni lo adelanta una hora (Corán 7:34). Al final se le dirá al hombre lo que adelantó y lo que dejó atrás (Corán 75:13). A los que creen se les anuncia *qadama ṣidq*, un pie de verdad junto a su Señor (Corán 10:2). Al-Ṭabarī lo entiende como las buenas obras enviadas antes. Un hadiz cuenta que el infierno pide más, hasta que el Señor pone en él Su pie. Unos lo aceptan sin explicarlo, y otros leen ahí a los que Dios envió por delante.
+
+El español *almocadén*, capitán de tropa, viene de *al-muqaddam*, el puesto delante.
+
+Fuentes: Lane (1863–1893, pp. 2985–2986), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Ṭabarī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 297–298), BDB (1906), Klein (1987), CAD (1956–2010, vol. Q, pp. 295–296), Leslau (1987, pp. 421–422), Beekes (2009, pp. 613–614), Militarev y Kogan (s. f.) y Dozy y Engelmann (1869).
+
+### al-Muqaddim
+
+*Al-Muqaddim* está en el molde *mufaʿʿil*, el participio de *qaddama*: el que hace ir delante. El que va delante es *al-Awwal*; este pone delante a otros y da a cada cosa su sitio. El Profeta lo decía junto con *al-Muʾajjir* en la oración de la noche, y pedía perdón por lo que él mismo había adelantado y retrasado. Al-Jaṭṭābī prefiere no separarlos. Al-Gazālī dice que el rango es cercanía, y que nadie llega a ella por su ciencia ni por sus obras si Dios no lo adelanta. Para Ibn ʿArabī, todas las cosas posibles son iguales ante la existencia, y que una exista antes que otra muestra que Alguien la prefirió.
+
+## ء خ ر
+
+La raíz es lo que queda detrás, en el lugar y en el tiempo. Ibn Fāris la define como lo contrario de ir por delante, y pone el ejemplo de la silla del camello, con una pieza delantera y otra trasera donde el jinete apoya la espalda. De quedar detrás salen lo último, *ājir*, y lo que se retrasa, *ajjara*. También sale lo otro: *ājar* fue primero lo que está más atrás. Entre *ājir* y *ājar* solo cambia una vocal. Al-Rāgib los separa por su contrario: el último se opone al primero, y el otro, a uno. *Al-ājira*, la otra vida, es un adjetivo que se quedó como nombre, la última. Enfrente tiene *dunyā*, la más cercana.
+
+Las lenguas hermanas hacen el mismo camino. En hebreo, *ʾaḥēr* es otro, como en el mandamiento de no tener otros dioses (Éxodo 20:3). *ʾaḥărît* es el final y también el porvenir, y *ʾāḥôr*, la parte de atrás. A Moisés se le dice que verá las espaldas de Dios, y que Su rostro no se ve (Éxodo 33:23). El Mediterráneo es el mar de detrás, porque quien mira al oriente lo tiene a la espalda. En las cartas de Mari, *aqdamātu* es la orilla de acá del río y *aḫarātu* la de allá: ahí están ya, puestas en un paisaje, las raíces de *al-Muqaddim* y *al-Muʾajjir*. En un poema de Ugarit, una diosa ofrece la inmortalidad al joven Aqhat, y él la rechaza preguntando qué final, *uḫryt*, puede tener un hombre.
+
+Isaías hace decir a Dios que Él es el primero y el último, y que fuera de Él no hay dios (Isaías 44:6). Reynolds pone ese versículo, y el Apocalipsis, al lado de la aleya que dice de Dios que es el Primero y el Último (Corán 57:3). Sinai ve en *al-yawm al-ājir*, el último día, la misma expresión que en el Evangelio siríaco.
+
+En el Corán, la otra vida es mejor y más duradera (Corán 87:17). Quien aplaza es casi siempre Dios: da un plazo a los injustos (Corán 14:42), y llegado el término de un alma, no lo retrasa (Corán 63:11). El que va a morir pide un poco más de tiempo para dar limosna (Corán 63:10). Una aleya junta lo otro y lo último: no invoques con Dios a otro dios, porque todo perece salvo Su rostro (Corán 28:88).
+
+La estrella Achernar lleva la raíz en su nombre, *ājir al-nahr*, el final del río, que es la constelación de Erídano.
+
+Fuentes: Lane (1863–1893, pp. 31–32), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Jaṭṭābī (s. f.), al-Zaŷŷāŷī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 298–299), Sinai (2023, *ākhir*), Reynolds (2018), CAD (1956–2010, vols. A y U/W), BDB (1906), Klein (1987), Wikander (2014, p. 122) y Allen (1899, pp. 217–218).
+
+### al-Muʾajjir
+
+*Al-Muʾajjir* está en el molde *mufaʿʿil*, el participio de *ajjara*: el que retrasa, el que deja detrás. Al-Jaṭṭābī lo entiende en el tiempo: Dios retrasa una cosa más de lo que se esperaba, porque sabe en qué acaba. Al-Gazālī lo entiende en el rango, como el que aleja de Sí, y advierte que quien está detrás de uno está delante de otro. Ibn ʿArabī añade que al adelantar a uno otros quedan atrás, y que por eso los dos Nombres van juntos. Al-Ḥalīmī pide no llamar a Dios *al-Muʾajjir* sin decir también *al-Muqaddim*.
+
+### al-Ājir
+
+*Al-Ājir* está en el molde *fāʿil*: el último. Al-Jaṭṭābī avisa de que eso no le pone un fin. Es el que queda cuando todo ha perecido, y el Profeta lo decía así: Tú eres el último, y no hay nada después de Ti. Al-Gazālī lo explica con un camino: Dios es primero en el ser, porque todo viene de Él, y último para el que camina, porque conocerlo es el grado final. Para Ibn ʿArabī es el Último porque todo vuelve a Él. Un rabino, comentando a Isaías, da otra razón: es el último porque no tiene hermano.
+
+## ء و ل
+
+Bajo estas letras hay dos ideas que parecen opuestas, ser el primero y volver. Ibn Fāris da a la raíz las dos: el principio de la cosa y su final. *Āla* es volver a algo, ir a parar a ello. De ahí *taʾwīl*, interpretar, que para al-Rāgib es devolver una cosa al fin que se busca en ella. *Āl* es la familia de alguien, porque a él vuelven los suyos, dice Ibn Fāris; al-Rāgib la saca de *ahl*, gente.
+
+De dónde viene *awwal*, primero, se discute desde el siglo VIII. Unos piensan en una raíz que solo existe en esta palabra. Otros, en ponerse a salvo, porque la salvación está en adelantarse. Otros, en volver, porque toda cosa vuelve a su primero: así lo resume al-Raḍī al-Astarābāḏī, un gramático del siglo XIII.
+
+Fuera del árabe también se rozan las dos ideas. En las inscripciones del sur de Arabia, *ʾwl* es traer de vuelta, y en las de Maʿīn unos lo han leído volver y otros, primero. En el arameo de los targumes, *ʾawlā* es el principio. Uno de ellos dice que Sodoma y Samaria volverán a lo que fueron al comienzo (Ezequiel 16:55). Suchard observa que cada lengua hizo su palabra para primero, casi siempre desde la cara, la cabeza o el ir delante: en hebreo, *rīʾšôn* viene de *rōʾš*, cabeza. La del árabe no deja ver tan claro su origen.
+
+En el Corán, el comienzo prueba el regreso: como empezamos la primera creación, la repetiremos (Corán 21:104). Al que pregunta quién lo hará volver se le contesta que quien lo creó la primera vez (Corán 17:51). *Al-ūlà*, la primera, es esta vida, y las dos son de Dios (Corán 53:25). La primera Casa puesta para los hombres es la de La Meca (Corán 3:96). A ʿAlī le preguntaron si fue la primera de la tierra, y dijo que no: ¿dónde vivían entonces los pueblos de Noé y de Hūd? Los incrédulos se burlan de los escritos de los antiguos, *al-awwalīn* (Corán 25:5). Y *taʾwīl* es la interpretación de los sueños de José (Corán 12:6) y la del Libro, que Dios conoce (Corán 3:7).
+
+Fuentes: Lane (1863–1893, pp. 126–128), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Raḍī al-Astarābāḏī (s. f.), al-Ṭabarī (s. f.), al-ʿAskarī (s. f.), al-Jaṭṭābī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 298–299), Sinai (2023, *ākhir*), Reynolds (2018), Suchard (2026), Sabaweb (s. f.), Jastrow (1903), BDB (1906) y Klein (1987).
+
+### al-Awwal
+
+*Al-Awwal* está en el molde *afʿal*, el de comparar: el que va antes que los demás. En el Corán es Nombre de Dios una sola vez, al lado de *al-Ājir* (Corán 57:3). Al-Jaṭṭābī avisa de que ser el primero no quiere decir tener un comienzo. Al-ʿAskarī nota que *awwal* no pide un segundo: también del hijo único se dice que es el primero. Para al-Gazālī, Dios es primero en el orden del ser, porque todo recibe de Él la existencia, y es también adonde se regresa. Ibn ʿArabī lo dice en una frase: la primacía es Suya porque hace existir todas las cosas. Si *awwal* viene de volver, como quieren algunos, el Nombre dice a la vez el comienzo y el regreso.
+
+## ظ ه ر
+
+*Ẓahr* es la espalda, lo contrario de *baṭn*, el vientre. Ibn Fāris saca de ella toda la raíz, porque la espalda reúne el salir hacia fuera y la fuerza. Por un lado está lo que se ve: lo que hay sobre la espalda de la tierra queda a la vista, y lo que entra en su vientre se oculta. Por otro, lo que está encima y puede: *ẓahara* es también subirse a un tejado y vencer. *Ẓahīr* es el que ayuda, como quien apoya su espalda en la de otro. La espalda es además lo que queda atrás, y lo que alguien olvida se lo ha echado a la espalda. *Ẓuhr* es el mediodía, la hora más visible. *ʿAn ẓahr al-qalb* es de memoria, sin libro. En el *ẓihār*, el marido repudiaba a su mujer diciéndole que era para él como la espalda de su madre.
+
+En hebreo, *ṣohŏrayim* es el mediodía, y así será la tiniebla de quien da su pan al hambriento (Isaías 58:10). Klein piensa que el mediodía es la espalda del curso del sol, su punto más alto; Militarev y Kogan no lo ven claro. Dios manda hacerle al arca de Noé un *ṣohar* (Génesis 6:16), palabra que sale solo ahí. Los antiguos entendieron una ventana, y un rabino, una piedra preciosa que alumbraba de noche. Los modernos prefieren el techo, la espalda del arca, y se apoyan en el árabe *ẓahr*. En el Talmud, la Luna se queja de tener que lucir junto al Sol: una lámpara a mediodía, ¿de qué sirve?
+
+En el Corán, Dios quita al Profeta la carga que agobiaba su espalda (Corán 94:3). Algunos se echan la Escritura a la espalda (Corán 2:101). Gog y Magog no pudieron escalar la muralla (Corán 18:97). La corrupción ha aparecido en la tierra y en el mar (Corán 30:41). Gabriel y los ángeles son *ẓahīr* del Profeta (Corán 66:4), y el repudio de la espalda queda condenado, porque las mujeres no son las madres de sus maridos (Corán 58:2).
+
+El español *dahír*, el decreto del rey de Marruecos, viene de *ẓahīr*. En sabeo, *ẓhr* era ya un documento, el que certifica una deuda.
+
+Fuentes: Lane (1863–1893, pp. 1927–1930), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Zaŷŷāŷ (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 299–300), Klein (1987), BDB (1906), Militarev y Kogan (s. f.), Kogan (2015, p. 105), Skinner (1910), Biella (1982) y Wiktionary (s. f.).
+
+### al-Ẓāhir
+
+*Al-Ẓāhir* está en el molde *fāʿil*: el que está manifiesto. El Corán lo dice de Dios una vez, junto a *al-Bāṭin* (Corán 57:3), y las dos ramas de la raíz dan sus dos lecturas. Para al-Ḥalīmī, Dios aparece en Sus actos, y no cabe negarlo. Para al-Zaŷŷāŷ es el que está por encima, en rango y no en lugar, y lo apoya la oración del Profeta: Tú eres *al-Ẓāhir*, y no hay nada por encima de Ti. Al-Gazālī añade que se oculta por lo mucho que se manifiesta: si el sol no se pusiera nunca, nadie sabría qué es la luz. Ibn ʿArabī dice que Dios es manifiesto para Sí mismo, y que Su resplandor cegaría a quien Lo viera.
+
+## ب ط ن
+
+*Baṭn* es el vientre, y en cualquier cosa, lo contrario de *ẓahr*, la espalda. De ahí salen dos sentidos. Uno es estar oculto: *baṭn* es también el fondo de un valle, y quien baja a él se pierde de vista. El otro es conocer por dentro: *baṭana l-amr* es saber lo que hay en el interior de un asunto. *Biṭāna* es el forro de una prenda, la tela que toca la piel, y también el amigo íntimo, que está al tanto de los secretos. *Biṭna* es la hartura, y un proverbio dice que se lleva la agudeza. *Al-Buṭayn*, el vientrecito, es la segunda mansión de la Luna, en el vientre del Carnero. Un dicho atribuido al Profeta da a cada aleya una espalda y un vientre, y muchos entienden ahí la letra y su interpretación.
+
+La pareja del vientre y la espalda es muy antigua. En una carta de Akko del archivo de Amarna, el que escribe se postra siete veces, sobre el vientre y sobre la espalda. Pone las dos palabras en su propia lengua, y son las raíces de *al-Bāṭin* y *al-Ẓāhir*. En hebreo, *beṭen* es el vientre, el seno y lo más íntimo de una persona. Dios conoció a Jeremías antes de formarlo en él (Jeremías 1:5), y el aliento del hombre es una lámpara que descubre las cámaras del vientre (Proverbios 20:27). En siríaco, el verbo es concebir, y se dice también de una palabra concebida en el corazón.
+
+El Corán habla sobre todo del vientre del cuerpo. Dios saca a los hombres del de sus madres sin que sepan nada (Corán 16:78), y del de las abejas saca la miel (Corán 16:69). Jonás se habría quedado en el del pez hasta la Resurrección (Corán 37:144). Los lechos del Jardín tienen forros de brocado (Corán 55:54), e Ibn Masʿūd se preguntaba cómo sería entonces lo de fuera. Cuando la raíz dice oculto, va siempre con *ẓ-h-r*: así el pecado (Corán 6:120) y las gracias de Dios, visibles y ocultas (Corán 31:20). El último día se alza una muralla con una puerta: dentro está la misericordia, y fuera, el castigo (Corán 57:13).
+
+El español *badana*, la piel curtida de oveja, viene de *biṭāna*, porque con ella se forraban otros cueros. *Badén* viene de *baṭn*, el cauce seco.
+
+Fuentes: Lane (1863–1893, pp. 219–221), Ibn Fāris (s. f.), al-Jalīl (s. f.), al-Rāgib (s. f.), al-Ṭabarī (s. f.), al-Zaŷŷāŷī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 300–302), al-Suyūṭī (s. f.), CAD (1956–2010, vol. B, p. 178), Kogan (2015, pp. 142–143), BDB (1906), Payne Smith (1903, p. 42), Corominas y Pascual (1980–1991) y Dozy y Engelmann (1869).
+
+### al-Bāṭin
+
+*Al-Bāṭin* está en el molde *fāʿil*: el que está dentro, oculto. El Corán lo dice de Dios una vez, junto a *al-Ẓāhir* (Corán 57:3). Según al-Ḥalīmī, los sentidos no Lo alcanzan, y se Le conoce por Sus huellas. El Profeta lo decía como cercanía: Tú eres *al-Bāṭin*, y nada hay más acá de Ti. Para al-Gazālī está oculto de tan manifiesto, porque Su luz no falta nunca y por eso no se advierte. Ibn ʿArabī vuelve al vientre: el mundo estaba encerrado en Él y apareció de Él. Pide entenderlo con el intelecto, porque Dios no engendra. El español *Oculto* suena a lejanía; la raíz habla de lo de dentro, como el forro que toca la piel y el amigo que sabe los secretos.
+
+## ب ر ر
+
+Ibn Fāris no encuentra una sola idea en esta raíz. Le da cuatro: la verdad, lo contrario del mar, el trigo y la imitación de un sonido. *Barra* es cumplir lo jurado, y de ahí obedecer a Dios y tratar bien a los padres. *Birr* es ese bien, y *barr*, la tierra firme. Al-Rāgib une las dos palabras por la anchura: de la tierra se tomó la idea de amplitud, y *birr* es hacer el bien con amplitud. Al-Zamajšarī lo cuenta al revés, y dice que la tierra se llama así por lo ancho del bien. Al-ʿAskarī separa *birr* de la limosna, que remedia la falta de un pobre; el *birr* busca el afecto de quien tiene un derecho. Cita el consejo de un padre a su hijo: es cosa fácil, cara risueña y palabra suave. También la tierra es *barra* con los hombres, como una madre con sus hijos: de ella salen, en ella viven y a ella vuelven.
+
+En hebreo, *bar* es puro, y un salmo junta el corazón puro con no haber jurado en falso (Salmo 24:4). En las inscripciones del sur de Arabia, el verbo es cumplir una obligación. En etiópico, *barra* es purificar, y *bərur*, la plata. El campo abierto está también en las lenguas hermanas: los animales del campo son en arameo *ḥêwat bārāʾ* (Daniel 2:38). Lo de fuera se dice con la misma palabra, y Rabán Gamliel no admitía al discípulo que no fuera por dentro como por fuera. El árabe tiene la misma pareja, *ŷawwānī* y *barrānī*. El trigo, *burr*, es en hebreo *bār*, el grano que José manda guardar en Egipto (Génesis 41:35).
+
+En el Corán, la tierra firme va casi siempre con el mar. En el peligro del mar los hombres invocan a Dios, y a salvo en tierra se apartan (Corán 17:67). Una aleya dice qué es el *birr*: creer, dar de lo que se ama, cumplir los pactos y tener paciencia; volver el rostro al oriente o al occidente no basta (Corán 2:177). No se alcanza hasta dar de lo que se ama (Corán 3:92). *Barr* es Juan con sus padres (Corán 19:14) y Jesús con su madre (Corán 19:32). Los justos son los *abrār* (Corán 82:13).
+
+El español *barrio* viene del árabe andalusí, de lo que queda fuera de la ciudad. La torre *albarrana* está fuera de la muralla, y la cebolla albarrana se cría en el campo.
+
+Fuentes: Lane (1863–1893, p. 176), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Zamajšarī (s. f.), Ibn Manẓūr (s. f.), al-ʿAskarī (s. f.), al-Ṭabarī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, I 686–687, IV 314), BDB (1906), Klein (1987), Sabaweb (s. f.), Leslau (1987, pp. 106–107), Militarev y Kogan (s. f.), Dozy y Engelmann (1869) y Real Academia Española (s. f.).
+
+### al-Barr
+
+*Al-Barr* está en el molde *faʿl*, junto a *bārr*, el que hace el bien. Al-Rāgib piensa que dice más, como *ʿadl* dice más que *ʿādil*. Sale una vez en el Corán: los del Jardín recuerdan que ya antes Lo invocaban, porque Él es *al-Barr*, *al-Raḥīm* (Corán 52:28). Al-Jaṭṭābī ve ahí la ternura de Dios, que multiplica el premio al bueno y perdona al malo. Al-Ḥalīmī piensa en el buen hijo, que busca lo que agrada a su padre: así quiere Dios para los suyos lo fácil. Ibn ʿArabī juega con *birr* y *barr*. Al peregrino se le veda la caza en tierra firme porque esa caza es el favor, y Dios no quiere que quien Le está consagrado sea siervo del favor.
+
+## ت و ب
+
+La raíz dice volver. El siervo vuelve a Dios, *tāba ilà llāh*, y Dios vuelve sobre él con el perdón, *tāba ʿalayhi*. El verbo es el mismo, y la preposición dice quién se vuelve hacia quién. En español se traduce por arrepentirse, que nombra un sentimiento; la palabra árabe nombra un cambio de dirección. El pesar es una parte: toda *tawba* es pesar, dice al-ʿAskarī, y no todo pesar es *tawba*. Al-Rāgib la compara con las disculpas. Uno puede decir que no lo hizo, o que lo hizo por esto o por aquello, o que lo hizo, hizo mal y lo ha dejado. Solo la tercera es *tawba*.
+
+El árabe tiene otras palabras para el regreso. *Awba* es volver hasta el final del camino. *Ināba* es volver una vez y otra, como las abejas a su colmena. Y *ṯāba*, con *ṯ*, es la hermana de *tāba*. De ella salen *ṯawāb*, la recompensa, que es lo que vuelve al hombre de sus obras, y quizá *ṯawb*, el vestido que se pone una y otra vez.
+
+Esa hermana explica el origen. El hebreo *šûb*, volver, corresponde a *ṯāba*, y *tāba* tiene la forma del arameo *tûb*. Por eso Jeffery y otros creen que el árabe la tomó de los judíos o los cristianos de lengua aramea, ya con el sentido religioso. Sinai precisa que lo prestado es el verbo, y que el nombre *tawba* se hizo dentro del árabe. Los profetas dicen también las dos vueltas: volveos a mí, y yo me volveré a vosotros (Zacarías 1:3). En el Talmud, la vuelta fue creada antes que el mundo. En dos inscripciones de Saba, una mujer confiesa su falta, y se pide que el dios la devuelva a su favor, con el verbo hermano, *ṯwb*.
+
+En el Corán, quien vuelve después de una injusticia y se enmienda encuentra que Dios vuelve a él (Corán 5:39). Así le pasó a Adán, que recibió unas palabras de su Señor (Corán 2:37). Casi siempre empieza el hombre. Una vez empieza Dios, que volvió a ellos para que volvieran (Corán 9:118), y los maestros leyeron ahí la regla de todas las demás. A quien espera a tener la muerte delante ya no le vale (Corán 4:18). A quien vuelve a tiempo, Dios le cambia las malas obras en buenas (Corán 25:70). Un hadiz lo cuenta con un viajero que pierde en el desierto su montura, con la comida y el agua. Se duerme esperando la muerte, y al despertar la encuentra a su lado. Dios se alegra más que él cuando un siervo regresa.
+
+Fuentes: Lane (1863–1893, p. 321), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Qurṭubī (s. f.), al-Zaŷŷāŷī (s. f.), al-Jaṭṭābī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 302–303), Jeffery (1938, p. 87), Hirschfeld (1886, p. 39), Sinai (2023, *tāba*), Khalil (2018), Jastrow (1903), Klein (1987), Biella (1982, pp. 541–542) y Sabaweb (s. f.).
+
+### al-Tawwāb
+
+*Al-Tawwāb* está en el molde *faʿʿāl*, el de lo que se hace mucho: el que vuelve una y otra vez. Al-Jaṭṭābī lo explica por la repetición: cuando se repite la *tawba*, se repite la aceptación. Al-Gazālī ve a Dios también al comienzo, porque facilita a los siervos las causas de su regreso; ellos vuelven, y Él vuelve a acogerlos. Ibn ʿArabī dice lo mismo: la primera vuelta es de Dios, la que concede al siervo volver, y la segunda es la aceptación. Casi siempre va con *al-Raḥīm*. El hombre puede llevar el mismo nombre, porque Dios ama a los *tawwābīn*, los que vuelven siempre (Corán 2:222).
+
+## ن ق م
+
+La raíz empieza en el reproche. *Naqama* es tener por malo lo que otro hace y echárselo en cara. De ahí se pasa al castigo: quien castiga, dice Ibn Fāris, es como si desaprobara lo hecho y lo hiciera pagar. Al-Rāgib lo resume en que se puede reprochar con la lengua o con el castigo. *Niqma* es ese castigo, y suena casi igual que *niʿma*, el favor. El Profeta las junta en una súplica, en la que se refugia en Dios de que cese Su favor y de que llegue de repente Su castigo. Un proverbio la dice de una serpiente: si la matan, se venga, y si la dejan, te traga.
+
+La raíz está en casi toda la familia semítica con el sentido de vengar. En la Biblia es cosa de Dios: Mía es la venganza y la paga (Deuteronomio 32:35). Un salmo Lo llama Dios de venganzas y, a renglón seguido, juez de la tierra (Salmo 94:1-2). Entre los hombres está prohibida (Levítico 19:18), y el Talmud pone un ejemplo de vecinos: no prestar el hacha a quien no prestó la hoz es venganza; prestarla diciendo yo no soy como tú es rencor. En los grafitos del desierto se pide a los dioses *nqmt*, la reparación por un hermano asesinado. Un nombre amorreo como *Yaqqim-Haddu*, que Haddu vengue, desea que el dios proteja al recién nacido. Mendenhall vio en la raíz el poder legítimo que defiende a los suyos, y otros se lo discuten.
+
+En el Corán, el verbo sencillo es de los hombres, y reprochan siempre a quien no lo merece. Los magos preguntan a Faraón qué tiene contra ellos, si solo han creído (Corán 7:126). A los del Foso los queman por creer en Dios (Corán 85:8). El verbo derivado, *intaqama*, es de Dios. Faraón, que reprochaba, es castigado diez aleyas después con la misma raíz (Corán 7:136). Dios es *ḏū ntiqām*, el que ejecuta el castigo (Corán 14:47). Al que mata caza estando consagrado se le perdona lo pasado, y el castigo queda para el que reincide (Corán 5:95).
+
+Fuentes: Lane (1863–1893, p. 3037), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn Taymiyya (s. f.), Ibn al-Qayyim al-Ŷawziyya (s. f.), Ibn ʿArabī (*Futūḥāt*, IV 326), Sinai (2023, *allāh*), Lipiński (1999), Al-Jallad (2022a, pp. 64–65), Kogan (2015, p. 177), CAD (1956–2010, vol. N/1, pp. 328–329), Leslau (1987, p. 457) y Sabaweb (s. f.).
+
+### al-Muntaqim
+
+*Al-Muntaqim* está en el molde *muftaʿil*, el participio de *intaqama*: el que hace pagar el mal. El Corán no lo dice así, en singular y con artículo, y por eso Ibn Taymiyya no lo cuenta entre los Nombres. Ibn al-Qayyim lo admite junto a *al-ʿAfuww*, el que perdona, como dos letras de una misma palabra. Para al-Ḥalīmī es el que lleva el castigo a la medida de lo merecido. Meyer et al. leen también en él un equilibrio que se restablece. Al-Gazālī recuerda que Dios avisa y da tiempo antes de quebrar a los soberbios. Al siervo le deja un solo enemigo de quien vengarse, su propia alma. La raíz pone delante del castigo un no a lo que está mal.
