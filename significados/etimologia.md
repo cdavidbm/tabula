@@ -391,3 +391,171 @@ Fuentes: Lane (1863–1893, pp. 203–204), Ibn Fāris (s. f.), al-Rāgib (s. f.
 ### al-Bāsiṭ
 
 *Al-Bāsiṭ* está en el molde *fāʿil*, el de quien hace la acción: el que extiende. El Corán lo dice de Dios con el verbo, junto a retener (Corán 2:245). El Nombre está en el hadiz de los precios, al lado de *al-Qābiḍ*, y al-Jaṭṭābī aconseja decir los dos juntos, para que se vea la sabiduría de uno y otro. Para al-Gazālī, extiende las almas en los cuerpos, el sustento y los corazones. La raíz guarda el gesto de la mano. Otro hadiz lo dice así: Dios extiende la Suya de noche para que se arrepienta quien obró mal de día, y de día para quien obró mal de noche.
+
+## خ ف ض
+
+La raíz *j-f-ḍ* es bajar, lo contrario de *rafʿ*, levantar. Se baja la cabeza del camello para montarlo, el ave baja el ala para posarse, y se baja la voz. De bajar sale la calma: *ʿayš jafḍ* es la vida holgada y sin fatiga. En el libro de al-Zaŷŷāŷ se da el puente: quien está en terreno alto y escabroso no descansa como quien está en una hondonada. *Jaffiḍ ʿalayka*, tómalo con calma, le dice a ʿĀʾiša su madre cuando la calumnian. En la oración, *jafḍ* y *rafʿ* son bajar y levantar el cuerpo. En gramática, *jafḍ* es el caso que acaba en *i*, y en la escuela de Kufa lo explicaban porque la mandíbula baja al decirla.
+
+Los parientes son pocos e inseguros. A la *ḍ* árabe le corresponde en hebreo una *ṣ*, y un solo verso trae un verbo que BDB y Klein unen a *jafaḍa*: Behemot, la bestia enorme, baja o dobla su cola como un cedro (Job 40:17). Otros entienden que la endurece o que la levanta. El hebreo *ḥāp̄ēṣ*, desear, se escribe igual. Gesenius hizo de los dos uno, como si desear fuera inclinarse; BDB y Klein los separan. En las demás lenguas hermanas no se ha hallado nada seguro, y nadie, en lo leído, habla de préstamo.
+
+La Biblia también dice de Dios que abaja y levanta (1 Samuel 2:7; Salmo 75:8), pero con otra raíz, la de *šāp̄ēl*, ser bajo. Al español no ha pasado ninguna palabra conocida.
+
+En el Corán sale cuatro veces. En tres es el ala que se baja por ternura: al Profeta se le pide que la baje para los creyentes (Corán 15:88; 26:215), y al hijo, para sus padres (Corán 17:24). En la cuarta es el Último Día, que abaja y levanta (Corán 56:3). Al-Ṭabarī lo explica así: baja al fuego a los que eran poderosos en este mundo y sube al Jardín a los humildes.
+
+Fuentes: Lane (1863–1893, pp. 773–774), al-Jalīl (s. f.), al-Zaŷŷāŷ (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Jaṭṭābī (s. f.), al-Gazālī (1992), Gesenius (1865), BDB (1906), Klein (1987) y Posegay (2021).
+
+### al-Jāfiḍ
+
+*Al-Jāfiḍ* está en el molde *fāʿil*, el de quien hace la acción: el que baja. El Corán no lo dice de Dios; el Nombre está en la lista de al-Tirmiḏī, y el verbo, en un hadiz: Dios no duerme, y baja la balanza y la sube. Los léxicos lo entienden de los tiranos, a los que rebaja, y al-Jaṭṭābī pide que se diga unido a *al-Rāfiʿ*. Para al-Gazālī, rebaja a Sus enemigos al alejarlos, y al siervo le toca levantar la verdad y bajar la mentira. Al-Zaŷŷāŷ abre el Nombre por otro lado, el de la vida en calma: lo bajo es también el sitio donde se descansa.
+
+## ر ف ع
+
+La raíz *r-f-ʿ* es alzar. Lane la compara con el latín *tollere*, que es a la vez levantar y quitar. También en árabe se alza del campo el grano segado, para llevarlo a la era, y se pide a Dios que alce una desgracia. Al-Rāgib distingue cuatro usos: levantar un cuerpo de su sitio, hacer más alto un edificio, dar renombre a alguien y honrar su rango. *Rifʿa* es la altura de quien es honrado. *Marfūʿ* es el hadiz cuya cadena sube hasta el Profeta. En gramática, *rafʿ* es el caso del sujeto, que acaba en *u*. Al-Zaŷŷāŷī lo explica por la boca, que alza la mandíbula y junta los labios al decirla. Como *jafḍ* es la *i*, la pareja de *al-Jāfiḍ* y *al-Rāfiʿ* es también la de dos vocales.
+
+No se le ha hallado ningún pariente seguro en las lenguas hermanas. Las mismas letras en otro orden, *faraʿa*, sí dicen altura, y esa raíz tiene familia: *farʿ* es lo más alto de una cosa, y en sabeo *frʿ* es el remate de un edificio. Nadie, en lo leído, dice que las dos sean parientes. El hebreo lleva la idea con otra raíz, *rûm*, ser alto. En un midrás Dios dice de Sí que es *mašpîl* y *mērîm*, el que baja y el que alza.
+
+Tampoco se habla de préstamo. En español se discute *arfar*, cabecear el barco. Asín Palacios pensó en *rafʿa*, elevación; Corominas lo rechaza por los sonidos y lo saca del latín *arefacere*, secar.
+
+En el Corán sale 29 veces, y casi siempre quien alza es Dios. Alzó el cielo sin columnas que veáis (Corán 13:2) y el monte sobre los israelitas (Corán 2:63). Alza en grados a quien quiere (Corán 6:83). Alzó hacia Sí a Jesús (Corán 4:158), a Idrīs a un lugar alto (Corán 19:57) y la mención del Profeta (Corán 94:4). De otro hombre dice que lo habría alzado con Sus signos, pero se apegó a la tierra (Corán 7:176). Y las buenas palabras suben porque la obra las alza (Corán 35:10).
+
+Fuentes: Lane (1863–1893, pp. 1121–1124), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Jalīl (s. f.), al-Zaŷŷāŷī (s. f.), al-Zamajšarī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Sinai (2023, *daraŷa*), BDB (1906), Jastrow (1903), Sabaweb (s. f.) y Corominas y Pascual (1980–1991).
+
+### al-Rāfiʿ
+
+*Al-Rāfiʿ* está en el molde *fāʿil*, el de quien hace la acción: el que alza. En el Corán sale de Dios una vez, dicho a Jesús: te alzo hacia Mí (Corán 3:55). Es la pareja de *al-Jāfiḍ*, y al-Ḥalīmī pide que en la súplica no se nombre al otro sin este. Alzar es mover algo de donde estaba, y quien es alzado no sube solo: no sube sino quien Dios alza, dice al-Jaṭṭābī. Un hadiz lo une a la humildad: nadie se humilla por Dios sin que Dios lo alce. Para al-Gazālī, alza a los Suyos al acercarlos, y al siervo le toca alzar la verdad.
+
+### al-Rafīʿ
+
+*Al-Rafīʿ* está en el molde *faʿīl*, el de la cualidad que permanece: el alto. El Corán lo dice una sola vez, *Rafīʿ al-daraŷāt*, alto en grados (Corán 40:15), y caben dos lecturas. Si es el alto, los grados son Suyos, y al-Ḥalīmī entiende que nadie tiene más rango que Él. Si es el que alza, los grados son los que da a los creyentes, y el Nombre se acerca a *al-Rāfiʿ*. Al-Zamajšarī piensa en las escalas por las que los ángeles suben al Trono. *Al-Rāfiʿ* dice lo que Dios hace con otros; *al-Rafīʿ*, lo que es.
+
+## ذ ل ل
+
+La raíz *ḏ-l-l* es ceder, y tiene dos lados que los lexicógrafos separan. *Ḏull* es la humillación, lo contrario de *ʿizz*, y quien la padece es *ḏalīl*. *Ḏill* es la docilidad, lo contrario de lo arisco, y quien la tiene es *ḏalūl*, como la montura mansa. Al-Rāgib los distingue por la fuerza: el primero viene de una imposición. *Ḏill al-ṭarīq* es la parte del camino que se ha allanado de tanto pisarla. *Ḏallala* es amansar, y también acomodar el racimo de dátiles para que se coja sin esfuerzo. Ibn Fāris ve justa la oposición con *ʿizz*, que viene de la tierra dura: una raíz nombra lo que resiste, y la otra, lo que cede.
+
+A la *ḏ* árabe le corresponde en hebreo una *z*, y el pariente es *zālal*, valer poco. De Jerusalén dice un canto que todos los que la honraban la desprecian, *hizzîl* (Lamentaciones 1:8). Jeremías opone lo precioso a lo vil, *zôlēl* (Jeremías 15:19). El siríaco guarda los dos lados: *dlîl* es fácil y dispuesto, y *zal*, pesar poco en la balanza y ser despreciado. En un grafito safaítico, un nómada se dirige a la diosa Allāt y alega que obedeció y se sometió, *ḏl*. El hebreo *dal*, pobre, se le parece, pero su *d* es de otra raíz.
+
+Nadie, en lo leído, la tiene por préstamo, y en español no se ha hallado ninguna palabra suya.
+
+En el Corán sale 24 veces, y están los dos lados. Dios hizo dócil el ganado (Corán 36:72) y la tierra, *ḏalūl*, para que se ande por sus hombros (Corán 67:15). Al-Zamajšarī lo explica por el camello, que no soporta que le pisen ahí. En el Paraíso, los racimos se dejan coger (Corán 76:14). La humillación cae sobre los que adoraron el becerro (Corán 7:152). Y hay una *ḏull* que es ternura: al hijo se le pide que baje para sus padres el ala de la *ḏull*, por misericordia (Corán 17:24), y Dios ama a quienes son tiernos con los creyentes (Corán 5:54).
+
+Fuentes: Lane (1863–1893, pp. 972–973), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-ʿAskarī (s. f.), al-Zamajšarī (s. f.), al-Ṭabarī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Sinai (2023, *arḍ*), BDB (1906), Klein (1987), Payne Smith (1903) y Al-Jallad (2022a).
+
+### al-Muḏill
+
+*Al-Muḏill* está en el molde *mufʿil*, el de quien hace que otro sea algo: el que hace *ḏalīl*, el que humilla. El Corán no trae el Nombre, pero sí el verbo, una sola vez y con Dios como sujeto: das *ʿizza* a quien quieres y humillas a quien quieres (Corán 3:26). De los dos lados de la raíz, toma el de la humillación. Va con *al-Muʿizz*, y al-Ḥalīmī pide que no se invoque a Dios con este Nombre sin decir antes el otro. Para al-Gazālī, humillado es quien mira tanto a las criaturas que acaba necesitándolas, y a quien nada le basta. En una súplica, el Profeta dice que no es humillado aquel a quien Dios protege.
+
+## س م ع
+
+*Samiʿa* es oír, y del oído el verbo avanza. Es también entender, y hacer caso. Quien dice a Dios *ismaʿ duʿāʾī*, oye mi súplica, pide respuesta, porque nadie busca solo que lo oigan. Por eso, al levantarse de la inclinación, en la oración se dice que Dios oye a quien Lo alaba: acepta su alabanza. *Istamaʿa* es escuchar a propósito. *Samāʿ* es la audición y, entre los sufíes, la reunión en que se oyen versos cantados. Al-Ŷunayd decía que el hombre sereno se agita al oírlos porque recuerda la voz del primer pacto.
+
+Es una de las raíces que están en toda la familia, y en todas partes oír, dicho de un dios, es responder. La *s* árabe es *š* en el norte. En hebreo, *šəmaʿ*, escucha, abre la profesión de fe de Israel (Deuteronomio 6:4), y un salmo llama a Dios el que oye la oración, *šōmēaʿ təp̄illâ* (Salmo 65:3). *Yišmāʿēl*, Ismael, es Dios oye, porque el Señor oyó la aflicción de su madre (Génesis 16:11). En Babilonia había nombres como *Ilī-išmânni*, mi dios me oyó, y en las estelas púnicas el dios oyó la voz de quien hizo el voto. En sabeo y en etiópico, el que oyó es además el testigo.
+
+El verbo es herencia común. *Ismāʿīl* sí es un préstamo, y ya lo decían los filólogos árabes. En español no se ha hallado otra palabra suya que *Ismael*.
+
+En el Corán sale 185 veces. Dios oye a la mujer que discute por su marido (Corán 58:1) y dice a Moisés y a Aarón que está con ellos, y oye y ve (Corán 20:46). Hay quienes dicen que oyen y no oyen (Corán 8:21). Y a Israel se le atribuye decir *samiʿnā wa-ʿaṣaynā*, oímos y desobedecemos (Corán 2:93). Suena casi como su respuesta en la Biblia, *šāmaʿnû wə-ʿāśînû*, oiremos y haremos (Deuteronomio 5:24), y Sinai y Reynolds ven ahí un juego entre las dos lenguas.
+
+Fuentes: Lane (1863–1893, pp. 1427–1430), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-Qušayrī (s. f.), al-Zaŷŷāŷī (s. f.), al-Jaṭṭābī (s. f.), al-Gazālī (1992), Sinai (2023, *samiʿa*), Jeffery (1938, p. 63), Reynolds (2018), BDB (1906), CAD (1956–2010, *Š*), Cooke (1903), Leslau (1987) y Militarev y Kogan (s. f.).
+
+### al-Samīʿ
+
+*Al-Samīʿ* está en el molde *faʿīl*, el de la cualidad que permanece: el que oye siempre, aunque no haya aún nada que oír, explica al-Zaŷŷāŷī. En el Corán sale 47 veces, todas de Dios menos dos, y casi siempre junto a *ʿalīm* (Corán 2:127) o a *baṣīr* (Corán 42:11). Dos veces es el que oye la súplica, *samīʿ al-duʿāʾ*, y las dos lo dice un padre viejo a quien Dios da un hijo: Zacarías (Corán 3:38) y Abraham (Corán 14:39). Para al-Gazālī percibe hasta el paso de la hormiga negra sobre la piedra en la noche oscura. Y según un hadiz, no se llama a un sordo ni a un ausente.
+
+## ب ص ر
+
+*Baṣar* es la vista, y con ella va el darse cuenta. A la fuerza con que percibe el corazón la llaman *baṣīra*, y al-Rāgib dice que ese nombre casi nunca se da al ojo. Para Ibn Fāris, el fondo es que una cosa quede clara. Por eso la raíz nombra al que ve y también lo que se deja ver: *baṣīra* es la lucidez, la prueba, el testigo y el rastro de sangre que lleva hasta el animal herido. *Baṣīr* es el que ve y el entendido en un oficio. También se dice del ciego. El Profeta llamó así a un hombre que lo era, y unos lo explican como palabra de buen augurio y al-Rāgib, por la vista del corazón. En arameo se hacía lo mismo: a un rabino ciego lo llamaban *saggî nĕhôr*, de mucha luz.
+
+Con el sentido de ver, solo se le ha hallado un pariente seguro, en Ugarit. En la epopeya de Aqhat, cuando van a matar al héroe, una bandada de milanos lo vigila, *ybṣr*. En las demás lenguas las mismas letras son cortar. El hebreo *bāṣar* es vendimiar, y también fortificar, y de ahí *mibṣār*, la fortaleza. Leslau une esas palabras a otro verbo árabe, *baṣara*, cortar, y no a ver. Así, el hebreo *bāṣîr*, la vendimia, suena casi igual que *baṣīr* y no es pariente suyo.
+
+No se habla de préstamo. De Basora se decía que se llama así por una piedra blanda y blanquecina, *baṣra*. En español no se ha hallado ninguna palabra de la raíz.
+
+En el Corán sale 148 veces. Las miradas no alcanzan a Dios, y Él alcanza las miradas (Corán 6:103). La aleya siguiente llama a los signos *baṣāʾir*, y dice que quien ve, para sí ve (Corán 6:104). Los que se ciegan son los corazones, no los ojos (Corán 22:46). El hombre es *baṣīra* contra sí mismo, su propio testigo (Corán 75:14). Qatāda ve ahí al que nota las faltas ajenas y no la suya, y lo compara con la mota y la viga del Evangelio.
+
+Fuentes: Lane (1863–1893, pp. 210–212), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Zaŷŷāŷī (s. f.), al-Jaṭṭābī (s. f.), al-Ṭabarī (s. f.), Yāqūt (s. f.), al-Gazālī (1992), Sinai (2023, *samiʿa*), Kogan (2010), Leslau (1987), BDB (1906) y Klein (1987).
+
+### al-Baṣīr
+
+*Al-Baṣīr* está en el molde *faʿīl*, el de la cualidad que permanece. Al-Zaŷŷāŷī le da tres sentidos: el que sabe, como el entendido en su oficio; el que lo ve todo; y el que hace ver, porque da la vista a Sus siervos. En el Corán la palabra sale 51 veces, casi siempre de Dios: ve lo que hacéis (Corán 2:110), oye y ve (Corán 42:11). Sinai entiende que esa pareja lo muestra atento a lo que pasa. Para al-Gazālī, ve hasta lo que hay bajo la tierra, y al hombre le toca mirar los signos y saber que Dios lo ve. La raíz reúne los tres sentidos: ver es que algo quede claro, para uno o para otro.
+
+## ح ك م
+
+Lo más concreto de la raíz *ḥ-k-m* es una pieza del freno del caballo, la *ḥakama*, que le rodea la quijada. Ibn Fāris da a todo un solo sentido, impedir. El freno impide que el animal se desboque; el juicio, *ḥukm*, impide la injusticia; la sabiduría, *ḥikma*, impide la ignorancia. *Ḥākim* es el juez y *ḥakam*, el árbitro. *Aḥkama* es hacer algo firme, como torcer una cuerda hasta que no se rompa ni se destuerza. *Ḥakīm* es el sabio y, después, el médico. En un hadiz, todo hombre lleva en la cabeza una *ḥakama* que lo frena de la soberbia.
+
+La raíz es de toda la familia. Jeffery reparte los sentidos: en el norte, saber; en el sur, gobernar. En hebreo, *ḥākām* es el sabio, y también el artesano hábil. Salomón pide un corazón que sepa juzgar y recibe un corazón sabio (1 Reyes 3:9–12). En arameo, el libro de Daniel dice que Dios da la sabiduría a los sabios (Daniel 2:21). En un poema de Ugarit las diosas alaban así al dios El: tu decreto es sabio. Y el etiópico *taḥakama*, contenerse, guarda fuera del árabe la idea del freno.
+
+Nadie duda de que *ḥukm*, decisión, sea árabe. De *ḥikma* y *ḥakīm* se discute. Horovitz, Ahrens y Jeffery ven en ellas palabras arameas, traídas quizá por los cristianos, y Sinai los sigue. Los lexicógrafos árabes las sacan del freno. De *al-ḥakīm* tiene el español *alfaquín*, médico; *alfaquí* es de otra raíz.
+
+En el Corán sale 210 veces. El juicio es solo de Dios (Corán 6:57), y la sabiduría la da a quien quiere (Corán 2:269). La reciben David (Corán 2:251), Jesús (Corán 3:48) y Luqmān (Corán 31:12). Si un matrimonio va a romperse, se nombra un árbitro de cada familia (Corán 4:35). Y el Libro tiene aleyas que han sido hechas firmes, de parte de un Sabio (Corán 11:1).
+
+Fuentes: Lane (1863–1893, pp. 617–618), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Zaŷŷāŷī (s. f.), al-Jaṭṭābī (s. f.), al-ʿAskarī (s. f.), al-Ṭabarī (s. f.), al-Gazālī (1992), Jeffery (1938, p. 111), Horovitz (1926), Ahrens (1930), Sinai (2023, *ḥikma*), BDB (1906), Leslau (1987), Steinberger (2022) y Dozy y Engelmann (1869).
+
+### al-Ḥakam
+
+*Al-Ḥakam* está en el molde *faʿal*, el árbitro. El Corán lo dice en una pregunta: buscaré otro árbitro que Dios (Corán 6:114). Un hadiz da el Nombre. A un hombre lo llamaban Abū l-Ḥakam, porque su gente le llevaba los pleitos y las dos partes quedaban contentas. El Profeta le dijo que *al-Ḥakam* es Dios y le cambió el nombre. Al-ʿAskarī distingue: un juez, *ḥākim*, puede errar; el que merece llamarse *ḥakam* solo juzga lo recto. Al-Gazālī lo compara con quien idea un reloj de agua, en el que todo cae a su hora según lo previsto.
+
+### al-Ḥakīm
+
+*Al-Ḥakīm* está en el molde *faʿīl*, el de la cualidad que permanece. En el Corán sale 97 veces, todas de Dios menos seis, y casi siempre junto a *al-ʿAzīz* (Corán 2:129) o a *al-ʿAlīm* (Corán 2:32). Sinai ve en la sabiduría el puente entre lo que Dios puede y lo que sabe. Los lexicógrafos le dan tres lecturas: el que sabe, lo que es firme y el que hace firmes las cosas. Al-Jaṭṭābī prefiere esta última: el mosquito y la hormiga, tan débiles, señalan a su Hacedor como los cielos. El freno explica a los dos Nombres: *al-Ḥakam* detiene la injusticia entre dos, y *al-Ḥakīm* hace que cada cosa se sostenga.
+
+## ع د ل
+
+Un camello lleva dos fardos, uno a cada lado, y tienen que pesar lo mismo. Cada uno es un *ʿidl*. Es lo más concreto de la raíz *ʿ-d-l*, y de ahí sale lo demás. *ʿAdala* es poner una cosa a la par de otra; *ʿadl*, lo que vale tanto como otra, y también el rescate. Al-Rāgib define la justicia, *ʿadl*, como repartir por igual, y al-Ŷurŷānī, como lo que está en medio, entre el exceso y la falta. El testigo recto es *ʿadl*. *Iʿtidāl* es la templanza, y también el equinoccio. Pero *ʿadala ʿan* es apartarse del camino. Ibn Fāris lo tiene por otra raíz, opuesta a la primera: una de lo igual y otra de lo torcido.
+
+Los parientes son pocos y dudosos. El hebreo la guarda solo en dos nombres propios, y BDB acerca cada uno a uno de los dos sentidos. *ʿAdlay*, un hombre del tiempo de David (1 Crónicas 27:29), iría con la equidad. *ʿĂdullām*, la cueva donde David se escondió (1 Samuel 22:1), iría con apartarse, y sería el retiro. Nadie, en lo leído, da la raíz por préstamo.
+
+En español está *adul*, en Marruecos el asesor del cadí, que viene de esta palabra del testigo recto.
+
+En el Corán sale 28 veces, y casi siempre habla de lo que hacen los hombres. Se les manda juzgar con justicia (Corán 4:58) y ser justos, porque eso está más cerca del temor de Dios (Corán 5:8). El Último Día no se aceptará de nadie un *ʿadl*, un rescate que lo iguale (Corán 2:48). El mismo verbo dice la justicia y la idolatría: los que no creen dan iguales a su Señor (Corán 6:1). Con Dios como sujeto sale una sola vez, y es del cuerpo humano: te creó, te dio forma y te equilibró (Corán 82:7). Al-Zamajšarī lo explica así: no hizo una mano más larga que la otra.
+
+Fuentes: Lane (1863–1893, pp. 1973–1974), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Ŷurŷānī (s. f.), Ibn Manẓūr (s. f.), al-Zamajšarī (s. f.), al-Jaṭṭābī (s. f.), al-Gazālī (1992), Sinai (2023, *ẓalama*) y BDB (1906).
+
+### al-ʿAdl
+
+*Al-ʿAdl* está en el molde *faʿl*, que da el nombre de la acción: a la letra, la Justicia. Al-Jaṭṭābī lo explica como un nombre puesto en lugar del que obra, y el *Lisān* dice que es más que *al-ʿĀdil*, el justo, porque lo nombrado pasa a ser la justicia misma. El Corán no lo da como Nombre; está en la lista de al-Tirmiḏī, después de *al-Ḥakam*. Al-Gazālī empieza por el mundo y por el cuerpo: Dios es generoso al crear los miembros y justo al poner cada uno en su sitio. Es lo que dice la aleya del cuerpo equilibrado, y lo que hacen los dos fardos del camello.
+
+## ل ط ف
+
+La raíz *l-ṭ-f* tiene dos caras, y una vocal las separa. *Laṭufa* es ser pequeño y fino, como una vara ligera o una cintura delgada; *laṭafa*, ser suave con alguien. De la primera sale lo que los sentidos no alcanzan. De la segunda, *luṭf*, la amabilidad y el favor, y *laṭaf*, el regalo que se manda por cariño. *Talaṭṭafa* es ir con tiento. *Laṭīfa* es el dicho agudo, y entre los sufíes, la realidad sutil del hombre: al-Gazālī llama así al corazón espiritual, ligado al de carne. En medicina, lo *laṭīf* se opone a lo *kaṯīf*, lo denso. Hay además una tercera idea, la cercanía: *al-lawāṭif* son las costillas más próximas al corazón.
+
+Casi no tiene parientes. El único seguro está en Ugarit, muchos siglos antes del Corán: *lṭpn* es allí un epíteto del dios El, y se traduce por el benévolo. En el poema de Keret pregunta siete veces qué dios curará al rey, y como ninguno contesta, lo hace él. Pero el sentido de *lṭpn* se conoce por el árabe *laṭīf*, así que no sirve para explicarlo. En hebreo, *liṭṭēp̄*, acariciar, es moderno, y Klein dice que lo tomó del árabe Ben Yehuda. En las demás lenguas no se ha hallado nada, ni tampoco en español.
+
+De préstamo hacia el árabe no habla nadie. Monferrer-Sala propone que la fórmula de El, con sus dos epítetos de bondad, sea un antecedente lejano de la basmala, y él mismo avisa de que entre las dos puede mediar un abismo.
+
+En el Corán sale ocho veces, siete de Dios y una de un hombre. Los jóvenes de la Caverna mandan a uno a comprar comida y le piden que vaya con tiento, *wa-l-yatalaṭṭaf* (Corán 18:19). Cuando se contaron las letras del Corán, unos hallaron la mitad en la *fāʾ* de esa palabra; otros la ponen más adelante.
+
+Fuentes: Lane (1863–1893, p. 3010), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Zabīdī (s. f.), al-Ŷurŷānī (s. f.), al-Zamajšarī (s. f.), al-Ṭabarī (s. f.), al-Bayḍāwī (s. f.), al-Jaṭṭābī (s. f.), al-Gazālī (1992), Pope (1955), Cross (1973), Monferrer-Sala (2025) y Klein (1987).
+
+### al-Laṭīf
+
+*Al-Laṭīf* está en el molde *faʿīl*, el de la cualidad que permanece, y vale para los dos verbos: el que trata con suavidad y el que conoce lo más fino. En cinco de sus siete aleyas va delante de *al-Jabīr*. Una dice que las miradas no lo alcanzan y Él alcanza las miradas (Corán 6:103); al-Bayḍāwī da a cada Nombre una mitad. José lo dice al ver a los suyos reunidos (Corán 12:100). Al-Gazālī exige los dos sentidos a la vez: quien conoce lo más menudo de lo que conviene a cada uno y se lo hace llegar con suavidad. La raíz los une en lo fino, y así el favor llega sin que se note.
+
+## خ ب ر
+
+La raíz *j-b-r* junta la noticia, el saber por dentro y la tierra blanda. *Jabar* es la noticia, lo que otro cuenta. *Jubr* es conocer una cosa a fondo, y muchas veces probándola: la prueba, dice un dicho, confirmó la noticia. *Majbar* es lo de dentro de alguien, frente a lo que se ve. *Jabār* es la tierra floja en que se hunden las patas, y *jabara l-arḍ*, abrirla con el arado. El labrador es *jabīr*, igual que el entendido y el guía de caravana. De la tierra viene quizá *mujābara*, labrar la ajena por una parte de la cosecha.
+
+Si los dos sentidos son uno se discute desde antiguo. Al-Zaŷŷāŷ los unía: quien es *jabīr* de una cosa la ha buscado hasta abrirle la tierra. Abū ʿAlī al-Fārisī, que comenta su libro, no lo acepta, y saca la palabra de la noticia que se oye. Ibn Fāris las deja en dos raíces.
+
+Fuera del árabe, dar noticia y saber se dicen con estas letras en el sur de Arabia, como en el mineo *mḫbr*, noticia. En etiópico, *ḫabara* es estar unido, y en acadio *ḫabāru* es hacer ruido. El origen no está claro. Rosenthal, que estudió la palabra por la historia, *ajbār*, prefiere con reservas el camino del ruido; otros parten de atar o de explorar. El hebreo *ḥāḇēr*, compañero, el de *Ḥeḇrôn*, se escribe con otra letra, y no es seguro que sea pariente. Nadie, en lo leído, habla de préstamo. Del árabe, *jabar* pasó al persa, al turco y al suajili; en español no se ha hallado nada.
+
+En el Corán sale 52 veces, y 45 son *jabīr*. La mitad de ellas dice que Dios está enterado de lo que se hace. Nadie te informa como uno que está enterado (Corán 35:14), y ese, para al-Ṭabarī, es Dios. El Último Día la tierra contará sus noticias (Corán 99:4). Moisés ve un fuego y va a buscar de él una noticia (Corán 27:7). Después otro le pregunta cómo va a soportar lo que no abarca con su saber (Corán 18:68).
+
+Fuentes: Lane (1863–1893, pp. 695–697), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Zaŷŷāŷ (s. f.), al-Ṭabarī (s. f.), al-Jaṭṭābī (s. f.), al-Gazālī (1992), Rosenthal (1968), Finkelstein (1956), Leslau (1987), Klein (1987), BDB (1906) y Sabaweb (s. f.).
+
+### al-Jabīr
+
+*Al-Jabīr* está en el molde *faʿīl*, el de la cualidad que permanece: el que está enterado de lo de dentro. Al-Gazālī lo distingue de otros dos Nombres: es un mismo saber, que se llama *al-ʿAlīm* sin más, *al-Jabīr* cuando es de lo oculto y *al-Šahīd* cuando es de lo visible. Los hombres llegan a él probando; Dios, no. Algunos lo leen como el que informa, y al Profeta se lo anuncia *al-ʿAlīm al-Jabīr* (Corán 66:3). El arado de al-Zaŷŷāŷ se deja leer en el Corán. Este Nombre está junto a la tierra que reverdece (Corán 22:63), al grano escondido en la roca (Corán 31:16) y a las tumbas que se abren (Corán 100:9–11).
+
+## ح ل م
+
+*Ḥilm* es la calma de quien podría castigar y no se deja llevar por la ira. La imagen más concreta es de cocina. De la olla que rompe a hervir decían los árabes que se vuelve *ŷāhil*, arrebatada; de la que deja de hervir, *taḥallamat*, que se calma. Esos son los dos polos en la poesía antigua, y Goldziher vio en el *ḥalīm* al hombre civilizado y en el *ŷāhil* al bárbaro. De la calma se pasa al juicio: *aḥlām* son también los entendimientos.
+
+Las mismas letras dan *ḥulm*, sueño, y *ḥulum*, la pubertad. Se discute si es una raíz o varias. Ibn Fāris ve tres sin relación. Al-Rāgib las une por la pubertad, la edad en que uno ya es digno de *ḥilm*, y Fahd piensa igual: maduran juntos el cuerpo y el juicio.
+
+En las lenguas hermanas se repiten dos sentidos, soñar y estar sano o fuerte. En hebreo, *ḥālam* es soñar, y José es el señor de los sueños (Génesis 37:19); con el mismo verbo pide Ezequías que Dios le devuelva la salud (Isaías 38:16). En siríaco, *ḥlīm* es sano y firme, y también de mente sana. En hebreo rabínico, *ḥālîm* es el cuerdo, frente al loco, muy cerca del *ḥalīm* de buen juicio. BDB y Klein separan los dos sentidos; Militarev y Kogan, con dudas, los juntan por la pubertad. Goldziher creía que *ḥilm* fue primero firmeza y salud del cuerpo, y luego solidez moral. De préstamo no habla nadie, y en español no se ha hallado ninguna palabra suya.
+
+En el Corán sale 21 veces, y once son *ḥalīm* dicho de Dios. Es *ḥalīm* Abraham, que pide por su padre (Corán 9:114) y discute por el pueblo de Lot (Corán 11:75), y también el hijo que se le anuncia (Corán 37:101). Al-Zamajšarī oye ahí las dos palabras: llegará a la edad del *ḥulum* y será *ḥalīm*, porque aceptó el sacrificio. Los consejeros del Faraón llaman a su visión un manojo de sueños, *aḍgāṯ aḥlām* (Corán 12:44).
+
+Fuentes: Lane (1863–1893, pp. 632–633), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Zamajšarī (s. f.), al-Ṭabarī (s. f.), al-Jaṭṭābī (s. f.), Goldziher (1967), Pellat (1971), Fahd (1995), Izutsu (1964), Noegel (2018), BDB (1906), Klein (1987), Payne Smith (1903) y Militarev y Kogan (s. f.).
+
+### al-Ḥalīm
+
+*Al-Ḥalīm* está en el molde *faʿīl*, el de la cualidad que permanece, y viene del verbo de la calma, no del de soñar. En el Corán va siempre sin artículo y junto a otro Nombre, seis veces con *gafūr* (Corán 2:225). Al-Ṭabarī lo explica así: Dios no se apresura a castigar a Sus siervos por sus pecados. Al-Jaṭṭābī añade que quien perdona porque no puede hacer otra cosa no merece el nombre. Lo distingue de *al-Ṣabūr*, el paciente: con *al-Ḥalīm*, el pecador puede contar con que no será castigado. La etimología aparta el Nombre de la blandura: es la firmeza del que tiene poder y no hierve.

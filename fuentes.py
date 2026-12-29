@@ -31,6 +31,15 @@ for nombre, origen in FUENTES.items():
     opt.flavor, opt.layout_features, opt.name_IDs, opt.name_languages = 'woff2', ['*'], ['*'], ['*']
     opt.notdef_outline, opt.hinting = True, False
     f = subset.load_font(origen, opt)
+    if nombre == 'EBGaramond-Italic':  # la cursiva toma la ʿ por signo combinante: sin ancho y encima de la letra vecina («rafʿ es»)
+        f['GDEF'].table.GlyphClassDef.classDefs['uni02BF'] = 1
+        for l in f['GPOS'].table.LookupList.Lookup:
+            for st in (getattr(x, 'ExtSubTable', x) for x in l.SubTable):
+                if l.LookupType == 4 or getattr(st, 'LookupType', 0) == 4:
+                    if 'uni02BF' in st.MarkCoverage.glyphs:
+                        i = st.MarkCoverage.glyphs.index('uni02BF')
+                        del st.MarkCoverage.glyphs[i], st.MarkArray.MarkRecord[i]
+                        st.MarkArray.MarkCount -= 1
     s = subset.Subsetter(opt)
     s.populate(unicodes=cps)
     s.subset(f)

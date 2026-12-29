@@ -16,11 +16,19 @@ Barth, J. (1893). *Etymologische Studien zum semitischen, insbesondere zum hebr�
 
 al-Bayḍāwī, ʿA. (s. f.). *Anwār al-tanzīl wa-asrār al-taʾwīl* (m. 1286). (Texto digital de OpenITI)
 
+al-Bayhaqī, A. (s. f.). *al-Asmāʾ wa-l-ṣifāt* (m. 1066). (Texto digital de OpenITI)
+
 Becking, B., y Korpel, M. C. A. (2010). To create, to separate or to construct. *Journal of Hebrew Scriptures*, *10*.
 
 Brockelmann, C. (1908). *Grundriss der vergleichenden Grammatik der semitischen Sprachen* (vol. 1). Reuther & Reichard.
 
 Brown, F., Driver, S. R., y Briggs, C. A. (1906). *A Hebrew and English lexicon of the Old Testament* [BDB]. Houghton Mifflin. (Consultado en Sefaria, https://www.sefaria.org)
+
+Cooke, G. A. (1903). *A text-book of North-Semitic inscriptions*. Clarendon Press.
+
+Corominas, J., y Pascual, J. A. (1980–1991). *Diccionario crítico etimológico castellano e hispánico* (6 vols.). Gredos.
+
+Cross, F. M. (1973). *Canaanite myth and Hebrew epic*. Harvard University Press.
 
 Donner, F. M. (2016). Arabic *Fatḥ* as «conquest» and its origin in Islamic tradition. *Al-ʿUṣūr al-Wusṭā*, 24, 1–14.
 
@@ -30,13 +38,23 @@ Dozy, R., y Engelmann, W. H. (1869). *Glossaire des mots espagnols et portugais 
 
 Eguílaz y Yanguas, L. de (1899). *Notas etimológicas a El ingenioso hidalgo Don Quijote de la Mancha*. (Consultado en Wikisource)
 
+Fahd, T. (1995). Ruʾyā. En *The Encyclopaedia of Islam* (2.ª ed., vol. 8, p. 645). E. J. Brill.
+
 Fasla, D. (2025). Origen etimológico y variación lingüística del arabismo *ojalá*. *Revista de Variación y Cambio Lingüístico*, *2*(1).
+
+Finkelstein, J. J. (1956). Hebrew ḥbr and Semitic *ḪBR. *Journal of Biblical Literature*, 75(4), 328–331.
 
 Fraenkel, S. (1886). *Die aramäischen Fremdwörter im Arabischen*. E. J. Brill.
 
 al-Gazālī, A. Ḥ. (1992). *The ninety-nine beautiful names of God: al-Maqṣad al-asnā fī šarḥ asmāʾ Allāh al-ḥusnā* (D. B. Burrell y N. Daher, Trads.). The Islamic Texts Society.
 
 Gentry, P. J. (2013). The meaning of «holy» in the Old Testament. *Bibliotheca Sacra*, *170*.
+
+Gesenius, W. (1865). *A Hebrew and English lexicon of the Old Testament* (E. Robinson, trad.). Crocker and Brewster.
+
+Goldziher, I. (1967). *Muslim studies* (vol. 1; C. R. Barber y S. M. Stern, trads.). George Allen & Unwin.
+
+Horovitz, J. (1926). *Koranische Untersuchungen*. Walter de Gruyter.
 
 Ibn al-Aṯīr, M. (s. f.). *al-Nihāya fī garīb al-ḥadīṯ wa-l-aṯar* (m. 1210). (Consultado en The Arabic Lexicon, https://arabiclexicon.hawramani.com)
 
@@ -47,6 +65,8 @@ Ibn al-Qayyim al-Ŷawziyya. (s. f.). *Ṭarīq al-hiŷratayn* (m. 1350). (Texto 
 Ibn Fāris, A. (s. f.). *Maqāyīs al-luga* (m. 1004). (Texto digital de OpenITI)
 
 Ibn Manẓūr, M. (s. f.). *Lisān al-ʿArab* (m. 1311). (Consultado en The Arabic Lexicon, https://arabiclexicon.hawramani.com)
+
+Izutsu, T. (1964). *God and man in the Koran: Semantics of the Koranic Weltanschauung*. Keio Institute of Cultural and Linguistic Studies.
 
 al-Jalīl b. Aḥmad. (s. f.). *Kitāb al-ʿAyn* (m. 786). (Texto digital de OpenITI)
 
@@ -60,6 +80,8 @@ Kiltz, D. (2012). The relationship between Arabic *Allāh* and Syriac *Allāhā*
 
 Klein, E. (1987). *A comprehensive etymological dictionary of the Hebrew language for readers of English*. Carta. (Consultado en Sefaria, https://www.sefaria.org)
 
+Kogan, L. (2010). Genealogical position of Ugaritic: The lexical dimension. Lexical isoglosses between Ugaritic and other Semitic languages. Conclusions. *Sefarad*, 70(2), 279–328.
+
 Lane, E. W. (1863–1893). *An Arabic-English lexicon* (8 partes). Williams and Norgate.
 
 Leslau, W. (1987). *Comparative dictionary of Geʿez (Classical Ethiopic)*. Otto Harrassowitz.
@@ -70,7 +92,11 @@ al-Maqrīzī, A. (s. f.). *al-Mawāʿiẓ wa-l-iʿtibār* (m. 1442). (Texto digi
 
 Militarev, A., y Kogan, L. (s. f.). *Semitic etymology* [base de datos]. The Tower of Babel, S. Starostin (Ed.). https://starlingdb.org
 
+Monferrer-Sala, J. P. (2025). ¿Un eco cananeo en el Corán? *Astarté*, 8, 227–230.
+
 Nehmé, L. (2017). New dated inscriptions (Nabataean and pre-Islamic Arabic) from a site near al-Jawf. *Arabian Epigraphic Notes*, *3*.
+
+Noegel, S. B. (2018). Maleness, memory, and the matter of dream divination in the Hebrew Bible. En E. J. Hamori y J. Stökl (eds.), *Perchance to dream: Dream divination in the Bible and the ancient Near East* (pp. 61–89). SBL Press.
 
 Nöldeke, T. (1908). Arabs (Ancient). En J. Hastings (ed.), *Encyclopaedia of religion and ethics* (vol. 1). T. & T. Clark.
 
@@ -78,9 +104,15 @@ Nöldeke, T. (1910). *Neue Beiträge zur semitischen Sprachwissenschaft*. Karl J
 
 Payne Smith, J. (1903). *A compendious Syriac dictionary*. Clarendon Press.
 
+Pellat, C. (1971). Ḥilm. En *The Encyclopaedia of Islam* (2.ª ed., vol. 3, pp. 390–392). E. J. Brill.
+
 Piron, S. (2004). *L'apparition du resicum en Méditerranée occidentale, XIIe-XIIIe siècles*. (Texto en línea, jehps.net)
 
 Pocklington, R. (2010). Toponimia ibérica, latina y árabe de la provincia de Albacete. *Al-Basit*, 55, 111–167.
+
+Pope, M. H. (1955). *El in the Ugaritic texts*. E. J. Brill.
+
+Posegay, N. (2021). *Points of contact: The shared intellectual history of vocalisation in Syriac, Arabic, and Hebrew*. Open Book Publishers. https://doi.org/10.11647/OBP.0271
 
 al-Qurṭubī, M. (s. f.). *al-Ŷāmiʿ li-aḥkām al-Qurʾān* (m. 1273). (Texto digital de quran.com)
 
@@ -88,7 +120,11 @@ al-Qušayrī, ʿA. (s. f.). *al-Risāla al-qušayriyya* (m. 1072). (Texto digita
 
 al-Rāgib al-Iṣfahānī. (s. f.). *Mufradāt alfāẓ al-Qurʾān* (m. ca. 1108). (Texto digital de OpenITI)
 
+Reynolds, G. S. (2018). *The Qurʾān and the Bible: Text and commentary*. Yale University Press.
+
 Robin, C. J. (2021). The Judaism of the ancient kingdom of Ḥimyar in Arabia. En *Diversity and rabbinization*. Open Book Publishers. https://doi.org/10.11647/OBP.0219
+
+Rosenthal, F. (1968). *A history of Muslim historiography* (2.ª ed.). E. J. Brill.
 
 Sabaweb. (s. f.). *Sabäisches Wörterbuch* [base de datos]. Friedrich-Schiller-Universität Jena. http://sabaweb.uni-jena.de
 
@@ -99,6 +135,8 @@ Sinai, N. (2019). *Rain-giver, bone-breaker, score-settler: Allāh in pre-Qurani
 Sinai, N. (2023). *Key terms of the Qurʾan: A critical dictionary*. Princeton University Press. (Citado en traducción propia)
 
 Sperling, S. D. (1989). Biblical *rḥm* I and *rḥm* II. *Journal of the Ancient Near Eastern Society*, *19*, 149–159.
+
+Steinberger, C. (2022). *KTU 1.3*. Ugarit-Portal Göttingen.
 
 Suchard, B. D. (2025). Semitic *\*ʾilāh-* and Hebrew *ʾĕlōhīm*: From plural «gods» to singular «God». *Journal for the Study of the Old Testament*, *49*(4), 460–474. (Leído en su resumen)
 
@@ -112,7 +150,11 @@ van Wolde, E. (2009). Why the verb *bārāʾ* does not mean «to create» in Gen
 
 Wikander, O. (2014). *Drought, death, and the sun in Ugarit and ancient Israel*. Eisenbrauns.
 
+Yāqūt al-Ḥamawī. (s. f.). *Muʿŷam al-buldān* (m. 1229). (Texto digital de OpenITI)
+
 al-Ŷurŷānī, ʿA. (s. f.). *Kitāb al-taʿrīfāt* (m. 1413). (Texto digital de The Arabic Lexicon)
+
+al-Zabīdī, M. (s. f.). *Tāŷ al-ʿarūs min ŷawāhir al-Qāmūs* (m. 1790). (Texto digital de The Arabic Lexicon)
 
 al-Zamajšarī, M. (s. f.). *al-Kaššāf* y *Asās al-balāga* (m. 1144). (Textos digitales de OpenITI y de The Arabic Lexicon)
 
