@@ -2,6 +2,8 @@
 
 Ahrens, K. (1930). Christliches im Qoran. *Zeitschrift der Deutschen Morgenländischen Gesellschaft*, 84.
 
+Aitken, J. K., y Davies, G. I. (2016). *Yāšaʿ*. En *Semantics of Ancient Hebrew Database*. https://sahd-online.com/words/y-sh-3/
+
 Al-Jallad, A. (2022a). *The religion and rituals of the nomads of pre-Islamic Arabia*. Brill.
 
 Al-Jallad, A. (2022b). A pre-Islamic basmala: Reflections on its first epigraphic attestation and its original significance. *Jerusalem Studies in Arabic and Islam*, 52, 1–28. (Leído en el borrador de 2020)
@@ -12,6 +14,8 @@ al-ʿAskarī, A. H. (s. f.). *al-Furūq al-lugawiyya* (m. d. 1005). (Texto digit
 
 *The Assyrian dictionary of the Oriental Institute of the University of Chicago* [CAD]. (1956–2010). The Oriental Institute.
 
+al-Bagawī, Ḥ. (s. f.). *Maʿālim al-tanzīl* (m. ca. 1122). (Texto digital)
+
 Barth, J. (1893). *Etymologische Studien zum semitischen, insbesondere zum hebräischen Lexicon*. J. C. Hinrichs.
 
 al-Bayḍāwī, ʿA. (s. f.). *Anwār al-tanzīl wa-asrār al-taʾwīl* (m. 1286). (Texto digital de OpenITI)
@@ -19,6 +23,10 @@ al-Bayḍāwī, ʿA. (s. f.). *Anwār al-tanzīl wa-asrār al-taʾwīl* (m. 1286
 al-Bayhaqī, A. (s. f.). *al-Asmāʾ wa-l-ṣifāt* (m. 1066). (Texto digital de OpenITI)
 
 Becking, B., y Korpel, M. C. A. (2010). To create, to separate or to construct. *Journal of Hebrew Scriptures*, *10*.
+
+Bertolini, L. (2025). A few remarks on Wisdom elements in Ugaritic epic literature and the Mesopotamian traditional lore. *Aula Orientalis*, 43(1), 137–145.
+
+Biella, J. C. (1982). *Dictionary of Old South Arabic: Sabaean dialect*. Scholars Press.
 
 Brockelmann, C. (1908). *Grundriss der vergleichenden Grammatik der semitischen Sprachen* (vol. 1). Reuther & Reichard.
 
@@ -48,6 +56,8 @@ Fahd, T. (1995). Ruʾyā. En *The Encyclopaedia of Islam* (2.ª ed., vol. 8, p. 
 
 Fasla, D. (2025). Origen etimológico y variación lingüística del arabismo *ojalá*. *Revista de Variación y Cambio Lingüístico*, *2*(1).
 
+al-Fayyūmī, A. (s. f.). *al-Miṣbāḥ al-munīr* (m. 1368). (Texto digital de The Arabic Lexicon)
+
 Finkelstein, J. J. (1956). Hebrew ḥbr and Semitic *ḪBR. *Journal of Biblical Literature*, 75(4), 328–331.
 
 Fraenkel, S. (1886). *Die aramäischen Fremdwörter im Arabischen*. E. J. Brill.
@@ -62,15 +72,25 @@ Gentry, P. J. (2013). The meaning of «holy» in the Old Testament. *Bibliotheca
 
 Gesenius, W. (1865). *A Hebrew and English lexicon of the Old Testament* (E. Robinson, trad.). Crocker and Brewster.
 
+Gimaret, D. (1997). Shahāda. En *The Encyclopaedia of Islam* (2.ª ed., vol. 9, p. 201). E. J. Brill.
+
+Goldziher, I. (1889). *Muhammedanische Studien* (vol. 1). Max Niemeyer.
+
 Goldziher, I. (1967). *Muslim studies* (vol. 1; C. R. Barber y S. M. Stern, trads.). George Allen & Unwin.
 
+Goldziher, I. (1971). *Muslim studies* (vol. 2; C. R. Barber y S. M. Stern, trads.). George Allen & Unwin.
+
 Horovitz, J. (1926). *Koranische Untersuchungen*. Walter de Gruyter.
+
+Huehnergard, J., y Olyan, S. M. (2013). The etymology of Hebrew and Aramaic *ykl* «to be able». *Journal of Semitic Studies*, 58, 13–19. (Leído en su resumen) https://doi.org/10.1093/jss/fgs035
 
 Ibn al-Aṯīr, M. (s. f.). *al-Nihāya fī garīb al-ḥadīṯ wa-l-aṯar* (m. 1210). (Consultado en The Arabic Lexicon, https://arabiclexicon.hawramani.com)
 
 Ibn al-Kalbī, H. (1952). *The book of idols* (N. A. Faris, trad.). Princeton University Press.
 
 Ibn al-Qayyim al-Ŷawziyya. (s. f.). *Ṭarīq al-hiŷratayn* (m. 1350). (Texto digital de OpenITI)
+
+Ibn ʿĀšūr, M. Ṭ. (s. f.). *al-Taḥrīr wa-l-tanwīr* (m. 1973). (Texto digital)
 
 Ibn Fāris, A. (s. f.). *Maqāyīs al-luga* (m. 1004). (Texto digital de OpenITI)
 
@@ -82,6 +102,10 @@ Ibn Manẓūr, M. (s. f.). *Lisān al-ʿArab* (m. 1311). (Consultado en The Arab
 
 Ibn Qutayba, ʿA. (s. f.). *Kitāb al-Anwāʾ* (m. 889). (Texto digital de OpenITI)
 
+Ibn Sīnā. (s. f.). *al-Šifāʾ: al-Ilāhiyyāt* (m. 1037). (Texto digital de OpenITI)
+
+Ibn Ŷinnī, ʿU. (s. f.). *al-Muḥtasab* (m. 1002). (Texto digital de OpenITI)
+
 Izutsu, T. (1964). *God and man in the Koran: Semantics of the Koranic Weltanschauung*. Keio Institute of Cultural and Linguistic Studies.
 
 al-Jalīl b. Aḥmad. (s. f.). *Kitāb al-ʿAyn* (m. 786). (Texto digital de OpenITI)
@@ -92,6 +116,8 @@ al-Jaṭṭābī, Ḥ. (s. f.). *Šaʾn al-duʿāʾ* (m. 998). (Texto digital de
 
 Jeffery, A. (1938). *The foreign vocabulary of the Qurʾān* (Gaekwad's Oriental Series, 79). Oriental Institute.
 
+Kagan, I. (2020). *The etymology of ḥoq and of ḥqq* (en hebreo). (Leído en su resumen) https://www.academia.edu/41769099/
+
 Kiltz, D. (2012). The relationship between Arabic *Allāh* and Syriac *Allāhā*. *Der Islam*, *88*(1), 33–50.
 
 Klein, E. (1987). *A comprehensive etymological dictionary of the Hebrew language for readers of English*. Carta. (Consultado en Sefaria, https://www.sefaria.org)
@@ -100,15 +126,23 @@ Kogan, L. (2010). Genealogical position of Ugaritic: The lexical dimension. Lexi
 
 Kogan, L. (2015). *Genealogical classification of Semitic: The lexical isoglosses*. De Gruyter.
 
+Kohlberg, E. (1997). Shahīd. En *The Encyclopaedia of Islam* (2.ª ed., vol. 9, pp. 203–204). E. J. Brill.
+
 Lane, E. W. (1863–1893). *An Arabic-English lexicon* (8 partes). Williams and Norgate.
 
 Leslau, W. (1987). *Comparative dictionary of Geʿez (Classical Ethiopic)*. Otto Harrassowitz.
+
+Macdonald, D. B., y Calverley, E. E. (1971). Ḥaḳḳ. En *The Encyclopaedia of Islam* (2.ª ed., vol. 3, pp. 82–83). E. J. Brill.
 
 MacKenzie, D. N. (1971). *A concise Pahlavi dictionary*. Oxford University Press.
 
 al-Makkī, A. Ṭ. (s. f.). *Qūt al-qulūb* (m. 996). (Texto digital de OpenITI)
 
 al-Maqrīzī, A. (s. f.). *al-Mawāʿiẓ wa-l-iʿtibār* (m. 1442). (Texto digital de OpenITI)
+
+Maraqten, M. (1995). The Arabic words in Palmyrene inscriptions. *ARAM*, 7, 89–108.
+
+Massignon, L., y Gardet, L. (1971). al-Ḥallādj. En *The Encyclopaedia of Islam* (2.ª ed., vol. 3, p. 100). E. J. Brill.
 
 Militarev, A., y Kogan, L. (s. f.). *Semitic etymology* [base de datos]. The Tower of Babel, S. Starostin (Ed.). https://starlingdb.org
 
@@ -150,7 +184,11 @@ Robin, C. J. (2021). The Judaism of the ancient kingdom of Ḥimyar in Arabia. E
 
 Rosenthal, F. (1968). *A history of Muslim historiography* (2.ª ed.). E. J. Brill.
 
+Rossi, I. (2023). Wadd. En *Thematic dictionary of ancient Arabia*. https://doi.org/10.60667/tdaa-0142
+
 Sabaweb. (s. f.). *Sabäisches Wörterbuch* [base de datos]. Friedrich-Schiller-Universität Jena. http://sabaweb.uni-jena.de
+
+al-Sajāwī, M. (s. f.). *al-Maqāṣid al-ḥasana* (m. 1497). (Texto digital de OpenITI)
 
 Sanmartín, J. (2026). New contributions to the Old Syrian vernacular. *Aula Orientalis*, *44*(1).
 
@@ -179,6 +217,8 @@ Wikander, O. (2014). *Drought, death, and the sun in Ugarit and ancient Israel*.
 Wiktionary. (s. f.). *Wiktionary, the free dictionary*. Wikimedia Foundation. https://en.wiktionary.org
 
 Yāqūt al-Ḥamawī. (s. f.). *Muʿŷam al-buldān* (m. 1229). (Texto digital de OpenITI)
+
+Yousef Sandoval, L. (2020). Las nociones filosófico-políticas del baazismo: un estudio sobre el concepto de nación. *Pensamiento al margen*, 13, 149–160.
 
 al-Ŷurŷānī, ʿA. (s. f.). *Kitāb al-taʿrīfāt* (m. 1413). (Texto digital de The Arabic Lexicon)
 
