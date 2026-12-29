@@ -1506,7 +1506,7 @@ Fuentes: Lane (1863–1893, pp. 166–167), al-Jalīl (s. f.), Ibn Fāris (s. f.
 
 ## ب ق ي
 
-*Baqiya* es quedar, seguir siendo. Lo contrario es *fanāʾ*, perecer. Al-Rāgib distingue lo que queda por sí mismo, que es solo Dios, de lo que queda por Él, como los astros o la gente del Jardín. Otras cosas duran solo en su especie, porque muere el árbol y sigue habiendo árboles. *Baqiyya* es el resto, y también lo mejor de una gente. De quedar sale perdonar: *abqā ʿalayhi* es dejar a alguien con vida, y los vencidos gritaban *al-baqiyya*, pidiendo que quedara alguno. Un proverbio aconseja ahorrar sandalias y gastar pies. *Dār al-baqāʾ*, la casa que permanece, es la otra vida.
+*Baqiya* es quedar, seguir siendo. Lo contrario es *fanāʾ*, perecer. Al-Rāgib distingue lo que queda por sí mismo, que es solo Dios, de lo que queda por Él, como los astros o la gente del Jardín. Los hombres y los animales duran solo en su especie: muere cada uno, y los demás siguen. *Baqiyya* es el resto, y también lo mejor de una gente. De quedar sale perdonar: *abqā ʿalayhi* es dejar a alguien con vida, y los vencidos gritaban *al-baqiyya*, pidiendo que quedara alguno. Un proverbio aconseja ahorrar sandalias y gastar pies. *Dār al-baqāʾ*, la casa que permanece, es la otra vida.
 
 Con las mismas letras hay otro verbo, mirar y vigilar, y ese es el que tiene parientes. En siríaco, *bqā* es examinar, y en el hebreo de los rabinos, *bāqî* es el experto, el que ha mirado bien. Ibn Fāris lo une al primero, porque quien vigila se queda en su sitio. Para quedar, la Biblia usa otras palabras, como la del profeta que anuncia que un resto volverá (Isaías 10:21).
 
