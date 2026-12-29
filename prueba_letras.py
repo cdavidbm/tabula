@@ -3,7 +3,8 @@
 # empiezan con la letra, la llevan dentro o acaban en ella, las mismas que se calculan aquí desde build/lista.json (al-Wadūd
 # una sola vez en «dentro» de la wāw; Mālik al-Mulk empieza con la mīm y lleva la alif dentro); un Nombre de fuera tocado
 # abre su ficha y la flecha vuelve a la letra; la hamza no apaga la tablilla; la ficha de una casilla enlaza con la de su
-# letra; ningún error.
+# letra; en la lista, «El alfabeto» abre con «Lo común a las letras» y la hamza, y la alif sigue en ?l=0.0; ningún
+# error.
 #   python3 arte/prueba_letras.py
 import json, os, re, subprocess, sys, tempfile, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -55,6 +56,10 @@ f.addEventListener('load', async () => {
     // la ficha de una casilla, con su enlace a la letra
     D.querySelector('.casillas rect').dispatchEvent(new W.MouseEvent('click', {bubbles: true})); await espera(150);
     R.casilla = !!D.querySelector('#ficha button[data-lectura]');
+    // en la lista de las lecturas, «El alfabeto» abre con «Lo común a las letras» y la hamza, y la alif sigue en 0.0
+    D.querySelector('[data-modo="lecturas"]').click(); await espera(150);
+    const alf = [...D.querySelectorAll('#lista details')].find(d => d.querySelector('summary').textContent.startsWith('El alfabeto'));
+    R.orden = [...alf.querySelectorAll('button.lectura')].slice(0, 3).map(b => [b.dataset.lectura, b.textContent.trim().slice(0, 25)]);
     R.errores = errores;
   } catch (e) { R.excepcion = String(e); }
   document.getElementById('o').textContent = 'RESULTADO ' + JSON.stringify(R);
@@ -106,6 +111,9 @@ def main():
             mal.append(f'el Nombre de fuera y la vuelta: {v}')
         if not R['casilla']:
             mal.append('la ficha de una casilla no enlaza con su letra')
+        o = R.get('orden', [])
+        if not (len(o) == 3 and o[0][1].startswith('Lo común') and 'hamza' in o[1][1] and o[2][0] == f'{i_alf}.0' and 'alif' in o[2][1]):
+            mal.append(f'el orden de «El alfabeto» en la lista: {o}')
         if R['errores']:
             mal.append(f'errores: {R["errores"]}')
     print('\n'.join(mal) if mal else 'todo bien')

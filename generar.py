@@ -654,11 +654,12 @@ if os.path.exists(_CAP002):   # las frases de las entradas, tal cual y en su pá
 
 
 def completar_alfabeto(lecturas, en99):
-    """Las fichas de «El alfabeto»: apartados, listas y la letra de cada entrada; al final, la hamza y lo común."""
+    """Las fichas de «El alfabeto»: apartados, listas y la letra de cada entrada; al final de los datos, la hamza y lo común,
+    que la lista muestra primero (`primero`; las direcciones ?l=i.j no cambian)."""
     i_alf, s = next((i, s) for i, s in enumerate(lecturas) if s['titulo'] == 'El alfabeto')
     comun_ref = f'{i_alf}.{len(s["items"]) + 1}'
     a_comun = f'<button type="button" class="enlace" data-lectura="{comun_ref}">{COMUN}</button>'
-    hamza = item(f'{ALF.NOMBRE["ء"]} · <bdi lang="ar">ء</bdi>', [], 'sin casilla propia: la tablilla la escribe sobre su soporte')
+    hamza = item(f'{ALF.NOMBRE["ء"]} · <bdi lang="ar">ء</bdi>', [], 'sin casilla propia: la tablilla la escribe sobre su soporte') | {'primero': 1}
     s['items'].append(hamza)
     for it in s['items']:
         l = it['letra'] = re.search(r'lang="ar">(.)<', it['titulo'])[1]
@@ -672,7 +673,7 @@ def completar_alfabeto(lecturas, en99):
             [TIT_SECS['Con vocales'], forma_letra(l, [t for k in ('empiezan', 'dentro', 'terminan') for t in it['listas'][k]]) + html(t.get('Con vocales', '')) +
              (f'<p>Lo que vale para todas las letras, en {a_comun}.</p>' if COMUN in TXL else '')]]
     if COMUN in TXL:
-        s['items'].append(item(COMUN, [], 'las vocales, los números y los Nombres de cada letra') | {'largo': html(TXL[COMUN][''])})
+        s['items'].append(item(COMUN, [], 'las vocales, los números y los Nombres de cada letra') | {'largo': html(TXL[COMUN]['']), 'primero': 0})
         assert f'{i_alf}.{len(s["items"]) - 1}' == comun_ref
 
 

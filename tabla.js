@@ -306,12 +306,13 @@ function ponerLista() {
       nombres.map(x => `<li data-n="${x.n}">${fila(x)}</li>`).join('') + listaFuera();
   } else if (estado.modo === 'lecturas') {
     // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta; en tres apartados y,
-    // dentro, por capítulo; cada una guarda su índice en los datos (las direcciones ?l=i.j no cambian)
+    // dentro, por capítulo; cada una guarda su índice en los datos (las direcciones ?l=i.j no cambian); una entrada con
+    // `primero` va antes que las demás («Lo común a las letras» y la hamza, en «El alfabeto»)
     lista.innerHTML = APARTADOS.map(([g, t]) => {
       const ls = TABULA.lecturas.map((s, i) => [s, i]).filter(([s]) => (s.grupo || 'nombres') === g).sort((a, b) => (a[0].cap || 99) - (b[0].cap || 99) || (a[0].sec || 0) - (b[0].sec || 0));
       return ls.length ? `<li class="apartado">${t}</li>` + ls.map(([s, i]) => `<li><details name="lecturas"><summary class="cabeza">${s.titulo} ` +
         `<small>${s.cap ? `cap. ${s.cap} · ` : ''}${s.items.length}</small></summary><ol>` +
-        s.items.map((it, j) => `<li><button type="button" class="titulo lectura" data-lectura="${i}.${j}">` +
+        s.items.map((it, j) => [it, j]).sort((a, b) => (a[0].primero ?? 99) - (b[0].primero ?? 99)).map(([it, j]) => `<li><button type="button" class="titulo lectura" data-lectura="${i}.${j}">` +
           `${it.titulo}${it.nota ? `<small>${it.nota}</small>` : ''}</button></li>`).join('') + '</ol></details></li>').join('') : '';
     }).join('');
   } else {
