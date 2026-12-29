@@ -112,6 +112,8 @@ Ibn al-Aṯīr, M. (s. f.). *al-Nihāya fī garīb al-ḥadīṯ wa-l-aṯar* (m
 
 Ibn al-Kalbī, H. (1952). *The book of idols* (N. A. Faris, trad.). Princeton University Press.
 
+Ibn al-Kalbī, H. (s. f.). *Kitāb al-aṣnām* (m. 819). (Texto digital de OpenITI)
+
 Ibn al-Qayyim al-Ŷawziyya. (s. f.). *Ṭarīq al-hiŷratayn* y *Badāʾiʿ al-fawāʾid* (m. 1350). (Texto digital de OpenITI)
 
 Ibn ʿĀšūr, M. Ṭ. (s. f.). *al-Taḥrīr wa-l-tanwīr* (m. 1973). (Texto digital)
@@ -269,6 +271,8 @@ Torrey, C. C. (1892). *The commercial-theological terms in the Koran*. E. J. Bri
 van Putten, M. (2020). Classical and Modern Standard Arabic. En C. Lucas y S. Manfredi (Eds.), *Arabic and contact-induced change*. Language Science Press.
 
 van Wolde, E. (2009). Why the verb *bārāʾ* does not mean «to create» in Genesis 1.1–2.4a. *Journal for the Study of the Old Testament*, *34*(1).
+
+Wenning, R. (2016). The many faces of Dushara. *Studies in the History and Archaeology of Jordan*, 12, 189–210.
 
 Wikander, O. (2014). *Drought, death, and the sun in Ugarit and ancient Israel*. Eisenbrauns.
 

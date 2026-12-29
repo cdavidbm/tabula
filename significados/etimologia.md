@@ -1324,6 +1324,40 @@ Fuentes: Lane (1863–1893, p. 996), Ibn Fāris (s. f.), Ibn Manẓūr (s. f.), 
 
 *Al-Raʾūf* está en el molde *faʿūl*, que intensifica: el muy tierno. Para al-Gazālī dice lo mismo que *al-Raḥīm*, con más intensidad. Al-Ṭabarī los reparte por su alcance: la *raʾfa* llega en este mundo a todas las criaturas, y *al-Raḥīm* mira a los creyentes. Al-Ḥalīmī la ve en la Ley: Dios manda a Sus siervos mucho menos de lo que podrían hacer, y menos aún al enfermo y al viajero. En el *Kašf*, Ibn ʿArabī la entiende como componer lo que está mal. Por eso es tierno consigo mismo quien se obliga a lo que le conviene, aunque le cueste.
 
+## ذ و
+
+*Ḏū* es una palabra muy corta, y no sale de un verbo. Quiere decir el de, el dueño de, y siempre lleva detrás aquello que se tiene. Es hermana de los demostrativos *hāḏā* y *ḏālika*, este y aquel, y de *allaḏī*, el que. En la tribu de los Ṭayyiʾ, *ḏū* era también el que: mi pozo, *ḏū ḥafartu*, el que cavé. Con ella se hacen títulos. Jonás es *ḏū l-nūn*, el del pez, y el rey viajero de la sura 18, *ḏū l-qarnayn*, el de los dos cuernos. Los reyes del Yemen se llamaban *Ḏū Yazan* o *Ḏū Nuwās*, y la espada de ʿAlī, *ḏū l-faqār*, por sus muescas. El femenino es *ḏāt*. Los filósofos lo dejaron solo, sin nada detrás, y así *al-Ḏāt* pasó a ser la Esencia, lo que una cosa es en sí misma.
+
+Al-Suhaylī la compara con *ṣāḥib*, compañero o dueño, y la encuentra más noble. *Ṣāḥib* se pone ante alguien mayor: Abū Hurayra es *ṣāḥib* del Profeta, y no al revés. *Ḏū* se pone ante lo que depende de uno. Por eso, cuando el Corán alaba a Jonás lo llama *ḏū l-nūn* (Corán 21:87), y cuando avisa de su impaciencia, *ṣāḥib al-ḥūt*, el compañero del pez.
+
+La palabra está en todas las lenguas semíticas, y varias la usan para nombrar a un dios por lo suyo. En hebreo es *zeh* y *zû*. El cántico de Débora llama al Señor *zeh Sînay*, que muchos estudiosos leen como el del Sinaí (Jueces 5:5). En Ugarit, El es el de la misericordia. *Dushara*, el dios de los nabateos, es el de Šarā, el nombre de unas montañas. En las inscripciones del sur de Arabia hay un *ḏ-s¹mwy*, el del Cielo. En arameo es *dî*; en acadio, *ša*, y en etiópico, *za-*.
+
+En el Corán, *ḏū* acompaña a Dios con lo que da y con lo que puede: el favor, la misericordia, el Trono, el castigo. También se dice de los hombres, como *ḏū l-qurbà*, el pariente. *Ḏāt al-ṣudūr* es lo que guardan los pechos (Corán 3:119).
+
+*Ḏū l-qarnayn* llegó por el latín al inglés medieval: *dulcarnon* fue un nombre del teorema de Pitágoras, y en Chaucer es estar en un aprieto.
+
+Fuentes: Lane (1863–1893, pp. 984–985), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-Suyūṭī (s. f.), Ibn al-Kalbī (s. f.), al-Jaṭṭābī (s. f.), Ibn ʿĀšūr (s. f.), BDB (1906), Cross (1973), Leslau (1987), Biella (1982), Robin (2021), Wenning (2016) y Wiktionary (s. f.).
+
+### Ḏū l-Ŷalāl wa-l-Ikrām
+
+En *Ḏū l-Ŷalāl wa-l-Ikrām*, *ḏū* abarca dos cosas: el de la Majestad y de la Munificencia. Al-Gazālī entiende que la primera está en Su esencia y la segunda va de Él a las criaturas. En el *Kašf*, Ibn ʿArabī lee *ḏū* como los Ṭayyiʾ, Aquel de quien son atributo la majestad y la honra. El Corán lo dice dos veces en la misma sura, y en la primera es el Rostro lo que lleva el título (Corán 55:27).
+
+### Ḏū l-ʿArš
+
+En *Ḏū l-ʿArš*, *ḏū* pone el Trono al lado de Dios como lo que es Suyo: el del Trono, el Señor del Trono. Ibn ʿĀšūr observa que en el Corán ocupa a veces el lugar del nombre *Allāh*, para que se piense en Su altura. Si hubiera otros dioses, dice una aleya, buscarían un camino hacia el del Trono (Corán 17:42). Para al-Ḥalīmī afirma que la realeza sobre lo creado es de Uno solo.
+
+### Ḏū l-Faḍl
+
+En *Ḏū l-Faḍl*, *ḏū* se une al favor: el dueño del favor, el que lo tiene en abundancia. De un hombre también puede decirse que tiene *faḍl* (Corán 11:3). Lo que distingue a Dios es el artículo, que lo dice del favor entero, y el adjetivo que suele seguir, inmenso (Corán 57:21). Al-Ḥalīmī lo explica como el que da sin estar obligado.
+
+### Ḏū l-Maʿāriŷ
+
+En *Ḏū l-Maʿāriŷ*, *ḏū* nombra a Dios por un camino: el de las Gradas, por las que suben a Él los ángeles y el Espíritu. Sale una vez, y da nombre a la sura (Corán 70:3). Al-Bayhaqī recoge que en la peregrinación del Profeta la gente clamaba con este Nombre, aquí estoy, dueño de las Gradas, y que él no se lo reprochó a nadie.
+
+### Ḏū l-Ṭawl
+
+En *Ḏū l-Ṭawl*, *ḏū* se une a la largueza, *ṭawl*, que es riqueza y poder para dar. Sale una vez, tras el perdón y el castigo (Corán 40:3). A los ricos se los llama en el Corán *ulū l-ṭawl*, con el plural de *ḏū* (Corán 9:86). Al-Ḥalīmī marca la diferencia: a Dios nunca le falta qué dar. Y al-ʿAskarī añade que el *ṭawl* solo baja, de quien está arriba a quien está debajo.
+
 ## ق س ط
 
 La raíz dice a la vez la justicia y la injusticia. *Qisṭ* es la parte que le toca a cada uno, y de ahí la equidad. Al-Rāgib explica cómo caben las dos cosas: *qasaṭa* es tomar la parte de otro, y *aqsaṭa*, darle la suya. Otros miran la forma de la palabra. La *a* de *aqsaṭa* quita, y ser justo sería quitar la injusticia. El sentido malo tiene una imagen en el cuerpo, la de la pierna torcida, *qasṭāʾ*. Al-ʿAskarī separa *qisṭ* de *ʿadl*: *qisṭ* es la justicia que se ve, y por eso lleva ese nombre la balanza. *Taqsīṭ* es repartir una deuda en plazos.
@@ -1421,3 +1455,19 @@ Fuentes: Lane (1863–1893, p. 3036), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-
 ### al-Nāfiʿ
 
 *Al-Nāfiʿ* está en el molde *fāʿil*: el que da provecho. No está en el Corán con esa forma; viene de las listas, detrás de *al-Ḍārr*. Al-Jaṭṭābī entiende los dos como un poder entero, porque de quien no puede aprovechar ni dañar nadie espera nada ni teme nada. *Al-Nāfiʿ* puede invocarse solo. Para Ibn ʿArabī, el provecho es a veces quitar un daño y a veces algo más, y su presencia es la de la generosidad. En el *Kašf*, Dios dispone el provecho y también sus causas, duelan o no duelan, como la medicina.
+
+## ن و ر
+
+De esta raíz salen la luz, *nūr*, y el fuego, *nār*. Ibn Fāris la explica por la llama: ilumina, se agita y no se está quieta. De la agitación saca otra palabra, *nawār*, la mujer que huye de lo sospechoso. *Nawr* es la flor, sobre todo la blanca. *Manāra* es el lugar de la luz, sea faro, candelero o alminar, y *manār*, la señal del camino. Al-Rāgib acerca la luz al fuego: el fuego sirve en esta vida, y la luz, en la otra. *Ḍiyāʾ*, el resplandor, es de otra raíz, y al-Zamajšarī la tiene por más fuerte. El Profeta pedía luz en el corazón, en la vista y en el oído, a la derecha y a la izquierda, delante y detrás, y acababa: hazme luz.
+
+La palabra es muy antigua. En acadio, *nūru* es luz, fuego y lámpara. En hebreo, *nēr* es la lámpara, y *mənōrâ*, el candelabro del santuario (Éxodo 25:31); un proverbio dice que el aliento del hombre es una lámpara de Dios (Proverbios 20:27). En arameo y en siríaco es el fuego: en la visión de Daniel corre ante el trono un río de fuego, *nəhar dî-nūr* (Daniel 7:10). En Ugarit, la diosa del sol era la lámpara de los dioses. La luz del Señor es mi luz (Salmo 27:1), en cambio, es en hebreo *ʾōr*, otra palabra.
+
+En el Corán, Dios hizo las tinieblas y la luz (Corán 6:1). La luna tiene *nūr*, y el sol, *ḍiyāʾ* (Corán 10:5). La Escritura es una luz (Corán 4:174), y al Profeta se lo llama lámpara que ilumina (Corán 33:46). Hay quien quiere apagar la luz de Dios de un soplo, y Él la completa (Corán 9:32). El último día, la tierra brilla con la luz de su Señor (Corán 39:69), y la de los creyentes corre delante de ellos (Corán 57:12). En la zarza, Moisés oye que es bendito quien está en el fuego (Corán 27:8).
+
+En español, *almenara*, el fuego de aviso, viene de *al-manāra*. *Alminar* tiene el mismo origen, a través del turco y del francés.
+
+Fuentes: Lane (1863–1893, pp. 2865–2866), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-Zamajšarī (s. f.), al-Zaŷŷāŷ (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 312–313), Militarev y Kogan (s. f.), BDB (1906), Klein (1987), Jastrow (1903) y Wiktionary (s. f.).
+
+### al-Nūr
+
+*Al-Nūr* es un sustantivo, en el molde *fuʿl*: la Luz misma. Viene de la aleya de la Luz, que compara la de Dios con una lámpara en una hornacina, y termina en luz sobre luz (Corán 24:35). Al-Jaṭṭābī no admite que Dios sea una luz como las creadas, que tienen enfrente la tiniebla, y entiende que es quien la da. Al-Ḥalīmī lo explica como el que guía. Al-Gazālī va más lejos: no hay tiniebla mayor que no existir, y Luz es quien saca las cosas de ella. En el *Kašf*, Ibn ʿArabī recoge el otro sentido de la raíz, huir, y ve en este Nombre al que ahuyenta la tiniebla.
