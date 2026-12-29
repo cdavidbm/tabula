@@ -7,7 +7,7 @@ investigacion/letras_fichas/comprobar.py. Los versos se citan de uno en uno. -->
 
 Las fichas de las letras siguen el capítulo 2 de las *Futūḥāt*. Allí Ibn ʿArabī da una entrada a cada letra, con su poema, su mundo, su esfera, su número, sus letras y sus Nombres. Algunas cosas valen para todas, y van aquí una sola vez: las vocales, los dos números y los Nombres de cada letra.
 
-Las vocales son, para Ibn ʿArabī, letras pequeñas: la *u*, la *a* y la *i*. Las trata después de las letras, porque solo sirven cuando las letras ya están ordenadas y juntas en una palabra (*Fut.* I 84–85). Es como en el hombre: primero se forma el cuerpo y después se le insufla el espíritu (Corán 15:29). «Las letras son, para las palabras, materias, como el agua, la tierra, el fuego y el aire para establecer la constitución de nuestros cuerpos» (*Fut.* I 85). La vocal es el soplo.
+Las vocales son, para Ibn ʿArabī, letras pequeñas: la *u*, la *a* y la *i*. Las trata después de las letras, porque solo sirven cuando las letras ya están ordenadas y juntas en una palabra (*Fut.* I 84–85). Es como en el hombre: primero se forma el cuerpo y después se le insufla el espíritu (Corán 15:29). «Las letras son, para las palabras, materias, como el agua, la tierra, el fuego y el aire para establecer la constitución de nuestros cuerpos» (*Fut.* I 85). La vocal es el soplo. Cada una de las tres tiene su ficha, después de la hamza.
 
 Las tres vocales tienen dos juegos de nombres. Los de la declinación van en la última letra y cambian con el papel de la palabra en la frase; los de la construcción no cambian. En *Zayd*, la *dāl* final cambia de vocal, y la *zāy* y la *yāʾ* no (*Fut.* I 86). Las vocales no tienen esfera propia: usan las de sus letras. Y la letra no cambia por ellas: «El que habla imagina que ha alterado la letra, y no la ha alterado» (*Fut.* I 87).
 
@@ -24,6 +24,108 @@ La hamza no tiene número: «No tiene grado en el número» (*Fut.* I 65). El ab
 Cada letra recibe Nombres de Dios. Son, dice Ibn ʿArabī, las realidades de las que salen las letras simples de esa letra (*Fut.* I 84). Las letras simples son las del nombre de la letra, deletreado: se escribe su nombre, luego el nombre de cada una de sus letras, y se quita la letra misma (Marconi, 2022, n. 353). Desde la *jāʾ*, a cada letra le toca todo Nombre que empieza por una de sus letras simples, y la *qāf* lo enuncia (*Fut.* I 68). Para las letras de antes no vale, porque sus listas traen otras iniciales (Marconi, 2022, n. 233). El artículo no cuenta: *al-Malik* va con la *mīm*. Las letras con las mismas letras simples reciben los mismos Nombres (*Fut.* I 75).
 
 Para los Nombres, Ibn ʿArabī solo mira la primera letra. La letra de dentro o del final le importa en otros asuntos. En la figura, porque varias letras comparten el cuerpo en medio de la palabra (*Fut.* I 59). En la vocal, que cambia en la última letra (*Fut.* I 86). Y en las suras, cuya primera letra es de comienzo del camino y cuya última es de final (*Fut.* I 83). Por eso las fichas dan los Nombres que empiezan con cada letra, la llevan dentro o acaban en ella, y solo dicen qué aporta su lugar cuando él lo dice.
+
+## ḍamma
+
+### Lo que es
+
+La *ḍamma* es la vocal *u*. Se escribe como una *wāw* pequeña encima de la letra. Su nombre viene de juntar, porque al decirla se juntan los labios. Cuando marca el papel de la palabra en la frase se llama *rafʿ*, elevación, porque la voz sube (Marconi, 2022, n. 182).
+
+Ibn ʿArabī la entiende desde la altura. Da a cada vocal un Nombre de Dios, y el de la *u* es *al-ʿAlī*, el Altísimo (*Fut.* II 145). En el capítulo 558, la presencia de la elevación lleva la misma raíz que *rafʿ*, y allí dice de quién es la altura: a Dios le corresponde por esencia, y el siervo la tiene cuando la recibe (*Fut.* IV 227).
+
+Es la vocal de los ángeles. El aliento que da las letras baja en tres grados. El segundo es el de los espíritus de arriba, y al pasar por ellos suena la *u* (*Fut.* II 391). Por eso la revelación que trae el ángel va con la *u* y con la *wāw*, su letra larga.
+
+Es también la vocal del alma. El capítulo 5 reparte las vocales entre las tres partes del hombre: la *a* va con el espíritu, la *u* con el alma y la *i* con el cuerpo. Cada una es un atributo de su parte: «la *wāw*, para el alma, y la contracción es su atributo, que es la *u*» (*Fut.* I 106). El alma se recoge en sí, como los labios al decirla.
+
+Ibn ʿArabī la oye en un viaje. El Profeta salía de La Meca por un paso llamado Kudà, con *u* en la primera letra y sin el alargamiento final de Kadāʾ, el paso por el que entraba. La *u* es la elevación que el peregrino ganó ante el Verdadero, y con ella vuelve a su gente. El final corto le recuerda que sigue siendo siervo: «la cortedad y la incapacidad no se separan de ti» (*Fut.* I 757).
+
+### En la palabra
+
+Al final de un nombre, la *u* señala a quien hace. El ejemplo es «Dijo Allah» (*qāla llāhu*): *Allāh* acaba en *u* porque es quien habla (*Fut.* I 88).
+
+En «la alabanza es para Dios», *al-ḥamdu li-llāh*, hay quien lee *lu-llāh*, y la *u* de la alabanza pasa a la *lām*. Ibn ʿArabī ve ahí la estación más alta de la alabanza, cuando el siervo queda borrado de sí mismo (*Fut.* I 112).
+
+Dentro de la palabra, la vocal cambia el sentido sin tocar las letras. *Jalq*, con *a*, es la complexión, lo que se ve del cuerpo. *Juluq*, con *u*, es el carácter (*Fut.* III 326).
+
+### Cuando se alarga
+
+La *u* alargada da la *wāw*. En *Zaydun ajūka*, «Zayd, tu hermano», la *u* breve de *Zaydun* y la larga de *ajūka* dicen lo mismo: que se habla de él como sujeto (*Fut.* II 145).
+
+En *kun*, «sé», la orden con que Dios crea, la *u* de la *kāf* señala una *wāw* que no se ve. Está oculta en el reposo, porque al Verdadero no le corresponde el movimiento (*Fut.* II 122–123). En árabe, movimiento y vocal son la misma palabra, *ḥaraka* (Marconi, 2022, n. 394).
+
+También el nombre *Allāh* guarda una *u*. Si se le quitan la alif y las dos *lām*, queda *hu*. Alargada, es *hū*, con la *wāw* de la causa (*Fut.* IV 149). Lo que sigue, hasta *huwa*, «Él», lo hace la *fatḥa*.
+
+### En los Nombres
+
+*Al-Quddūs*, el Santo, y *Subbūḥ*, el Glorificado, llevan dos *u*. Comparten un molde muy raro en árabe (Lane, p. 1291), y los dos ponen a Dios por encima de toda imperfección.
+
+En *al-Gafūr*, *al-Šakūr* o *al-Wadūd*, la *ū* larga es la del molde que dice que la cualidad es grande o constante. Y la *u* más frecuente de la lista es la de *mu-*, con que empiezan muchos Nombres que dicen lo que Dios hace, como *al-Muḥyī* o *al-Muʿizz*.
+
+## fatḥa
+
+### Lo que es
+
+La *fatḥa* es la vocal *a*. Se escribe como una raya encima de la letra. Su nombre viene de abrir, porque al decirla se abren los labios (Marconi, 2022, n. 182). De la misma raíz son *al-Fattāḥ*, el que Abre, la *Fātiḥa*, que abre el Corán, y las *Futūḥāt*, las aperturas que dan título al libro de Ibn ʿArabī.
+
+Su Nombre es *al-Raḥmān*, el Omnicompasivo. Ibn ʿArabī lo toma de una aleya que habla de abrir: «lo que Allah abre a la gente de misericordia» (Corán 35:2; *Fut.* II 145).
+
+La *a* es el primer don que recibe una letra. Cuando una letra se une a otra, necesita un atributo de misericordia para sonar, y se le da la *fatḥa*. A cambio se le pide gratitud: que haga saber que su existencia y su vocal vienen de Dios (*Fut.* I 62). Ibn ʿArabī recuerda ahí que Adán fue creado según la forma del Misericordioso. Y llama a la *fatḥa* «atributo de la apertura de la existencia» (*Fut.* I 62).
+
+Se puede abrir con lo que alegra y con lo que duele. Lo que alegra es la misericordia, y lo que duele, el castigo. Pero la misericordia está en los dos: «no hay castigo que no esté mezclado con misericordia, jamás» (*Fut.* IV 90). Lo mismo oye en una aleya que suena a amenaza: «Nos desocuparemos para vosotros, oh los dos pesos» (Corán 55:31), que son los hombres y los genios. «Para vosotros» es *lakum*, con *a* en la *lām*. Esa *a* alude a que la misericordia alcanzará a los dos (*Fut.* III 314).
+
+En el hombre es la vocal del espíritu, y su atributo es el intelecto (*Fut.* I 106).
+
+El Profeta entraba en La Meca por el paso de Kadāʾ, con *a* en la *kāf*. Ibn ʿArabī la relaciona con la *kāf* de *kun*, «sé», y con la apertura que espera a quien llega: Dios le abre el conocimiento de Él. El alargamiento del final es la ayuda que recibe allí (*Fut.* I 756). Entraba con la *a* y salía, por Kudà, con la *u*.
+
+### En la palabra
+
+Al final de un nombre, la *a* señala a quien recibe la acción. En «Invoqué a Allah» (*daʿawtu llāha*), *Allāh* acaba en *a* porque es a quien se pide. El Nombre es el mismo que en «Dijo Allah», y solo ha cambiado la vocal: «Por las vocales supimos que las realidades habían cambiado» (*Fut.* I 88).
+
+Dentro de la palabra hace algo parecido. Los *mujlaṣūn*, con *a* en la *lām*, son aquellos a quienes Dios rescata de depender de las causas. Una vez rescatados son *mujliṣūn*, con *i*: los sinceros (*Fut.* II 221). La *a* es lo que Dios hace en ellos, y la *i*, lo que ellos hacen después.
+
+### Cuando se alarga
+
+La *a* alargada da la alif. La alif larga nace siempre de una *a*, y por eso solo la *a* puede ir delante de ella (*Fut.* II 145). En *qāla*, «dijo», esa alif es la raíz que reúne y separa, y lo que la causa es la *fatḥa* (*Fut.* IV 89).
+
+La *a* también alivia. De *Allāh* queda *hu*, y alargado, *hū*, con la *wāw* de la causa. Una causa necesita lo que causa, y la Esencia no necesita nada. Entonces la *wāw* recibe una *a* «para aligerar el peso de la causalidad», y resulta *huwa*, «Él», el que ningún saber creado abarca (*Fut.* IV 149).
+
+### En los Nombres
+
+*Al-Raḥmān*, el Nombre que Ibn ʿArabī da a esta vocal, no lleva otra. Tampoco *al-Fattāḥ*, de la misma raíz que la palabra *fatḥa*.
+
+Con *al-Fattāḥ* van otros de su molde, con la letra del medio doble y una *ā* larga: el que hace algo una y otra vez. Así son *al-Razzāq*, el que Provee, *al-Wahhāb*, el Dador, y *al-Gaffār*, el que Perdona sin cesar. *Al-Qahhār*, el que Todo lo Vence, tiene las mismas vocales. Pueden leerse en ellos las dos aperturas, la que alegra y la que duele.
+
+## kasra
+
+### Lo que es
+
+La *kasra* es la vocal *i*. Se escribe como una raya debajo de la letra. Su nombre viene de quebrar, y al decirla los labios se estrechan en una hendidura. Cuando marca el papel de la palabra en la frase se llama *jafḍ*, descenso, porque la voz baja (Marconi, 2022, n. 182). De esa raíz es *al-Jāfiḍ*, el que Rebaja.
+
+Su Nombre es *al-Mutaʿālī*, el Sublime (*Fut.* II 145). La vocal que baja tiene así el Nombre de quien está por encima de todo. Se entiende mejor con la presencia del que Rebaja, en el capítulo 558. Sus versos dicen que solo el alto conoce la humildad, y que el Verdadero desciende por nobleza (*Fut.* IV 225). Solo quien está arriba puede bajar.
+
+Es la vocal del mundo de abajo. En el tercer grado de su descenso, el aliento pasa por los cuerpos, y allí suena la *i*, que «es del mundo inferior» (*Fut.* II 391). Es la vocal del mensajero humano, que vive en un cuerpo. Y en el reparto del capítulo 5 es la del cuerpo, con un atributo propio: que el acto exista (*Fut.* I 106). El espíritu entiende y el alma se recoge, pero para hacer algo hace falta el cuerpo.
+
+La tierra es su lugar. Ibn ʿArabī la llama el lugar del *jafḍ*, y dice que por eso el hombre es allí representante de Dios. Abajo no olvida que es siervo. En el cielo, con la forma que ha recibido, podría haberse rebelado (*Fut.* II 643).
+
+Dios también baja. En «no hay dios sino Allah», *lā ilāha illā llāh*, las dos hamzas llevan *i*. Para Ibn ʿArabī, esa *i* es «el motivo del Verdadero para descender al cielo de este mundo», el descenso de cada noche del que habla el hadiz (*Fut.* IV 90). En el siervo es el motivo que lo mueve a conocer a su Señor. Además, *maksūr* quiere decir «con *i*» y también «quebrado»: lo que la frase niega queda quebrado.
+
+### En la palabra
+
+Al final de un nombre, la *i* suele venir de una partícula, como *bi-*, «en» o «por». En «me refugio en Dios», *aʿūḏu bi-llāhi*, la *bāʾ* hace bajar la última letra de *Allāh*. La partícula tiene el grado más bajo y aun así actúa sobre el Nombre más alto. Del mismo modo, dice Ibn ʿArabī, lo que Dios hace por medio de las cosas lo hace bajando al rango de ellas (*Fut.* IV 226).
+
+Dentro de la palabra, la *i* señala a quien hace. La criatura sin modelo previo es *mubdaʿ*, originada, con *a*. Su Creador es *mubdiʿ*, el que origina, con *i* (*Fut.* II 421).
+
+En «la alabanza es para Dios» hay quien lee *al-ḥamdi li-llāh*, y la *i* de la *lām* pasa a la alabanza. Esa *i* afirma la servidumbre (*Fut.* I 112).
+
+### Cuando se alarga
+
+La *i* alargada da la *yāʾ* (*Fut.* II 145). Ibn ʿArabī explica con ella por qué la *yāʾ* es la última letra del alfabeto: nace del descenso, «y lo bajo es el último de los rangos» (*Fut.* II 123).
+
+### En los Nombres
+
+*Al-Witr*, el Impar, es el único que no lleva otra vocal. En los demás, la *i* aparece sobre todo en dos moldes.
+
+Uno es el de quien hace. *Al-Jāliq*, el Creador, y *al-Bāriʾ*, el Hacedor, la llevan breve, tras una *ā* larga; *al-Mubdiʾ* y *al-Muʿizz*, tras la *mu-* del principio. Es la misma *i* de *mubdiʿ*. El otro es el de la cualidad constante, con una *ī* larga: *al-Raḥīm*, *al-ʿAlīm*, *al-Karīm*.
 
 ## ا
 

@@ -4,8 +4,9 @@
 # una sola vez en «dentro» de la wāw; Mālik al-Mulk empieza con la mīm y lleva la alif dentro); un Nombre de fuera tocado
 # abre su ficha y la flecha vuelve a la letra; la hamza no apaga la tablilla; la ficha de una casilla enlaza con la de su
 # letra; la lista de la hamza trae todos los que empiezan con alif (salvo Allāh) y cada hamza de un Nombre; pasar el
-# ratón por la tablilla no cierra el apartado abierto; ninguna cita sale dos veces en un apartado; en la lista, «El alfabeto» abre con «Lo común a las letras» y la hamza, y la alif sigue en ?l=0.0; ningún
-# error.
+# ratón por la tablilla no cierra el apartado abierto; ninguna cita sale dos veces en un apartado; en la lista, «El alfabeto»
+# abre con «Lo común a las letras», la hamza y las tres vocales (u, a, i), y la alif sigue en ?l=0.0; cada vocal, cuatro
+# apartados y los Nombres que la llevan sola, los mismos que se calculan aquí de la transliteración; ningún error.
 #   python3 arte/prueba_letras.py
 import json, os, re, subprocess, sys, tempfile, time
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -20,6 +21,13 @@ def esperado(l):
     return {'empiezan': sorted(x['tr'] for x in N if x['letras'][0] == l),
             'dentro': sorted(x['tr'] for x in N if l in x['letras'][1:-1]),
             'terminan': sorted(x['tr'] for x in N if len(x['letras']) > 1 and x['letras'][-1] == l)}
+
+
+def solo_con(v):
+    """Los Nombres que llevan esa vocal, breve o larga, y ninguna otra, de su transliteración sin el artículo."""
+    N = json.load(open(os.path.join(AQUI, '..', 'build', 'lista.json'), encoding='utf-8'))['nombres']
+    otras = {'a': 'iuīū', 'i': 'auāàū', 'u': 'aiāàī'}[v]
+    return sorted(x['tr'] for x in N if not set(re.sub('^al-', '', x['tr']).lower()) & set(otras))
 
 
 def inicial_alif():
@@ -44,7 +52,7 @@ def contradice(L):
     out = []
     for s in L:
         for it in s['items']:
-            if not it.get('secs'):
+            if not it.get('letra'):
                 continue
             h, e = re.sub(r'<[^>]+>', '', it['secs'][1][1]), it['listas']['empiezan']
             if e and re.search(r'Ningún Nombre empieza', h) or len(e) > 1 and re.search(r'único de la lista que empieza', h):
@@ -98,7 +106,7 @@ f.addEventListener('load', async () => {
     // en la lista de las lecturas, «El alfabeto» abre con «Lo común a las letras» y la hamza, y la alif sigue en 0.0
     D.querySelector('[data-modo="lecturas"]').click(); await espera(150);
     const alf = [...D.querySelectorAll('#lista details')].find(d => d.querySelector('summary').textContent.startsWith('El alfabeto'));
-    R.orden = [...alf.querySelectorAll('button.lectura')].slice(0, 3).map(b => [b.dataset.lectura, b.textContent.trim().slice(0, 25)]);
+    R.orden = [...alf.querySelectorAll('button.lectura')].slice(0, 6).map(b => [b.dataset.lectura, b.textContent.trim().slice(0, 25)]);
     R.errores = errores;
   } catch (e) { R.excepcion = String(e); }
   document.getElementById('o').textContent = 'RESULTADO ' + JSON.stringify(R);
@@ -111,7 +119,8 @@ def main():
     i_alf = next(i for i, s in enumerate(L) if s['titulo'] == 'El alfabeto')
     items = L[i_alf]['items']
     pos = {it.get('letra'): j for j, it in enumerate(items)}
-    refs = {l: f'{i_alf}.{pos[l]}' for l in 'روما' if l in pos} | {'ء': f'{i_alf}.{pos.get("ء", -1)}'}
+    refs = {l: f'{i_alf}.{pos[l]}' for l in 'روما' if l in pos} | {'ء': f'{i_alf}.{pos.get("ء", -1)}'} | \
+        {v: f'{i_alf}.{next((j for j, it in enumerate(items) if it.get("vocal") == v), -1)}' for v in 'uai'}
     puerto = libre()
     sonda = os.path.join(AQUI, '_sonda_letras.html')
     open(sonda, 'w', encoding='utf-8').write(SONDA.replace('REFS', json.dumps(refs)))
@@ -139,6 +148,9 @@ def main():
             for k, v in esperado(l).items():
                 if sorted(x['listas'].get(k, [])) != v:
                     mal.append(f'{l}, {k}: {len(x["listas"].get(k, []))} botones; se esperan {len(v)}')
+        for v in 'uai':
+            if R[v]['secs'] != 4 or not R[v]['abierto'] or R[v]['svg_enfoque_vacio'] or sorted(R[v]['listas'].get('solas', [])) != solo_con(v):
+                mal.append(f'la vocal {v}: {R[v]}; se esperan {len(solo_con(v))} con ella sola')
         if R['و']['listas'].get('dentro', []).count('al-Wadūd') != 1:
             mal.append('al-Wadūd no sale una vez en «dentro» de la wāw')
         if 'Mālik al-Mulk' not in R['م']['listas'].get('empiezan', []) or 'Mālik al-Mulk' not in R['ا']['listas'].get('dentro', []):
@@ -157,7 +169,8 @@ def main():
         if not R['casilla']:
             mal.append('la ficha de una casilla no enlaza con su letra')
         o = R.get('orden', [])
-        if not (len(o) == 3 and o[0][1].startswith('Lo común') and 'hamza' in o[1][1] and o[2][0] == f'{i_alf}.0' and 'alif' in o[2][1]):
+        if not (len(o) == 6 and all(p in x[1] for p, x in zip(('Lo común', 'hamza', 'ḍamma', 'fatḥa', 'kasra', 'alif'), o)) and
+                o[1][0] == f'{i_alf}.28' and o[0][0] == f'{i_alf}.29' and o[5][0] == f'{i_alf}.0'):
             mal.append(f'el orden de «El alfabeto» en la lista: {o}')
         if R['errores']:
             mal.append(f'errores: {R["errores"]}')

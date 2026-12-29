@@ -524,6 +524,10 @@ SECS_LETRA = ['Lo que es', 'En los Nombres', 'Números', 'Con vocales']
 TIT_SECS = {'Lo que es': 'Lo que es', 'En los Nombres': 'En los Nombres', 'Números': 'Números, deletreo y letras simples',
             'Con vocales': 'Con vocales y sin ellas'}
 COMUN = 'Lo común a las letras'
+# las tres vocales, cada una con su ficha (2026-12-29, a petición del usuario), en el orden de Ibn ʿArabī (Fut. II 145): su
+# letra latina, su signo y la letra larga que da
+TRES_VOCALES = {'ḍamma': ('u', '\u064f', 'wāw'), 'fatḥa': ('a', '\u064e', 'alif'), 'kasra': ('i', '\u0650', 'yāʾ')}
+SECS_VOCAL = ['Lo que es', 'En la palabra', 'Cuando se alarga', 'En los Nombres']
 
 
 def textos_letras():
@@ -540,9 +544,9 @@ _spec = _ilu.spec_from_file_location('comprobar_letras_fichas', os.path.join(AQU
 _comp_letras = _ilu.module_from_spec(_spec)
 _spec.loader.exec_module(_comp_letras)
 assert _comp_letras.main(), 'arte/significados/letras.md no pasa investigacion/letras_fichas/comprobar.py'
-assert set(TXL) <= set(ALF.ARTICULACION) | {COMUN}, f'letras.md: apartado que no es una letra: {set(TXL) - set(ALF.ARTICULACION) - {COMUN}}'
+assert set(TXL) <= set(ALF.ARTICULACION) | {COMUN} | set(TRES_VOCALES), f'letras.md: apartado que no es una letra: {set(TXL) - set(ALF.ARTICULACION) - {COMUN} - set(TRES_VOCALES)}'
 for _l, _t in TXL.items():
-    assert _l == COMUN or (set(_t) - {''} <= set(SECS_LETRA) and 'Lo que es' in _t), f'letras.md, {_l}: apartados {list(_t)}'
+    assert _l == COMUN or _l in TRES_VOCALES and set(_t) == {'', *SECS_VOCAL} or (set(_t) - {''} <= set(SECS_LETRA) and 'Lo que es' in _t), f'letras.md, {_l}: apartados {list(_t)}'
 
 HAMZAS = {'أ': 'ا', 'إ': 'ا', 'آ': 'ا', 'ؤ': 'و', 'ئ': 'ي', 'ء': None}
 
@@ -574,10 +578,20 @@ SOPORTE_SIN_MARCA = {'Dāʾim': [('dentro', 'ي')], 'Masʾūl': [('dentro', 'و'
 HAMZA_N = con_hamza()
 
 
+def orden_lista(en99):
+    """Los 99 por su número de la tradición, luego los demás por el de la lista."""
+    return lambda t: (t not in en99, _LJ[t].get('tradicion') or 0, _LJ[t]['num'])
+
+
+def vocales_de(t):
+    """Las vocales de un Nombre, breves o largas, de su transliteración sin el artículo inicial."""
+    s = re.sub('^al-', '', t).lower()
+    return {v for v, larga in zip('aiu', 'āīū') if v in s or larga in s}
+
+
 def listas_letra(l, en99):
     """Los Nombres de la lista (los 265) que empiezan con la letra, la llevan dentro o acaban en ella, como los escribe la
     tablilla (sin el artículo inicial): los 99 por su número de la tradición, luego los demás por el de la lista."""
-    orden = lambda t: (t not in en99, _LJ[t].get('tradicion') or 0, _LJ[t]['num'])
     out = {'empiezan': [], 'dentro': [], 'terminan': []}
     for t, x in _LJ.items():
         if l == 'ء':
@@ -591,7 +605,7 @@ def listas_letra(l, en99):
             out['dentro'].append(t)
         if ls[-1] == l and len(ls) > 1:
             out['terminan'].append(t)
-    return {'suyos': list(NL2.get(l, []))} | {k: sorted(v, key=orden) for k, v in out.items()}
+    return {'suyos': list(NL2.get(l, []))} | {k: sorted(v, key=orden_lista(en99)) for k, v in out.items()}
 
 
 def _ordinal(n):
@@ -659,8 +673,8 @@ if os.path.exists(_CAP002):   # las frases de las entradas, tal cual y en su pá
 
 
 def completar_alfabeto(lecturas, en99):
-    """Las fichas de «El alfabeto»: apartados, listas y la letra de cada entrada; al final de los datos, la hamza y lo común,
-    que la lista muestra primero (`primero`; las direcciones ?l=i.j no cambian)."""
+    """Las fichas de «El alfabeto»: apartados, listas y la letra de cada entrada; al final de los datos, la hamza, lo común
+    y las tres vocales, que la lista muestra primero (`primero`; las direcciones ?l=i.j no cambian)."""
     i_alf, s = next((i, s) for i, s in enumerate(lecturas) if s['titulo'] == 'El alfabeto')
     comun_ref = f'{i_alf}.{len(s["items"]) + 1}'
     a_comun = f'<button type="button" class="enlace" data-lectura="{comun_ref}">{COMUN}</button>'
@@ -680,6 +694,13 @@ def completar_alfabeto(lecturas, en99):
     if COMUN in TXL:
         s['items'].append(item(COMUN, [], 'las vocales, los números y los Nombres de cada letra') | {'largo': html(TXL[COMUN]['']), 'primero': 0})
         assert f'{i_alf}.{len(s["items"]) - 1}' == comun_ref
+    for n, (voc, (v, signo, larga)) in enumerate(TRES_VOCALES.items()):
+        llevan = [t for t in _LJ if v in vocales_de(t)]
+        cuenta = f'<p>La <i>{v}</i>, breve o larga, está en {len(llevan)} de los {len(_LJ)} Nombres de la lista, {sum(t in en99 for t in llevan)} de ellos en esta tablilla.</p>'
+        s['items'].append(item(f'{voc} · <bdi lang="ar">ـ{signo}</bdi>', [], f'la vocal <i>{v}</i>; alargada, la {larga}') | {
+            'vocal': v, 'primero': 2 + n, 'listas': {'solas': sorted((t for t in llevan if len(vocales_de(t)) == 1), key=orden_lista(en99))},
+            'secs': [[x, (cuenta if x == 'En los Nombres' else '') + html(TXL[voc][x]) +
+                      (f'<p>Lo que vale para las tres, en {a_comun}.</p>' if x == 'Lo que es' else '')] for x in SECS_VOCAL]})
 
 
 def explicar(lecturas, prefijo=''):

@@ -215,11 +215,11 @@ const sentido = (x, coran, tablilla) => fichaNombre(x, {enlace: (k, t) => aLectu
 // las fichas de las letras («El alfabeto»; docs/2026-12-28-fichas-de-las-letras-diseno.md): sus apartados plegables, el
 // primero abierto, y en «En los Nombres» los que le da Ibn ʿArabī y los que empiezan con ella, la llevan dentro o acaban en ella
 const LISTAS_LETRA = {suyos: 'Los que le da Ibn ʿArabī en el capítulo 2 (Marconi, 2022, anexo 4)', empiezan: 'Empiezan con ella',
-  dentro: 'La llevan dentro', terminan: 'Acaban en ella'};
+  dentro: 'La llevan dentro', terminan: 'Acaban en ella', solas: 'No llevan otra vocal, ni breve ni larga'};
 const abiertos = {};   // los apartados abiertos de cada ficha de letra: rehacer la ficha (al pasar el ratón) no los cierra
 const fichaLetra = (it, ref) => it.secs.map(([t, h], i) => `<details class="ficha-sec" data-ref="${ref}" data-i="${i}"${(abiertos[ref] || new Set([0])).has(i) ? ' open' : ''}><summary><h3>${t}</h3></summary>` +
   (t === 'En los Nombres' ? Object.entries(it.listas).filter(([, ts]) => ts.length).map(([k, ts]) =>
-    `<p class="datos">${LISTAS_LETRA[k]}: ${ts.length}${k === 'suyos' ? '' : `, ${ts.filter(t => nDeTr[t]).length} en esta tablilla`}</p>` +
+    `<p class="datos">${LISTAS_LETRA[k]}: ${ts.length}${k === 'suyos' ? '' : `, ${ts.filter(t => nDeTr[t]).length || 'ninguno'} en esta tablilla`}</p>` +
     `<p class="nombres-letra" data-lista="${k}">${ts.map(aNombre).join(' ')}</p>`).join('') : '') + h + '</details>').join('');
 const refLetra = {};   // la entrada de cada letra en «El alfabeto», para la ficha de una casilla
 (TABULA.lecturas || []).forEach((s, i) => s.items.forEach((it, j) => { if (it.letra) refLetra[it.letra] = `${i}.${j}`; }));
@@ -314,7 +314,7 @@ function ponerLista() {
   } else if (estado.modo === 'lecturas') {
     // en acordeón: cada lectura se abre con su título, y al abrir una se cierra la que estaba abierta; en tres apartados y,
     // dentro, por capítulo; cada una guarda su índice en los datos (las direcciones ?l=i.j no cambian); una entrada con
-    // `primero` va antes que las demás («Lo común a las letras» y la hamza, en «El alfabeto»)
+    // `primero` va antes que las demás («Lo común a las letras», la hamza y las vocales, en «El alfabeto»)
     lista.innerHTML = APARTADOS.map(([g, t]) => {
       const ls = TABULA.lecturas.map((s, i) => [s, i]).filter(([s]) => (s.grupo || 'nombres') === g).sort((a, b) => (a[0].cap || 99) - (b[0].cap || 99) || (a[0].sec || 0) - (b[0].sec || 0));
       return ls.length ? `<li class="apartado">${t}</li>` + ls.map(([s, i]) => `<li><details name="lecturas"><summary class="cabeza">${s.titulo} ` +
