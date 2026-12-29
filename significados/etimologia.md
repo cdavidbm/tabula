@@ -927,3 +927,189 @@ Fuentes: Lane (1863–1893, pp. 3060–3061), Ibn Fāris (s. f.), al-Rāgib (s. 
 ### al-Mawlā
 
 *Al-Mawlā* está en el molde *mafʿal*, y es el Señor a quien uno pertenece. Una aleya junta las dos caras de la raíz: si se apartan, *tawallaw*, sabed que Dios es vuestro *mawlā* (Corán 8:40). En la batalla de Uḥud, los de La Meca gritaban por su diosa, *al-ʿUzzā*, y el Profeta mandó responder que Dios era su *mawlā*, y que ellos no tenían ninguno. Al-Zamajšarī distingue dos sentidos: Dios es *mawlā* de todos como Señor (Corán 10:30), y solo de los creyentes como auxiliar (Corán 47:11). Al-Rāgib advierte que al creyente se le llama *walī* de Dios, y nunca Su *mawlā*.
+
+## ح م د
+
+*Ḥamd* es la alabanza, lo contrario de *ḏamm*, la censura. Los usos más concretos de la raíz son los de encontrar algo bueno. *Aḥmada l-arḍ* se dice de quien halla una tierra a su gusto para vivir en ella, y los pastores se alaban unos a otros el pasto. En el elogio hay grados. *Madḥ* puede alabar lo que uno no ha elegido, como la estatura o una cara hermosa. *Ḥamd*, según al-Rāgib, alaba solo lo que se hace por voluntad. Al-Fayyūmī añade que lleva admiración, y humildad del que alaba.
+
+De aquí es *Muḥammad*, el muy alabado, y también *Aḥmad*, *Maḥmūd* y *Ḥāmid*. Los Qurayš le daban la vuelta al nombre y decían *Muḏammam*, el censurado. El Profeta contestaba que insultaban a Muḏammam, y que él era Muḥammad.
+
+En hebreo, *ḥāmad* es desear. Lo dice el mandamiento, no codiciarás (Éxodo 20:17), y lo dicen los árboles del Edén, gratos a la vista (Génesis 2:9). Dios mismo deseó un monte para habitarlo (Salmo 68:17), como el árabe que halla buena una tierra. En ugarítico y en arameo también es desear. Alabar es propio del árabe y del sur de Arabia, y Kogan lo hace salir de ahí: se declara que algo es deseable, y por eso digno de alabanza. En las inscripciones de Ḥimyar se alaba a *Raḥmānān*, el dueño del cielo. Una del año 523 llama a Dios *mḥmd*, el Alabado, con las mismas letras que el nombre del Profeta. No se sabe con qué vocales se leía.
+
+Sinai cree que *al-ḥamdu li-llāh* pone en árabe la fórmula con que los cristianos daban gloria a Dios en griego y en siríaco. Ya estaba en la poesía anterior al Corán.
+
+En el Corán abre cinco suras (Corán 1:2), y es lo último que dicen los del Jardín (Corán 10:10). Todo Lo glorifica con Su alabanza, aunque no entendáis cómo (Corán 17:44): ʿIkrima sacaba de ahí que nadie debe hablar mal de su montura ni de su ropa. A los hombres, en cambio, se les reprocha que les guste ser alabados por lo que no han hecho (Corán 3:188). Al Profeta se le promete un rango alabado, *maqām maḥmūd* (Corán 17:79), que casi todos entienden como la intercesión.
+
+El español *Mahoma* viene de *Muḥammad*.
+
+Fuentes: Lane (1863–1893, pp. 638–640), al-Ŷawharī (s. f.), al-Rāgib (s. f.), al-Fayyūmī (s. f.), al-Zamajšarī (s. f.), al-Ṭabarī (s. f.), al-Jaṭṭābī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 286), Sinai (2023, *ḥamd*), Kogan (2015, pp. 172–173), Robin (2021), BDB (1906), Jastrow (1903) y Wiktionary (s. f.).
+
+### al-Ḥamīd
+
+*Al-Ḥamīd* está en el molde *faʿīl*, y se lee por los dos lados. Para la mayoría es el alabado: se Le alaba en la dicha y en la desgracia, dice al-Jaṭṭābī, porque no yerra. Al-Rāgib admite también el que alaba. Al-Gazālī junta las dos cosas: Dios se alaba a Sí mismo desde siempre, y Lo alaban Sus siervos. Para Ibn ʿArabī, quien alaba a otro alaba cualidades que Dios le ha dado, y así no hay más alabado que Él. El Corán lo pone sobre todo junto a *al-Ganī*, el Rico, y se lo recuerda al ingrato: Dios no necesita su gratitud, y es alabado en todo caso (Corán 31:12).
+
+## ح ص ي
+
+*Ḥaṣà* son las piedras pequeñas, los guijarros, y *aḥṣà* es contar hasta el final. Al-Rāgib une las dos palabras: los árabes se ayudaban de piedrecitas para contar, como nosotros de los dedos. Ibn Ḥaŷar añade el motivo: no sabían escribir bien, y así fijaban el número. Ibn Fāris prefiere tenerlas por palabras distintas. Con el tiempo *aḥṣà* valió para todo contar, y también para saber y para poder con algo.
+
+De la piedra salen otras palabras. *Ḥaṣà* es también una multitud, por lo muchos que son los guijarros. *Ḥaṣāt* es el juicio, porque con él, dice al-Jalīl, cada uno lleva su propia cuenta. Había mujeres que echaban piedrecitas para adivinar, y el poeta Labīd decía que no saben lo que Dios hace. Otros contaban con ellas sus alabanzas. Ibn Masʿūd les dijo que contaran sus faltas, y que de sus buenas obras no se perdería ninguna.
+
+En las otras lenguas semíticas la palabra se quedó en la piedra, y contar es propio del árabe. En hebreo *ḥāṣāṣ* es la grava: el pan de la mentira sabe bien, y después llena la boca de grava (Proverbios 20:17). En la Biblia siríaca, los hijos de Israel serían como la arena y sus piedrecitas (Isaías 48:19), las que nadie puede contar. El etiópico y el ugarítico tienen la misma palabra. El acadio la tomó tarde de sus vecinos del oeste, y Darío cuenta que rellenó con cascajo, *ḫiṣṣu*, el suelo de su palacio. El latín hizo por su lado el camino del árabe: *calculus* es la piedrecita, y de ahí viene cálculo, que es la cuenta y también la piedra de la vejiga, en árabe *ḥaṣāt*.
+
+En el Corán está siempre el verbo. Dios lleva la cuenta de todo (Corán 72:28), y a los hombres los ha contado uno por uno (Corán 19:94). Su Libro no deja nada sin contar, ni pequeño ni grande (Corán 18:49). El hombre, en cambio, no puede: si se pusiera a contar los favores de Dios, no llegaría al final (Corán 14:34). Ni siquiera cuenta bien las horas de su vigilia, y Dios lo sabe y se lo perdona (Corán 73:20).
+
+Un hadiz promete el Jardín a quien cuente los noventa y nueve Nombres, y el verbo es *aḥṣà*. Al-Jaṭṭābī entiende sobre todo contarlos hasta aprenderlos. Otros piensan en obrar conforme a ellos, o en comprenderlos, por *ḥaṣāt*, el juicio. Al-Zaŷŷāŷ recoge además una lectura que vuelve al guijarro: contarlos tantas veces que se vuelvan la piedra de uno.
+
+Fuentes: Lane (1863–1893, p. 587), al-Rāgib (s. f.), al-Jalīl (s. f.), Ibn Fāris (s. f.), Ibn Ḥaŷar (s. f.), Ibn Manẓūr (s. f.), al-Dārimī (s. f.), al-Zaŷŷāŷ (s. f.), al-Jaṭṭābī (s. f.), Kogan (2015, p. 68), Leslau (1987), CAD (1956–2010), BDB (1906), Militarev y Kogan (s. f.) y Real Academia Española (s. f.).
+
+### al-Muḥṣī
+
+*Al-Muḥṣī* está en el molde *mufʿil*, el participio de *aḥṣà*: el que cuenta. Al-Jaṭṭābī dice que no se Le escapa lo pequeño, que lo grande no puede con Él y que nada Lo distrae de lo demás. Al-Isfarāyīnī lo separa así de los otros Nombres del saber: *al-Jabīr* sabe las cosas antes de que sean, *al-Ḥāfiẓ* no las olvida, y a *al-Muḥṣī* no Lo distrae que sean muchas. Conoce cada movimiento de cada hoja que cae. Para Ibn ʿArabī, contar alcanza solo lo que ya existe. Para el hombre, *ḥaṣà* es el montón que no se puede contar; para Él, cada piedra es una.
+
+## ب د ء
+
+*Badaʾa* es empezar, y también poner algo lo primero. Dicho de Dios es hacer que exista lo que no existía: empezó la creación. La forma cuarta, *abdaʾa*, dice lo mismo. Al jefe se le llama *badʾ*, comienzo, porque se le nombra el primero. *Biʾr badīʾ* es un pozo recién cavado, donde antes no lo había; Zamzam no lo es, porque era el pozo de Ismael y estaba cegado. En gramática, *mubtadaʾ* es el sujeto con que empieza la oración. *Mabdaʾ* es aquello de donde sale una cosa. El primer ejemplo de al-Rāgib son las letras, principio del habla, y luego la madera para la puerta y el hueso para la palmera.
+
+En hebreo y en arameo, las mismas letras son inventar, casi siempre en mal sentido. Jeroboam puso una fiesta en un mes que inventó de su corazón (1 Reyes 12:33). En un targum, Moisés asegura que sus obras no las ha inventado él (Números 16:28). En siríaco, *bdā* es fingir y mentir. A Kogan le parece tentador unirlo todo: de mentir se pasaría a inventar, de inventar a hacer algo por primera vez, y de ahí a empezar. Starling prefiere separar las dos raíces. El Génesis hebreo empieza con otra, la de la cabeza, *bərēʾšît*, pero la Biblia árabe pone ahí *fī l-badʾi*.
+
+En el Corán está siempre el verbo, y casi siempre lo acompaña el de volver. Dios inicia la creación y luego la repite (Corán 10:4), y como os empezó, volveréis (Corán 7:29). Es el argumento de la resurrección: quien pudo empezar puede repetir, y repetir es todavía más fácil (Corán 30:27). Al-Zamajšarī lo explica por el oficio, porque a un artesano le cuesta menos rehacer una obra que inventarla. Lo falso, en cambio, ni empieza ni repite (Corán 34:49). El Profeta recitó esa aleya mientras golpeaba los ídolos de La Meca. También se dice de quien se queda callado, o de quien ha muerto. Un hadiz junta otra vez los dos verbos: el islam empezó extraño, y volverá a ser extraño como empezó.
+
+Fuentes: Lane (1863–1893, pp. 163–165), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Jalīl (s. f.), Ibn Manẓūr (s. f.), al-ʿAskarī (s. f.), al-Zamajšarī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Kogan (2015, p. 458), Militarev y Kogan (s. f.), BDB (1906), Jastrow (1903) y Payne Smith (1903, pp. 34–35).
+
+### al-Mubdiʾ
+
+*Al-Mubdiʾ* está en el molde *mufʿil*, el participio de *abdaʾa*: el que hace empezar. En las listas va siempre junto a *al-Muʿīd*. Al-Gazālī dice que los dos Nombres son dar el ser. Si no hubo antes nada igual, se llama comenzar; si lo hubo, repetir. Al-ʿAskarī oye en la palabra el poder de hacerlo otra vez. Para Ibn ʿArabī, Dios no repite ninguna cosa: hace existir otra semejante, y por eso no cesa de comenzar. Al-Tilimsānī advierte que la hamza importa: con ella, *yubdiʾ* es hacer; sin ella, *yubdī* es manifestar. En hebreo, inventar de su corazón es lo que Moisés niega haber hecho; en árabe, esas letras nombran a Quien crea sin modelo.
+
+### al-Bādiʾ
+
+*Al-Bādiʾ* está en el molde *fāʿil*, el participio de *badaʾa*: el que empieza. El *Lisān* lo distingue de *al-Mubdiʾ* solo por la forma del verbo, y para al-Zaŷŷāŷ los dos dicen lo mismo. Viene de una lista menos conocida, y al-Jaṭṭābī avisa de que quien la transmite no es de los más seguros. Al-Tilimsānī lo lee en la aleya que dice que volveréis como os empezó (Corán 7:29). Cada cosa tiene un comienzo, explica, pero el comenzar mismo no lo tiene, porque Dios está creando siempre.
+
+## ع و د
+
+*ʿĀda* es volver a algo después de haberlo dejado, y *aʿāda*, hacer que vuelva. Se puede volver con algo bueno: *ʿāʾida* es el favor que se repite. Al-Jalīl dice que Dios vuelve una y otra vez con el perdón, y el siervo, con los pecados. Hasta la madera, *ʿūd*, la explican algunos así: es la que vuelve a crecer cuando se corta. Lo que se repite se hace *ʿāda*, costumbre, y al-Rāgib la llama una segunda naturaleza. *ʿIyāda* es visitar al enfermo. En un hadiz, Dios dice el día de la Resurrección: estuve enfermo y no me visitaste. El hombre pregunta cómo, y la respuesta es que un siervo Suyo enfermó, y que a su lado Lo habría encontrado.
+
+La fiesta, *ʿīd*, se explica en árabe porque vuelve cada año. Fraenkel y Jeffery la creen tomada del siríaco *ʿîḏā*. Las dos ideas se tocan, porque Klein entiende que también la palabra aramea es la que vuelve.
+
+En las inscripciones del sur de Arabia, el mismo causativo, *hʿd*, es volver a tender la mano y renovar la lealtad. En etiópico, *ʿoda* es dar la vuelta, y *ʿawd*, un círculo o un ciclo, como el de la luna. El hebreo tiene *ʿôḏ*, todavía: mientras dure la tierra no cesarán el día ni la noche (Génesis 8:22). Y tiene *ʿôḏēḏ*, levantar, que BDB compara con *aʿāda*. Es Dios quien sostiene al huérfano y a la viuda (Salmo 146:9) y levanta a los humildes (Salmo 147:6). Quizá venga de aquí *ʿēḏ*, el testigo, el que afirma algo una y otra vez, aunque Klein lo acerca a otra raíz árabe.
+
+En el Corán, el hombre vuelve casi siempre a lo malo: a la usura (Corán 2:275), a lo que se le había prohibido (Corán 6:28). Dios contesta con el mismo verbo: si volvéis, volveremos (Corán 17:8). A la primera creación la hará volver como la empezó (Corán 21:104). Cada uno recobrará entonces cuanto perdió, decía Saʿīd b. Ŷubayr, como el día en que lo parió su madre. Jesús pide al cielo una mesa que sea para los suyos un *ʿīd* (Corán 5:114). Vuelve también la luna, al final de sus casas, delgada como el rabillo seco de un racimo de dátiles (Corán 36:39). Otras veces la raíz es ʿĀd, el pueblo antiguo que fue destruido.
+
+El español *laúd* viene de *ʿūd*, la madera, con el artículo delante.
+
+Fuentes: Lane (1863–1893, pp. 2190–2191), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Zaŷŷāŷī (s. f.), al-Jaṭṭābī (s. f.), Fraenkel (1886, p. 276), Jeffery (1938, p. 218), Klein (1987), BDB (1906), Gesenius (1865), Sabaweb (s. f.), Leslau (1987, p. 77), Payne Smith (1903) y Real Academia Española (s. f.).
+
+### al-Muʿīd
+
+*Al-Muʿīd* está en el molde *mufʿil*, el participio de *aʿāda*: el que hace volver. En el Corán está su verbo, junto al de su pareja: Él empieza y repite (Corán 85:13). Al-Jaṭṭābī cuenta dos vueltas, de la vida a la muerte y de la muerte a la vida. Para al-Zaŷŷāŷī, empezar es sin nada, y hacer volver es devolver una cosa al origen que ya tuvo. Ibn ʿArabī entiende que nada se repite, y que lo que vuelve es el acto de Dios. Para al-Tilimsānī, las criaturas salieron de Él y a Él vuelven. *Al-mubdiʾ al-muʿīd*, los dos Nombres juntos, se decía también del guerrero que ha salido en campaña muchas veces.
+
+## ح ي ي
+
+La raíz dice dos cosas, vivir y sentir pudor. Ibn Fāris las tiene por distintas. Al-Zamajšarī las une por la herida: al que se avergüenza le mengua la vida, y por eso se dice que alguien murió de vergüenza. Ibn al-Qayyim las une por el otro lado: cuanto más vivo está el corazón, más pudor tiene. Vivos están también la tierra con hierba, el fuego encendido y el camino que se ve claro. *Ḥayā* es la lluvia, porque da vida a la tierra. *Ḥayawān* es el animal, *ḥayy*, el clan, y *taḥiyya*, el saludo, que le desea vida al otro.
+
+El verbo está en casi toda la familia semítica, y en varias lenguas vivir es también sanar. En etiópico, *ḥaywa* es vivir, sanar y salvarse. En siríaco, *ḥayyē* es la vida y la salvación, y al Salvador se le llama el que da vida. En las inscripciones del sur de Arabia, dar vida es también curar, y saludar. La Biblia habla del Dios vivo, *ʾĒl ḥay* (Josué 3:10), y dice que da la muerte y da la vida (1 Samuel 2:6). En un poema de Ugarit, el dios Ilu sueña que los cielos llueven aceite, y así sabe que Baal vive.
+
+Dos nombres propios se explican por aquí. La Biblia entiende el de Eva, *Ḥawwâ*, como madre de todos los vivientes (Génesis 3:20). Un midrás juega con *ḥiwyā*, que en arameo es la serpiente, y también en árabe *ḥayya*, serpiente, se deriva a menudo de la vida, por lo mucho que vive. *Yaḥyà* es Juan el Bautista. Los comentaristas dicen que dio vida a la esterilidad de su madre. Nöldeke piensa en un nombre árabe, vive, que ocupó el lugar del hebreo porque sonaba parecido.
+
+En el Corán, Dios da la vida y da la muerte (Corán 2:258), y la otra morada es la verdadera vida, *al-ḥayawān* (Corán 29:64). Quien salva una vida es como si salvara a todos los hombres (Corán 5:32). Dios no se avergüenza de poner por ejemplo un mosquito (Corán 2:26). Un saludo se devuelve con otro mejor (Corán 4:86), y la vara de Moisés se vuelve *ḥayya*, una serpiente que corre (Corán 20:20).
+
+Fuentes: Lane (1863–1893, pp. 680–683), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Zamajšarī (s. f.), Ibn al-Qayyim al-Ŷawziyya (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Qušayrī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 228, 291), Sinai (2023, *aḥyā*), Ahrens (1930), Horovitz (1926, pp. 151–152), Skinner (1910, pp. 85–86), BDB (1906), Klein (1987), Payne Smith (1903, pp. 138–141), Leslau (1987, p. 252), Sabaweb (s. f.) y Berezkin et al. (2026).
+
+### al-Muḥyī
+
+*Al-Muḥyī* está en el molde *mufʿil*, el participio de *aḥyà*: el que da vida. El Corán lo llama así dos veces, y las dos, después de la lluvia que cae en la tierra seca (Corán 30:50; 41:39). También el judaísmo llama a la resurrección dar vida a los muertos, y un pasaje del Talmud la pone junto a la lluvia, porque las dos traen vida al mundo. Al-Jaṭṭābī cuenta cuatro vidas: la de la gota de semen, la de los cuerpos en la resurrección, la del corazón que conoce y la de la tierra. Para Ibn ʿArabī, la vida de las cosas sale del Viviente como la luz sale del sol.
+
+### al-Ḥayy
+
+*Al-Ḥayy* es un adjetivo del molde *faʿl*: el vivo. Al-Jaṭṭābī explica que la vida no Le vino después de una muerte, y que la muerte no Le vendrá después de la vida. Para al-Gazālī, vivo es el que obra y percibe, y lo demás vive en la medida en que lo hace. El Corán lo junta con *al-Qayyūm* (Corán 2:255) y lo llama el Viviente que no muere (Corán 25:58). Daniel dice casi lo mismo en arameo, *ʾĕlāhā ḥayyā wə-qayyām*, el Dios vivo y que permanece (Daniel 6:27), y Ahrens y Sinai ven ahí la pareja coránica. Ibn ʿArabī lo hace condición de todos los demás Nombres.
+
+### al-Ḥayiyy
+
+*Al-Ḥayiyy* está en el molde *faʿīl*, y viene del otro sentido, *ḥayāʾ*, el pudor. Se apoya en un hadiz: vuestro Señor es pudoroso y generoso, y Le da vergüenza dejar vacías las manos que Su siervo levanta hacia Él. En Dios no es encogimiento ni miedo al reproche. Al-Ḥalīmī lo explica porque Le desagrada rechazar a quien Le pide, y al-Qušayrī lo llama pudor de generosidad. Si el pudor es vida plena, como quería Ibn al-Qayyim, este Nombre dice cómo trata el Viviente a los que Le piden.
+
+## م و ت
+
+*Māta* es morir. Ibn Fāris busca lo que hay debajo y encuentra una fuerza que se va de una cosa. Por eso en árabe mueren también el viento que se calma, el fuego sin brasas, la ropa gastada y el camino por el que ya no pasa nadie. Al-Rāgib cuenta una muerte para cada vida: la de la tierra seca, la de los sentidos y la de la inteligencia, que es la ignorancia. Del sueño dice que es una muerte ligera, y de la muerte, que es un sueño pesado. *Mawāt* es la tierra sin dueño ni cultivo, y un hadiz se la da a quien le dé vida. Al-ʿAskarī separa morir de matar: *qatl* rompe el cuerpo, y *mawt* quita la vida con el cuerpo entero, y eso solo lo hace Dios.
+
+La raíz es la misma en casi toda la familia semítica. En Ugarit, *Mot*, la Muerte, es un dios. Con un labio en la tierra y otro en el cielo se traga a Baal, el de la lluvia. La diosa ʿAnat corta a *Mot*, lo muele y lo siembra como grano, y Baal vuelve a vivir. En la Biblia, la Muerte nunca se sacia (Habacuc 2:5), y al final es Dios quien se la traga (Isaías 25:8). Los acadios decían que muere la tablilla que pierde su valor. En hebreo, a Nabal se le murió el corazón, y se quedó como una piedra (1 Samuel 25:37). Un judío del Yemen, hacia el año 400, terminó su casa con la ayuda del Señor de la vida y de la muerte.
+
+En el Corán, la muerte va delante de la vida. Estabais muertos y os dio la vida (Corán 2:28), y Dios creó la muerte y la vida para probaros (Corán 67:2). Lo vivo sale de lo muerto (Corán 6:95), como la espiga del grano, y la lluvia que revive la tierra muerta es señal de la resurrección (Corán 30:19). Toda alma gustará la muerte (Corán 3:185), y los del Jardín no la gustarán más (Corán 44:56). Un rey discute con Abraham y presume de dar la vida y la muerte (Corán 2:258). Qatāda cuenta que hizo traer a dos hombres, mató a uno y perdonó al otro. Según la distinción de al-ʿAskarī, aquello era solo matar.
+
+El *mate* del ajedrez viene, según la Academia, del árabe: el rey ha muerto. Murray, historiador del juego, prefiere el persa *māt*, vencido.
+
+Fuentes: Lane (1863–1893, pp. 2741–2742), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Jalīl (s. f.), al-ʿAskarī (s. f.), al-Zamajšarī (s. f.), al-Ṭabarī (s. f.), al-Zaŷŷāŷī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 289–291), Sinai (2023, *aḥyā*), Ginsberg (1969), CAD (1956–2010, vol. M), BDB (1906), Klein (1987), Biella (1982, p. 270), Murray (1913, p. 159) y Real Academia Española (s. f.).
+
+### al-Mumīt
+
+*Al-Mumīt* está en el molde *mufʿil*, el participio de *amāta*: el que hace morir. En el Corán está su verbo. Al-Zaŷŷāŷī nota que el árabe no tiene un participio corriente para el que muere, y supone que es porque nadie es autor de su muerte. Al-Ḥalīmī pide que no se Le llame así sin nombrar a la vez a *al-Muḥyī*. La Biblia junta los dos con las mismas raíces, *mēmîṯ û-məḥayyeh*, el que da la muerte y da la vida (1 Samuel 2:6). Para Ibn ʿArabī, morir es un traslado de esta morada a la otra. *Al-Mumīt* es quien retira la fuerza que Él mismo había dado.
+
+## ق و م
+
+*Qāma* es ponerse en pie y seguir en pie, y del cuerpo erguido salen los demás sentidos. Lo que está en pie dura, y hasta del agua que se hiela se dice que se pone en pie. Quien se pone en pie para algo se hace cargo de ello: *qāma bi-l-amr* es ocuparse de un asunto. Lo que sostiene a otra cosa es su *qiwām*, como el pilar o el puntal. Y quien está en pie está despierto. Del mercado que vende se dice que está en pie, *qāmat*, y del que no vende, que se ha dormido, *nāmat*. *Qawm* es la gente, y al principio, solo los hombres. *Qīma* es el valor, lo que ocupa el lugar de la cosa, y *mustaqīm*, lo recto, lo que sigue sin torcerse.
+
+La raíz está en casi toda la familia semítica. En hebreo se pone en pie un pacto, *hēqîm bərît* (Génesis 9:9). En el Talmud, la cuestión que se queda sin respuesta acaba en *tēqû*, quede en pie. Jesús le dice en arameo a una niña muerta *ṭlīṯā qūmī*, niña, levántate (Marcos 5:41). En siríaco, *qyāmtā* es la resurrección, y Jeffery y Sinai creen que de ahí viene *al-qiyāma*; ya el *Lisān* recogía que era palabra siríaca. Hermano de *maqām*, el lugar donde se ponen los pies, es el hebreo *māqôm*. Los rabinos llaman a Dios *ha-Māqôm*, el Lugar, y lo explican así: Él es el lugar del mundo, y el mundo no es Su lugar.
+
+También se discute *qayyūm*. Daniel llama a Dios en arameo el vivo, *ḥayyā*, y el que permanece, *qayyām* (Daniel 6:27), y el Talmud repite la pareja. Hirschfeld la creía tomada de los judíos, y Ahrens recuerda que los cristianos la usaban también. Los gramáticos árabes la explican sin salir de la raíz. ʿUmar leía *al-Qayyām*, que suena como en Daniel.
+
+En el Corán, la mayoría de las veces la raíz es *qawm*, la gente de alguien. El cielo y la tierra se tienen en pie por una orden de Dios (Corán 30:25), y Él está sobre cada alma, atento a lo que hace (Corán 13:33). La Kaaba es sostén de los hombres (Corán 5:97), y el *maqām* de Abraham, la piedra a que se subió para levantarla (Corán 2:125). El ser humano fue creado en el mejor *taqwīm* (Corán 95:4): al-Rāgib piensa en el entendimiento y en la estatura erguida. Y un día todos se pondrán en pie ante su Señor (Corán 83:6).
+
+El español *caimacán* viene de *qāʾim maqām*, el que está en el lugar de otro.
+
+Fuentes: Lane (1863–1893, pp. 2995–2996), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-ʿAskarī (s. f.), al-Zamajšarī (s. f.), al-Ṭabarī (s. f.), al-Bayhaqī (s. f.), al-Zaŷŷāŷī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 291–292), Jeffery (1938, pp. 244–245), Hirschfeld (1886, pp. 37–38), Ahrens (1930), Sinai (2023, *qiyāmah*), Klein (1987), Jastrow (1903), Payne Smith (1903), Militarev y Kogan (s. f.) y Real Academia Española (s. f.).
+
+### al-Qayyūm
+
+*Al-Qayyūm* está en el molde *fayʿūl*, intensivo de *qāʾim*, el que está en pie. Los antiguos lo leen por dos lados: el que dura y no cesa, según Abū ʿUbayda, y el que está a cargo de todo, según Muŷāhid. Al-Gazālī los une: se sostiene por Sí mismo, y todo se sostiene por Él. El Corán lo pone siempre detrás de *al-Ḥayy*. En la aleya del Trono, ni la somnolencia ni el sueño se apoderan de Él (Corán 2:255); si se adormeciera, dice al-Ṭabarī, los cielos y la tierra se desharían. Ibn ʿArabī discutió con un maestro de Ronda, que negaba este Nombre al siervo. Él lo admitía: lo es quien atiende a los que se apoyan en él.
+
+## و ج د
+
+*Waŷada* es hallar. El ejemplo de Ibn Fāris es la bestia perdida que aparece. Se halla con los sentidos un sabor o una voz, y con la inteligencia, dice al-Rāgib, se halla a Dios. De hallar salen los demás sentidos. Lo que uno halla en sí mismo es *waŷd*, la pena o el amor, y *mawŷida*, el enfado. Quien halla con qué, tiene, y *wuŷd* es la riqueza. Lo que ha sido hallado está ahí: *mawŷūd* es lo que existe, y *wuŷūd*, la existencia.
+
+Los sufíes hicieron con estas palabras una escala. Al-Qušayrī distingue *tawāŷud*, buscar el éxtasis, *waŷd*, el que llega sin buscarlo, y *wuŷūd*, hallar a Dios cuando lo humano se apaga. Su maestro al-Daqqāq lo comparaba con ver el mar, embarcarse y ahogarse en él. Los filósofos necesitaban un verbo ser para traducir a los griegos, y al-Fārābī cuenta que unos eligieron *mawŷūd*. Avisa de que no debe entenderse que alguien lo halló. En Ibn ʿArabī, según Chittick, la existencia es las dos cosas: está ahí para ser hallada, y ella misma halla, porque es conciencia.
+
+Los parientes más claros están en Arabia. En las piedras del desierto sirio, *wgd* es una fórmula de duelo: uno halló el rastro de su hermano y quedó deshecho de pena. Otras lenguas usan otros verbos para hallar, y dos de ellas hicieron por su cuenta el mismo camino hasta existir. En etiópico, *tarakba* es ser hallado y también existir. En hebreo, *meṣīʾūt*, la existencia, viene de *māṣūʾ*, hallado.
+
+En el Corán, Dios halla y es hallado. Al Profeta lo halló huérfano y lo recogió, lo halló extraviado y lo guio, lo halló pobre y lo enriqueció (Corán 93:6–8). A Job lo halló paciente (Corán 38:44). Quien pide perdón halla a Dios indulgente (Corán 4:110). El sediento que corre tras un espejismo no encuentra nada, y halla a Dios junto a él (Corán 24:39). Cada uno hallará presente lo que hizo (Corán 18:49). Jacob halla de lejos el olor de José (Corán 12:94). En un hadiz, la alegría de Dios por quien vuelve a Él es mayor que la de quien halla su montura perdida.
+
+La raíz ha viajado con el árabe: en turco, *vücut* es el cuerpo, y *vicdan*, la conciencia moral.
+
+Fuentes: Lane (1863–1893, pp. 2924–2925), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-Fayyūmī (s. f.), al-Fārābī (s. f.), al-Qušayrī (s. f.), al-Rāzī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 292–293), Chittick (2008), Al-Jallad (2022a, p. 81), Klein (1987), Leslau (1987, p. 469) y Wiktionary (s. f.).
+
+### al-Wāŷid
+
+*Al-Wāŷid* está en el molde *fāʿil*, el de quien hace la acción: el que halla, el que tiene. El Corán no trae el Nombre, y las listas lo ponen junto a *al-Māŷid*. Para al-Zaŷŷāŷ y al-Jaṭṭābī es el rico a quien nada le falta. Al-Gazālī lo opone a *fāqid*, el que carece, porque los demás tienen unas cosas y carecen de otras. Al-Ḥalīmī vuelve a la bestia del principio: a Él nada se Le pierde. Al-Rāzī avisa de que la pena y el enfado de la raíz no caben en Dios. Ibn ʿArabī lo llama aquel a quien nada se le resiste. *Al-Ganī* no necesita nada; *al-Wāŷid* lo tiene todo a mano.
+
+## و ح د
+
+La raíz, dice Ibn Fāris, indica el estar solo, y de ahí salen ser uno y no tener a nadie. *Waḥda* es la soledad, y la noche de la soledad es la primera después del entierro. De quien no tiene igual se dice *nasīŷ waḥdihi*, tejido aparte, como la tela fina en cuya urdimbre no se tejía otra. *Waḥḥada* es hacer uno, y también declarar uno: *tawḥīd* es declarar que Dios es uno. Al-Rāgib recorre lo que se llama uno: una persona, aunque tenga partes; el sol, porque no hay otro igual; la mota de polvo, que ya no se puede partir. ¿Es el uno un número? El *Lisān* dice que es el primero. Al-Zaŷŷāŷī cuenta que para los matemáticos no lo es, porque los números se hacen sumando, y el uno es aquello con que se hacen.
+
+En las lenguas semíticas, la misma palabra dice el único y el que está solo. En acadio, *wēdu* es el hijo único, y también el solitario, como un álamo en la orilla. Había nombres de persona que eran una súplica: Marduk, da un compañero al que está solo. En hebreo, *yāḥîd* es Isaac, el hijo único (Génesis 22:2), y es el salmista que se siente solo (Salmo 25:16). *Yəḥîdātî*, mi única, es la vida (Salmo 22:21). En siríaco, *īḥîdāyā* es el monje, el solo, y es también el Hijo Unigénito. En etiópico, *tawāḥədo* es la unión, y ha llegado a ser la palabra de su ortodoxia. Los rabinos llamaron *yiḥēd* a declarar que Dios es uno, que es lo que en árabe dice *tawḥīd*.
+
+En el Corán, la frase más repetida es que vuestro dios es un Dios único, *ilāh wāḥid* (Corán 2:163). Va contra el tercero de tres (Corán 5:73) y contra los dos dioses (Corán 16:51). Los de La Meca se extrañan de que haya hecho de los dioses uno solo (Corán 38:5). Qatāda explica su duda: uno solo, ¿va a oír lo que piden todos? También hay cosas unas en la creación: un ser del que salen todos los hombres (Corán 4:1), y un agua única que da frutos distintos (Corán 13:4). *Waḥīd*, el solo, se dice una vez, y de un hombre: Dios lo creó solo, sin bienes ni hijos (Corán 74:11).
+
+El español *almohade* viene de *muwaḥḥid*, el que declara que Dios es uno.
+
+Fuentes: Lane (1863–1893, pp. 2927–2928), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-Qušayrī (s. f.), al-Zaŷŷāŷī (s. f.), al-Jaṭṭābī (s. f.), al-ʿAskarī (s. f.), al-Ṭabarī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 293–294), CAD (1956–2010, vol. E, pp. 36–38), BDB (1906), Klein (1987), Payne Smith (1903, pp. 190–191), Leslau (1987, pp. 609–610), Militarev y Kogan (s. f.) y Wiktionary (s. f.).
+
+### al-Wāḥid
+
+*Al-Wāḥid* está en el molde *fāʿil*: el que es uno. Para al-Gazālī es uno como el punto, que no tiene partes, y como el sol, que no tiene igual; pero podría haber otro sol. Al-ʿAskarī avisa de que no es uno por la cuenta, porque entonces el segundo se Le parecería. Ni él ni al-Jaṭṭābī aprueban llamarlo *waḥīd*, solitario: el árabe separó lo que en otras lenguas es la misma palabra. El uno de su gente, recuerda al-Zaŷŷāŷī, es aquel en quien todos se apoyan. Con el artículo, el Corán lo pone siempre delante de *al-Qahhār* (Corán 12:39). Para Ibn ʿArabī, nada de lo que existe es uno por todos sus lados, y no hay en la existencia sino uno.
+
+### al-Ilāh al-Wāḥid
+
+*Al-Ilāh al-Wāḥid* son dos palabras, el Dios único. *Ilāh* se dice también de los falsos dioses, y *al-Wāḥid* deja la palabra para uno solo. El Corán lo dice sin los artículos, *ilāh wāḥid*, un Dios único (Corán 2:163). Ibn ʿArabī explica justo esta unión: Dios es uno en Su divinidad, es decir, por Su rango. Cuando se manda saber que no hay más dios que Él, no se habla de lo que Dios es en Sí mismo.
+
+## ء ح د
+
+*Aḥad* es uno, y también nadie: depende de la frase. En una negación o en una pregunta es cualquiera, uno o muchos, hombre o mujer. En una afirmación cabe en los números, como *aḥada ʿašar*, once, o delante de otro nombre: uno de vosotros. A secas, dice al-Rāgib, solo se dice de Dios. Casi todos los gramáticos la tienen por la misma palabra que *waḥad*, solo, con la hamza en lugar de la *w*. Lo que comparten las dos está en la ficha de *al-Wāḥid*. *Yawm al-aḥad* es el domingo, el día primero, y de ahí el judeoespañol *alhad*. De quien no tiene igual se dice *aḥad al-aḥadīn*, uno de los únicos.
+
+El número uno se dice con esta palabra en casi todo el occidente semítico: *ʾeḥād* en hebreo, *ḥad* en siríaco, *ʾaḥadu* en etiópico. En acadio, *wēdu* no cuenta, y dice solo, único. Wilson-Wright reconstruye con eso la historia. Primero fue un adjetivo, solitario, y en el oeste pasó a servir de número. La hamza habría salido al contar, cuando en veinte y uno chocaban dos *w*. Los gramáticos árabes acertaron en el origen, y el cambio es mucho más antiguo que el árabe. El Génesis llama al primer día *yôm ʾeḥād*, día uno (Génesis 1:5), y el credo de Israel, el *Šəmaʿ*, dice que el Señor es uno (Deuteronomio 6:4).
+
+En el Corán, *aḥad* sin complemento es casi siempre nadie. No invoquéis a nadie junto con Dios (Corán 72:18); y el hombre se cree que nadie lo ha visto (Corán 90:7). Una sola vez afirma a secas: Él es Dios, *aḥad* (Corán 112:1). La misma sura acaba con la palabra en su uso corriente, porque no hay nadie igual a Él (Corán 112:4). Empieza por el Uno y termina por nadie. Hirschfeld y Neuwirth oyen detrás el *ʾeḥād* del credo judío. La tradición la explica por los idólatras de La Meca, que pidieron al Profeta el linaje de su Señor. Un midrás dice de Dios algo muy cercano, leyendo el Eclesiastés: es uno y no hay segundo, y no tiene hijo ni hermano (Eclesiastés 4:8).
+
+A Bilāl, el esclavo, lo tendían al sol de La Meca con una piedra en el pecho para que renegara. Él repetía *aḥad, aḥad*.
+
+Fuentes: Lane (1863–1893, p. 27), al-Ŷawharī (s. f.), al-Rāgib (s. f.), al-Zaŷŷāŷ (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Ṭabarī (s. f.), al-Qāšānī (s. f.), Ibn ʿArabī (*Futūḥāt*, II 581, IV 276–277), Ibn Isḥāq (1955, pp. 143–144), Wilson-Wright (2014), Hirschfeld (1902), Neuwirth (2019), BDB (1906), Klein (1987), Leslau (1987), Militarev y Kogan (s. f.) y Wiktionary (s. f.).
+
+### al-Aḥad
+
+*Al-Aḥad* está en el molde *faʿal*, como *ŷabal*, monte. Al-Jaṭṭābī lo separa de *al-Wāḥid* por la cuenta: después de *wāḥid* viene el dos, y con *aḥad* la cuenta se corta. Al-Ḥalīmī dice que *al-Wāḥid* no tiene compañero, y *al-Aḥad* no tiene semejante. Para al-Qāšānī, *al-Aḥad* es la Esencia sola, y *al-Wāḥid*, la Esencia con sus muchos atributos; son lo mismo, como las gotas que uno imagina en el mar. Ibn ʿArabī añade que nadie adora a Dios por Su *aḥadiyya*, porque en ella no cabe quien adora. La palabra que en árabe sirve para decir nadie afirma aquí al Uno, y no deja sitio a un segundo.

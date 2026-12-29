@@ -24,6 +24,8 @@ al-Bayhaqī, A. (s. f.). *al-Asmāʾ wa-l-ṣifāt* (m. 1066). (Texto digital de
 
 Becking, B., y Korpel, M. C. A. (2010). To create, to separate or to construct. *Journal of Hebrew Scriptures*, *10*.
 
+Berezkin, Y., Duvakin, E., Kharitonova, A., y Kogan, L. (2026). *Plots, motifs, and concepts of Ugaritic literature*. Open Book Publishers.
+
 Bertolini, L. (2025). A few remarks on Wisdom elements in Ugaritic epic literature and the Mesopotamian traditional lore. *Aula Orientalis*, 43(1), 137–145.
 
 Biella, J. C. (1982). *Dictionary of Old South Arabic: Sabaean dialect*. Scholars Press.
@@ -31,6 +33,8 @@ Biella, J. C. (1982). *Dictionary of Old South Arabic: Sabaean dialect*. Scholar
 Brockelmann, C. (1908). *Grundriss der vergleichenden Grammatik der semitischen Sprachen* (vol. 1). Reuther & Reichard.
 
 Brown, F., Driver, S. R., y Briggs, C. A. (1906). *A Hebrew and English lexicon of the Old Testament* [BDB]. Houghton Mifflin. (Consultado en Sefaria, https://www.sefaria.org)
+
+Chittick, W. C. (2008). Ibn ʿArabī. En *The Stanford encyclopedia of philosophy*. https://plato.stanford.edu/entries/ibn-arabi/
 
 Cooke, G. A. (1903). *A text-book of North-Semitic inscriptions*. Clarendon Press.
 
@@ -41,6 +45,8 @@ Corriente, F. (1993). Nueva propuesta de lectura de las *xarajāt* de la serie �
 Corriente, F. (1996). Hacia una revisión de los arabismos y otras voces con étimos del romance andalusí o lenguas medio-orientales en el *Diccionario de la Real Academia Española*. *Boletín de la Real Academia Española*, 76(267), 55–118.
 
 Cross, F. M. (1973). *Canaanite myth and Hebrew epic*. Harvard University Press.
+
+al-Dārimī, ʿA. (s. f.). *al-Sunan* (m. 869). (Texto digital de OpenITI)
 
 Delitzsch, F. (1886). *Prolegomena eines neuen hebräisch-aramäischen Wörterbuchs zum Alten Testament*. J. C. Hinrichs.
 
@@ -53,6 +59,8 @@ Dozy, R., y Engelmann, W. H. (1869). *Glossaire des mots espagnols et portugais 
 Eguílaz y Yanguas, L. de (1899). *Notas etimológicas a El ingenioso hidalgo Don Quijote de la Mancha*. (Consultado en Wikisource)
 
 Fahd, T. (1995). Ruʾyā. En *The Encyclopaedia of Islam* (2.ª ed., vol. 8, p. 645). E. J. Brill.
+
+al-Fārābī, A. N. (s. f.). *Kitāb al-ḥurūf* (m. 950). (Texto digital de OpenITI)
 
 Fasla, D. (2025). Origen etimológico y variación lingüística del arabismo *ojalá*. *Revista de Variación y Cambio Lingüístico*, *2*(1).
 
@@ -74,11 +82,17 @@ Gesenius, W. (1865). *A Hebrew and English lexicon of the Old Testament* (E. Rob
 
 Gimaret, D. (1997). Shahāda. En *The Encyclopaedia of Islam* (2.ª ed., vol. 9, p. 201). E. J. Brill.
 
+Ginsberg, H. L. (1969). Ugaritic myths, epics, and legends. En J. B. Pritchard (ed.), *Ancient Near Eastern texts relating to the Old Testament* (3.ª ed.). Princeton University Press.
+
 Goldziher, I. (1889). *Muhammedanische Studien* (vol. 1). Max Niemeyer.
 
 Goldziher, I. (1967). *Muslim studies* (vol. 1; C. R. Barber y S. M. Stern, trads.). George Allen & Unwin.
 
 Goldziher, I. (1971). *Muslim studies* (vol. 2; C. R. Barber y S. M. Stern, trads.). George Allen & Unwin.
+
+Hirschfeld, H. (1886). *Beiträge zur Erklärung des Ḳorân*. Otto Schulze.
+
+Hirschfeld, H. (1902). *New researches into the composition and exegesis of the Qoran*. Royal Asiatic Society.
 
 Horovitz, J. (1926). *Koranische Untersuchungen*. Walter de Gruyter.
 
@@ -94,7 +108,11 @@ Ibn ʿĀšūr, M. Ṭ. (s. f.). *al-Taḥrīr wa-l-tanwīr* (m. 1973). (Texto di
 
 Ibn Fāris, A. (s. f.). *Maqāyīs al-luga* (m. 1004). (Texto digital de OpenITI)
 
+Ibn Ḥaŷar al-ʿAsqalānī, A. (s. f.). *Fatḥ al-bārī* (m. 1449). (Texto digital de OpenITI)
+
 Ibn Ḥazm, ʿA. (s. f.). *Ṭawq al-ḥamāma* [El collar de la paloma] (m. 1064). (Texto digital de Wikisource)
+
+Ibn Isḥāq, M. (1955). *The life of Muhammad* (A. Guillaume, trad.). Oxford University Press.
 
 Ibn Jallikān, A. (s. f.). *Wafayāt al-aʿyān* (m. 1282). (Texto digital de OpenITI)
 
@@ -148,9 +166,13 @@ Militarev, A., y Kogan, L. (s. f.). *Semitic etymology* [base de datos]. The Tow
 
 Monferrer-Sala, J. P. (2025). ¿Un eco cananeo en el Corán? *Astarté*, 8, 227–230.
 
+Murray, H. J. R. (1913). *A history of chess*. Clarendon Press.
+
 Natan-Yulzary, S. (2021). Reading Ugaritic narrative-poetry: The epic description of Kirta’s expedition to Udum in KTU 1.14. *Journal of the Ancient Near Eastern Society*, 35(1). https://janes.jtsa.edu/volumes/35/1/article-3/
 
 Nehmé, L. (2017). New dated inscriptions (Nabataean and pre-Islamic Arabic) from a site near al-Jawf. *Arabian Epigraphic Notes*, *3*.
+
+Neuwirth, A. (2019). *The Qurʾan and late antiquity: A shared heritage* (S. Wilder, trad.). Oxford University Press.
 
 Noegel, S. B. (2018). Maleness, memory, and the matter of dream divination in the Hebrew Bible. En E. J. Hamori y J. Stökl (eds.), *Perchance to dream: Dream divination in the Bible and the ancient Near East* (pp. 61–89). SBL Press.
 
@@ -170,11 +192,15 @@ Pope, M. H. (1955). *El in the Ugaritic texts*. E. J. Brill.
 
 Posegay, N. (2021). *Points of contact: The shared intellectual history of vocalisation in Syriac, Arabic, and Hebrew*. Open Book Publishers. https://doi.org/10.11647/OBP.0271
 
+al-Qāšānī, ʿA. (s. f.). *Taʾwīl al-Qurʾān* (m. ca. 1330). (Texto digital de OpenITI)
+
 al-Qurṭubī, M. (s. f.). *al-Ŷāmiʿ li-aḥkām al-Qurʾān* (m. 1273). (Texto digital de quran.com)
 
 al-Qušayrī, ʿA. (s. f.). *al-Risāla al-qušayriyya* (m. 1072). (Texto digital de OpenITI)
 
 al-Rāgib al-Iṣfahānī. (s. f.). *Mufradāt alfāẓ al-Qurʾān* (m. ca. 1108). (Texto digital de OpenITI)
+
+al-Rāzī, F. D. (s. f.). *Lawāmiʿ al-bayyināt* (m. 1210). (Texto digital de OpenITI)
 
 Real Academia Española. (s. f.). *Diccionario de la lengua española* (23.ª ed.). https://dle.rae.es
 
@@ -196,6 +222,8 @@ Sinai, N. (2019). *Rain-giver, bone-breaker, score-settler: Allāh in pre-Qurani
 
 Sinai, N. (2023). *Key terms of the Qurʾan: A critical dictionary*. Princeton University Press. (Citado en traducción propia)
 
+Skinner, J. (1910). *A critical and exegetical commentary on Genesis*. T. & T. Clark.
+
 Sperling, S. D. (1989). Biblical *rḥm* I and *rḥm* II. *Journal of the Ancient Near Eastern Society*, *19*, 149–159.
 
 Steinberger, C. (2022). *KTU 1.3*. Ugarit-Portal Göttingen.
@@ -216,7 +244,11 @@ Wikander, O. (2014). *Drought, death, and the sun in Ugarit and ancient Israel*.
 
 Wiktionary. (s. f.). *Wiktionary, the free dictionary*. Wikimedia Foundation. https://en.wiktionary.org
 
+Wilson-Wright, A. (2014). The word for «one» in Proto-Semitic. *Journal of Semitic Studies*, 59(1), 1–13.
+
 Yāqūt al-Ḥamawī. (s. f.). *Muʿŷam al-buldān* (m. 1229). (Texto digital de OpenITI)
+
+al-Ŷawharī, I. (s. f.). *al-Ṣiḥāḥ* (m. ca. 1003). (Consultado en The Arabic Lexicon, https://arabiclexicon.hawramani.com)
 
 Yousef Sandoval, L. (2020). Las nociones filosófico-políticas del baazismo: un estudio sobre el concepto de nación. *Pensamiento al margen*, 13, 149–160.
 
