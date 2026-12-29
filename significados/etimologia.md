@@ -1291,3 +1291,133 @@ Fuentes: Lane (1863–1893, p. 3037), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-
 ### al-Muntaqim
 
 *Al-Muntaqim* está en el molde *muftaʿil*, el participio de *intaqama*: el que hace pagar el mal. El Corán no lo dice así, en singular y con artículo, y por eso Ibn Taymiyya no lo cuenta entre los Nombres. Ibn al-Qayyim lo admite junto a *al-ʿAfuww*, el que perdona, como dos letras de una misma palabra. Para al-Ḥalīmī es el que lleva el castigo a la medida de lo merecido. Meyer et al. leen también en él un equilibrio que se restablece. Al-Gazālī recuerda que Dios avisa y da tiempo antes de quebrar a los soberbios. Al siervo le deja un solo enemigo de quien vengarse, su propia alma. La raíz pone delante del castigo un no a lo que está mal.
+
+## ع ف و
+
+*ʿAfā* dice dos cosas que parecen contrarias, borrarse y crecer. El poema de Labīd empieza con ella: se han borrado las moradas donde acampó la amada. Y con ella manda el Profeta dejar crecer las barbas. Ibn Fāris las une en la idea de dejar: la casa que se deja sin cuidar se borra con el tiempo, y el pelo que se deja sin cortar crece. De ahí sale perdonar, que es borrar la falta como el viento borra una huella, o dejar sin castigo a quien lo merece. *ʿAfw* es también la tierra que nadie ha pisado, y en los bienes, lo que sobra y se da sin que lo pidan. *ʿĀfiya* es la salud. Al-Gazālī separa este perdón del de *gafara*: *gufrān* cubre la falta y *ʿafw* la borra, que es más.
+
+En las otras lenguas se conserva sobre todo el lado de crecer. En hebreo, *ʿŏpāʾyim* es la fronda donde cantan los pájaros (Salmo 104:12). En arameo, *ʿŏpî* es la copa del árbol que vio en sueños Nabucodonosor (Daniel 4:9), y en siríaco el verbo es florecer. Gesenius y Klein las ponen al lado del árabe; otros diccionarios buscan por otra parte. El lado de borrar asoma en el sur de Arabia, donde una lengua de hoy, el ŷibbali, dice *aʿfé* por perdonar un error o una deuda. La Biblia tiene la misma imagen con otra raíz: Dios borra las rebeliones de Su pueblo como una nube (Isaías 44:22).
+
+En el Corán, Dios perdona a los que adoraron el becerro (Corán 2:52) y a los que huyeron en Uḥud (Corán 3:155). Al Profeta le hace un reproche, y le pone delante el perdón: Dios te ha perdonado, ¿por qué les diste permiso? (Corán 9:43). A quien pregunta qué dar en limosna se le responde *al-ʿafw*, lo que sobra después de mantener a los suyos (Corán 2:219). *ʿAfaw* es también se multiplicaron, dicho de unos pueblos antiguos (Corán 7:95). Y se pide a los hombres lo mismo que ellos esperan de Dios: que perdonen y olviden, ¿no quieren que Dios los perdone? (Corán 24:22).
+
+El español *alafia*, perdón o misericordia, viene de *al-ʿāfiya*, la salud, que ya en al-Andalus había pasado a significar perdón. Pedir alafia era rendirse y pedir la vida.
+
+Fuentes: Lane (1863–1893, pp. 2093–2094), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-ʿAskarī (s. f.), al-Zawzanī (s. f.), al-Ṭabarī (s. f.), al-Qurṭubī (s. f.), al-Jaṭṭābī (s. f.), al-Zaŷŷāŷī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 303–304), Gesenius (1865, p. 804), Klein (1987), BDB (1906), Payne Smith (1903), Sabaweb (s. f.), Dozy y Engelmann (1869) y Corriente (1996, p. 71).
+
+### al-ʿAfuww
+
+*Al-ʿAfuww* está en el molde *faʿūl*, que intensifica: el que perdona mucho, el que borra del todo. En el Corán suele ir con *Gafūr*, y una vez con *Qadīr*, el Poderoso (Corán 4:149), porque perdona quien podría castigar. Al-Ḥalīmī lo explica como descargar a los siervos de las consecuencias de sus faltas. El Profeta enseñó a ʿĀʾiša a decirlo en la Noche del Destino: Tú eres *ʿAfuww* y amas el perdón, perdóname. Ibn ʿArabī aprovecha los dos sentidos de la raíz, y dice que lo es por lo poco del castigo y por lo mucho del perdón. La falta perdonada queda como la tierra sin huellas, como si nadie hubiera pasado por allí.
+
+## ر ء ف
+
+*Raʾfa* es ternura, la misericordia en su grado más fino. Ibn Fāris da a la raíz ese único sentido. Los sabios discuten en qué se separa de *raḥma*. Para al-Ṭabarī es lo más alto de la misericordia. Al-Jaṭṭābī la distingue por el dolor: la misericordia puede venir en algo que disgusta, por el bien que trae, y la *raʾfa*, casi nunca. Otros dicen que *raʾfa* aligera la carga y *raḥma* ayuda a llevarla. En los versos, un califa trata a su pueblo como un padre *raʾuf*, y un reino de *raʾfa* es el que no conoce la prepotencia.
+
+La raíz no tiene parientes seguros en las otras lenguas semíticas. Ibn ʿArabī propone un camino dentro del árabe: *raʾafa* sería *rafaʾa* con las letras cambiadas de sitio, como pasa con *ŷaḏaba* y *ŷabaḏa*, que son las dos tirar. *Rafaʾa* es zurcir una tela, acercar el barco a la orilla y reconciliar a dos personas. A los novios se les deseaba unión e hijos con una palabra de esa raíz, y un dicho reza que quien habla mal del ausente rasga, y quien pide perdón zurce. La ternura, dice Ibn ʿArabī, es la juntura de la misericordia con los siervos.
+
+*Rafaʾa* sí tiene una familia grande. En hebreo es *rāpāʾ*, sanar y también reparar: Elías repara con esa palabra el altar derruido (1 Reyes 18:30), y Dios dice Yo soy el Señor, tu sanador (Éxodo 15:26). De ahí viene *Rafael*, Dios ha sanado. En etiópico, *rafʾa* es coser. Si Ibn ʿArabī acierta, la ternura del árabe y el sanar del hebreo serían de la misma familia. Los filólogos leídos no llegan a decirlo.
+
+En el Corán, *raʾūf* va casi siempre delante de *raḥīm*, al final de la aleya, y suele estar donde se ahorra una pena. Las bestias llevan la carga adonde los hombres solo llegarían con mucha fatiga (Corán 16:7). El cielo no cae sobre la tierra (Corán 22:65). Dios advierte a los hombres que se guarden de Él, y añade que es tierno con Sus siervos (Corán 3:30): por ternura los previno, explica al-Ḥasan. Los dos adjetivos se dicen también del Profeta, a quien le duele lo que otros sufren (Corán 9:128). Dios puso la *raʾfa* en el corazón de los que siguieron a Jesús (Corán 57:27). Solo en un caso se le pone un límite, al aplicar una pena (Corán 24:2).
+
+Fuentes: Lane (1863–1893, p. 996), Ibn Fāris (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Qurṭubī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 304–305), Kogan (2015), BDB (1906), Klein (1987) y Leslau (1987, p. 463).
+
+### al-Raʾūf
+
+*Al-Raʾūf* está en el molde *faʿūl*, que intensifica: el muy tierno. Para al-Gazālī dice lo mismo que *al-Raḥīm*, con más intensidad. Al-Ṭabarī los reparte por su alcance: la *raʾfa* llega en este mundo a todas las criaturas, y *al-Raḥīm* mira a los creyentes. Al-Ḥalīmī la ve en la Ley: Dios manda a Sus siervos mucho menos de lo que podrían hacer, y menos aún al enfermo y al viajero. En el *Kašf*, Ibn ʿArabī la entiende como componer lo que está mal. Por eso es tierno consigo mismo quien se obliga a lo que le conviene, aunque le cueste.
+
+## ق س ط
+
+La raíz dice a la vez la justicia y la injusticia. *Qisṭ* es la parte que le toca a cada uno, y de ahí la equidad. Al-Rāgib explica cómo caben las dos cosas: *qasaṭa* es tomar la parte de otro, y *aqsaṭa*, darle la suya. Otros miran la forma de la palabra. La *a* de *aqsaṭa* quita, y ser justo sería quitar la injusticia. El sentido malo tiene una imagen en el cuerpo, la de la pierna torcida, *qasṭāʾ*. Al-ʿAskarī separa *qisṭ* de *ʿadl*: *qisṭ* es la justicia que se ve, y por eso lleva ese nombre la balanza. *Taqsīṭ* es repartir una deuda en plazos.
+
+Lo más cercano fuera del árabe es una palabra aramea, *qəšōṭ* o *qušṭā*, la verdad. Con ella dice Nabucodonosor a Daniel que su Dios es Dios de dioses (Daniel 2:47). El targum pide balanzas de *qəšōṭ* donde la Ley manda pesar bien (Levítico 19:36), como el Corán habla de las balanzas del *qisṭ*. El Talmud cuenta que hubo una ciudad llamada Qušṭā, donde nadie mentía ni moría antes de tiempo. Un sabio se casó allí. Un día, por decoro, le dijo a una vecina que su mujer no estaba, y murieron sus dos hijos. Entre los mandeos, *kušṭa* es la verdad y también el apretón de manos de sus ritos. Fraenkel y Jeffery creen que el árabe tomó *qisṭ* del arameo de los cristianos; Klein lo trata como pariente.
+
+La balanza se llama también *qisṭās*, y ya Muŷāhid la tenía por palabra de los bizantinos. Los filólogos han propuesto media docena de orígenes, del latín y del griego, sin ponerse de acuerdo.
+
+En el Corán, Dios mismo vela por la equidad (Corán 3:18) y pondrá balanzas justas el día de la Resurrección (Corán 21:47). Los enviados traen el Libro y la Balanza para que los hombres la observen (Corán 57:25). Se pide con los huérfanos (Corán 4:127), al dar testimonio, aunque sea contra uno mismo (Corán 4:135), y con quienes no hacen la guerra a los creyentes (Corán 60:8). Tres veces se dice que Dios ama a los *muqsiṭīn*. Los *qāsiṭūn*, los injustos, son leña del fuego (Corán 72:15).
+
+El español *alquez*, una medida de vino, viene de *qisṭ*.
+
+Fuentes: Lane (1863–1893, p. 2522), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, I 100, II 406, IV 326), Sinai (2023, *aslama*), Fraenkel (1886, pp. 205–206), Jeffery (1938, pp. 238–239), Klein (1987), Jastrow (1903) y Wiktionary (s. f.).
+
+### al-Muqsiṭ
+
+*Al-Muqsiṭ* está en el molde *mufʿil*, el participio de *aqsaṭa*: el que da a cada uno su parte. Al-Gazālī dice que hace justicia al agraviado y contenta además al que agravió, y lo cuenta con un relato del Profeta. Un hombre reclama ante Dios lo que otro le debe, y al otro no le queda nada. Dios le enseña unos palacios y le dice que son de quien pague su precio. El precio es perdonar a su hermano, y los dos entran juntos en el Jardín. Para Ibn ʿArabī es el último de los siete Nombres madre, el que da a cada cosa su grado. Participa de él quien se exige justicia a sí mismo antes que a los demás.
+
+## ج م ع
+
+La raíz es juntar lo que estaba separado. El árabe la ve en el puño, *ŷumʿ al-kaff*, la mano con los dedos recogidos, y en un puñado de dátiles. *Aŷmaʿa* es decidirse, como si uno reuniera su alma después de dudar. *Ŷamāʿa* es la comunidad, *iŷmāʿ*, el acuerdo de los sabios, y *ŷāmiʿ*, la mezquita que reúne a la gente. En gramática, *ŷamʿ* es el plural. *Ŷamʿ* es también Muzdalifa, donde se juntan los peregrinos y donde, según cuentan, se encontraron Adán y Eva después de caer. El Profeta decía haber sido enviado con las *ŷawāmiʿ al-kalim*, las palabras que reúnen mucho sentido en poco. Al-ʿAskarī nota que *ŷamʿ* no pide que las partes concuerden, a diferencia de *taʾlīf*.
+
+Con el sentido de reunir, la raíz vive en Arabia, en el árabe y en las lenguas del sur, antiguas y modernas. En la estela de Abraha sobre la presa de Mārib, el rey reúne a sus tropas con *gmʿ*. El hebreo dice la idea con otras palabras, y la usa para Dios: es el que reúne a los dispersos de Israel (Isaías 56:8).
+
+*Yawm al-ŷumʿa*, el viernes, se llamaba antes *al-ʿArūba*, del arameo *ʿărûbtā*, la víspera del sábado. Los autores musulmanes explican el nombre nuevo por la oración en común, o porque Dios reunió ese día la creación de Adán. Goitein cree que es anterior al islam y que nombraba el día de mercado de Medina, cuando los judíos compraban para el sábado.
+
+En el Corán, el último día es *yawm al-ŷamʿ*, el Día de la Reunión (Corán 42:7), y Dios reúne entonces para separar (Corán 77:38). El hombre cree que no podrá juntar sus huesos (Corán 75:3), y ese día se juntarán el sol y la luna (Corán 75:9). Dios junta también el Corán para que el Profeta no lo olvide (Corán 75:17). Los hombres, por su parte, reúnen dinero y lo cuentan (Corán 104:2). De algunos se dice que parecen unidos y tienen los corazones separados (Corán 59:14).
+
+El español *aljama*, la comunidad y el barrio de judíos o moros, viene de *al-ŷamāʿa*.
+
+Fuentes: Lane (1863–1893, pp. 455–458), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Zaŷŷāŷ (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 306–307), Biella (1982, p. 72), Sabaweb (s. f.), Goitein (1959), Jastrow (1903) y Dozy y Engelmann (1869, pp. 144–145).
+
+### al-Ŷāmiʿ
+
+*Al-Ŷāmiʿ* está en el molde *fāʿil*: el que reúne. El Corán lo dice de Dios con aquello que reúne, a los hombres para un día seguro (Corán 3:9). Al-Jaṭṭābī piensa en los muertos: junta los cuerpos dispersos con sus almas. Al-Gazālī mira el mundo y distingue tres reuniones. Se juntan los semejantes, como los hombres sobre la tierra, y los distintos, como los cielos y los mares. La más alta es la de los contrarios, como el calor y el frío en un cuerpo. Para Ibn ʿArabī, reunir es dar la existencia, y Dios separa para volver a reunir. En los *Fuṣūṣ*, el Nombre que lo reúne todo es *Allāh*, y Adán, un ser que reúne.
+
+## غ ن ي
+
+*Ginà* es no necesitar, y de ahí la riqueza. *Ganiya* es también quedarse a vivir en un sitio donde a uno nada le falta. Con las mismas letras se dice cantar, *gannà*, y Ibn Fāris cree que es otra palabra, de otro origen. Al-Rāgib cuenta tres grados de riqueza: no necesitar nada, que es solo de Dios; necesitar poco, y tener mucho. El Profeta se queda con el segundo cuando dice que la riqueza es la del alma. *Magnà* es la casa de una gente que ya se ha ido. *Gāniya* es la mujer a quien le basta su belleza sin joyas. *Istagnà* es creer que no se necesita a nadie. Un hadiz dice que no es de los nuestros quien no *yatagannà* con el Corán, y los sabios lo entienden de dos maneras: quien no lo recita con voz hermosa, o quien no se basta con él.
+
+Las otras lenguas dan la razón a Ibn Fāris, porque unas tienen el canto y otras la riqueza. En hebreo, *ʿānâ* es cantar: Míriam canta así después de cruzar el mar (Éxodo 15:21). En siríaco, *ʿōnīṯā* es el himno. La riqueza está en Arabia. En las inscripciones de los nómadas del desierto sirio se pide *ġnyt*, abundancia, y un hombre que ha quedado huérfano y en la miseria se la pide al dios Dusares. El hebreo *ʿānî*, pobre, se escribe casi igual y es de otra raíz.
+
+En el Corán, Dios es *Ganī* y los hombres son *fuqarāʾ*, los que necesitan de Él (Corán 35:15). Algunos lo dijeron al revés, que Dios es pobre y ellos ricos (Corán 3:181). No necesita del mundo entero (Corán 29:6), y a la vez es dueño de la misericordia (Corán 6:133). El hombre se rebela en cuanto cree bastarse (Corán 96:7). A quien amontona bienes no le sirven de nada (Corán 111:2), y de los pueblos destruidos se dice que quedaron como si nunca hubieran vivido allí (Corán 7:92).
+
+Fuentes: Lane (1863–1893, pp. 2302–2303), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Zamajšarī (s. f.), al-Zaŷŷāŷī (s. f.), al-Jaṭṭābī (s. f.), al-Gazālī (1992), al-Qušayrī (s. f.), Ibn ʿArabī (*Futūḥāt*, III 498–499, IV 308–309), Sinai (2023, *ḥamd*), Al-Jallad (2022a), Kogan (2015, pp. 149–153), BDB (1906), Klein (1987), Payne Smith (1903, p. 405) y Sabaweb (s. f.).
+
+### al-Ganī
+
+*Al-Ganī* está en el molde *faʿīl*, el de la cualidad que permanece: el que no necesita. Ibn al-Aṯīr lo define así: no necesita a nadie en nada, y todos Lo necesitan. En el Corán va muchas veces con *Ḥamīd*, el digno de alabanza (Corán 31:26). Al-Zamajšarī explica por qué: un rico no aprovecha a nadie si no da, y cuando da, lo alaban. Al-Zaŷŷāŷī añade que llamar rico a un hombre es una manera de hablar. Para Ibn ʿArabī, hay Nombres que piden un mundo, como el Señor o el Creador, y este no lo pide.
+
+### al-Mugnī
+
+*Al-Mugnī* está en el molde *mufʿil*, el participio de *agnà*: el que enriquece, el que hace que otro no necesite. El Corán da el verbo con Dios por sujeto. Al Profeta le recuerda que lo encontró pobre y lo enriqueció (Corán 93:8), y se lo promete a quien se casa sin tener nada (Corán 24:32). Al-Gazālī precisa que nadie deja de necesitar a Dios: el enriquecido recibe lo que le hace falta, y solo Lo necesita a Él. Al-Ŷunayd lo dice de otro modo. Cuando es verdadera la pobreza hacia Dios, es verdadera la riqueza por Él, y ninguna se completa sin la otra.
+
+## م ن ع
+
+*Manaʿa* es ponerse en medio: entre alguien y lo que quiere, dice al-Jalīl. De ese gesto salen dos caras. Quien se interpone entre un hombre y lo que pide, se lo niega. Quien se interpone entre un hombre y su enemigo, lo defiende. *Manīʿ* es el lugar inaccesible y *mannāʿ*, el que nunca suelta lo suyo. *Mumtaniʿ* es lo imposible, lo que por sí mismo no puede ser. Cuando Abraha vino a derribar la Kaʿba, el abuelo del Profeta le pidió solo que le devolviera sus camellos, y le dijo que la Casa tenía ya un dueño que la defendería. El Profeta dormía cuando un beduino le quitó la espada y le preguntó quién lo defendería. Dios, respondió.
+
+El hebreo *mānaʿ* es retener y negar, y muchas veces es Dios quien niega: un hijo a Raquel (Génesis 30:2), la lluvia a un pueblo (Amós 4:7). También retiene para guardar, como a David, que estaba a punto de derramar sangre (1 Samuel 25:26). Un salmo junta dar y negar: el deseo de su corazón le diste, y no le negaste lo que pidieron sus labios (Salmo 21:3). En el siglo VIII antes de Cristo, el rey Panamuwa maldijo a quien no honrara su nombre, y pidió que el dios Hadad le retuviera el sueño de noche. El sabeo tiene las dos caras, como el árabe: *mnʿ* es rechazar al enemigo y es cortar el agua de un canal.
+
+En el Corán, el verbo se dice sobre todo de lo que estorba. Dios pregunta a Iblīs qué le impidió prosternarse (Corán 7:12), y Moisés hace a Aarón una pregunta parecida (Corán 20:92). El hombre es *manūʿ*, tacaño, cuando le va bien (Corán 70:21), y hay quien reza y niega la ayuda más pequeña (Corán 107:7). Unos creyeron que sus fortalezas los defenderían de Dios (Corán 59:2). En el Jardín, la fruta no se acaba ni está prohibida (Corán 56:33).
+
+Fuentes: Lane (1863–1893, pp. 3024–3025), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), Ibn Hišām (s. f.), al-Ŷurŷānī (s. f.), al-Zamajšarī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 309–310), Ibn ʿAṭāʾ Allāh al-Iskandarī (s. f.), Kogan (2015, p. 177), Cooke (1903) y Biella (1982, p. 280).
+
+### al-Māniʿ
+
+*Al-Māniʿ* está en el molde *fāʿil*: el que impide. No está en el Corán; viene de la lista y de una oración del Profeta: nadie niega lo que Tú das, ni da lo que Tú niegas. Los maestros se reparten las dos caras de la raíz. Para al-Zaŷŷāŷ es el que niega, y Su negativa es sabiduría. Para al-Gazālī es el que defiende, porque aparta lo que lleva a la ruina. Ibn ʿArabī no separa negar de dar: quien da a una cosa la blancura le niega los demás colores. Ibn ʿAṭāʾ Allāh avisa de que la negativa duele porque no se entiende a Dios en ella.
+
+## ض ر ر
+
+*Ḍarr* es el daño, lo contrario de *nafʿ*, el provecho. *Ḍurr* es el estado de quien lo sufre, sea pobreza, enfermedad o flaqueza. La raíz dice también lo estrecho: *aḍarra* es acercarse hasta apretar, como la nube baja o la rama que estorba, y *iḍṭurra*, verse forzado. De ahí *ḍarūra*, la necesidad. Al ciego se le llama *ḍarīr* para no nombrar la ceguera. Al-ʿAskarī habla de un daño bueno, el de quien bebe una medicina amarga con la esperanza de sanar. Una sentencia del Profeta sirve de regla al derecho: ni dañar ni devolver el daño.
+
+La palabra más antigua de la raíz es quizá *ḍarra*, la otra esposa del mismo hombre. En hebreo es *ṣārâ*, y así se llama a Peniná, que humillaba a Ana porque no tenía hijos (1 Samuel 1:6). En acadio es *ṣerretu*, y un presagio anuncia que la señora de la casa tendrá una. En siríaco es *ʿartā*. Al lado está el enemigo: acadio *ṣerru*, hebreo *ṣar*, etiópico *ḍar*. En Ugarit, la diosa Anat pregunta qué adversario se alza contra el Jinete de las Nubes. La Biblia dice alguna vez de Dios mismo que levantó la diestra como un adversario (Lamentaciones 2:4).
+
+En el Corán, los dioses falsos ni dañan ni aprovechan (Corán 10:18), y el Profeta tampoco dispone de su propio provecho ni de su daño (Corán 7:188). Los magos no dañan a nadie sin permiso de Dios (Corán 2:102). Si Dios toca a alguien con una desgracia, solo Él puede quitarla (Corán 6:17). El hombre Lo llama entonces, y en cuanto se ve libre sigue como si no Lo hubiera llamado (Corán 10:12). Job dice que el daño lo ha tocado, y lo dice como noticia, sin queja (Corán 21:83). Y Dios responde al *muḍṭarr*, el que está en el aprieto (Corán 27:62). Ḏū l-Nūn entiende que es quien ha cortado los lazos con todo lo que no es Dios.
+
+Fuentes: Lane (1863–1893, p. 1776), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Qurṭubī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn Taymiyya (s. f.), Ibn al-Qayyim al-Ŷawziyya (s. f.), Ibn ʿArabī (*Futūḥāt*, IV 311–312), Sinai (2023, *nafaʿa*), CAD (1956–2010, vol. Ṣ, pp. 137–138), Smith y Pitard (2009), BDB (1906), Klein (1987), Leslau (1987, pp. 152–153) y Militarev y Kogan (s. f.).
+
+### al-Ḍārr
+
+*Al-Ḍārr* está en el molde *fāʿil*: el que daña. El Corán no lo dice de Dios; viene en la lista de al-Tirmiḏī, junto a *al-Nāfiʿ*. Los maestros piden no separarlos. Para Ibn al-Qayyim valen por un solo nombre, y al-Ḥalīmī deja invocar a solas a *al-Nāfiʿ*, y a *al-Ḍārr*, nunca. Al-Gazālī saca de ellos una enseñanza: el veneno no mata por sí mismo ni el pan alimenta por sí mismo, y los dos son como la pluma en la mano del que escribe. Ibn ʿArabī vuelve a la coesposa. Lo son esta vida y la otra, porque quien contenta a una irrita a la otra.
+
+## ن ف ع
+
+*Nafʿ* es el provecho, lo contrario de *ḍarr*, el daño. Al-Rāgib lo explica como un medio: es aquello con lo que uno se ayuda para llegar a un bien. La raíz se ve en cosas útiles y humildes. *Nifʿa* es la tira de cuero que refuerza el odre, y *nafʿa*, un bastón. Ibn ʿUmar llamaba con esa palabra a su cantimplora. Al-ʿAskarī observa que el provecho puede llegar sin intención, y hasta de un enemigo. Por eso lo separa de *iḥsān*, hacer el bien a propósito. En los juristas, *manfaʿa* es el interés que la ley protege.
+
+La raíz es casi solo de Arabia. En un texto sabeo, *nfʿ* es ya provecho, y en las lenguas de hoy del sur de la península los verbos hermanos significan ser útil y también curar. En etiópico, *nafʾa* es ser fuerte, y Leslau cree que salió del árabe: de ser útil a valer. El hebreo tiene la idea con otro verbo, y la usa como el Corán. Los ídolos no aprovechan ni salvan (1 Samuel 12:21), y el Señor enseña a Su pueblo para su provecho (Isaías 48:17).
+
+En el Corán, el mundo está hecho para aprovechar: las naves (Corán 2:164), los rebaños (Corán 16:5), el hierro (Corán 57:25). El torrente arrastra espuma, y la espuma se pierde; lo que es útil a los hombres se queda en la tierra (Corán 13:17). En el vino y en el juego hay algún provecho, y es mayor el pecado (Corán 2:219). En Egipto dicen dos veces de un niño acogido que quizá les sea útil: una vez es José (Corán 12:21) y otra, Moisés (Corán 28:9). Provecho y daño van juntos cuando se habla de los ídolos, que no pueden dar ninguno de los dos (Corán 10:106). Y hay un día en que no aprovechan ni la hacienda ni los hijos (Corán 26:88). El Profeta pedía a Dios que lo guardara de un saber que no aprovecha.
+
+En al-Andalus, *al-nāfiʿ*, el provechoso, era el hinojo, y de ahí viene *almáfio*, como lo llamaban en Montefrío.
+
+Fuentes: Lane (1863–1893, p. 3036), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 311–312), Sinai (2023, *nafaʿa*), Ahrens (1930, p. 46), Sabaweb (s. f.), Leslau (1987, p. 387) y Dozy (1881, vol. II, p. 704).
+
+### al-Nāfiʿ
+
+*Al-Nāfiʿ* está en el molde *fāʿil*: el que da provecho. No está en el Corán con esa forma; viene de las listas, detrás de *al-Ḍārr*. Al-Jaṭṭābī entiende los dos como un poder entero, porque de quien no puede aprovechar ni dañar nadie espera nada ni teme nada. *Al-Nāfiʿ* puede invocarse solo. Para Ibn ʿArabī, el provecho es a veces quitar un daño y a veces algo más, y su presencia es la de la generosidad. En el *Kašf*, Dios dispone el provecho y también sus causas, duelan o no duelan, como la medicina.

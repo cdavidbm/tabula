@@ -90,6 +90,8 @@ Gimaret, D. (1997). Shahāda. En *The Encyclopaedia of Islam* (2.ª ed., vol. 9,
 
 Ginsberg, H. L. (1969). Ugaritic myths, epics, and legends. En J. B. Pritchard (ed.), *Ancient Near Eastern texts relating to the Old Testament* (3.ª ed.). Princeton University Press.
 
+Goitein, S. D. (1959). The origin and nature of the Muslim Friday worship. *The Muslim World*, 49, 183–195.
+
 Goldziher, I. (1889). *Muhammedanische Studien* (vol. 1). Max Niemeyer.
 
 Goldziher, I. (1967). *Muslim studies* (vol. 1; C. R. Barber y S. M. Stern, trads.). George Allen & Unwin.
@@ -114,11 +116,15 @@ Ibn al-Qayyim al-Ŷawziyya. (s. f.). *Ṭarīq al-hiŷratayn* y *Badāʾiʿ al-f
 
 Ibn ʿĀšūr, M. Ṭ. (s. f.). *al-Taḥrīr wa-l-tanwīr* (m. 1973). (Texto digital)
 
+Ibn ʿAṭāʾ Allāh al-Iskandarī, A. (s. f.). *al-Ḥikam al-ʿaṭāʾiyya* (m. 1309). (Texto digital de OpenITI)
+
 Ibn Fāris, A. (s. f.). *Maqāyīs al-luga* (m. 1004). (Texto digital de OpenITI)
 
 Ibn Ḥaŷar al-ʿAsqalānī, A. (s. f.). *Fatḥ al-bārī* (m. 1449). (Texto digital de OpenITI)
 
 Ibn Ḥazm, ʿA. (s. f.). *Ṭawq al-ḥamāma* [El collar de la paloma] (m. 1064). (Texto digital de Wikisource)
+
+Ibn Hišām, ʿA. (s. f.). *al-Sīra al-nabawiyya* (m. 833). (Texto digital de OpenITI)
 
 Ibn Isḥāq, M. (1955). *The life of Muhammad* (A. Guillaume, trad.). Oxford University Press.
 
@@ -241,6 +247,8 @@ Sinai, N. (2019). *Rain-giver, bone-breaker, score-settler: Allāh in pre-Qurani
 Sinai, N. (2023). *Key terms of the Qurʾan: A critical dictionary*. Princeton University Press. (Citado en traducción propia)
 
 Skinner, J. (1910). *A critical and exegetical commentary on Genesis*. T. & T. Clark.
+
+Smith, M. S., y Pitard, W. T. (2009). *The Ugaritic Baal cycle: Volume II. Introduction with text, translation and commentary of KTU/CAT 1.3–1.4*. Brill.
 
 Sperling, S. D. (1989). Biblical *rḥm* I and *rḥm* II. *Journal of the Ancient Near Eastern Society*, *19*, 149–159.
 
