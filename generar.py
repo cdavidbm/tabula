@@ -553,19 +553,22 @@ def _sin_articulo(ar):
 
 
 def con_hamza():
-    """Los Nombres de la lista con hamza: {tr: (posición, soporte)}; del árabe y, si no la escribe, de la transliteración."""
+    """Los Nombres de la lista con hamza: {tr: [(posición, soporte), …]}, una por cada hamza; del árabe y, si no la
+    escribe, a mano (SOPORTE_SIN_MARCA)."""
     out = {}
     for t, x in _LJ.items():
         w = _sin_articulo(x['ar'])
-        i = next((k for k, c in enumerate(w) if c in HAMZAS), None)
-        if i is not None:
-            out[t] = ('empiezan' if i == 0 else 'terminan' if i == len(w) - 1 else 'dentro', HAMZAS[w[i]])
-        elif 'ʾ' in t:   # el árabe de la lista no la marca: su soporte, a mano
-            out[t] = ('terminan' if t.endswith('ʾ') else 'dentro', SOPORTE_SIN_MARCA[t])
+        hs = [('empiezan' if i == 0 else 'terminan' if i == len(w) - 1 else 'dentro', HAMZAS[c]) for i, c in enumerate(w) if c in HAMZAS]
+        if hs or t in SOPORTE_SIN_MARCA:
+            out[t] = hs or SOPORTE_SIN_MARCA[t]
+    # quien empieza con alif (sin el artículo) empieza con hamza; Allāh, con la de unión, que no se cuenta
+    falta = [t for t, x in _LJ.items() if x['letras'][0] == 'ا' and t != 'Allāh' and not any(p == 'empiezan' for p, _ in out.get(t, []))]
+    assert not falta, f'empiezan con alif y no con hamza: {falta}'
     return out
 
 
-SOPORTE_SIN_MARCA = {'Dāʾim': 'ي', 'Masʾūl': 'و'}   # el Ŷawšan los escribe دايم y مسوول
+# el árabe de la lista no marca su hamza: el Ŷawšan escribe دايم y مسوول, y la lista, امر (ʾāmir)
+SOPORTE_SIN_MARCA = {'Dāʾim': [('dentro', 'ي')], 'Masʾūl': [('dentro', 'و')], 'Āmir': [('empiezan', 'ا')]}
 
 
 HAMZA_N = con_hamza()
@@ -578,8 +581,8 @@ def listas_letra(l, en99):
     out = {'empiezan': [], 'dentro': [], 'terminan': []}
     for t, x in _LJ.items():
         if l == 'ء':
-            if t in HAMZA_N:
-                out[HAMZA_N[t][0]].append(t)
+            for p in dict.fromkeys(p for p, _ in HAMZA_N.get(t, [])):   # cada lista una vez, aunque lleve dos
+                out[p].append(t)
             continue
         ls = x['letras']
         if ls[0] == l:
@@ -595,14 +598,15 @@ def _ordinal(n):
     return f'{n}.ª'
 
 
-def numeros_letra(l):
+def numeros_letra(l, texto=''):
     """Lo calculado del apartado de los números: el valor, la frase de la entrada, el lugar en cada orden, el deletreo y su
-    suma, «sus letras» y las letras simples."""
+    suma, «sus letras» y las letras simples; una frase de la entrada que el texto a mano ya cita no se repite."""
+    ya = lambda f: f[:40].lower() in re.sub(r'\s+', ' ', texto).lower()
     ar = lambda x: f'<bdi lang="ar">{x}</bdi>'
     ps = []
     ps.append(f'En la tablilla vale {ALF.VALOR[l]}, por el abŷad de los orientales.' if l in ALF.VALOR
               else 'La tablilla no le da valor: la escribe sobre su soporte.')
-    if l in ALF.NUMERO_CAP2:
+    if l in ALF.NUMERO_CAP2 and not ya(ALF.NUMERO_CAP2[l][0]):
         f, pg = ALF.NUMERO_CAP2[l]
         ps.append(f'Su entrada en el capítulo 2 dice: «{html(f, False)}» (<i>Fut.</i> {pg}).')
     lugares = ([f'la {_ordinal(ALF.ORDEN.index(l) + 1)} del abŷad'] if l in ALF.ORDEN else []) + \
@@ -613,7 +617,7 @@ def numeros_letra(l):
     f, pg = ALF.SUS_LETRAS[l]
     ps.append(f'Su nombre se escribe {ar(ALF.DELETREO[l])} y suma {ALF.suma_deletreo(l)}' +
               (' (la hamza sola no suma)' if 'ء' in ALF.DELETREO[l] else '') +
-              f'. Su entrada lo dice así: «{html(f, False)}» (<i>Fut.</i> {pg}).')
+              ('.' if ya(f) else f'. Su entrada lo dice así: «{html(f, False)}» (<i>Fut.</i> {pg}).'))
     ps.append(f'Sus letras simples (<i>basāʾiṭ</i>), según su entrada: {" ".join(ar(c) for c in ALF.BASAIT[l])}.')
     return ''.join(f'<p>{p}</p>' for p in ps)
 
@@ -628,8 +632,9 @@ def forma_letra(l, en_trs):
         ps.append('Es lunar: tras el artículo, la <i>l</i> suena.')
     if l == 'ء':
         sop = defaultdict(list)
-        for t in en_trs:
-            sop[HAMZA_N[t][1]].append(i_(t))
+        for t in dict.fromkeys(en_trs):
+            for so in dict.fromkeys(so for _, so in HAMZA_N[t]):
+                sop[so].append(i_(t))
         nom = {'ا': 'sobre la alif', 'و': 'sobre la wāw', 'ي': 'sobre la yāʾ', None: 'sola, sin soporte'}
         ps.append('En los Nombres de la lista va ' + y_([f'{nom[k]} en {y_(v)}' for k, v in sop.items()]) + '.')
     return ''.join(f'<p>{p}</p>' for p in ps)
@@ -669,7 +674,7 @@ def completar_alfabeto(lecturas, en99):
         it['secs'] = [
             [TIT_SECS['Lo que es'], html(t['Lo que es']) if 'Lo que es' in t else CAP2[l]],
             [TIT_SECS['En los Nombres'], html(t.get('En los Nombres', ''))],
-            [TIT_SECS['Números'], numeros_letra(l) + html(t.get('Números', ''))],
+            [TIT_SECS['Números'], numeros_letra(l, t.get('Números', '')) + html(t.get('Números', ''))],
             [TIT_SECS['Con vocales'], forma_letra(l, [t for k in ('empiezan', 'dentro', 'terminan') for t in it['listas'][k]]) + html(t.get('Con vocales', '')) +
              (f'<p>Lo que vale para todas las letras, en {a_comun}.</p>' if COMUN in TXL else '')]]
     if COMUN in TXL:

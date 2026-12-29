@@ -216,7 +216,8 @@ const sentido = (x, coran, tablilla) => fichaNombre(x, {enlace: (k, t) => aLectu
 // primero abierto, y en «En los Nombres» los que le da Ibn ʿArabī y los que empiezan con ella, la llevan dentro o acaban en ella
 const LISTAS_LETRA = {suyos: 'Los que le da Ibn ʿArabī en el capítulo 2 (Marconi, 2022, anexo 4)', empiezan: 'Empiezan con ella',
   dentro: 'La llevan dentro', terminan: 'Acaban en ella'};
-const fichaLetra = it => it.secs.map(([t, h], i) => `<details class="ficha-sec"${i ? '' : ' open'}><summary><h3>${t}</h3></summary>` +
+const abiertos = {};   // los apartados abiertos de cada ficha de letra: rehacer la ficha (al pasar el ratón) no los cierra
+const fichaLetra = (it, ref) => it.secs.map(([t, h], i) => `<details class="ficha-sec" data-ref="${ref}" data-i="${i}"${(abiertos[ref] || new Set([0])).has(i) ? ' open' : ''}><summary><h3>${t}</h3></summary>` +
   (t === 'En los Nombres' ? Object.entries(it.listas).filter(([, ts]) => ts.length).map(([k, ts]) =>
     `<p class="datos">${LISTAS_LETRA[k]}: ${ts.length}${k === 'suyos' ? '' : `, ${ts.filter(t => nDeTr[t]).length} en esta tablilla`}</p>` +
     `<p class="nombres-letra" data-lista="${k}">${ts.map(aNombre).join(' ')}</p>`).join('') : '') + h + '</details>').join('');
@@ -225,6 +226,12 @@ const refLetra = {};   // la entrada de cada letra en «El alfabeto», para la f
 const cruce = n => `<button type="button" class="cruce" data-n="${n}">${punto(porN[n].color)}${porN[n].num ?? n} <i>${porN[n].tr}</i></button>`;
 
 const lista = document.getElementById('lista'), ficha = document.getElementById('ficha');
+ficha.addEventListener('toggle', e => {   // 'toggle' no sube: se oye en la captura
+  const d = e.target;
+  if (!d.matches?.('details.ficha-sec') || !ficha.contains(d)) return;
+  const s = abiertos[d.dataset.ref] ||= new Set([0]);
+  d.open ? s.add(+d.dataset.i) : s.delete(+d.dataset.i);
+}, true);
 const caja = document.getElementById('ficha-caja'), asa = caja.querySelector('.asa'), ampliar = caja.querySelector('.ampliar');
 caja.querySelector('.cerrar').addEventListener('click', () => fijar(estado.fijo));
 // ← vuelve a la ficha anterior (las que se fueron dejando fijas desde que se abrió; al cerrarla, se olvidan)
@@ -475,7 +482,7 @@ function rellenar(v) {
   } else if (v.lectura) {
     const [s, it] = lectura(v.lectura);
     ficha.innerHTML = `<div class="cab"><h2 class="recto">${it.titulo}</h2></div>` +
-      (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.secs ? fichaLetra(it) : '') + (it.nota ? `<p>${it.nota}</p>` : '') +
+      (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.secs ? fichaLetra(it, v.lectura) : '') + (it.nota ? `<p>${it.nota}</p>` : '') +
       `<p class="datos">${s.texto}${s.cap ? ` (capítulo ${s.cap})` : ''}</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
       (it.fuera ? `<p class="datos">${it.fuera_t || 'No caben en la tablilla:'}</p>` +
         it.fuera.map(i => filaFuera(i, it.papel?.[`f${i}`])).join('') : '') +

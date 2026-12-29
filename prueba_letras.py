@@ -3,7 +3,8 @@
 # empiezan con la letra, la llevan dentro o acaban en ella, las mismas que se calculan aquí desde build/lista.json (al-Wadūd
 # una sola vez en «dentro» de la wāw; Mālik al-Mulk empieza con la mīm y lleva la alif dentro); un Nombre de fuera tocado
 # abre su ficha y la flecha vuelve a la letra; la hamza no apaga la tablilla; la ficha de una casilla enlaza con la de su
-# letra; en la lista, «El alfabeto» abre con «Lo común a las letras» y la hamza, y la alif sigue en ?l=0.0; ningún
+# letra; la lista de la hamza trae todos los que empiezan con alif (salvo Allāh) y cada hamza de un Nombre; pasar el
+# ratón por la tablilla no cierra el apartado abierto; ninguna cita sale dos veces en un apartado; en la lista, «El alfabeto» abre con «Lo común a las letras» y la hamza, y la alif sigue en ?l=0.0; ningún
 # error.
 #   python3 arte/prueba_letras.py
 import json, os, re, subprocess, sys, tempfile, time
@@ -19,6 +20,38 @@ def esperado(l):
     return {'empiezan': sorted(x['tr'] for x in N if x['letras'][0] == l),
             'dentro': sorted(x['tr'] for x in N if l in x['letras'][1:-1]),
             'terminan': sorted(x['tr'] for x in N if len(x['letras']) > 1 and x['letras'][-1] == l)}
+
+
+def inicial_alif():
+    """Los Nombres que empiezan con alif (sin el artículo), salvo Allāh: todos llevan la hamza al principio."""
+    N = json.load(open(os.path.join(AQUI, '..', 'build', 'lista.json'), encoding='utf-8'))['nombres']
+    return [x['tr'] for x in N if x['letras'][0] == 'ا' and x['tr'] != 'Allāh']
+
+
+def repetidas(L):
+    """Las citas «…» que salen dos veces en un mismo apartado de una ficha de letra."""
+    out = []
+    for s in L:
+        for it in s['items']:
+            for t, h in it.get('secs', []):
+                cs = [c for c in re.findall(r'«([^«»]{12,})»', re.sub(r'<[^>]+>', '', h))]
+                out += [(it.get('letra'), t, c[:40]) for c in set(cs) if cs.count(c) > 1]
+    return out
+
+
+def contradice(L):
+    """Lo que el texto de «En los Nombres» o de «Números» dice en contra de lo que la ficha muestra encima."""
+    out = []
+    for s in L:
+        for it in s['items']:
+            if not it.get('secs'):
+                continue
+            h, e = re.sub(r'<[^>]+>', '', it['secs'][1][1]), it['listas']['empiezan']
+            if e and re.search(r'Ningún Nombre empieza', h) or len(e) > 1 and re.search(r'único de la lista que empieza', h):
+                out.append(f'{it["letra"]}: el texto niega la lista de los que empiezan con ella ({len(e)})')
+            if it['letra'] == 'غ' and 'gente de las luces, mil' not in it['secs'][2][1]:
+                out.append('غ: la frase del número se corta antes del valor occidental')
+    return out
 
 
 def lecturas():
@@ -56,6 +89,12 @@ f.addEventListener('load', async () => {
     // la ficha de una casilla, con su enlace a la letra
     D.querySelector('.casillas rect').dispatchEvent(new W.MouseEvent('click', {bubbles: true})); await espera(150);
     R.casilla = !!D.querySelector('#ficha button[data-lectura]');
+    // pasar el ratón por la tablilla no cierra el apartado que se abrió en la ficha de una letra
+    await abrir(REFS['ر']);
+    D.querySelectorAll('#ficha details.ficha-sec')[1].querySelector('summary').click(); await espera(100);
+    const h = D.querySelector('.casillas rect'), pe = t => h.dispatchEvent(new W.PointerEvent(t, {pointerType: 'mouse'}));
+    pe('pointerenter'); await espera(100); pe('pointerleave'); await espera(150);
+    R.memoria = [...D.querySelectorAll('#ficha details.ficha-sec')].map(d => d.open);
     // en la lista de las lecturas, «El alfabeto» abre con «Lo común a las letras» y la hamza, y la alif sigue en 0.0
     D.querySelector('[data-modo="lecturas"]').click(); await espera(150);
     const alf = [...D.querySelectorAll('#lista details')].find(d => d.querySelector('summary').textContent.startsWith('El alfabeto'));
@@ -89,7 +128,7 @@ def main():
         os.remove(sonda)
     m = re.search(r'RESULTADO (\{.*?\})</pre>', r.stdout.replace('&quot;', '"').replace('&amp;', '&'), re.S)
     R = json.loads(m[1]) if m else {}
-    mal = []
+    mal = [f'cita repetida en un apartado: {x}' for x in repetidas(L)] + contradice(L)
     if not R or 'excepcion' in R:
         mal.append(f'la sonda no acabó: {R.get("excepcion", "sin resultado")}')
     else:
@@ -106,6 +145,12 @@ def main():
             mal.append('Mālik al-Mulk: no empieza con la mīm o no lleva la alif dentro')
         if R['ء']['svg_enfoque_vacio'] or R['ء']['secs'] != 4:
             mal.append(f'la hamza: {R["ء"]}')
+        hz = R['ء']['listas']
+        falta = [t for t in inicial_alif() if t not in hz.get('empiezan', [])]
+        if falta or 'al-Alīm al-Ajḏ' not in hz.get('dentro', []):
+            mal.append(f'la hamza: faltan en «empiezan» {falta}; al-Alīm al-Ajḏ en «dentro»: {"al-Alīm al-Ajḏ" in hz.get("dentro", [])}')
+        if R.get('memoria', [None, None])[1] is not True:
+            mal.append(f'al pasar el ratón por la tablilla se cierra el apartado abierto: {R.get("memoria")}')
         v = R['vuelta']
         if not (v['nombre'] == v['fuera'] and v['de_nuevo'] == v['letra'] != v['nombre']):
             mal.append(f'el Nombre de fuera y la vuelta: {v}')

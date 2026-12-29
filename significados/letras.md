@@ -51,7 +51,7 @@ Casi todos los Nombres de la lista empiezan con el artículo, la alif y la *lām
 
 Su entrada no le da número. Lo da en otro lugar: es el uno, el mismo en los dos cómputos (*Fut.* I 80). Y el uno es especial: «El uno no es el número y es la entidad misma del número» (*Fut.* I 63). Dos alif juntas, multiplicadas, siguen dando una, la آ con *madda*, como uno por uno es uno (*Fut.* I 63).
 
-Las letras de su nombre, como suena, son la hamza, la *lām* y la *fāʾ*. Su nombre suma 111. Ibn ʿArabī no comenta esa cifra.
+Las letras de su nombre, como suena, son la hamza, la *lām* y la *fāʾ*.
 
 ### Con vocales
 
@@ -73,7 +73,7 @@ En el Aliento del Misericordioso la hamza es la primera letra. La produce *al-Ba
 
 ### En los Nombres
 
-Su entrada no le da una lista propia. Le corresponden los de la alif, la *wāw* y la *yāʾ*, «por lo que no hace falta repetirlo» (*Fut.* I 66). Le son propios cuatro Nombres de los atributos, todos de fuerza: el Dominador (*al-Qahhār* y *al-Qāhir*), el Potentísimo, el Fuerte y el Poderoso. Las tres letras cuyos Nombres hereda son las tres sobre las que se escribe; Ibn ʿArabī no une las dos cosas.
+Su entrada no le da una lista propia. Le corresponden los de la alif, la *wāw* y la *yāʾ*, «por lo que no hace falta repetirlo» (*Fut.* I 66). Le son propios cuatro Nombres de los atributos, todos de fuerza: el Dominador (*al-Qahhār* y *al-Qāhir*), el Potentísimo, el Fuerte y el Poderoso.
 
 En la tablilla no tiene casilla propia. Cada hamza de un Nombre se escribe con su soporte, y en su lugar se cuenta la alif, la *wāw* o la *yāʾ* que la lleva.
 
@@ -121,7 +121,7 @@ En la pausa, la ة del final de una palabra suena *hāʾ* (Marconi, 2022, n. 221
 
 *ʿAyn* quiere decir ojo, fuente y esencia, y el poema juega con las tres (Marconi, 2022, n. 228). La *ʿayn* es la cosa que recibe la existencia. Mirada desde la contemplación, solo mira a Quien la hizo existir. Lo hace «como mira el enfermo la bondad de quienes lo visitan» (*Fut.* I 66). «No se vuelve nunca hacia otro que su Dios», y espera y teme como un siervo.
 
-Sale del centro de la garganta. Su esfera es la segunda, la que hizo el cuello, donde se articulan las guturales (*Fut.* I 82). Es del mundo del testimonio, porque se percibe con los sentidos, y del mundo superior (*Malakūt*). Es de las letras sueltas que abren las suras: está en *Kāf Hāʾ Yāʾ ʿAyn Ṣād*, la apertura de la sura 19, y en *ʿAyn Sīn Qāf*, en la 42.
+Sale del centro de la garganta. Su esfera es la segunda, la que hizo el cuello, donde se articulan las guturales (*Fut.* I 82). Es del mundo del testimonio, porque se percibe con los sentidos, y del reino invisible (*Malakūt*). Es de las letras sueltas que abren las suras: está en *Kāf Hāʾ Yāʾ ʿAyn Ṣād*, la apertura de la sura 19, y en *ʿAyn Sīn Qāf*, en la 42.
 
 Su movimiento es el horizontal, «que es el torcido» (*Fut.* I 66). Es el de la letra que mueve el deseo hacia el lazo entre lo hecho y Quien lo hace (*Fut.* I 83). El poema pinta eso: una mirada que va de lo creado a su Creador. No tiene punto, y las letras sin punto salen de la esfera de la contemplación, que libra de caracteres, estados y estaciones. Es la estación de los linderos (*aʿrāf*), el muro entre el Jardín y el Fuego desde el que se mira a los dos lados (*Fut.* I 83–84; Marconi, 2022, n. 373).
 
@@ -147,7 +147,7 @@ Sola y con *i* es una palabra entera: *ʿi*, «retén», el imperativo del verbo
 
 La *ḥāʾ* abre las siete suras que empiezan por *Ḥāʾ Mīm*, de la 40 a la 46. Su poema la llama «el secreto de Allah en las suras», que esconde su realidad a la vista de los hombres (*Fut.* I 66). Para verla hay que dejar lo creado, subir al mundo de los espíritus y mirar a los que llevan el Trono. Su poder es que nadie se le acerca.
 
-Es del Misterio, de lo que no perciben los sentidos, y de las letras de la misericordia (*Fut.* I 79–80). Sale del centro de la garganta, y su esfera es la segunda, la del cuello. Está en el mundo superior (*Malakūt*). Y forma sola otro mundo, el de la mezcla, entre las dos letras más hondas, la hamza y la *hāʾ*, y las del mundo superior (*Fut.* I 58).
+Es del Misterio, de lo que no perciben los sentidos, y de las letras de la misericordia (*Fut.* I 79–80). Sale del centro de la garganta, y su esfera es la segunda, la del cuello. Es también del reino invisible (*Malakūt*). Y forma sola otro mundo, el de la mezcla, entre las dos letras más hondas, la hamza y la *hāʾ*, y las del mundo superior (*Fut.* I 58).
 
 Como abre suras, es del comienzo del camino, «porque el Corán es el camino recto» (*Fut.* I 83). Las letras que abren suras son, para Ibn ʿArabī, formas de ángeles y sus nombres. Al recitarlas se los llama, y responden, y entre ellos está el ángel de la *ḥāʾ* (*Fut.* II 448).
 
@@ -173,15 +173,15 @@ En *Ḥāʾ Mīm* se escribe la ح sola y se dice su nombre, con una *ā* larga 
 
 La *gayn* es la *ʿayn* con un punto encima, y su poema empieza por ahí: «La *gayn* es como la *ʿayn* en sus estados» (*Fut.* I 67). Solo que su manifestación es más abrumadora y peligrosa, y guarda los secretos de la manifestación que más domina. Por eso hay que mirarla a cubierto: «y mírala desde detrás de la cortina de su ser» (*Fut.* I 67). Marconi cuenta al menos nueve verbos de cubrir y ocultar que empiezan por *gayn* (Marconi, 2022, n. 230).
 
-Sale de la parte de la garganta más cercana a la boca. Es la última de las guturales, y su esfera es la segunda, la del cuello (*Fut.* I 67 y 82). Es del mundo del testimonio, lo que perciben los sentidos, el de la dureza y el combate (*Fut.* I 80). Y es del mundo superior (*Malakūt*), con las otras letras de la garganta. Es de las seis comunes: no abre ni cierra ninguna sura ni está en la basmala. A esas les toca el medio del camino, «porque el Corán es el camino recto» (*Fut.* I 83).
+Sale de la parte de la garganta más cercana a la boca. Es la última de las guturales, y su esfera es la segunda, la del cuello (*Fut.* I 67 y 82). Es del mundo del testimonio, lo que perciben los sentidos, el de la dureza y el combate (*Fut.* I 80). Y es del reino invisible (*Malakūt*), con las otras letras de la garganta. Es de las seis comunes: no abre ni cierra ninguna sura ni está en la basmala. A esas les toca el medio del camino, «porque el Corán es el camino recto» (*Fut.* I 83).
 
 Es fría y húmeda, de agua, y sale entera de la esfera del agua (*Fut.* I 56 y 67). De ella existe todo lo frío y húmedo. Su punto va encima, y las letras con punto encima salen de la esfera de los conocimientos, que da los caracteres, los estados y los carismas (*Fut.* I 83). Tiene un solo punto, y a la letra de un solo aspecto le corresponde la Esencia (*Fut.* I 84). Comparte el cuerpo con la *ʿayn*: es binaria y sociable, porque su ciclo «se siente a gusto con su hermano» (*Fut.* I 84).
 
-En el Aliento la produce *al-Ẓāhir*, el Exterior, y con ella existe el Cuerpo universal (*Fut.* II 433–435). Dios hizo aparecer su forma en el Polvo, y con él ocupó el vacío. Es redondo, gira en su sitio y lo mueve el calor. «Y esta es la primera de las formas naturales: la Naturaleza manifestó en ella su juicio» (*Fut.* II 433). La *ʿayn*, que tiene la misma figura, es la letra de *al-Bāṭin*, el Interior. Ibn ʿArabī no comenta la pareja.
+En el Aliento la produce *al-Ẓāhir*, el Exterior, y con ella existe el Cuerpo universal (*Fut.* II 433–435). Dios hizo aparecer su forma en el Polvo, y con él ocupó el vacío. Es redondo, gira en su sitio y lo mueve el calor. «Y esta es la primera de las formas naturales: la Naturaleza manifestó en ella su juicio» (*Fut.* II 433).
 
 ### En los Nombres
 
-Su entrada le da catorce Nombres (*Fut.* I 67). De la esencia, *al-Ganī*, *al-ʿAlī*, *Allāh*, *al-Awwal*, *al-Ājir* y *al-Wāḥid*. De los atributos, *al-Ḥayy*, *al-Muḥṣī* y *al-Qawiyy*. De los actos, *al-Naṣīr*, *al-Wāqī*, *al-Wāsiʿ*, *al-Wālī* y *al-Wakīl*. Muchos coinciden con los de la *ʿayn*, porque las dos tienen las mismas letras simples, y las letras así tienen Nombres semejantes (*Fut.* I 75). *Al-Ganī*, el Rico, es el único de la lista que empieza con ella.
+Su entrada le da catorce Nombres (*Fut.* I 67). De la esencia, *al-Ganī*, *al-ʿAlī*, *Allāh*, *al-Awwal*, *al-Ājir* y *al-Wāḥid*. De los atributos, *al-Ḥayy*, *al-Muḥṣī* y *al-Qawiyy*. De los actos, *al-Naṣīr*, *al-Wāqī*, *al-Wāsiʿ*, *al-Wālī* y *al-Wakīl*. Muchos coinciden con los de la *ʿayn*, porque las dos tienen las mismas letras simples, y las letras así tienen Nombres semejantes (*Fut.* I 75). *Al-Ganī*, el Rico, es el único de esos catorce que empieza con ella.
 
 ### Números
 
@@ -199,7 +199,7 @@ Una vocal en la *gayn* cambia el sentido de una aleya. Con *a*, *galabati r-Rūm
 
 El poema de la *jāʾ* la parte en dos. «Su parte alta ama el ser, y su parte baja» ama a Quien da el ser (*Fut.* I 67). Escribirla muestra lo que es: una cabeza que se inclina hacia lo creado y un trazo que baja hacia su Creador. En su parte baja están el Jardín acercado y el fuego atizado, que el Corán nombra juntos (81:12–13).
 
-Es del Misterio, de lo que no ven los sentidos, y de las letras de la misericordia (*Fut.* I 79–80). Está en el mundo superior (*Malakūt*), con las otras letras de la garganta, y su esfera es la segunda, la del cuello. Es de las seis comunes, y le toca el medio del camino (*Fut.* I 83). Su poder está en los minerales.
+Es del Misterio, de lo que no ven los sentidos, y de las letras de la misericordia (*Fut.* I 79–80). Es del reino invisible (*Malakūt*), con las otras letras de la garganta, y su esfera es la segunda, la del cuello. Es de las seis comunes, y le toca el medio del camino (*Fut.* I 83). Su poder está en los minerales.
 
 Su cuerpo tiene dos naturalezas. «La naturaleza de su cabeza es fría y seca, y la del resto de su cuerpo, cálida y húmeda» (*Fut.* I 67). La cabeza sale de la esfera de la tierra, y el trazo de abajo, como medio círculo, de la del aire (*Fut.* I 56). Por eso «de ella existe todo aquello en que se reúnen las cuatro naturalezas» (*Fut.* I 67). En otro pasaje la cuenta solo entre las frías y secas (*Fut.* I 52).
 
@@ -295,7 +295,7 @@ Su número cambia con la región: «su número, noventa para nosotros, y ochocie
 
 ### Con vocales
 
-Es solar: tras el artículo, la *l* no suena y la *ḍād* se dobla, como en *aḍ-Ḍārr*.
+Lo muestra *aḍ-Ḍārr*, el que Daña: se escribe con la *lām* del artículo y se lee sin ella.
 
 ## ج
 
@@ -395,7 +395,7 @@ En la lista, casi todos los Nombres empiezan con la *lām* del artículo, que la
 
 ### Números
 
-Su entrada da los dos números: «su número, treinta en las doce esferas y tres en las siete esferas» (*Fut.* I 69). Sus letras son la alif y la *mīm*, las mismas que la acompañan en *alif lām mīm*. Esa sigla vale ocho en el cómputo menor y setenta y uno en el mayor (*Fut.* I 60). Su nombre, لام, suma también setenta y uno; Ibn ʿArabī no lo dice.
+Su entrada da los dos números: «su número, treinta en las doce esferas y tres en las siete esferas» (*Fut.* I 69). Sus letras son la alif y la *mīm*, las mismas que la acompañan en *alif lām mīm*. Esa sigla vale ocho en el cómputo menor y setenta y uno en el mayor (*Fut.* I 60).
 
 ### Con vocales
 
@@ -497,7 +497,7 @@ En el Aliento la produce *al-Mubīn*, el que Aclara, y con ella existe el cielo 
 
 ### En los Nombres
 
-Su entrada remite a lo dicho: le tocan los Nombres que empiezan por una de sus letras simples, la alif o la hamza, la *lām*, la *fāʾ* o la *mīm* (*Fut.* I 70). Son los mismos de la *ḏāl*, que tiene las mismas letras simples (*Fut.* I 75). Entre ellos está *al-Mubīn*, su Nombre en el Aliento. Ningún Nombre empieza con *dāl*.
+Su entrada remite a lo dicho: le tocan los Nombres que empiezan por una de sus letras simples, la alif o la hamza, la *lām*, la *fāʾ* o la *mīm* (*Fut.* I 70). Son los mismos de la *ḏāl*, que tiene las mismas letras simples (*Fut.* I 75). Entre ellos está *al-Mubīn*, su Nombre en el Aliento. Ninguno de los 99 empieza con *dāl*.
 
 ### Números
 
@@ -569,7 +569,7 @@ Esas letras son, seguramente, las tres de la Presencia divina: la alif, la *zāy
 
 La *zāy* es media *nūn*. Ibn ʿArabī lo dice así: «la mitad de la *nūn* es una *zāy*, junto con la existencia de ese *alif*» (*Fut.* I 53). La alif tendida que une los extremos de la *nūn*, levantada, da la *lām*. Así la *nūn* lleva oculto el *azal* del hombre, como la alif, la *zāy* y la *lām* lo muestran en el Verdadero.
 
-Sale de la punta de la lengua, como la *ṣād* y la *sīn*, y su esfera es la primera, la de la cabeza. Es del mundo del testimonio y del dominio, lo que perciben los sentidos, y del intermedio (*Ŷabarūt*). Cierra una sola sura, la 19, con *rikzā*, porque Ibn ʿArabī no cuenta la alif final, y le toca el final del camino (*Fut.* I 82–83).
+Sale de la punta de la lengua, como la *ṣād* y la *sīn*, y su esfera es la primera, la de la cabeza. Es del mundo del testimonio, lo que perciben los sentidos, del dominio y del intermedio (*Ŷabarūt*). Cierra una sola sura, la 19, con *rikzā*, porque Ibn ʿArabī no cuenta la alif final, y le toca el final del camino (*Fut.* I 82–83).
 
 Es cálida y seca, de fuego; en otro pasaje su figura sale de la esfera del aire (*Fut.* I 56). Su punto va encima, y le tocan los caracteres, los estados y los carismas (*Fut.* I 83). Es una de las seis letras que no se unen a la siguiente, «las llaves del Misterio» (*Fut.* I 84). Comparte el cuerpo con la *rāʾ*, y solo el punto las separa.
 
@@ -627,7 +627,7 @@ El punto cambia también lo que da. La *ṭāʾ*, sin punto, sale de la esfera d
 
 Tiene dos naturalezas en una figura: «La naturaleza de su círculo es fría y húmeda, y la de su asta, cálida y húmeda» (*Fut.* I 73). Su elemento mayor es el agua y el menor, el aire. La mitad de abajo del círculo sale de la esfera del agua y la de arriba, con el asta, de la del aire (*Fut.* I 56). La *ṭāʾ* sale entera del agua.
 
-Es del mundo del testimonio y del dominio, lo que perciben los sentidos, y del intermedio (*Ŷabarūt*). Cierra una sola sura, la 85, y le toca el final del camino (*Fut.* I 83). Esa sura acaba con *maḥfūẓ*, «guardada»: la Tabla bien guardada (Corán 85:22). Ibn ʿArabī no une la letra con la Tabla.
+Es del mundo del testimonio, lo que perciben los sentidos, del dominio y del intermedio (*Ŷabarūt*). Cierra una sola sura, la 85, y le toca el final del camino (*Fut.* I 83).
 
 En el Aliento la produce *al-ʿAzīz*, el Poderoso, y con ella existen los minerales (*Fut.* II 460–461). Como solo contemplaron a ese Nombre, les dio poder y dureza: «no cambian las piedras con el paso de los tiempos y las épocas sino tras gran lejanía» (*Fut.* II 460). Su entrada del capítulo 2 también pone su poder en los minerales.
 
@@ -647,7 +647,7 @@ El poema de la *ḏāl* dice que baja sobre el cuerpo a la fuerza y sobre el alm
 
 Es una letra común: no abre ni cierra ninguna sura y no está en la basmala. «Las letras comunes, que no tienen parte en esta especificación coránica, son la *ǧīm*, la *ḍād*, la *ḫāʾ*, la *ḏāl*, la *gayn* y la *šīn*» (*Fut.* I 82). A las comunes les toca el medio del camino (*Fut.* I 83).
 
-Sale entre la punta de la lengua y las puntas de los incisivos, como la *ẓāʾ*, y su esfera es la primera, la de la cabeza. Es del mundo del testimonio y del dominio, lo que perciben los sentidos, y del intermedio (*Ŷabarūt*). Es cálida y húmeda, de aire, y pura: su figura sale de la esfera del aire (*Fut.* I 56). Su movimiento es horizontal: lleva el deseo hacia el lazo entre lo hecho y quien lo hace.
+Sale entre la punta de la lengua y las puntas de los incisivos, como la *ẓāʾ*, y su esfera es la primera, la de la cabeza. Es del mundo del testimonio, lo que perciben los sentidos, del dominio y del intermedio (*Ŷabarūt*). Es cálida y húmeda, de aire, y pura: su figura sale de la esfera del aire (*Fut.* I 56). Su movimiento es horizontal: lleva el deseo hacia el lazo entre lo hecho y quien lo hace.
 
 Su punto va encima, y le tocan los caracteres, los estados y los carismas (*Fut.* I 83). Un punto es un solo aspecto, y le corresponde la esencia (*Fut.* I 84). Es una de las seis letras que no se unen a la siguiente. Ibn ʿArabī lo explica porque es de las realidades que eran cuando nada era con ellas (*Fut.* I 64). Comparte el cuerpo con la *dāl*, y solo el punto las separa.
 
@@ -709,7 +709,7 @@ En el Aliento la produce *al-Qawiyy*, el Fuerte, y con ella existen los ángeles
 
 ### En los Nombres
 
-Su entrada remite a lo dicho: le tocan los que empiezan por una de sus letras simples, las de los nombres de la alif y la hamza (*Fut.* I 74). La *fāʾ* se cuenta a sí misma entre ellas, porque está en el nombre de la alif, y es la única que lo hace (Marconi, 2022, n. 115). Por eso le tocan también los que empiezan con *fāʾ*, como *al-Fattāḥ*, el único que el capítulo nombra (*Fut.* I 67). Por la misma razón es letra simple de casi todas las demás. *Al-Qawiyy*, su Nombre en el Aliento, no le toca por la regla.
+Su entrada remite a lo dicho: le tocan los que empiezan por una de sus letras simples, las de los nombres de la alif y la hamza (*Fut.* I 74). La *fāʾ* se cuenta a sí misma entre ellas, porque está en el nombre de la alif, y es la única de su grado, el de los minerales, que lo hace (Marconi, 2022, n. 115). Por eso le tocan también los que empiezan con *fāʾ*, como *al-Fattāḥ*, el único que el capítulo nombra (*Fut.* I 67). Por la misma razón es letra simple de casi todas las demás. *Al-Qawiyy*, su Nombre en el Aliento, no le toca por la regla.
 
 ### Números
 
@@ -755,7 +755,7 @@ Es la letra del hombre. De los grados de los seres, el del hombre es el más per
 
 En *alif lām mīm* es el reino, el acto: «la *mīm*, al reino (*mulk*) que no perece» (*Fut.* I 61). Su trazo baja de la línea, como el hombre creado en el mejor modelo y devuelto a lo más bajo (Corán 95:4–5; *Fut.* I 61).
 
-Sale de los labios, como la *bāʾ*, y su esfera es la primera, la de la cabeza. Es del mundo del testimonio y del dominio, lo que perciben los sentidos. Está en las siglas de muchas suras y en la basmala, tres veces, y la cierra. Cierra veintidós suras, y le toca el final del camino (*Fut.* I 83). Ninguna sura la tiene como primera letra. Es fría y seca, de tierra, y pura. No tiene punto, y le tocan los linderos (*Fut.* I 84).
+Sale de los labios, como la *bāʾ*, y su esfera es la primera, la de la cabeza. Es del mundo del testimonio, lo que perciben los sentidos, y del dominio. Está en las siglas de muchas suras y en la basmala, tres veces, y la cierra. Cierra veintidós suras, y le toca el final del camino (*Fut.* I 83). Ninguna sura la tiene como primera letra. Es fría y seca, de tierra, y pura. No tiene punto, y le tocan los linderos (*Fut.* I 84).
 
 Su entrada la llama santificada, aunque se une a la siguiente, y las santificadas son las seis que no se unen (*Fut.* I 84). El árabe también lo dice, y el capítulo no lo aclara. Es además la única entrada, salvo la alif y la hamza, que no da su movimiento.
 
