@@ -1471,3 +1471,101 @@ Fuentes: Lane (1863–1893, pp. 2865–2866), Ibn Fāris (s. f.), al-Rāgib (s. 
 ### al-Nūr
 
 *Al-Nūr* es un sustantivo, en el molde *fuʿl*: la Luz misma. Viene de la aleya de la Luz, que compara la de Dios con una lámpara en una hornacina, y termina en luz sobre luz (Corán 24:35). Al-Jaṭṭābī no admite que Dios sea una luz como las creadas, que tienen enfrente la tiniebla, y entiende que es quien la da. Al-Ḥalīmī lo explica como el que guía. Al-Gazālī va más lejos: no hay tiniebla mayor que no existir, y Luz es quien saca las cosas de ella. En el *Kašf*, Ibn ʿArabī recoge el otro sentido de la raíz, huir, y ve en este Nombre al que ahuyenta la tiniebla.
+
+## ه د ي
+
+La raíz es ir delante. *Hādī* es el guía, y también todo lo que abre paso: el cuello del caballo, la punta de la flecha, el bastón, porque el hombre lo lleva por delante. *Hudà* es la guía, y *hadiyya*, el regalo. Ibn Fāris los cuenta como dos sentidos, y otros los unen. Para al-Rāgib, guiar es indicar el camino con delicadeza, y regalar tiene esa misma delicadeza. Para al-ʿAskarī, el regalo se llama así porque se envía por delante de lo que se pide. *Hady* es la ofrenda que se lleva a La Meca. La misma palabra se dice de la novia conducida a casa de su esposo, y con otro sentido, de la conducta serena. *Mahdī* es el que ha sido guiado, y es el nombre del salvador que se espera al final de los tiempos.
+
+En hebreo, el verbo sale una sola vez, en la profecía del mundo en paz: un niño alarga la mano, *hāḏâ*, sobre el escondrijo de la víbora (Isaías 11:8). En siríaco, *haddī* es guiar de la mano. En sabeo, *hdy* es el guía, el piloto. Con otro verbo, la Biblia habla de Dios como el Corán, y le pide que guíe por el camino recto.
+
+En el Corán es una de las grandes palabras. La primera sura es una petición de guía (Corán 1:6), y la segunda se abre diciendo que el Libro lo es para los que temen a Dios (Corán 2:2). La guía puede ofrecerse y no ser aceptada: los Ṯamūd prefirieron la ceguera (Corán 41:17). El Profeta no puede guiar a quien ama (Corán 28:56), y a él mismo se le recuerda que Dios lo encontró extraviado y lo guió (Corán 93:7). Los hombres se guían también por las estrellas (Corán 16:16). La reina de Saba prueba a Salomón con un regalo, *hadiyya* (Corán 27:35).
+
+El español antiguo *alfadía*, soborno, viene de *hadiyya*. El turco *hediye* sigue siendo regalo.
+
+Fuentes: Lane (1863–1893, p. 3042), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Sinai (2023, *hadā*), BDB (1906), Klein (1987), Payne Smith (1903, pp. 100–101), Sabaweb (s. f.), Dozy y Engelmann (1869, p. 99) y Wiktionary (s. f.).
+
+### al-Hādī
+
+*Al-Hādī* está en el molde *fāʿil*: el que guía, el que va delante. Al-Rāgib cuenta cuatro maneras de guiar. Dios da a cada criatura el instinto y la razón, envía a los profetas, ayuda a quien acepta la guía y lleva al Paraíso. La primera alcanza a todos, porque dio a cada cosa su forma y luego la guió (Corán 20:50). Al-Gazālī pone tres ejemplos: el niño que toma el pecho al nacer, el polluelo que picotea el grano al salir del huevo y la abeja que hace su casa de seis lados. Es la forma que mejor le va a su cuerpo, y no deja huecos. Su pareja es *al-Muḍill*, el que extravía.
+
+## ب د ع
+
+*Badaʿa* es hacer algo por primera vez, sin modelo. *Rakī badīʿ* es el pozo recién abierto donde no lo había, y *badīʿ*, el odre nuevo. Un hadiz compara la tierra de Tihāma con un odre nuevo de miel, dulce al principio y al final. Ibn Fāris pone aparte otro sentido, el de la camella que se para agotada y deja a su dueño en el camino. El *Lisān* une los dos: al dejar su paso de siempre, la camella hace algo nuevo. *Bidʿa* es la novedad, y en religión, la innovación que se reprueba. Pero ʿUmar, al ver a la gente rezar junta en las noches de Ramadán, dijo que era una buena *bidʿa*. *Al-badīʿ* es también el arte de las figuras en la poesía. Ibn al-Muʿtazz le dedicó un libro en el siglo IX para mostrar que los antiguos y el Corán ya las usaban.
+
+La raíz parece solo árabe. Su vecina, *badaʾa*, empezar, tiene en hebreo un pariente que significa inventar: Jeroboam celebra una fiesta en un mes que *bādāʾ*, que había sacado de su propio corazón (1 Reyes 12:33). Los léxicos árabes explican a veces una palabra por la otra, porque quien hace algo sin modelo es también el primero que lo hace.
+
+En el Corán sale poco. Dos veces es Dios, *badīʿ* de los cielos y de la tierra, y las dos responden a quienes dicen que ha tenido un hijo: a quien crea sin modelo le basta decir sé (Corán 2:117; 6:101). El Profeta declara que no es el primero de los enviados (Corán 46:9). Y del monacato se dice que lo inventaron los cristianos, sin que se les mandara, por buscar el agrado de Dios (Corán 57:27).
+
+Los filósofos tomaron de aquí *ibdāʿ*. Al-Ŷurŷānī lo distingue de *jalq*: *ibdāʿ* es sacar una cosa de la nada, y *jalq*, hacerla de otra.
+
+Fuentes: Lane (1863–1893, pp. 166–167), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-Ŷurŷānī (s. f.), al-Ṭabarī (s. f.), al-Zamajšarī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 315–316), BDB (1906) y Payne Smith (1903).
+
+### al-Badīʿ
+
+*Al-Badīʿ* está en el molde *faʿīl*, y se lee de dos maneras. Para al-Ṭabarī y al-Jaṭṭābī es el que origina sin modelo, como si dijera *mubdiʿ*. Para al-Zamajšarī es Él mismo quien no tiene igual. Al-Gazālī junta las dos: Dios es aquel que no tiene precedente en Su ser ni en Sus actos, y de un hombre solo puede decirse en lo suyo y en su tiempo. Ibn ʿArabī lo ve en cada cosa. Aunque dos nos parezcan iguales, cada una tiene un aspecto que no se repite, y por él es nueva.
+
+## ب ق ي
+
+*Baqiya* es quedar, seguir siendo. Lo contrario es *fanāʾ*, perecer. Al-Rāgib distingue lo que queda por sí mismo, que es solo Dios, de lo que queda por Él, como los astros o la gente del Jardín. Otras cosas duran solo en su especie, porque muere el árbol y sigue habiendo árboles. *Baqiyya* es el resto, y también lo mejor de una gente. De quedar sale perdonar: *abqā ʿalayhi* es dejar a alguien con vida, y los vencidos gritaban *al-baqiyya*, pidiendo que quedara alguno. Un proverbio aconseja ahorrar sandalias y gastar pies. *Dār al-baqāʾ*, la casa que permanece, es la otra vida.
+
+Con las mismas letras hay otro verbo, mirar y vigilar, y ese es el que tiene parientes. En siríaco, *bqā* es examinar, y en el hebreo de los rabinos, *bāqî* es el experto, el que ha mirado bien. Ibn Fāris lo une al primero, porque quien vigila se queda en su sitio. Para quedar, la Biblia usa otras palabras, como la del profeta que anuncia que un resto volverá (Isaías 10:21).
+
+En el Corán, todo lo que hay sobre la tierra perece y queda el Rostro del Señor (Corán 55:27). Lo que tienen los hombres se agota, y lo que está junto a Dios permanece (Corán 16:96). La otra vida es mejor y más duradera (Corán 87:17). La hacienda y los hijos adornan esta vida, y las buenas obras, *al-bāqiyāt al-ṣāliḥāt*, son lo que queda (Corán 18:46). El arca de Israel guarda un resto, una *baqiyya*, de lo que dejaron las familias de Moisés y de Aarón (Corán 2:248). De los pueblos castigados se pregunta si se ve alguno que haya quedado (Corán 69:8).
+
+Los sufíes hicieron de *fanāʾ* y *baqāʾ* una pareja. Al-Qušayrī la explica primero por la conducta: se apagan los rasgos malos y quedan los buenos. Después, el siervo deja de verse a sí mismo y permanece por Dios.
+
+En turco, *baki* es lo eterno, y *Bâkî* fue el nombre de pluma de un gran poeta otomano del siglo XVI.
+
+Fuentes: Lane (1863–1893, pp. 237–239), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Zaŷŷāŷ (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), al-Qušayrī (s. f.), Militarev y Kogan (s. f.), Jastrow (1903), Klein (1987), Payne Smith (1903, p. 52) y Wiktionary (s. f.).
+
+### al-Bāqī
+
+*Al-Bāqī* está en el molde *fāʿil*: el que permanece. El Corán no lo dice así, y los maestros lo apoyan en la aleya del Rostro (Corán 55:27). Al-Jaṭṭābī señala que el Jardín y el Fuego también duran para siempre, pero tuvieron comienzo, y Él no. Para al-Gazālī es el mismo ser que *al-Qadīm*, el Eterno, visto desde otro lado: si se piensa en el pasado es *al-Qadīm*, y si se piensa en el futuro, *al-Bāqī*. No hace falta añadirle una permanencia, porque no puede dejar de ser. En el *Kašf*, el siervo de este Nombre es el que permanece en su servidumbre.
+
+## و ر ث
+
+*Wariṯa* es heredar, recibir lo de otro sin contrato. Al-Jalīl parte de dejar que algo quede. El heredero es el que queda cuando el dueño se ha ido. *Mīrāṯ* y *turāṯ* son la herencia, y *irṯ*, lo que viene de los antepasados, sobre todo la nobleza y las costumbres. La raíz se dice también de lo que una cosa deja detrás, como la debilidad que deja una enfermedad. El Profeta pedía a Dios conservar el oído, la vista y la fuerza, y que fueran sus herederos, es decir, que le duraran hasta la muerte. De los sabios dijo que son los herederos de los profetas, que no dejaron dinero y dejaron saber.
+
+La raíz es común a casi todas las lenguas semíticas. El hebreo *yāraš* es heredar y tomar posesión, y es el verbo de la tierra prometida (Deuteronomio 4:1). El arameo dice *yərēṯ*, y el etiópico, *warasa*. En sabeo, *wrṯ* es heredar y también legar. En la estela de Mesa, el rey de Moab lo usa contra Israel, que había tomado posesión de su tierra.
+
+Un salmo promete que los justos heredarán la tierra (Salmo 37:29). El Corán recuerda esa promesa y dice dónde está escrita: en los Salmos, que la tierra la heredarán Mis siervos justos (Corán 21:105). Los creyentes heredarán el Paraíso (Corán 23:11), y Salomón heredó a David (Corán 27:16). Zacarías, viejo y sin hijos, pide uno que lo herede (Corán 19:6). Se prohíbe heredar mujeres contra su voluntad (Corán 4:19). De Dios es la herencia de los cielos y de la tierra, y se dice a los que se guardan lo que tienen (Corán 3:180).
+
+En turco, *miras* es la herencia. En indonesio, *waris* es el heredero.
+
+Fuentes: Lane (1863–1893, p. 2934), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Zaŷŷāŷ (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 316–317), al-Tilimsānī (2023), BDB (1906), Klein (1987), Jastrow (1903), Sabaweb (s. f.) y Wiktionary (s. f.).
+
+### al-Wāriṯ
+
+*Al-Wāriṯ* está en el molde *fāʿil*: el que hereda, el que queda después de todos. En el Corán está en plural, Nosotros somos los Herederos (Corán 15:23), y Zacarías Lo llama el mejor de los herederos (Corán 21:89). Al-Tilimsānī advierte que es una imagen, porque el reino siempre fue Suyo. Al-Gazālī lo une a la pregunta del último día, ¿de quién es hoy el dominio? Casi todos la oirán entonces, y unos pocos la oyen ya en cada instante. Ibn ʿArabī cierra el círculo. Dios nos hereda cuando morimos, y nosotros Lo heredamos cuando decimos que nada se Le parece.
+
+## ر ش د
+
+Ibn Fāris pone en el origen un camino derecho. *Al-marāšid* son las metas a las que llevan los caminos. *Rušd* es ir bien encaminado, y su contrario es *gayy*, el desvío. Es también la madurez del que ya puede administrar lo suyo. *Muršid* es el guía, y así llaman los sufíes a su maestro. Los *rāšidūn* son los cuatro primeros califas, y Hārūn llevó el título de *al-Rašīd*. Un clan se llamaba Banū Gayyān, los del desvío, y el Profeta le cambió el nombre por Banū Rašdān, los del buen camino. Al-ʿAskarī compara *iršād* con *hidāya*. Se puede guiar hacia algo malo, y para eso el Corán usa el verbo de *hidāya*; *iršād* mira siempre al bien.
+
+En las otras lenguas casi no hay rastro. El sabeo tiene *rs²d*, que es la rectitud o el buen juicio, y en unas inscripciones de pleitos parece decir que alguien fue llevado al buen camino, esto es, que perdió la causa.
+
+En el Corán, la fe no se impone, porque *rušd* se distingue ya de *gayy* (Corán 2:256). A los huérfanos se les entrega su hacienda cuando se ve en ellos *rušd* (Corán 4:6). Dios se lo dio a Abraham (Corán 21:51), y Moisés sigue a un siervo de Dios para que se lo enseñe (Corán 18:66). *Rašīd* sale tres veces, todas en la misma sura. Lot busca entre los suyos un solo hombre recto (Corán 11:78). A Šuʿayb se lo llaman en burla (Corán 11:87). Y la orden de Faraón, se dice, no lo era (Corán 11:97).
+
+El nombre de Averroes es Ibn Rušd, a través del latín. *Rosetta*, la ciudad egipcia de la piedra, es en árabe *Rašīd*; unos hacen venir el nombre de esta raíz, y otros, del egipcio antiguo.
+
+Fuentes: Lane (1863–1893, p. 1089), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Zamajšarī (s. f.), al-Zaŷŷāŷ (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 326), Sabaweb (s. f.), Biella (1982, p. 496) y Wiktionary (s. f.).
+
+### al-Rašīd
+
+*Al-Rašīd* está en el molde *faʿīl*, y se entiende de dos maneras. Para al-Zaŷŷāŷ vale por *muršid*, el que encamina: lleva a las criaturas a lo que les conviene. Para al-Gazālī es una cualidad Suya, porque todo lo que dispone llega a su fin derecho, sin que nadie Le aconseje ni Le corrija. En el Corán no se dice de Dios. Está en la lista y en una oración que Lo llama dueño del asunto bien guiado. Se distingue de *al-Hādī* por la raíz: uno va delante, y el otro es la derechura misma del camino.
+
+## ص ب ر
+
+*Ṣabara* es atar, retener. *Qatlu ṣabr* era matar a alguien atado, y el Profeta prohibió hacerlo con los animales. De ahí sale la paciencia: el que la tiene sujeta su alma, que querría huir. ʿAntara lo dice en un verso, donde retiene un alma noble que se queda firme cuando la del cobarde se asoma. Al-Rāgib la define como retener en la estrechez. Ramadán es *šahr al-ṣabr*, el mes en que uno se retiene. *Ṣubra* es un montón de grano sin medir, y *ṣabīr*, la nube densa que apenas llueve. *Ṣabir* es el áloe, de jugo muy amargo, y algunos creen que la palabra vino del arameo.
+
+El hebreo *ṣāḇar* es amontonar. José amontona el trigo de Egipto como la arena del mar (Génesis 41:49). De ahí sale *ṣibbûr*, que en los rabinos es la comunidad, la congregación. En árabe, lo más cercano a ese verbo es *ṣubra*, el montón. El hebreo moderno *ṣabbār*, el nopal, viene del nombre árabe del áloe, y con él se llama a los nacidos en Israel.
+
+En el Corán, la paciencia va con la oración (Corán 2:45), y Dios está con los pacientes (Corán 2:153). Jacob, al que han quitado a José, la llama hermosa (Corán 12:18). Dios encontró paciente a Job (Corán 38:44). Moisés, en cambio, promete tenerla con el siervo que lo guía (Corán 18:69), y no lo consigue. Cuatro veces se junta con el agradecimiento, y los signos de Dios son para quien es muy paciente y muy agradecido (Corán 31:31). A veces es ironía: qué paciencia la suya para aguantar el fuego (Corán 2:175).
+
+El español *acíbar*, el jugo amargo y la amargura, viene de *ṣabir*. También *azabara* y *sábila*, dos nombres del áloe.
+
+Fuentes: Lane (1863–1893, pp. 1643–1646), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Rāgib (s. f.), al-ʿAskarī (s. f.), Ibn Manẓūr (s. f.), al-Ṭabarī (s. f.), al-Zamajšarī (s. f.), al-Jaṭṭābī (s. f.), al-Bayhaqī (s. f.), al-Gazālī (1992), Ibn ʿArabī (*Futūḥāt*, IV 317–318), Sinai (2023, *ṣabara*), BDB (1906), Klein (1987), Jastrow (1903) y Wiktionary (s. f.).
+
+### al-Ṣabūr
+
+*Al-Ṣabūr* está en el molde *faʿūl*, que intensifica: el muy paciente. El Corán no lo dice de Dios, y lo apoya un hadiz: nadie es más paciente ante lo que oye, porque Le atribuyen un hijo, y Él les da salud y sustento. Al-Jaṭṭābī lo separa de *al-Ḥalīm*, del que el culpable espera el perdón; con *al-Ṣabūr* no está seguro. Al-ʿAskarī no admite la palabra para Dios, a quien nada puede hacer daño. Al-Gazālī la explica sin esa dificultad, porque en Él no hay un impulso que sujetar. Es paciente porque la prisa no Lo lleva a hacer nada antes de su hora. Con este Nombre acaba la lista.

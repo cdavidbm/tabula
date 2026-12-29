@@ -264,6 +264,8 @@ al-Suyūṭī, Ŷ. (s. f.). *al-Itqān fī ʿulūm al-Qurʾān* (m. 1505). (Text
 
 al-Ṭabarī, M. (s. f.). *Ŷāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān* (m. 923). (Texto digital)
 
+al-Tilimsānī, ʿA. al-D. (2023). *The divine names: A mystical theology of the names of God in the Qurʾan* (Y. Casewit, Ed. y Trad.). New York University Press. (Obra original compuesta ca. 1291). (Citado en traducción propia)
+
 Torrey, C. C. (1892). *The commercial-theological terms in the Koran*. E. J. Brill.
 
 *Trésor de la langue française informatisé* [Trésor]. (s. f.). CNRTL. https://www.cnrtl.fr
