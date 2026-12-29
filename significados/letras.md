@@ -296,3 +296,265 @@ Su número cambia con la región: «su número, noventa para nosotros, y ochocie
 ### Con vocales
 
 Es solar: tras el artículo, la *l* no suena y la *ḍād* se dobla, como en *aḍ-Ḍārr*.
+
+## ج
+
+### Lo que es
+
+La *ŷīm* eleva a quien quiere unirse a ella hasta donde contemplan los piadosos y los elegidos. Su poema la llama «el siervo de pura servidumbre» (*Fut.* I 68). Pero ese siervo se ha realizado en la preferencia por el otro: dar a otro antes que a uno mismo. Con su final mira a Quien adora, y con su comienzo sigue las huellas. «Está hecha de tres realidades conocidas», y el poema no dice cuáles.
+
+Sale del centro de la lengua, contra el paladar, como la *šīn* y la *yāʾ* (*Fut.* I 68–69). Es del mundo del testimonio, lo que perciben los sentidos, y del mundo intermedio (*Ŷabarūt*), el de las letras de la lengua. Su esfera es la segunda, la del cuello. Es de las seis comunes, que no abren ni cierran ninguna sura: le toca el medio del camino (*Fut.* I 82–83). Su poder está en los genios.
+
+Su cuerpo y su cabeza tienen naturalezas distintas. El cuerpo es frío y seco, de tierra, y la cabeza cálida y seca, de fuego. Ibn ʿArabī lo dice por la figura: de la esfera de la tierra salió la *ŷīm* salvo su cabeza, y de la del fuego, su cabeza (*Fut.* I 56). Es el temperamento de su poema, «frío y ardor de fuego» (*Fut.* I 68).
+
+Su punto va debajo, y eso explica lo que le toca. Las letras con punto debajo salen de la esfera de las obras, y a la *ŷīm* le corresponden «las realidades, las estaciones y los encuentros» (*Fut.* I 69). Por eso está en el mundo de la realización (*taḥaqquq*), con las otras letras de un punto debajo (*Fut.* I 58). Comparte el cuerpo con la *ḥāʾ* y la *jāʾ*, y el punto las separa. Sin punto, la *ḥāʾ* queda en los linderos; con el punto arriba, la *jāʾ* recibe estados; con el punto abajo, la *ŷīm* recibe realidades (*Fut.* I 84).
+
+En el Aliento la produce *al-Ganī*, el Rico, y con ella existe la esfera de los signos del zodiaco (*Fut.* II 437–439). «este nombre hizo esta esfera lisa (*aṭlas*), sin astro en ella, de partes semejantes, de figura redonda» (*Fut.* II 437). Sus vueltas dan los días, la semana, los meses y los años. Se parte en doce y es el techo del Jardín.
+
+### En los Nombres
+
+Su entrada dice solo «sus nombres, como se dijo» (*Fut.* I 69): los que empiezan por una de sus letras simples o de sus letras. Sus letras son la *yāʾ* y la *mīm*, y sus letras simples, la *yāʾ*, la *mīm*, la alif y la hamza. En el anexo de Marconi le tocan *Allāh*, *al-Aḥad*, *al-Ājir*, *al-Awwal* y veintitrés que empiezan con *mīm*. Ninguno de los 99 empieza con *yāʾ*. *Al-Ganī*, su Nombre en el Aliento, empieza con *gayn* y no entra por la regla.
+
+### Números
+
+Vale tres en los dos cómputos, en oriente y en occidente. Las letras de la alif a la *ṭāʾ* «son comunes al mayor y al menor en ambos cómputos» (*Fut.* I 80). Cuando el número es tres, quien busca hace de la *ŷīm* su mundo frente a los tres mundos: el visible, el del poder y el invisible (*Fut.* I 80).
+
+## ش
+
+### Lo que es
+
+«En la *šīn* hay siete secretos para quien comprende» (*Fut.* I 69), y quien los alcanza ha llegado. Dan a quien los recibe su propia esencia mientras el cuerpo está quieto, cuando el Fiel baja con ellos a un corazón. El Fiel es Gabriel, y el verso recuerda la aleya que el mismo capítulo da a las letras del Misterio: «Lo hizo descender el Espíritu fiel sobre tu corazón» (*Fut.* I 80). Quien viera sus maravillas vería el último creciente del mes hecho luna llena.
+
+Es del Misterio, de lo que no ven los sentidos, y del mundo intermedio (*Ŷabarūt*), el de las letras de la lengua. Sale del centro de la lengua, como la *ŷīm*, y la *yāʾ* sale de donde ella (*Fut.* I 68–69). Las tres comparten el lugar «por aproximación, no por realización» (*Fut.* II 394), y cada una toma su nombre de cómo corta el aliento. La *šīn* es la letra de la difusión, la que se esparce: «por eso se la llamó letra de la difusión» (*Fut.* II 402).
+
+Su esfera es la segunda, la del cuello. Es de las seis comunes, y le toca el medio del camino (*Fut.* I 83). Su poder está en las bestias. Es fría y húmeda, de agua, y pura: sale entera de la esfera del agua (*Fut.* I 56). Su movimiento es el mezclado, que lleva el deseo a Dios, a lo creado y al lazo entre ellos.
+
+Tiene tres puntos encima. Los puntos son el rostro por el que se conoce la letra, y los de encima vienen de la esfera de los conocimientos, que da los caracteres, los estados y los carismas: los tres de su entrada (*Fut.* I 83). Cada punto es un aspecto, y cada aspecto una Presencia. Con tres puntos le tocan las tres: la esencia, los atributos y los actos (*Fut.* I 84). Solo la *ṯāʾ* y la *šīn* las tienen todas (Marconi, 2022, n. 393). Comparte el cuerpo con la *sīn*, y los puntos las distinguen.
+
+En el Aliento la produce *al-Muqaddir*, el que Determina, y con ella existe la esfera de las mansiones, la de las estrellas fijas (*Fut.* II 440). En su cara de dentro están las formas de los astros. Es la tierra del Jardín y el techo de la Gehena. Las mansiones son veintiocho, como las letras, y miden la esfera de los signos.
+
+### En los Nombres
+
+Su entrada remite a lo dicho: le tocan los Nombres que empiezan por una de sus letras simples, la *yāʾ*, la *nūn*, la alif, la hamza o la *wāw* (*Fut.* I 69). Tiene las mismas letras simples que la *ʿayn*, la *gayn* y la *sīn*, y por eso Nombres semejantes (*Fut.* I 75). En el anexo de Marconi le tocan dieciséis, los mismos que a la *sīn*, de *Allāh* a *al-Wahhāb*.
+
+### Números
+
+Su número cambia con la región: «su número, mil para nosotros y trescientos para la gente de las luces» (*Fut.* I 69). Ibn ʿArabī es de los primeros, los de occidente. La tablilla usa el de oriente: trescientos. Para Ibn ʿArabī la *šīn* es el mil y cierra la serie del uno, el diez, el cien y el mil: «termina la circunferencia y el ciclo vuelve a su comienzo» (*Fut.* I 80).
+
+### Con vocales
+
+Sola y con *i* es una palabra: *ši*, «borda», del verbo que significa bordar (*Fut.* I 85).
+
+## ي
+
+### Lo que es
+
+La *yāʾ* es la letra del mensajero humano. Su poema empieza así: «La *yāʾ* del mensaje es una letra que apareció en la tierra húmeda» (*Fut.* I 69). La *wāw* visita el mundo de arriba, y la *yāʾ*, el de abajo. Ibn ʿArabī lo explica con las vocales. Al mensajero ángel le toca la *wāw* larga, que sigue a la *u*. Al mensajero hombre, que vive en el mundo del cuerpo, la *yāʾ* larga, que sigue a la *i*, la vocal que baja (*Fut.* I 62). Lo resume así: «el mensaje del hombre con la *yāʾ* precedida de *kasra*» (*Fut.* II 391).
+
+Las dos letras largas pidieron ayuda y la recibieron, y por eso se alargan. Con esa ayuda el mensajero socorre al mundo de lo compuesto (*Fut.* I 62). Junto con la *wāw*, la *yāʾ* larga es uno de los dos Imanes de las letras, tras el Polo, que es la alif (*Fut.* I 78).
+
+Sale del centro de la lengua, contra el paladar, como la *ŷīm* y la *šīn*. Es del mundo del testimonio, lo que perciben los sentidos. Consonante, es del mundo intermedio (*Ŷabarūt*), el de la lengua; larga, pasa con la alif y la *wāw* al de las letras que no están dentro de nosotros ni fuera (*Fut.* I 58). Su esfera es la segunda, la del cuello.
+
+Es de las letras sueltas de las suras: está en *Kāf Hāʾ Yāʾ ʿAyn Ṣād*, en la 19, y en *Yāʾ Sīn*, en la 36. Cierra además una sura, la 89, y a la letra que cierra le toca el final del camino (*Fut.* I 83). Tiene las cuatro cualidades y es de fuego y de agua, y el cuerpo de su figura sale de la esfera del fuego (*Fut.* I 56). De ella existen los animales, y su poder está en los minerales (*Fut.* I 69). Sus dos puntos van debajo, y le tocan las realidades, las estaciones y los encuentros. Comparte el cuerpo con la *bāʾ*, la *tāʾ* y la *ṯāʾ* en medio de la palabra (*Fut.* I 59).
+
+En el Aliento la produce *al-Rabb*, el Señor. Con ella existen el primer cielo, el de Saturno, la Casa poblada y el Azufaifo del Límite, y su profeta es Abraham (*Fut.* II 442–443). Es el Nombre que el mundo más necesita, «pues es nombre de todos los intereses» (*Fut.* II 442). Y del Azufaifo dice: «a este Azufaifo terminan las obras de los hijos de Adán» (*Fut.* II 443).
+
+### En los Nombres
+
+Su entrada remite a lo dicho: le tocan los que empiezan por una de sus letras simples, las de los nombres de la alif y la hamza (*Fut.* I 69). Comparte esas letras con otras diez, y con ellas los Nombres (*Fut.* I 75). En el anexo de Marconi son treinta: *Allāh*, *al-Aḥad*, *al-Ājir*, *al-Awwal*, *al-Fattāḥ*, *al-Laṭīf*, *al-Hādī* y veintitrés que empiezan con *mīm*.
+
+### Números
+
+Su entrada da los dos números: «su número, diez para las doce esferas y uno para las siete esferas» (*Fut.* I 69). Abre las decenas. La alif es el uno, la *yāʾ* el diez, la *qāf* el cien y la *šīn* el mil (*Fut.* I 80). Su nombre, ياء, suma once, lo mismo que *huwa*, «Él» (Marconi, 2022, n. 247).
+
+### Con vocales
+
+A diferencia de la alif, la *yāʾ* admite las tres vocales o el reposo (*Fut.* I 62). Larga, es letra de causa: la causa pide su efecto, la ayuda corre y la letra se alarga. Alargada, la *i* da la *yāʾ* (*Fut.* II 145). En *Yāʾ Sīn* se dice entera y se escribe con una sola letra (*Fut.* I 62). Es también soporte de la hamza, y así escribe la tablilla *al-Bāriʾ* y *al-Mubdiʾ*.
+
+## ل
+
+### Lo que es
+
+«La *lām* es para la eternidad sin comienzo, sublime y santa» (*Fut.* I 69), y su estación es la más alta. Su poema dice que, de pie, muestra a Quien da el ser, y sentada, al mundo del ser. Lo explica su figura. Su asta baja hasta la línea como la alif, y debajo hace media esfera (*Fut.* I 61). El asta es para el Verdadero y la curva, para la creación (*Fut.* I 77). De pie se ve el asta; sentada, la curva.
+
+Es una de las tres letras de la Presencia divina, con la alif y la *zāy*. Las tres salen de siete esferas y escriben *azal*, lo que no tuvo comienzo (*Fut.* I 52–53). En la unión está en la estación más alta (*Fut.* I 58–59).
+
+En *alif lām mīm*, la alif es la unificación, la *mīm* el reino y la *lām*, entre las dos, el vínculo. «La *lām* era intermediaria, y ocupa el lugar del que da el ser y del ser» (*Fut.* I 61). Es el atributo, y por el atributo se distingue lo creado de lo eterno (*Fut.* I 63). En *ḏālika*, «aquel», es la *lām* la que anuncia la lejanía. Si se quitan la *lām* y la *mīm*, queda la alif sola (*Fut.* I 63).
+
+Con la alif forma la *lām-alif*, لا, y allí manda ella: «El movimiento de la *lām* es esencial, y el del *alif*, accidental» (*Fut.* I 75). La *lām* enrosca su pierna en el asta de la alif (*Fut.* I 76). Desatadas, las dos dan el artículo, donde la alif es la parte del Verdadero y la *lām*, la del hombre (*Fut.* I 77).
+
+Sale del borde de la lengua hasta su punta. Es del mundo del testimonio, lo que perciben los sentidos, y del intermedio (*Ŷabarūt*). Abre la sura 75 y cierra la 105, y la entrada le da el final del camino (*Fut.* I 83). Su movimiento es recto, el que lleva el deseo solo hacia el Verdadero, y es la única letra a la que se le da sin condición. No tiene punto, y le tocan los linderos (*Fut.* I 84). Es solitaria: «La solitaria es borradura, no aniquilación» (*Fut.* I 84).
+
+En el Aliento la produce *al-Qāhir*, el Dominador, y con ella existe el tercer cielo, el de Marte, con el profeta Aarón (*Fut.* II 445). En el capítulo 198 es también la letra desviada, que se mezcla con casi todas las demás (*Fut.* II 392).
+
+### En los Nombres
+
+Su entrada remite a lo dicho: le tocan los Nombres que empiezan por una de sus letras simples, la alif o la hamza, la *mīm*, la *fāʾ* o la *yāʾ* (*Fut.* I 69). Sus letras simples son solo suyas (*Fut.* I 75). *Al-Laṭīf*, el único de los 99 que empieza con *lām*, no le toca por la regla. *Al-Qāhir*, su Nombre en el Aliento, no está entre los 99, que traen *al-Qahhār*.
+
+En la lista, casi todos los Nombres empiezan con la *lām* del artículo, que la tablilla no escribe al principio. Ibn ʿArabī lee en ella la parte del hombre (*Fut.* I 77). Los artículos de dentro, como en *Mālik al-Mulk*, sí se escriben, y por eso su *lām* cuenta entre las de dentro.
+
+### Números
+
+Su entrada da los dos números: «su número, treinta en las doce esferas y tres en las siete esferas» (*Fut.* I 69). Sus letras son la alif y la *mīm*, las mismas que la acompañan en *alif lām mīm*. Esa sigla vale ocho en el cómputo menor y setenta y uno en el mayor (*Fut.* I 60). Su nombre, لام, suma también setenta y uno; Ibn ʿArabī no lo dice.
+
+### Con vocales
+
+La alif de su nombre suena y no se escribe en las siglas, y esa *ā* larga es el secreto de la petición de ayuda (*Fut.* I 62). Sola y con vocal, *li* o *la*, es una palabra (*Fut.* I 85). Suelta, su curva baja bajo la línea; unida a la siguiente, se queda en ella (*Fut.* I 61).
+
+## ر
+
+### Lo que es
+
+«La *rāʾ* del amor, en la estación de su unión,» nunca queda desamparada en su morada de delicia (*Fut.* I 69). Su poema la hace hablar: unas veces dice «Yo soy el único», y otras, «¡Oh yo!», segura de que no la ignoran. Quien tuviera un corazón así ante su Señor sería el cercano y el amado más perfecto. En el resto del capítulo la *rāʾ* está también en el mundo de la unión, en su estación más alta (*Fut.* I 58–59).
+
+Sale del dorso de la lengua, sobre los incisivos. Es del mundo del testimonio, lo que perciben los sentidos, y del intermedio (*Ŷabarūt*), y su esfera es la segunda, la del cuello. Cierra catorce suras, y a la letra que cierra le toca el final del camino (*Fut.* I 83). Está en las siglas *alif lām rāʾ* y *alif lām mīm rāʾ*, y en la basmala, pero no abre ninguna sura. Su poder está en los minerales.
+
+Es cálida y seca, de fuego, y pura: sale entera de la esfera del fuego (*Fut.* I 56). No tiene punto, y le tocan los linderos. Es deficiente, porque sale de una parte del ciclo de su esfera. En la figura, «la *rāʾ* y la *zāy* son media *nūn*» (*Fut.* I 81), y comparten el cuerpo: solo el punto las separa.
+
+Es una de las seis letras santificadas, las que no se unen a la siguiente. Está «libre de vincularse con otra: no se une en la escritura con otra letra, mientras que las letras se unen a ella» (*Fut.* I 84). Esas seis son las llaves del Misterio, de las realidades que eran cuando nada era con ellas (*Fut.* I 64).
+
+En el Aliento la produce *al-Muṣawwir*, el que da Forma, y con ella existe el quinto cielo, el de Venus, donde vive José (*Fut.* II 445). En él aparecen las formas de los espíritus, de los cuerpos y de las ciencias. En el capítulo 198 es además la letra repetida, la que vibra. Ibn ʿArabī la explica por formas que parecen repetirse y no se repiten: «se imaginó en él la repetición, mientras la realidad da que no hay repetición» (*Fut.* II 392).
+
+### En los Nombres
+
+Su entrada remite a lo dicho: le tocan los que empiezan por una de sus letras simples, las de los nombres de la alif y la hamza (*Fut.* I 70). Las comparte con otras diez letras, y con ellas los Nombres (*Fut.* I 75). En el anexo de Marconi le tocan treinta, y entre ellos está *al-Muṣawwir*, su Nombre en el Aliento. Ninguna letra recibe por la regla los Nombres que empiezan con *rāʾ*, como *al-Raḥmān* o *al-Razzāq*, porque la *rāʾ* no es letra simple de ninguna.
+
+Es la letra con que acaban más Nombres de la lista: cuarenta y siete de los 265 y diecinueve de los 99. Ibn ʿArabī solo habla de la *rāʾ* final en las suras, donde le da el final del camino.
+
+### Números
+
+Su entrada da los dos números: «su número, en las doce esferas, doscientos, y en las siete esferas, dos» (*Fut.* I 69–70). El dos la junta con la *bāʾ* y la *kāf*: el Misterio y el testimonio, la esencia y los atributos, la causa y el efecto (*Fut.* I 80).
+
+## ن
+
+### Lo que es
+
+El poema de la *nūn* empieza por su punto: «La *nūn* de la existencia: el punto de su esencia» indica a su Adorado (*Fut.* I 70). Ella existe por la generosidad de Dios, y los seres de lo alto, por la de ella. De la *nūn* se ve la mitad; la otra mitad está oculta, en lo alto.
+
+Ibn ʿArabī lo explica con su figura. La *nūn* escrita es media esfera, y su punto señala la *nūn* espiritual que va encima (*Fut.* I 53–54). Una alif tendida une los dos extremos del trazo. Levantada, esa alif da la *lām*, y media *nūn* es una *zāy*: así salen las letras de *azal*, lo que no tuvo comienzo. «Así, la *nūn*, considerada de este modo, te da la eternidad sin comienzo del hombre» (*Fut.* I 53). La *rāʾ* y la *zāy* son media *nūn* (*Fut.* I 81).
+
+Es letra del hombre por sus ocho esferas, como la *ṣād* y la *ḍād*. Por sus letras simples es del Verdadero: son solo dos, y es la única letra con poder en la Presencia divina (*Fut.* I 70; I 83). La razón es que al Verdadero solo lo conocemos a partir de nosotros: «el *alif* es para Él y la *wāw* para tu sentido. No hay en la existencia sino Allah y tú» (*Fut.* I 57). Al hombre le toca la *mīm*.
+
+De las catorce letras sueltas de las suras, la primera es la alif y la última, la *nūn*, sola en la sura 68 (*Fut.* I 60). La alif es la esencia perfecta, como el sol. La *nūn* es la mitad del mundo, la de lo compuesto, y su luz es prestada, como la de la Luna. Por eso Dios ocultó la *nūn* espiritual e hizo del punto de la sensible su señal (*Fut.* I 60).
+
+Cierra suras, más que ninguna otra letra, y le toca el final del camino (*Fut.* I 83). Es fría y seca, de tierra, y pura. Es del mundo del testimonio y del intermedio (*Ŷabarūt*), y su esfera es la segunda, la del cuello. Es solitaria: «borradura, no aniquilación» (*Fut.* I 84).
+
+Con la *kāf* forma *kun*, «sé». El Cálamo, lo primero creado, existe en la unión de la *kāf* con la *nūn* (*Fut.* I 61). En el capítulo 198, la *nūn* queda sin vocal porque es una orden, y la *wāw* de *kawn* cae para que la *kāf* toque la *nūn* (*Fut.* II 403).
+
+En el Aliento la produce *al-Nūr*, la Luz. Con ella existe el cuarto cielo, el del Sol, que es el corazón del mundo; su día es el domingo y su morador, Idrīs (*Fut.* II 445). En el capítulo 2 la *nūn* se compara con la Luna; en el 198 sale del cielo del Sol.
+
+### En los Nombres
+
+Su entrada remite a lo dicho: le tocan los Nombres que empiezan por una de sus letras simples, la *wāw* y la alif (*Fut.* I 70). En el anexo de Marconi son solo los que empiezan con *wāw*: *al-Wāḥid*, *al-Wadūd*, *al-Wahhāb*, *al-Wakīl* y los demás. Marconi cuenta los que empiezan con alif, como *Allāh* o *al-Awwal*, como de la hamza. Y la *nūn* es la única letra que no tiene la hamza entre sus letras simples. *Al-Nūr*, su Nombre en el Aliento, no le toca por la regla.
+
+### Números
+
+Su entrada da los dos números juntos: «su número, cincuenta y cinco» (*Fut.* I 70). Son dos cifras: cincuenta en el cómputo mayor y cinco en el menor. El capítulo no dice por qué vale cincuenta. En otra obra, Ibn ʿArabī la hace la mitad de la *qāf*, que vale cien, y por eso es media esfera (Marconi, 2022, n. 355).
+
+### Con vocales
+
+Su nombre se dice entero y se escribe con una letra (*Fut.* I 62). En *Nūn. Wa-l-qalam*, al abrir la sura 68, se dice la *ū* larga y no se escribe.
+
+## ط
+
+### Lo que es
+
+«En la *ṭāʾ* hay cinco secretos escondidos» (*Fut.* I 70). Su poema nombra cuatro, y cada uno es una cosa dentro de otra. El reino está en el rey; el Verdadero, en la creación; y luego, «la luz en el fuego, y el hombre en el ángel» (*Fut.* I 70). Cierra así: «sabrás que la existencia del arca está en la esfera» (*Fut.* I 70). Arca (*fulk*) y esfera (*falak*) se escriben con las mismas letras, y solo las vocales las separan. No dice cuál es el quinto secreto.
+
+Sale de la punta de la lengua, como la *dāl* y la *tāʾ*. Las tres comparten el lugar solo de cerca, y por eso tienen nombres distintos (*Fut.* II 394). Su esfera es la segunda, la del cuello (*Fut.* I 82). Es del mundo del testimonio, lo que perciben los sentidos, y del intermedio (*Ŷabarūt*).
+
+Está en las siglas de cuatro suras: *Ṭāʾ Hāʾ*, en la 20; *Ṭāʾ Sīn Mīm*, en la 26 y la 28; y *Ṭāʾ Sīn*, en la 27. Cierra además la 41, y la entrada le da el final del camino (*Fut.* I 83). Es fría y húmeda, de agua, y pura: toda su figura sale de la esfera del agua (*Fut.* I 56). Como el fuego pasa a aire, la *tāʾ* se cambia en *ṭāʾ*.
+
+Su movimiento cambia con la región. Para la gente de las luces, los de oriente, es recto: lleva el deseo solo hacia el Verdadero. Para la de los secretos, los de occidente, es horizontal: va hacia el lazo entre lo hecho y quien lo hace. Para Ibn ʿArabī son las dos cosas (*Fut.* I 70). No tiene punto, y le tocan los linderos (*Fut.* I 84). Su gemela, con un punto encima, es la *ẓāʾ*. Mide además a otras letras: la *kāf* es cuatro quintos de la *ṭāʾ* y la *dāl*, dos quintos (*Fut.* I 81).
+
+En el Aliento la produce *al-Muḥṣī*, el que Enumera, por la aleya «Y ha enumerado toda cosa en número» (Corán 72:28). Con ella existe el sexto cielo, con el miércoles, y su morador es Jesús (*Fut.* II 445).
+
+### En los Nombres
+
+Su entrada remite a lo dicho: le tocan los que empiezan por una de sus letras simples, las de los nombres de la alif y la hamza (*Fut.* I 70). Las comparte con otras diez letras, y con ellas los Nombres (*Fut.* I 75). Entre ellos está *al-Muḥṣī*, su Nombre en el Aliento. De los 99, cuatro llevan la *ṭāʾ* y ninguno empieza con ella: *al-Bāsiṭ*, *al-Bāṭin*, *al-Laṭīf* y *al-Muqsiṭ*.
+
+### Números
+
+Su entrada da un número: «su número, nueve» (*Fut.* I 70). Vale nueve en los dos cómputos y en oriente y occidente. Cierra las unidades: de la alif a la *ṭāʾ* van los elementos simples de los números (*Fut.* I 80). Con el nueve, quien camina toma la *ṭāʾ* por sus grados en la existencia y les contrapone los de la Presencia, que no tienen fin (*Fut.* I 81). Allí se conocen las moradas, las estaciones y los secretos de la unicidad.
+
+### Con vocales
+
+En *Ṭāʾ Hāʾ* y *Ṭāʾ Sīn*, la alif de su nombre se dice y no se escribe: «el *alif* de *ṭāʾ hāʾ*, *ḥāʾ mīm* y *ṭāʾ sīn* existe en la pronunciación y se oculta en la escritura» (*Fut.* I 62). Su poema juega con palabras que solo separan las vocales: *mulk*, «reino», y *malik*, «rey»; *fulk*, «arca», y *falak*, «esfera». Sin vocales, como las escribe la tablilla, se leen igual.
+
+## د
+
+### Lo que es
+
+«La *dāl* es del mundo del ser que se ha trasladado» fuera del ser, y no tiene entidad ni huella (*Fut.* I 70). Su poema sigue: «En ella está la permanencia (*dawām*), y la generosidad del Verdadero es su morada» (*Fut.* I 70). En ella están las *maṯānī*, la sura que abre el Corán, y las aleyas y las suras.
+
+Nadie alcanza sus realidades. Es una de las seis letras que no se unen a la siguiente, con la alif, la *ḏāl*, la *rāʾ*, la *zāy* y la *wāw*. De ellas dice: «Estas seis letras son un mar inmenso cuyo fondo no se alcanza: solo Allah conoce su realidad, y son las llaves del Misterio» (*Fut.* I 84). Con la *ḏāl*, es de las realidades que eran cuando nada era con ellas, y por eso no se une (*Fut.* I 64).
+
+Sale de la punta de la lengua y la raíz de los incisivos, como la *ṭāʾ* y la *tāʾ*, y su esfera es la primera, la de la cabeza (*Fut.* I 82). Es del mundo del testimonio, lo que perciben los sentidos, y del intermedio (*Ŷabarūt*). Cierra suras, y le toca el final del camino (*Fut.* I 83). La primera que cierra es la 18, que acaba en *aḥadā*; Ibn ʿArabī no cuenta la alif final. La sura 112 acaba también en *aḥad*, «Uno». Con la alif y la *ḥāʾ*, la *dāl* abre la lista de las letras de la unión, y esas tres escriben *aḥad* (*Fut.* I 58; Marconi, 2022, n. 139).
+
+Es fría y seca, de tierra, y pura: su figura sale de la esfera de la tierra (*Fut.* I 56). No tiene punto, y le tocan los linderos (*Fut.* I 84). Comparte el cuerpo con la *ḏāl*, y solo el punto las separa (*Fut.* I 59).
+
+En el Aliento la produce *al-Mubīn*, el que Aclara, y con ella existe el cielo de este mundo, el de la Luna, con el lunes (*Fut.* II 445). Su morador es Adán. La Luna es la esfera más rápida, y se parece a él en la rapidez de sus ocurrencias (*Fut.* II 446).
+
+### En los Nombres
+
+Su entrada remite a lo dicho: le tocan los Nombres que empiezan por una de sus letras simples, la alif o la hamza, la *lām*, la *fāʾ* o la *mīm* (*Fut.* I 70). Son los mismos de la *ḏāl*, que tiene las mismas letras simples (*Fut.* I 75). Entre ellos está *al-Mubīn*, su Nombre en el Aliento. Ningún Nombre empieza con *dāl*.
+
+### Números
+
+Su entrada da un solo número: «su número, cuatro» (*Fut.* I 70). Vale cuatro en los dos cómputos y en oriente y occidente. Con el cuatro, dice Ibn ʿArabī, «haces de la *dāl* tus fundamentos y le contrapones la esencia, los atributos, los actos y los vínculos» (*Fut.* I 81). El cuatro reúne los simples, porque uno, dos, tres y cuatro suman diez (*Fut.* I 80).
+
+### Con vocales
+
+Es el ejemplo de Ibn ʿArabī para la vocal que cambia: la *dāl* final de *Zayd* toma una vocal u otra según su papel en la frase, y la letra no cambia (*Fut.* I 86–87).
+
+## ت
+
+### Lo que es
+
+«La *tāʾ* aparece a veces y se oculta» (*Fut.* I 70). Su parte en la gente del camino es la variación (*talwīn*), el paso de un estado a otro, que Ibn ʿArabī tiene por la estación más perfecta (Marconi, 2022, n. 253). El segundo verso dice: «Su Presencia contiene la esencia y los atributos,» y no tiene firmeza en el acto (*Fut.* I 70). Eso es lo que dicen sus dos puntos de encima.
+
+Los puntos son el rostro por el que se conoce una letra. Las letras con puntos encima salen de la esfera de los conocimientos, que da los caracteres, los estados y los carismas (*Fut.* I 83). Las Presencias van según los puntos. Con dos, la *tāʾ* tiene la esencia y los atributos, como la *qāf*; con tres tendría también los actos (*Fut.* I 84; Marconi, 2022, n. 392). Por eso le falta la firmeza en el acto.
+
+Sale de la punta de la lengua, como la *dāl* y la *ṭāʾ*. Su esfera es la primera, la de la cabeza (*Fut.* I 82). Es del Misterio, de lo que escapa a los sentidos, con las letras de la misericordia y la humildad (*Fut.* I 79–80), y del mundo intermedio (*Ŷabarūt*). Abre la sura 25 y no cierra ninguna. Es fría y seca, de tierra: toda su figura sale de la esfera de la tierra (*Fut.* I 56). En medio de la palabra comparte el cuerpo con la *bāʾ*, la *ṯāʾ* y la *yāʾ*, y solo los puntos la distinguen (*Fut.* I 59).
+
+En la gramática es la *tāʾ* del que habla. En *qumtu*, «me levanté», esa sola letra ocupa el lugar del nombre de quien se levantó (*Fut.* I 78). Por eso es uno de los siete Sustitutos de las letras.
+
+En el Aliento la produce *al-Qābiḍ*, el que Contrae, y con ella existe lo que aparece en el éter: astros con cola y combustiones (*Fut.* II 450). El éter, que el capítulo llama el elemento del fuego, separa el aire de un cielo muy frío. Por él llega a la tierra el calor de los astros.
+
+### En los Nombres
+
+Su entrada remite a lo dicho: le tocan los que empiezan por una de sus letras simples, las de los nombres de la alif y la hamza (*Fut.* I 71). Las comparte con otras diez letras, y con ellas los Nombres (*Fut.* I 75). *Al-Tawwāb*, el único de los 99 que empieza con *tāʾ*, no le toca a ninguna letra: la *tāʾ* no es letra simple de ninguna.
+
+Fuera de este capítulo, la *tāʾ* es una de las diez letras de aumento (*Fut.* IV 376). En *al-Mutakabbir*, *al-Mutaʿālī*, *al-Muqtadir* y *al-Muntaqim* no es de la raíz: la pone el molde de la palabra.
+
+### Números
+
+Su entrada da los dos números juntos: «su número, cuatro y cuatrocientos» (*Fut.* I 71). Cuatro en las siete esferas y cuatrocientos en las doce. Con el cuatro, la *dāl* da los fundamentos, y la *mīm* y la *tāʾ*, por su número mayor, aspectos de lo buscado (*Fut.* I 81).
+
+### Con vocales
+
+Escrita redonda, ة, al final de una palabra, suena *tāʾ* cuando la palabra sigue y *hāʾ* en la pausa (Marconi, 2022, n. 221). De los 265 Nombres, solo *al-Jalīfa* acaba así, y la lista la cuenta como *hāʾ*, como en la pausa.
+
+## ص
+
+### Lo que es
+
+Su poema habla de una luz. En la *ṣād* hay una luz que el corazón espía de noche sin verla, porque el insomnio se la tapa. Hay que dormir: en sueños llega la luz y alumbra el pecho. Esa luz es la gratitud, y tras ella viene Aquel a quien se agradece. Ibn ʿArabī cuenta luego que recibió este secreto en sueños, y se corrige: Dios lo da dormido y despierto (*Fut.* I 71–72). Al día siguiente, junto a la Kaʿba, un hombre le contó un sueño con la prueba de la *ṣād*: «Porque es la figura de un círculo,» y nada hay antes del círculo (*Fut.* I 71).
+
+«Sabe que la *ṣād* es una letra de la veracidad (*ṣidq*), de la preservación (*ṣawn*) y de la forma (*ṣūra*)» (*Fut.* I 71). Su figura es redonda y admite todas las figuras. Dios juró por ella al abrir la sura 38. Es una de las tres letras del hombre, con la *nūn* y la *ḍād*. En ella y en la *ḍād* asoma más completo que en la *nūn* el secreto de lo eterno en el hombre, porque su círculo está entero (*Fut.* I 54).
+
+La entrada la llama «seca»: no tiene punto. Los puntos son el rostro por el que se conoce una letra; la seca se conoce por contemplación y por su contrario, la *ṣād* frente a la *ḍād* (Marconi, 2022, n. 375). Las letras secas salen de la esfera de la contemplación, que libra de caracteres, estados y estaciones. Le tocan los linderos, el muro entre el Jardín y el Fuego desde el que se mira a los dos lados (*Fut.* I 83–84).
+
+Sale entre la punta de la lengua y los incisivos, como la *zāy* y la *sīn*, y su esfera es la primera, la de la cabeza (*Fut.* I 82). Es del Misterio, de lo que no ven los sentidos, y del mundo intermedio (*Ŷabarūt*). Abre sola la sura 38 y está en las aperturas de la 7 y la 19, y le toca el comienzo del camino. Las tres no son la misma: «la *ṣād* de *alif lām mīm ṣād*, la de *kāf hāʾ yāʾ ʿayn ṣād* y la de *ṣād* no son la misma» (*Fut.* I 82). Es cálida y húmeda, de aire, y su figura sale de la esfera del aire (*Fut.* I 56).
+
+En el Aliento la produce *al-Mumīt*, el que da la Muerte, y con ella existe la tierra (*Fut.* II 453–455). La tierra es el primer elemento creado, la arcilla de Adán y la estación del servicio. De ella dice: «y ella es la paciente, la receptiva, la firme, la asentada» (*Fut.* II 455). Paciente es *ṣabūr*, la palabra del Nombre *al-Ṣabūr*. Y la tierra es la madre a la que volveremos (Corán 20:55).
+
+### En los Nombres
+
+Su entrada remite a lo dicho: le tocan los Nombres que empiezan por una de sus letras simples, la alif, la *dāl*, la *lām* o la *fāʾ* (*Fut.* I 71). Son los mismos que los de la *ḍād*, que tiene las mismas letras simples (*Fut.* I 75). Los que empiezan con *ṣād*, como *al-Ṣamad* o *al-Ṣabūr*, no le tocan por la regla.
+
+Lo que más une la *ṣād* con los Nombres está en el capítulo 198. Allí es el ejemplo de una letra con muchos nombres, según cómo suena junto a otras: «Esta es una sola letra con muchos apelativos, por aparecer en grados múltiples» (*Fut.* II 394). Así el Verdadero, que es uno, tiene noventa y nueve Nombres, y cada uno se entiende de un modo, «como dijimos de la letra *ṣād*» (*Fut.* II 395).
+
+### Números
+
+Su número cambia con la región: «su número, sesenta para nosotros y noventa para la gente de las luces» (*Fut.* I 71). La tablilla usa el de oriente: noventa. La *ḍād* va al revés: noventa en occidente y ochocientos en oriente. Las palabras que solo difieren en letras del mismo valor en los dos órdenes se emparentan, como *sūra*, «sura», y *ṣūra*, «forma» (Marconi, 2022, n. 146).
