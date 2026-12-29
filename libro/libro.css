@@ -240,6 +240,7 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
 .hoja-baja .elem small { font-family: var(--latin); font-size: .8rem; color: var(--tinta-2); }
 .hoja-baja .datos, .hoja-baja .papel { color: var(--tinta-2); }
 .hoja-baja .datos { font-size: .95rem; }
+.hoja-baja [data-propio] { margin: .9rem 0; padding-left: .8rem; border-left: 2px solid currentColor; }
 .hoja-baja .volver { font-size: .95rem; margin: 0 0 .6rem; color: var(--tinta-2); }
 .indice { list-style: none; padding: 0; margin: 0; }
 .indice li a { display: flex; gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--regla); text-decoration: none; }

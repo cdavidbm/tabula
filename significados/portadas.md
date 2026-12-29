@@ -119,4 +119,4 @@ entrada: En negrita, p < 0,05: el grupo está más junto de lo esperable.
 
 ## f
 
-entrada: Las obras citadas en el libro, reunidas de las referencias de cada capítulo.
+entrada: Las obras citadas en el libro, reunidas de las referencias de cada capítulo, y las de la etimología de las fichas.

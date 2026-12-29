@@ -1665,10 +1665,26 @@ for i_s, s_ in enumerate(TABLILLAS['noventa']['lecturas']):
 for t_, ls_ in _LT.items():
     if t_ in TEXTOS:
         TEXTOS[t_]['lecturas'] = ls_
-# los que no tienen ficha en TEXTOS (los cuatro del Corán, pendientes): sus filas y sus lecturas, en su entrada de fuera
+# la raíz y su etimología (2026-12-29, a petición del usuario; docs/2026-12-29-raiz-y-etimologia-diseno.md): de cada raíz del
+# Nombre que ya tiene texto en significados/etimologia.md, sus letras, el texto de la raíz, el párrafo del Nombre y las fuentes
+_se = _ilu.spec_from_file_location('comprobar_etimologia', os.path.join(AQUI, '..', 'investigacion', 'etimologia', 'comprobar.py'))
+_CE = _ilu.module_from_spec(_se); _se.loader.exec_module(_CE)
+assert not (_mal := _CE.fallos_todos()), f'significados/etimologia.md: {_mal}'
+_ET = defaultdict(list)
+for r_, (s_, f_, ns_) in _CE.leer(_CE.TEXTO).items():
+    rc_ = _CE.RC.get(r_)
+    for t_, n_ in ns_.items():
+        _ET[t_].append({'r': r_, 'l': [_CE.LAT[l] for l in r_.split()], 's': html(s_), 'n': html(n_), 'f': html(f_, False),
+                        'c': f"En el Corán, la raíz sale {rc_['veces']} {'vez' if rc_['veces'] == 1 else 'veces'}, en {rc_['suras']} "
+                             f"{'sura' if rc_['suras'] == 1 else 'suras'}." if rc_ else 'La raíz no está en el Corán.'})
+_ORD = json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_265.json'), encoding='utf-8'))
+_ET = {t_: sorted(es_, key=lambda e: _ORD[t_].index(e['r'])) for t_, es_ in _ET.items()}
+for t_ in _ET.keys() & TEXTOS.keys():
+    TEXTOS[t_]['etim'] = _ET[t_]
+# los que no tienen ficha en TEXTOS (los cuatro del Corán, pendientes): sus filas, sus lecturas y su raíz, en su entrada de fuera
 for x_ in TABLILLAS['noventa']['fuera']:
     if x_['tr'] not in TEXTOS:
-        x_.update({k: v for k, v in (('juntos', _JT.get(x_['tr'])), ('lecturas', _LT.get(x_['tr']))) if v})
+        x_.update({k: v for k, v in (('juntos', _JT.get(x_['tr'])), ('lecturas', _LT.get(x_['tr'])), ('etim', _ET.get(x_['tr']))) if v})
 assert all(TEXTOS[t].get('lecturas') for t in _pn.values()), 'un Nombre de la tablilla sin lectura'
 with open(os.path.join(AQUI, 'datos.js'), 'w', encoding='utf-8') as f:
     f.write('// Generado por generar.py a partir de ../build/noventa.json y lista.json: '

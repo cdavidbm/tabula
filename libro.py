@@ -531,7 +531,7 @@ def portada_libro(pags, por):
 
 # lo que pinta ../ficha.js (la ficha de la tablilla) de los campos de TEXTOS
 FICHA = ('significado', 'letras_txt', 'elementos', 'letras_datos', 'planeta', 'rel', 'cielo_prop', 'cartas', 'awrad', 'jawshan',
-         'jawshan_raiz', 'futuhat', 'futuhat100', 'kasf', 'til', 'meyer', 'juntos', 'contrario', 'coran_u', 'abadila', 'lecturas')
+         'jawshan_raiz', 'futuhat', 'futuhat100', 'kasf', 'til', 'meyer', 'juntos', 'contrario', 'coran_u', 'abadila', 'lecturas', 'etim')
 
 
 def fichas():

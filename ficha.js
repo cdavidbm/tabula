@@ -1,6 +1,7 @@
 // La ficha de un Nombre, la misma en la tablilla (tabla.js) y en el libro web (libro/libro.js). Desde el 2026-12-26, a
 // petición del usuario, en este orden: lo que dice cada fuente (el capítulo 558 de las Futūḥāt, el Kašf al-maʿnā en la
-// traducción de Beneito, al-Tilimsānī y Meyer et al., en síntesis fieles: arte/significados/fichas_*.md), las letras, el
+// traducción de Beneito, al-Tilimsānī y Meyer et al., en síntesis fieles: arte/significados/fichas_*.md), la raíz y su
+// etimología (desde el 2026-12-29: significados/etimologia.md, un texto por raíz y un párrafo de cada Nombre), las letras, el
 // Corán, los Nombres cercanos, la tablilla, y la propuesta del libro y las otras obras (el cielo, los arcanos, los Awrād,
 // el Ŷawšan, el ʿAbādila). Cada apartado se pliega; el primero va abierto. x trae los campos de TEXTOS (datos.js, de
 // generar.py). Opciones: h, la etiqueta de los títulos; enlace(k, texto, destacado), qué hacer con lo que tiene lectura
@@ -38,6 +39,10 @@ function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}<
         `en lenguaje claro.`) + `<div class="significado">${x.til.s}</div>`) +
     sec('En Meyer et al.', x.meyer && fuente(`<i>Physicians of the Heart</i> (Meyer et al., 2011${x.meyer.n ? `, n.º ${x.meyer.n}` : ''}), ` +
         `en lenguaje claro.`) + `<div class="significado">${x.meyer.s}</div>`) +
+    sec('La raíz y su etimología', (x.etim || []).map(e => `<p class="elems" lang="ar" dir="rtl">` +
+        e.r.split(' ').map((l, i) => `<span class="elem"><b>${l}</b><small dir="ltr">${e.l[i]}</small></span>`).join('') + '</p>' +
+        `<p class="datos">${e.c}</p><div class="significado">${e.s}</div><div class="significado" data-propio>${e.n}</div>` +
+        fuente(`Fuentes: ${e.f}`)).join('')) +
     sec('Las letras', x.letras_txt && `<p class="elems" lang="ar" dir="rtl">` +
       x.elementos.map(([l, e]) => `<span class="elem"><b>${l}</b><small lang="es" dir="ltr">${e}</small></span>`).join('') + '</p>' +
       `<p class="datos">${x.letras_datos}</p><div class="significado">${x.letras_txt}</div>`) +
