@@ -1,14 +1,30 @@
 <!-- Las obras que citan las «Fuentes» de etimologia.md, en APA. tablas.py las reúne en el apéndice F, con las de los capítulos. -->
 
+Ahrens, K. (1930). Christliches im Qoran. *Zeitschrift der Deutschen Morgenländischen Gesellschaft*, 84.
+
+Al-Jallad, A. (2022a). *The religion and rituals of the nomads of pre-Islamic Arabia*. Brill.
+
+Al-Jallad, A. (2022b). A pre-Islamic basmala: Reflections on its first epigraphic attestation and its original significance. *Jerusalem Studies in Arabic and Islam*, 52, 1–28. (Leído en el borrador de 2020)
+
+Arjona Castro, A. (s. f.). *El Guadalquivir*. (Artículo en línea, medomed.org)
+
+al-ʿAskarī, A. H. (s. f.). *al-Furūq al-lugawiyya* (m. d. 1005). (Texto digital de OpenITI)
+
 *The Assyrian dictionary of the Oriental Institute of the University of Chicago* [CAD]. (1956–2010). The Oriental Institute.
 
-Al-Jallad, A. (2022). *The religion and rituals of the nomads of pre-Islamic Arabia*. Brill.
+Barth, J. (1893). *Etymologische Studien zum semitischen, insbesondere zum hebräischen Lexicon*. J. C. Hinrichs.
 
 al-Bayḍāwī, ʿA. (s. f.). *Anwār al-tanzīl wa-asrār al-taʾwīl* (m. 1286). (Texto digital de OpenITI)
 
 Becking, B., y Korpel, M. C. A. (2010). To create, to separate or to construct. *Journal of Hebrew Scriptures*, *10*.
 
+Brockelmann, C. (1908). *Grundriss der vergleichenden Grammatik der semitischen Sprachen* (vol. 1). Reuther & Reichard.
+
 Brown, F., Driver, S. R., y Briggs, C. A. (1906). *A Hebrew and English lexicon of the Old Testament* [BDB]. Houghton Mifflin. (Consultado en Sefaria, https://www.sefaria.org)
+
+Donner, F. M. (2016). Arabic *Fatḥ* as «conquest» and its origin in Islamic tradition. *Al-ʿUṣūr al-Wusṭā*, 24, 1–14.
+
+Dozy, R. (1881). *Supplément aux dictionnaires arabes*. Brill. (Leído en la traducción árabe de The Arabic Lexicon)
 
 Dozy, R., y Engelmann, W. H. (1869). *Glossaire des mots espagnols et portugais dérivés de l'arabe* (2.ª ed.). E. J. Brill.
 
@@ -24,11 +40,19 @@ Gentry, P. J. (2013). The meaning of «holy» in the Old Testament. *Bibliotheca
 
 Ibn al-Aṯīr, M. (s. f.). *al-Nihāya fī garīb al-ḥadīṯ wa-l-aṯar* (m. 1210). (Consultado en The Arabic Lexicon, https://arabiclexicon.hawramani.com)
 
+Ibn al-Kalbī, H. (1952). *The book of idols* (N. A. Faris, trad.). Princeton University Press.
+
+Ibn al-Qayyim al-Ŷawziyya. (s. f.). *Ṭarīq al-hiŷratayn* (m. 1350). (Texto digital de OpenITI)
+
 Ibn Fāris, A. (s. f.). *Maqāyīs al-luga* (m. 1004). (Texto digital de OpenITI)
 
 Ibn Manẓūr, M. (s. f.). *Lisān al-ʿArab* (m. 1311). (Consultado en The Arabic Lexicon, https://arabiclexicon.hawramani.com)
 
+al-Jalīl b. Aḥmad. (s. f.). *Kitāb al-ʿAyn* (m. 786). (Texto digital de OpenITI)
+
 Jastrow, M. (1903). *A dictionary of the Targumim, the Talmud Babli and Yerushalmi, and the Midrashic literature*. Luzac y G. P. Putnam's Sons. (Consultado en Sefaria, https://www.sefaria.org)
+
+al-Jaṭṭābī, Ḥ. (s. f.). *Šaʾn al-duʿāʾ* (m. 998). (Texto digital de OpenITI)
 
 Jeffery, A. (1938). *The foreign vocabulary of the Qurʾān* (Gaekwad's Oriental Series, 79). Oriental Institute.
 
@@ -36,17 +60,31 @@ Kiltz, D. (2012). The relationship between Arabic *Allāh* and Syriac *Allāhā*
 
 Klein, E. (1987). *A comprehensive etymological dictionary of the Hebrew language for readers of English*. Carta. (Consultado en Sefaria, https://www.sefaria.org)
 
+Lane, E. W. (1863–1893). *An Arabic-English lexicon* (8 partes). Williams and Norgate.
+
 Leslau, W. (1987). *Comparative dictionary of Geʿez (Classical Ethiopic)*. Otto Harrassowitz.
 
-Lane, E. W. (1863–1893). *An Arabic-English lexicon* (8 partes). Williams and Norgate.
+MacKenzie, D. N. (1971). *A concise Pahlavi dictionary*. Oxford University Press.
+
+al-Maqrīzī, A. (s. f.). *al-Mawāʿiẓ wa-l-iʿtibār* (m. 1442). (Texto digital de OpenITI)
 
 Militarev, A., y Kogan, L. (s. f.). *Semitic etymology* [base de datos]. The Tower of Babel, S. Starostin (Ed.). https://starlingdb.org
 
 Nehmé, L. (2017). New dated inscriptions (Nabataean and pre-Islamic Arabic) from a site near al-Jawf. *Arabian Epigraphic Notes*, *3*.
 
+Nöldeke, T. (1908). Arabs (Ancient). En J. Hastings (ed.), *Encyclopaedia of religion and ethics* (vol. 1). T. & T. Clark.
+
 Nöldeke, T. (1910). *Neue Beiträge zur semitischen Sprachwissenschaft*. Karl J. Trübner.
 
 Payne Smith, J. (1903). *A compendious Syriac dictionary*. Clarendon Press.
+
+Piron, S. (2004). *L'apparition du resicum en Méditerranée occidentale, XIIe-XIIIe siècles*. (Texto en línea, jehps.net)
+
+Pocklington, R. (2010). Toponimia ibérica, latina y árabe de la provincia de Albacete. *Al-Basit*, 55, 111–167.
+
+al-Qurṭubī, M. (s. f.). *al-Ŷāmiʿ li-aḥkām al-Qurʾān* (m. 1273). (Texto digital de quran.com)
+
+al-Qušayrī, ʿA. (s. f.). *al-Risāla al-qušayriyya* (m. 1072). (Texto digital de OpenITI)
 
 al-Rāgib al-Iṣfahānī. (s. f.). *Mufradāt alfāẓ al-Qurʾān* (m. ca. 1108). (Texto digital de OpenITI)
 
@@ -66,8 +104,20 @@ Suchard, B. D. (2025). Semitic *\*ʾilāh-* and Hebrew *ʾĕlōhīm*: From plura
 
 al-Ṭabarī, M. (s. f.). *Ŷāmiʿ al-bayān ʿan taʾwīl āy al-Qurʾān* (m. 923). (Texto digital)
 
+*Trésor de la langue française informatisé* [Trésor]. (s. f.). CNRTL. https://www.cnrtl.fr
+
 van Putten, M. (2020). Classical and Modern Standard Arabic. En C. Lucas y S. Manfredi (Eds.), *Arabic and contact-induced change*. Language Science Press.
 
 van Wolde, E. (2009). Why the verb *bārāʾ* does not mean «to create» in Genesis 1.1–2.4a. *Journal for the Study of the Old Testament*, *34*(1).
+
+Wikander, O. (2014). *Drought, death, and the sun in Ugarit and ancient Israel*. Eisenbrauns.
+
+al-Ŷurŷānī, ʿA. (s. f.). *Kitāb al-taʿrīfāt* (m. 1413). (Texto digital de The Arabic Lexicon)
+
+al-Zamajšarī, M. (s. f.). *al-Kaššāf* y *Asās al-balāga* (m. 1144). (Textos digitales de OpenITI y de The Arabic Lexicon)
+
+al-Zaŷŷāŷ, I. (s. f.). *Tafsīr asmāʾ Allāh al-ḥusnà* (m. 923). (Texto digital de OpenITI)
+
+al-Zaŷŷāŷī, ʿA. (s. f.). *Ištiqāq asmāʾ Allāh* (m. 949). (Texto digital de OpenITI)
 
 Zimmern, H. (1915). *Akkadische Fremdwörter als Beweis für babylonischen Kultureinfluss*. J. C. Hinrichs.
