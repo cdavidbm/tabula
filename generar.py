@@ -636,10 +636,21 @@ def forma_letra(l, en_trs):
 
 
 _CAP002 = os.path.expanduser("~/Biblioteca_Mc/[ISLAM] Futuhat al-Makkiyya (Ibn 'Arabi) - Sorpresa/markdown/cap_002.md")
-if os.path.exists(_CAP002):   # las frases de las entradas, tal cual en la traducción (no está en los dos equipos)
-    _c2 = re.sub(r'\[\^\d+\]|\[I \d+\] ?', '', open(_CAP002, encoding='utf-8').read())
-    for _l, (_f, _) in list(ALF.SUS_LETRAS.items()) + list(ALF.NUMERO_CAP2.items()):
-        assert _f in _c2, f'cap_002.md no dice: «{_f}»'
+if os.path.exists(_CAP002):   # las frases de las entradas, tal cual y en su página (la traducción no está en los dos equipos)
+    _c2 = re.sub(r'\[\^\d+\]', '', open(_CAP002, encoding='utf-8').read())
+    _marcas = [(m.start(), int(m[1])) for m in re.finditer(r'\[I (\d+)\] ?', _c2)]
+    _plano = re.sub(r'\[I \d+\] ?', '', _c2)
+    _cuenta = lambda i: i - sum(len(m[0]) for m in re.finditer(r'\[I \d+\] ?', _c2[:i]))
+    _cab = [m.start() for m in re.finditer(r'^La letra ', _plano, re.M)] + [len(_plano)]
+    assert len(_cab) == 30, f'cap_002.md: {len(_cab) - 1} entradas de letras'
+    for _l, (_f, _pg) in list(ALF.SUS_LETRAS.items()) + list(ALF.NUMERO_CAP2.items()):
+        _k = ALF.ARTICULACION.index(_l)
+        _i = _plano.find(_f, _cab[_k], _cab[_k + 1])
+        assert _i >= 0, f'la entrada de la {ALF.NOMBRE[_l]} no dice: «{_f}»'
+        _ps = [n for k, n in _marcas if _cuenta(k) <= _i + len(_f)]
+        _a = [n for k, n in _marcas if _cuenta(k) <= _i][-1]
+        _pag = f'I {_a}' if _ps[-1] == _a else f'I {_a}–{_ps[-1]}'
+        assert _pag == _pg, f'{_l}: «{_f}» está en {_pag}, no en {_pg}'
 
 
 def completar_alfabeto(lecturas, en99):
