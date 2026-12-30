@@ -331,7 +331,7 @@ Su naturaleza junta las cuatro cualidades. «Su naturaleza son las primeras madr
 
 Su movimiento es el mezclado: lleva el deseo a dos cosas o más, como Dios, lo creado y el lazo entre ellos (*Fut.* I 83). Su punto va encima, y le tocan los estados. Es binaria: en medio de una palabra la *qāf* y la *fāʾ* tienen el mismo cuerpo, y solo las separan los puntos. Y la *wāw* es «media *qāf*» (*Fut.* I 81).
 
-En el Aliento la produce *al-Muḥīṭ*, el que Abarca, y con ella existe el Trono (*Fut.* II 436). Es inmenso, porque es el mayor de los cuerpos; noble, porque da su fuerza a lo de abajo; glorioso, porque nada lo abarca a él. «Sabe que el Trono abarcó el mundo por su redondez» (*Fut.* II 436). En el capítulo 198, la letra de la sura 50 es un ángel inmenso (*Fut.* II 448).
+En el Aliento la produce *al-Muḥīṭ*, el que Abarca, y con ella existe el Trono (*Fut.* II 436). Es inmenso, porque es el mayor de los cuerpos; noble, porque da su fuerza a lo de abajo; glorioso, porque nada lo abarca a él. «Sabe que el Trono abarcó el mundo por su redondez» (*Fut.* II 436). En el capítulo 198, la letra de la sura 50 es un ángel inmenso (*Fut.* II 448). En el hombre le corresponde el cuerpo, y el capítulo 6 de las *Futūḥāt* lo llama «el Trono envolvente», *muḥīṭ*, con la palabra del Nombre (*Fut.* I 120).
 
 ### En los Nombres
 
@@ -359,7 +359,7 @@ Es de fuego: de ella sale todo lo cálido y seco, y es pura, porque sale de un s
 
 La *kāf* es «tú». En el Corán, Dios se dirige al hombre con ella: «Dirigió la palabra al singular con la *kāf* singular, para que no hubiera participación entre las cosas innovadas» (*Fut.* I 63). A la *kāf* le dice: «tú eres el lugar del descenso» (*Fut.* I 63). Como pronombre, es uno de los siete Sustitutos, porque ocupa el lugar de cualquier nombre (*Fut.* I 78).
 
-Es también la primera letra de *kun*, «¡Sé!». El Cálamo existe en la unión de la *kāf* con la *nūn* (*Fut.* I 61). En el Aliento la produce *al-Šakūr*, el Agradecido, y con ella existe el Escabel, donde se apoyan los dos pies (*Fut.* II 437). Allí la palabra divina se parte en mandato y noticia: «Y aparecieron el Verdadero y la creación, que no se distinguirían si no fuera por el Escabel» (*Fut.* II 437).
+Es también la primera letra de *kun*, «¡Sé!». El Cálamo existe en la unión de la *kāf* con la *nūn* (*Fut.* I 61). En el Aliento la produce *al-Šakūr*, el Agradecido, y con ella existe el Escabel, donde se apoyan los dos pies (*Fut.* II 437). Allí la palabra divina se parte en mandato y noticia: «Y aparecieron el Verdadero y la creación, que no se distinguirían si no fuera por el Escabel» (*Fut.* II 437). En el hombre, al Escabel le corresponde el alma (*Fut.* I 120).
 
 ### En los Nombres
 
@@ -385,7 +385,7 @@ Sale del comienzo del borde de la lengua y los molares de al lado. Es del mundo 
 
 Es fría y húmeda, de agua, y pura: su figura sale entera de la esfera del agua (*Fut.* I 56 y 68). Su punto va encima, y le tocan los caracteres, los estados y los carismas, que da la esfera de los conocimientos (*Fut.* I 83). Ahí se separa de su gemela: la *ṣād*, sin punto, es de los linderos. Como comparte el cuerpo con ella, es binaria y sociable: «la cosa ama a su semejante» (*Fut.* I 84). Su señal es la singularidad (*fardāniyya*).
 
-En el Aliento la produce *al-ʿAlīm*, el que Sabe, y con ella existe el segundo cielo, el de Moisés (*Fut.* II 444–445). De ese cielo viene la vida de los corazones de los sabios por la ciencia. En el capítulo 198 es además la única letra alargada, porque se alarga hasta el lugar donde se articula la *lām* (*Fut.* II 392).
+En el Aliento la produce *al-ʿAlīm*, el que Sabe, y con ella existe el segundo cielo, el de Moisés (*Fut.* II 444–445). De ese cielo viene la vida de los corazones de los sabios por la ciencia. En el capítulo 198 es además la única letra alargada, porque se alarga hasta el lugar donde se articula la *lām* (*Fut.* II 392). En el hombre, a Júpiter le corresponden la memoria y la parte de atrás del cerebro (*Fut.* I 120): al Nombre del que Sabe, la facultad que guarda lo sabido.
 
 ### En los Nombres
 
@@ -459,7 +459,7 @@ Sale del centro de la lengua, contra el paladar, como la *ŷīm* y la *šīn*. E
 
 Es de las letras sueltas de las suras: está en *Kāf Hāʾ Yāʾ ʿAyn Ṣād*, en la 19, y en *Yāʾ Sīn*, en la 36. Cierra además una sura, la 89, y a la letra que cierra le toca el final del camino (*Fut.* I 83). Tiene las cuatro cualidades y es de fuego y de agua, y el cuerpo de su figura sale de la esfera del fuego (*Fut.* I 56). De ella existen los animales, y su poder está en los minerales (*Fut.* I 69). Sus dos puntos van debajo, y le tocan las realidades, las estaciones y los encuentros. Comparte el cuerpo con la *bāʾ*, la *tāʾ* y la *ṯāʾ* en medio de la palabra (*Fut.* I 59).
 
-En el Aliento la produce *al-Rabb*, el Señor. Con ella existen el primer cielo, el de Saturno, la Casa poblada y el Azufaifo del Límite, y su profeta es Abraham (*Fut.* II 442–443). Es el Nombre que el mundo más necesita, «pues es nombre de todos los intereses» (*Fut.* II 442). Y del Azufaifo dice: «a este Azufaifo terminan las obras de los hijos de Adán» (*Fut.* II 443).
+En el Aliento la produce *al-Rabb*, el Señor. Con ella existen el primer cielo, el de Saturno, la Casa poblada y el Azufaifo del Límite, y su profeta es Abraham (*Fut.* II 442–443). Es el Nombre que el mundo más necesita, «pues es nombre de todos los intereses» (*Fut.* II 442). Y del Azufaifo dice: «a este Azufaifo terminan las obras de los hijos de Adán» (*Fut.* II 443). En el hombre, a Saturno le corresponden la facultad de la ciencia y el alma (*Fut.* I 120).
 
 ### En los Nombres
 
@@ -487,7 +487,7 @@ Con la alif forma la *lām-alif*, لا, y allí manda ella: «El movimiento de l
 
 Sale del borde de la lengua hasta su punta. Es del mundo del testimonio, lo que perciben los sentidos, y del intermedio (*Ŷabarūt*). Abre la sura 75 y cierra la 105, y la entrada le da el final del camino (*Fut.* I 83). Su movimiento es recto, el que lleva el deseo solo hacia el Verdadero, y es la única letra a la que se le da sin condición. No tiene punto, y le tocan los linderos (*Fut.* I 84). Es solitaria: «La solitaria es borradura, no aniquilación» (*Fut.* I 84).
 
-En el Aliento la produce *al-Qāhir*, el Dominador, y con ella existe el tercer cielo, el de Marte, con el profeta Aarón (*Fut.* II 445). En el capítulo 198 es también la letra desviada, que se mezcla con casi todas las demás (*Fut.* II 392).
+En el Aliento la produce *al-Qāhir*, el Dominador, y con ella existe el tercer cielo, el de Marte, con el profeta Aarón (*Fut.* II 445). En el capítulo 198 es también la letra desviada, que se mezcla con casi todas las demás (*Fut.* II 392). En el hombre, a Marte le corresponden la razón y la coronilla (*Fut.* I 120). La razón ata y retiene lo que recibe (*Fut.* I 94), como hace quien domina.
 
 ### En los Nombres
 
@@ -515,7 +515,7 @@ Es cálida y seca, de fuego, y pura: sale entera de la esfera del fuego (*Fut.* 
 
 Es una de las seis letras santificadas, las que no se unen a la siguiente. Está «libre de vincularse con otra: no se une en la escritura con otra letra, mientras que las letras se unen a ella» (*Fut.* I 84). Esas seis son las llaves del Misterio, de las realidades que eran cuando nada era con ellas (*Fut.* I 64).
 
-En el Aliento la produce *al-Muṣawwir*, el que da Forma, y con ella existe el quinto cielo, el de Venus, donde vive José (*Fut.* II 445). En él aparecen las formas de los espíritus, de los cuerpos y de las ciencias. En el capítulo 198 es además la letra repetida, la que vibra. Ibn ʿArabī la explica por formas que parecen repetirse y no se repiten: «se imaginó en él la repetición, mientras la realidad da que no hay repetición» (*Fut.* II 392).
+En el Aliento la produce *al-Muṣawwir*, el que da Forma, y con ella existe el quinto cielo, el de Venus, donde vive José (*Fut.* II 445). En él aparecen las formas de los espíritus, de los cuerpos y de las ciencias. En el capítulo 198 es además la letra repetida, la que vibra. Ibn ʿArabī la explica por formas que parecen repetirse y no se repiten: «se imaginó en él la repetición, mientras la realidad da que no hay repetición» (*Fut.* II 392). En el hombre, a Venus le corresponden la facultad estimativa, la de suponer, y el espíritu animal (*Fut.* I 120).
 
 ### En los Nombres
 
@@ -543,7 +543,7 @@ Cierra suras, más que ninguna otra letra, y le toca el final del camino (*Fut.*
 
 Con la *kāf* forma *kun*, «sé». El Cálamo, lo primero creado, existe en la unión de la *kāf* con la *nūn* (*Fut.* I 61). En el capítulo 198, la *nūn* queda sin vocal porque es una orden, y la *wāw* de *kawn* cae para que la *kāf* toque la *nūn* (*Fut.* II 403).
 
-En el Aliento la produce *al-Nūr*, la Luz. Con ella existe el cuarto cielo, el del Sol, que es el corazón del mundo; su día es el domingo y su morador, Idrīs (*Fut.* II 445). En el capítulo 2 la *nūn* se compara con la Luna; en el 198 sale del cielo del Sol.
+En el Aliento la produce *al-Nūr*, la Luz. Con ella existe el cuarto cielo, el del Sol, que es el corazón del mundo; su día es el domingo y su morador, Idrīs (*Fut.* II 445). En el capítulo 2 la *nūn* se compara con la Luna; en el 198 sale del cielo del Sol. En el hombre, al Sol le corresponden el pensamiento y el centro del cerebro (*Fut.* I 120).
 
 ### En los Nombres
 
@@ -569,7 +569,7 @@ Está en las siglas de cuatro suras: *Ṭāʾ Hāʾ*, en la 20; *Ṭāʾ Sīn M�
 
 Su movimiento cambia con la región. Para la gente de las luces, los de oriente, es recto: lleva el deseo solo hacia el Verdadero. Para la de los secretos, los de occidente, es horizontal: va hacia el lazo entre lo hecho y quien lo hace. Para Ibn ʿArabī son las dos cosas (*Fut.* I 70). No tiene punto, y le tocan los linderos (*Fut.* I 84). Su gemela, con un punto encima, es la *ẓāʾ*. Mide además a otras letras: la *kāf* es cuatro quintos de la *ṭāʾ* y la *dāl*, dos quintos (*Fut.* I 81).
 
-En el Aliento la produce *al-Muḥṣī*, el que Enumera, por la aleya «Y ha enumerado toda cosa en número» (Corán 72:28). Con ella existe el sexto cielo, con el miércoles, y su morador es Jesús (*Fut.* II 445).
+En el Aliento la produce *al-Muḥṣī*, el que Enumera, por la aleya «Y ha enumerado toda cosa en número» (Corán 72:28). Con ella existe el sexto cielo, con el miércoles, y su morador es Jesús (*Fut.* II 445). En el hombre, a Mercurio le corresponden la imaginación y la parte de delante del cerebro (*Fut.* I 120).
 
 ### En los Nombres
 
@@ -595,7 +595,7 @@ Sale de la punta de la lengua y la raíz de los incisivos, como la *ṭāʾ* y l
 
 Es fría y seca, de tierra, y pura: su figura sale de la esfera de la tierra (*Fut.* I 56). No tiene punto, y le tocan los linderos (*Fut.* I 84). Comparte el cuerpo con la *ḏāl*, y solo el punto las separa (*Fut.* I 59).
 
-En el Aliento la produce *al-Mubīn*, el que Aclara, y con ella existe el cielo de este mundo, el de la Luna, con el lunes (*Fut.* II 445). Su morador es Adán. La Luna es la esfera más rápida, y se parece a él en la rapidez de sus ocurrencias (*Fut.* II 446).
+En el Aliento la produce *al-Mubīn*, el que Aclara, y con ella existe el cielo de este mundo, el de la Luna, con el lunes (*Fut.* II 445). Su morador es Adán. La Luna es la esfera más rápida, y se parece a él en la rapidez de sus ocurrencias (*Fut.* II 446). En el hombre, a la Luna le corresponden los sentidos y los miembros que sienten (*Fut.* I 120): por ellos se le hace claro el mundo.
 
 ### En los Nombres
 
@@ -621,7 +621,7 @@ Sale de la punta de la lengua, como la *dāl* y la *ṭāʾ*. Su esfera es la pr
 
 En la gramática es la *tāʾ* del que habla. En *qumtu*, «me levanté», esa sola letra ocupa el lugar del nombre de quien se levantó (*Fut.* I 78). Por eso es uno de los siete Sustitutos de las letras.
 
-En el Aliento la produce *al-Qābiḍ*, el que Contrae, y con ella existe lo que aparece en el éter: astros con cola y combustiones (*Fut.* II 450). El éter, que el capítulo llama el elemento del fuego, separa el aire de un cielo muy frío. Por él llega a la tierra el calor de los astros.
+En el Aliento la produce *al-Qābiḍ*, el que Contrae, y con ella existe lo que aparece en el éter: astros con cola y combustiones (*Fut.* II 450). El éter, que el capítulo llama el elemento del fuego, separa el aire de un cielo muy frío. Por él llega a la tierra el calor de los astros. En el hombre, al éter le corresponden la bilis amarilla y la fuerza que digiere (*Fut.* I 121).
 
 ### En los Nombres
 
@@ -649,7 +649,7 @@ La entrada la llama «seca»: no tiene punto. Los puntos son el rostro por el qu
 
 Sale entre la punta de la lengua y los incisivos, como la *zāy* y la *sīn*, y su esfera es la primera, la de la cabeza (*Fut.* I 82). Es del Misterio, de lo que no ven los sentidos, y del mundo intermedio (*Ŷabarūt*). Abre sola la sura 38 y está en las aperturas de la 7 y la 19, y le toca el comienzo del camino. Las tres no son la misma: «la *ṣād* de *alif lām mīm ṣād*, la de *kāf hāʾ yāʾ ʿayn ṣād* y la de *ṣād* no son la misma» (*Fut.* I 82). Es cálida y húmeda, de aire, y su figura sale de la esfera del aire (*Fut.* I 56).
 
-En el Aliento la produce *al-Mumīt*, el que da la Muerte, y con ella existe la tierra (*Fut.* II 453–455). La tierra es el primer elemento creado, la arcilla de Adán y la estación del servicio. De ella dice: «y ella es la paciente, la receptiva, la firme, la asentada» (*Fut.* II 455). Paciente es *ṣabūr*, la palabra del Nombre *al-Ṣabūr*. Y la tierra es la madre a la que volveremos (Corán 20:55).
+En el Aliento la produce *al-Mumīt*, el que da la Muerte, y con ella existe la tierra (*Fut.* II 453–455). La tierra es el primer elemento creado, la arcilla de Adán y la estación del servicio. De ella dice: «y ella es la paciente, la receptiva, la firme, la asentada» (*Fut.* II 455). Paciente es *ṣabūr*, la palabra del Nombre *al-Ṣabūr*. Y la tierra es la madre a la que volveremos (Corán 20:55). En el hombre, a la tierra le corresponden la bilis negra y la fuerza que retiene (*Fut.* I 121).
 
 ### En los Nombres
 
@@ -675,7 +675,7 @@ Sale de la punta de la lengua, como la *ṣād* y la *sīn*, y su esfera es la p
 
 Es cálida y seca, de fuego; en otro pasaje su figura sale de la esfera del aire (*Fut.* I 56). Su punto va encima, y le tocan los caracteres, los estados y los carismas (*Fut.* I 83). Es una de las seis letras que no se unen a la siguiente, «las llaves del Misterio» (*Fut.* I 84). Comparte el cuerpo con la *rāʾ*, y solo el punto las separa.
 
-En el Aliento la produce *al-Ḥayy*, el Viviente, y con ella existe lo que aparece en el aire: vientos, granizo, nieve, lluvia, rayo y trueno (*Fut.* II 450–452). El aire es el aliento del mundo y su vida. La *zāy* le corresponde porque silba: «el silbido es aire con fuerza y estrechez» (*Fut.* II 452).
+En el Aliento la produce *al-Ḥayy*, el Viviente, y con ella existe lo que aparece en el aire: vientos, granizo, nieve, lluvia, rayo y trueno (*Fut.* II 450–452). El aire es el aliento del mundo y su vida. La *zāy* le corresponde porque silba: «el silbido es aire con fuerza y estrechez» (*Fut.* II 452). En el hombre, al aire le corresponden la sangre y la fuerza que atrae (*Fut.* I 121).
 
 ### En los Nombres
 
@@ -703,7 +703,7 @@ Las suras se llaman con *sīn*, y Ibn ʿArabī lee en ellas la muralla (*sūr*).
 
 Es cálida y seca, de fuego, y pura: su figura sale de la esfera del fuego (*Fut.* I 56). La *šīn* tiene el mismo cuerpo con tres puntos, y sale de la del agua. Como el fuego se vuelve aire, «la *sīn* en *ṣād*» (*Fut.* I 56). No tiene punto, y le tocan los linderos (*Fut.* I 84).
 
-En el Aliento la produce *al-Muḥyī*, el que da la Vida, y con ella existe lo que aparece en el agua (*Fut.* II 452–453). La aleya es la del agua, de la que Dios hizo toda cosa viviente (Corán 21:30). Del agua dice: «Y este elemento es el que da las formas en el mundo entero; y su vida está en sus movimientos» (*Fut.* II 453).
+En el Aliento la produce *al-Muḥyī*, el que da la Vida, y con ella existe lo que aparece en el agua (*Fut.* II 452–453). La aleya es la del agua, de la que Dios hizo toda cosa viviente (Corán 21:30). Del agua dice: «Y este elemento es el que da las formas en el mundo entero; y su vida está en sus movimientos» (*Fut.* II 453). En el hombre, al agua le corresponden la flema y la fuerza que expulsa (*Fut.* I 121).
 
 ### En los Nombres
 
@@ -731,7 +731,7 @@ Tiene dos naturalezas en una figura: «La naturaleza de su círculo es fría y h
 
 Es del mundo del testimonio, lo que perciben los sentidos, del dominio y del intermedio (*Ŷabarūt*). Cierra una sola sura, la 85, y le toca el final del camino (*Fut.* I 83).
 
-En el Aliento la produce *al-ʿAzīz*, el Poderoso, y con ella existen los minerales (*Fut.* II 460–461). Como solo contemplaron a ese Nombre, les dio poder y dureza: «no cambian las piedras con el paso de los tiempos y las épocas sino tras gran lejanía» (*Fut.* II 460). Su entrada del capítulo 2 también pone su poder en los minerales.
+En el Aliento la produce *al-ʿAzīz*, el Poderoso, y con ella existen los minerales (*Fut.* II 460–461). Como solo contemplaron a ese Nombre, les dio poder y dureza: «no cambian las piedras con el paso de los tiempos y las épocas sino tras gran lejanía» (*Fut.* II 460). Su entrada del capítulo 2 también pone su poder en los minerales. En el hombre, a los minerales les corresponde lo que no siente (*Fut.* I 121).
 
 ### En los Nombres
 
@@ -755,7 +755,7 @@ Su punto va encima, y le tocan los caracteres, los estados y los carismas (*Fut.
 
 En *ḏālika*, «ese», de «Ese es el Libro» (Corán 2:2), la *ḏāl* es el Libro y la *lām*, el atributo y la lejanía. La alif va entre ellas: «Separó entre ambas con el *alif*, que se hizo velo entre la *ḏāl* y la *lām*» (*Fut.* I 63).
 
-En el Aliento la produce *al-Muḏill*, el que Humilla, y con ella existen los animales (*Fut.* II 465). Dios los sometió al hombre (Corán 36:72). Les tocó ese Nombre porque tienen intención y pueden negarse: «porque están dispuestos a rehúsar por la voluntad que tienen» (*Fut.* II 465). Su entrada del capítulo 2 pone también su poder en las bestias.
+En el Aliento la produce *al-Muḏill*, el que Humilla, y con ella existen los animales (*Fut.* II 465). Dios los sometió al hombre (Corán 36:72). Les tocó ese Nombre porque tienen intención y pueden negarse: «porque están dispuestos a rehúsar por la voluntad que tienen» (*Fut.* II 465). Su entrada del capítulo 2 pone también su poder en las bestias. En el hombre, a los animales les corresponde lo que siente (*Fut.* I 121).
 
 ### En los Nombres
 
@@ -781,7 +781,7 @@ Sale entre la punta de la lengua y las puntas de los incisivos, como la *ẓāʾ
 
 En medio de la palabra comparte el cuerpo con la *bāʾ*, la *tāʾ*, la *yāʾ* y la *nūn* (*Fut.* I 59). Las distinguen solo los puntos, y por eso, dice Ibn ʿArabī, «según sus puntos son sus elementos simples» (*Fut.* I 82).
 
-En el Aliento la produce *al-Razzāq*, el que da el Sustento, y con ella existen las plantas (*Fut.* II 462). Lo primero que sustentó fueron los Nombres: «El primer sustento que apareció del Sustentador es aquello de que se nutrieron los nombres» (*Fut.* II 462). Su sustento es la aparición de sus efectos en el mundo.
+En el Aliento la produce *al-Razzāq*, el que da el Sustento, y con ella existen las plantas (*Fut.* II 462). Lo primero que sustentó fueron los Nombres: «El primer sustento que apareció del Sustentador es aquello de que se nutrieron los nombres» (*Fut.* II 462). Su sustento es la aparición de sus efectos en el mundo. En el hombre, a las plantas les corresponde lo que crece (*Fut.* I 121).
 
 ### En los Nombres
 
@@ -807,7 +807,7 @@ Casi todo en ella va de dos en dos, y lo decide su punto. En occidente va debajo
 
 Su figura tiene dos naturalezas: «La naturaleza de su cabeza es el calor y la humedad, y el resto de su cuerpo es frío y húmedo» (*Fut.* I 74). Su elemento mayor es el agua y el menor, el aire: del agua sale el cuerpo de la *fāʾ* sin su cabeza, y del aire, la cabeza (*Fut.* I 56). Cierra una sola sura, la 106, y le toca el final del camino (*Fut.* I 83). Su esfera es la primera, la de la cabeza. En medio de la palabra comparte el cuerpo con la *qāf*, y solo el punto las separa.
 
-En el Aliento la produce *al-Qawiyy*, el Fuerte, y con ella existen los ángeles (*Fut.* II 466). La razón que da: «Y solo se particularizó a los ángeles con la fuerza porque son luces; y no hay nada más fuerte que la luz» (*Fut.* II 466).
+En el Aliento la produce *al-Qawiyy*, el Fuerte, y con ella existen los ángeles (*Fut.* II 466). La razón que da: «Y solo se particularizó a los ángeles con la fuerza porque son luces; y no hay nada más fuerte que la luz» (*Fut.* II 466). En el hombre, a los ángeles les corresponden «los espíritus y las facultades» (*Fut.* I 120), y «facultades», *quwā*, es de la raíz de *al-Qawiyy*.
 
 ### En los Nombres
 

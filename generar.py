@@ -411,9 +411,14 @@ def mundos_de(G_):
                 {'celdas': cs(lambda x: x not in ALF.PUNTOS)}]}
 
 
+# lo que corresponde en el hombre a cada grado (Fut., cap. 6; cap. 9, §7)
+HOMBRE = json.load(open(os.path.join(AQUI, '..', 'datos', 'hombre.json'), encoding='utf-8'))['letras']
+grado_y_hombre = lambda x: x['grado'] + (f'; en el hombre, {HOMBRE[x["letra"]]["hombre"]}' if x['letra'] in HOMBRE else '')
+
+
 def it_aliento(x, G_, ntr_, falta=lambda t: '; no está en la lista'):
     ns = [ntr_[x['tr']]] if x['tr'] in ntr_ else []
-    return it_libro(f'<bdi lang="ar">{x["letra"]}</bdi> · {i_(x["tr"])}', ns, x['grado'] +
+    return it_libro(f'<bdi lang="ar">{x["letra"]}</bdi> · {i_(x["tr"])}', ns, grado_y_hombre(x) +
                     ('' if ns else falta(x['tr'])) + ('' if x['letra'] != 'ء' else
                                                       '; la hamza no tiene casilla propia')) | {'celdas': celdas_en(G_, lambda l: l == x['letra'])}
 
@@ -1605,7 +1610,7 @@ def completar99(T):
         assert i_(x['tr']) in it['titulo']
         if x['tr'] not in en99 and x['tr'] in FI:
             poner(it, [x['tr']])
-            it['nota'] = x['grado'] + '; fuera de esta tablilla'
+            it['nota'] = grado_y_hombre(x) + '; fuera de esta tablilla'
     # las rimas: los múltiplos de diecinueve y los primos de fuera
     for it in lec['Las rimas del número']['items']:
         f_ = {'Múltiplos de diecinueve': lambda v: v % 19 == 0, 'Los primos': primo}.get(it['titulo'])
