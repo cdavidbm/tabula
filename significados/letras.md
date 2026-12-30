@@ -201,7 +201,7 @@ Es del Misterio, de lo que no ven los sentidos, y es de las letras de la miseric
 
 Su papel mayor está en el pronombre. «aunque el nombre estuviera compuesto de mil letras, el pronombre ocuparía el lugar de esas letras, por la fuerza de las letras de los pronombres» (*Fut.* I 78). Por eso la *hāʾ* de los pronombres es uno de los siete Sustitutos (*abdāl*) entre las letras: ocupa el lugar de un nombre entero.
 
-En el Aliento la produce *al-Bāʿiṯ*, el que Envía, y con ella existe la Tabla Preservada, que es el Alma universal (*Fut.* II 427–429). La Tabla nace cuando el Cálamo pide un lugar donde escribir. En el aliento del hombre es la *hāʾ*, «pronombre y alusión. Y, en cuanto pronombre, vuelve a quien la hizo existir» (*Fut.* II 429). Es la primera de las veintiocho y la de menos efecto. La palabra *huwa*, «Él», la junta con la última, la *wāw*, y reúne así las fuerzas de todas (*Fut.* II 395). En otro lugar del mismo capítulo Ibn ʿArabī da la *hāʾ* a *al-Badīʿ*, porque es la primera letra del primer punto de articulación (*Fut.* II 469).
+En el Aliento la produce *al-Bāʿiṯ*, el que Envía, y con ella existe la Tabla Preservada, que es el Alma universal (*Fut.* II 427–429). La Tabla nace cuando el Cálamo pide un lugar donde escribir. En el aliento del hombre es la *hāʾ*, «pronombre y alusión. Y, en cuanto pronombre, vuelve a quien la hizo existir» (*Fut.* II 429). Es la primera de las veintiocho y la de menos efecto. La palabra *huwa*, «Él», la junta con la última, la *wāw*, y reúne así las fuerzas de todas (*Fut.* II 395). En otro lugar del mismo capítulo Ibn ʿArabī da la *hāʾ* a *al-Badīʿ*, porque es la primera letra del primer punto de articulación (*Fut.* II 469). En el hombre, a la Tabla le corresponde el alma racional, que está entre el espíritu y el cuerpo «como el Alma universal» entre el Intelecto y la materia (*Fut.* II 239).
 
 ### En los Nombres
 
@@ -229,7 +229,7 @@ Su movimiento es el horizontal, «que es el torcido» (*Fut.* I 66). Es el de la
 
 Su naturaleza es el calor y la humedad. Ibn ʿArabī la saca entera de la esfera del aire: de ella nacieron «las letras *ḏāl*, *ʿayn*, *zāy*, *ṣād* y *wāw*» (*Fut.* I 56). Su poder está en los animales. Comparte el cuerpo con la *gayn*, que solo añade un punto, y por eso es binaria y sociable (*Fut.* I 84).
 
-En el Aliento la produce *al-Bāṭin*, el Interior, y con ella existe la Naturaleza (*Fut.* II 430). La Naturaleza no se ve: se conoce por sus efectos, las cuatro cualidades en los cuerpos, y da la vida natural. «Y como tiene la existencia de las entidades de las formas, por eso le corresponde de las letras la *ʿayn* sin puntos» (*Fut.* II 430).
+En el Aliento la produce *al-Bāṭin*, el Interior, y con ella existe la Naturaleza (*Fut.* II 430). La Naturaleza no se ve: se conoce por sus efectos, las cuatro cualidades en los cuerpos, y da la vida natural. «Y como tiene la existencia de las entidades de las formas, por eso le corresponde de las letras la *ʿayn* sin puntos» (*Fut.* II 430). En el hombre es su propia naturaleza, hecha de los cuatro elementos (*Fut.* II 446).
 
 ### En los Nombres
 
@@ -255,7 +255,7 @@ Como abre suras, es del comienzo del camino, «porque el Corán es el camino rec
 
 Es fría y húmeda, de agua, y pura: sale entera de la esfera del agua (*Fut.* I 56 y 67). No tiene punto, como la *ʿayn*, y es de los linderos. Sus dos hermanas de figura muestran qué da el punto. La *jāʾ*, con punto encima, recibe estados y carismas; la *ŷīm*, con punto debajo, realidades y estaciones; la *ḥāʾ*, sin punto, queda en los linderos (*Fut.* I 84). Las tres tienen el mismo cuerpo, y por eso es ternaria y familiar: «la cosa ama a su semejante» (*Fut.* I 84).
 
-En el Aliento la produce *al-Ājir*, el Último, y con ella existe el Polvo (*habāʾ*), la sustancia donde aparecen las formas de los cuerpos (*Fut.* II 431–432). «Sabe que esta sustancia, como la Naturaleza, no tiene entidad en la existencia: solo la manifiesta la forma» (*Fut.* II 431). Ibn ʿArabī la compara con el Grifo, un ave que se nombra y no existe.
+En el Aliento la produce *al-Ājir*, el Último, y con ella existe el Polvo (*habāʾ*), la sustancia donde aparecen las formas de los cuerpos (*Fut.* II 431–432). «Sabe que esta sustancia, como la Naturaleza, no tiene entidad en la existencia: solo la manifiesta la forma» (*Fut.* II 431). Ibn ʿArabī la compara con el Grifo, un ave que se nombra y no existe. En el hombre se le parece la imaginación, la única de sus facultades que recibe como ella todas las formas (*Fut.* II 691).
 
 ### En los Nombres
 
@@ -279,7 +279,7 @@ Sale de la parte de la garganta más cercana a la boca. Es la última de las gut
 
 Es fría y húmeda, de agua, y sale entera de la esfera del agua (*Fut.* I 56 y 67). De ella existe todo lo frío y húmedo. Su punto va encima, y las letras con punto encima salen de la esfera de los conocimientos, que da los caracteres, los estados y los carismas (*Fut.* I 83). Tiene un solo punto, y a la letra de un solo aspecto le corresponde la Esencia (*Fut.* I 84). Comparte el cuerpo con la *ʿayn*: es binaria y sociable, porque su ciclo «se siente a gusto con su hermano» (*Fut.* I 84).
 
-En el Aliento la produce *al-Ẓāhir*, el Exterior, y con ella existe el Cuerpo universal (*Fut.* II 433–435). Dios hizo aparecer su forma en el Polvo, y con él ocupó el vacío. Es redondo, gira en su sitio y lo mueve el calor. «Y esta es la primera de las formas naturales: la Naturaleza manifestó en ella su juicio» (*Fut.* II 433).
+En el Aliento la produce *al-Ẓāhir*, el Exterior, y con ella existe el Cuerpo universal (*Fut.* II 433–435). Dios hizo aparecer su forma en el Polvo, y con él ocupó el vacío. Es redondo, gira en su sitio y lo mueve el calor. «Y esta es la primera de las formas naturales: la Naturaleza manifestó en ella su juicio» (*Fut.* II 433). En el hombre es el cuerpo, con su largo, su ancho y su hondo (*Fut.* II 446).
 
 ### En los Nombres
 
@@ -307,7 +307,7 @@ Su cuerpo tiene dos naturalezas. «La naturaleza de su cabeza es fría y seca, y
 
 Su movimiento es el torcido, el que lleva el deseo hacia el lazo entre lo hecho y Quien lo hace (*Fut.* I 83). Es lo que dibuja su poema, con una mitad en cada lado. Su punto va encima, como el de la *gayn*: le tocan los estados, los caracteres y los carismas. Comparte el cuerpo con la *ŷīm* y la *ḥāʾ*, y solo el punto las distingue. Por eso es ternaria y sociable (*Fut.* I 84).
 
-En el Aliento la produce *al-Ḥakīm*, el Sabio, y con ella existe la figura (*šakl*) (*Fut.* II 435). Lo que toma forma queda atado a ella, y cada cosa obra según su manera (Corán 17:84). Va tras el Cuerpo universal y antes del Trono: el cuerpo recibe su forma, la redonda. Lo explica así: «Esto es lo que dio el nombre el Sabio, que ordena los asuntos en sus grados y hace descender las cosas en sus medidas» (*Fut.* II 435).
+En el Aliento la produce *al-Ḥakīm*, el Sabio, y con ella existe la figura (*šakl*) (*Fut.* II 435). Lo que toma forma queda atado a ella, y cada cosa obra según su manera (Corán 17:84). Va tras el Cuerpo universal y antes del Trono: el cuerpo recibe su forma, la redonda. Lo explica así: «Esto es lo que dio el nombre el Sabio, que ordena los asuntos en sus grados y hace descender las cosas en sus medidas» (*Fut.* II 435). En el hombre es su figura, con sus seis direcciones (*Fut.* II 446).
 
 ### En los Nombres
 
@@ -411,7 +411,7 @@ Su cuerpo y su cabeza tienen naturalezas distintas. El cuerpo es frío y seco, d
 
 Su punto va debajo, y eso explica lo que le toca. Las letras con punto debajo salen de la esfera de las obras, y a la *ŷīm* le corresponden «las realidades, las estaciones y los encuentros» (*Fut.* I 69). Por eso está en el mundo de la realización (*taḥaqquq*), con las otras letras de un punto debajo (*Fut.* I 58). Comparte el cuerpo con la *ḥāʾ* y la *jāʾ*, y el punto las separa. Sin punto, la *ḥāʾ* queda en los linderos; con el punto arriba, la *jāʾ* recibe estados; con el punto abajo, la *ŷīm* recibe realidades (*Fut.* I 84).
 
-En el Aliento la produce *al-Ganī*, el Rico, y con ella existe la esfera de los signos del zodiaco (*Fut.* II 437–439). «este nombre hizo esta esfera lisa (*aṭlas*), sin astro en ella, de partes semejantes, de figura redonda» (*Fut.* II 437). Sus vueltas dan los días, la semana, los meses y los años. Se parte en doce y es el techo del Jardín.
+En el Aliento la produce *al-Ganī*, el Rico, y con ella existe la esfera de los signos del zodiaco (*Fut.* II 437–439). «este nombre hizo esta esfera lisa (*aṭlas*), sin astro en ella, de partes semejantes, de figura redonda» (*Fut.* II 437). Sus vueltas dan los días, la semana, los meses y los años. Se parte en doce y es el techo del Jardín. En el hombre puso Dios doce receptores, que reciben el efecto de los doce signos (*Fut.* III 297).
 
 ### En los Nombres
 
@@ -433,7 +433,7 @@ Su esfera es la segunda, la del cuello. Es de las seis comunes, y le toca el med
 
 Tiene tres puntos encima. Los puntos son el rostro por el que se conoce la letra, y los de encima vienen de la esfera de los conocimientos, que da los caracteres, los estados y los carismas: los tres de su entrada (*Fut.* I 83). Cada punto es un aspecto, y cada aspecto una Presencia. Con tres puntos le tocan las tres: la esencia, los atributos y los actos (*Fut.* I 84). Solo la *ṯāʾ* y la *šīn* las tienen todas (Marconi, 2022, n. 392). Comparte el cuerpo con la *sīn*, y los puntos las distinguen.
 
-En el Aliento la produce *al-Muqaddir*, el que Determina, y con ella existe la esfera de las mansiones, la de las estrellas fijas (*Fut.* II 440). En su cara de dentro están las formas de los astros. Es la tierra del Jardín y el techo de la Gehena. Las mansiones son veintiocho, como las letras, y miden la esfera de los signos.
+En el Aliento la produce *al-Muqaddir*, el que Determina, y con ella existe la esfera de las mansiones, la de las estrellas fijas (*Fut.* II 440). En su cara de dentro están las formas de los astros. Es la tierra del Jardín y el techo de la Gehena. Las mansiones son veintiocho, como las letras, y miden la esfera de los signos. En el hombre les responden los veintiocho cortes del aliento, donde suenan las letras (*Fut.* II 391).
 
 ### En los Nombres
 
@@ -833,7 +833,7 @@ Abre la sura 9, la única sin basmala, y cierra la 13. Le tocan el comienzo y el
 
 Tiene un punto debajo. Las letras con punto debajo salen de la esfera de las obras, que da las realidades, las estaciones y los encuentros (*Fut.* I 83). Un punto es un solo aspecto, y le toca una sola Presencia, la esencia (*Fut.* I 84). El capítulo 5 lo cuenta de otro modo: allí la alif da la esencia y la *bāʾ*, el atributo (*Fut.* I 102). Es cálida y seca, de fuego, y pura. En medio de la palabra comparte el cuerpo con la *tāʾ*, la *ṯāʾ*, la *yāʾ* y la *nūn* (*Fut.* I 59).
 
-En el Aliento la produce *al-Laṭīf*, el Sutil, y con ella existen los genios (*Fut.* II 466). El Sutil les dio lo que su nombre dice: «El nombre el Sutil hizo heredar a los genios el ocultarse a los ojos de la gente» (*Fut.* II 467).
+En el Aliento la produce *al-Laṭīf*, el Sutil, y con ella existen los genios (*Fut.* II 466). El Sutil les dio lo que su nombre dice: «El nombre el Sutil hizo heredar a los genios el ocultarse a los ojos de la gente» (*Fut.* II 467). En el hombre, los genios pueden ser lo que tiene de oculto, su interior (*Fut.* III 353).
 
 ### En los Nombres
 
@@ -861,7 +861,7 @@ Sale de los labios, como la *bāʾ*, y su esfera es la primera, la de la cabeza.
 
 Su entrada la llama santificada, aunque se une a la siguiente, y las santificadas son las seis que no se unen (*Fut.* I 84). El árabe también lo dice, y el capítulo no lo aclara. Es además la única entrada, salvo la alif y la hamza, que no da su movimiento.
 
-En el Aliento la produce *al-Ŷāmiʿ*, el que Reúne, y con ella existe el hombre (*Fut.* II 468). «El nombre que reúne es Allah», y por eso Dios juntó Sus dos manos para hacer a Adán (*Fut.* II 468). El hombre recibió la forma divina y la del mundo, y le toca la *mīm* por su forma: es la última letra antes de la *wāw* de los grados (*Fut.* II 468).
+En el Aliento la produce *al-Ŷāmiʿ*, el que Reúne, y con ella existe el hombre (*Fut.* II 468). «El nombre que reúne es Allah», y por eso Dios juntó Sus dos manos para hacer a Adán (*Fut.* II 468). El hombre recibió la forma divina y la del mundo, y le toca la *mīm* por su forma: es la última letra antes de la *wāw* de los grados (*Fut.* II 468). Dios le dio todas las realidades del mundo (*Fut.* II 468).
 
 ### En los Nombres
 
@@ -891,7 +891,7 @@ Es una de las seis letras que no se unen a la siguiente, que son las llaves del 
 
 En el capítulo 198 es la más perfecta. Por ser la última de las letras del aliento, lleva la fuerza de todas las anteriores: «Y la última de las letras es la *wāw*: en la *wāw* está la fuerza de todas las letras» (*Fut.* II 395). Y añade: «Fue, pues, el hombre el más perfecto de los existentes, y la *wāw* la más perfecta de las letras» (*Fut.* II 396). *Huwa*, «Él», acaba en ella y reúne así la fuerza de todas.
 
-En el Aliento la produce *Rafīʿ al-daraŷāt*, el Alto en los grados (Corán 40:15). Es el único de la serie que no hace existir nada: determina los grados, que son relaciones y no cosas (*Fut.* II 468–469). Le toca la *wāw* por su número: «porque la *wāw* tiene el seis de los grados del número, que es el primer número perfecto» (*Fut.* II 469).
+En el Aliento la produce *Rafīʿ al-daraŷāt*, el Alto en los grados (Corán 40:15). Es el único de la serie que no hace existir nada: determina los grados, que son relaciones y no cosas (*Fut.* II 468–469). Le toca la *wāw* por su número: «porque la *wāw* tiene el seis de los grados del número, que es el primer número perfecto» (*Fut.* II 469). El hombre, el último ser, los tiene todos (*Fut.* II 396).
 
 ### En los Nombres
 

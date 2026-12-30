@@ -24,7 +24,7 @@ clases van de las seis comunes, que no abren ni cierran ninguna sura, a las cato
 
 En el capítulo 198 de las *Futūḥāt*, cada letra sale del Aliento del Misericordioso con un Nombre que se orienta a
 producirla y un grado del cosmos: del Cálamo y la Tabla al hombre, de la garganta a los labios. Cada una, con sus
-casillas y su Nombre, y dieciocho, con lo que les corresponde en el hombre (*Fut.* I 120–121).
+casillas, su Nombre y lo que le corresponde en el hombre (capítulo 9, §7).
 
 ## Las mansiones de la Luna
 
