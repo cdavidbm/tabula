@@ -298,7 +298,7 @@ En el centro está la س, letra del Misterio y de la sutileza, por la que se ven
 
 ### Las letras
 
-*Al-Jāfiḍ*, el que Rebaja, pone abajo lo que va después, y baja Él mismo hasta allí para obrar por medio de las causas. En árabe, la vocal i se nombra con una palabra de su raíz, y Ibn ʿArabī la pone entre las letras «de la depresión (*ḫafḍ*)» (*Fut.* I 62): es la vocal del hombre, que vive en el mundo del cuerpo. En este Nombre la i cae en la ف, y la tablilla no la escribe. Para Ibn ʿArabī las letras son la materia y las vocales el espíritu: el descenso va en el espíritu del Nombre.
+*Al-Jāfiḍ*, el que Rebaja, pone abajo lo que va después, y baja Él mismo hasta allí para obrar por medio de las causas. En árabe, la vocal i se nombra con una palabra de su raíz, e Ibn ʿArabī la pone entre las letras «de la depresión (*ḫafḍ*)» (*Fut.* I 62): es la vocal del hombre, que vive en el mundo del cuerpo. En este Nombre la i cae en la ف, y la tablilla no la escribe. Para Ibn ʿArabī las letras son la materia y las vocales el espíritu: el descenso va en el espíritu del Nombre.
 
 La خ abre el Nombre. Es del mundo invisible y una de las diez letras de la misericordia, que Ibn ʿArabī une a la ternura, al sosiego, «el descenso y la humildad» (*Fut.* I 80). Bajar es aquí también cubrir, como la gallina que baja el ala sobre sus polluelos, la imagen de Meyer et al. La خ, además, eleva sobre sí a la letra que se le une: el Nombre que rebaja abre con una letra que eleva. Y la alif del molde lleva entre sus Nombres al que Eleva: el contrario está dentro, en el mismo lugar que en *al-Rāfiʿ*.
 
@@ -471,7 +471,7 @@ Ibn ʿArabī llama solitaria a la و, y dice: «La solitaria es borradura, no an
 
 En el Aliento, la ك existe por este mismo Nombre, y es la letra del Escabel. Allí, dice el capítulo 198, aparecieron Dios y la creación, «que no se distinguirían si no fuera por el Escabel» (*Fut.* II 437). Para agradecer hacen falta dos, el que da y el que recibe. El capítulo 2 lo dice así: «El agradecimiento es de la estación de la dispersión» (*Fut.* I 64), y cita la aleya que manda agradecer a Dios y a los padres (31:14).
 
-La و del molde alarga la vocal, y Ibn ʿArabī la llama letra de causa, entre el que pide y el que da: la gratitud pide aumento y lo recibe. Cierra la ر, cuyo poema la hace decir unas veces que es la única y no ve a otro, y otras que no será ignorada. Son las dos caras del agradecimiento en el capítulo 558: hay dos, y en el fondo Dios es quien agradece y a quien se agradece.
+La و del molde alarga la vocal, e Ibn ʿArabī la llama letra de causa, entre el que pide y el que da: la gratitud pide aumento y lo recibe. Cierra la ر, cuyo poema la hace decir unas veces que es la única y no ve a otro, y otras que no será ignorada. Son las dos caras del agradecimiento en el capítulo 558: hay dos, y en el fondo Dios es quien agradece y a quien se agradece.
 
 - **Júpiter:** Es el segundo Nombre de Júpiter: la gratitud como receptividad, por la que giran las esferas.
 
@@ -550,7 +550,7 @@ La ي del molde vale diez y, en el cómputo menor, uno: el diez vuelve a la unid
 
 Abre la ج. Su poema la llama el siervo de pura servidumbre, y el árabe usa un diminutivo, el pequeño siervo. Dice también que eleva a quien desea unirse a ella. La primera letra del Majestuoso es la del siervo pequeño que eleva.
 
-Sigue la ل, que va doblada. En el demostrativo *ḏālika*, «ese», Ibn ʿArabī dice que la ل anuncia el alejamiento: la letra de lo que está lejos y no se alcanza. La llama además solitaria. Aquí solo se acompaña de sí misma, como en el capítulo 558 el grande y el ínfimo se llaman uno al otro con el mismo nombre. Entre las dos, el molde pone la ي, que en el Aliento lleva el Nombre del Señor. En su cielo, un astro se mueve a la vez hacia oriente y hacia occidente, y Ibn ʿArabī comenta: «Mira, pues, si la reunión de los contrarios tiene existencia» (*Fut.* II 443).
+Sigue la ل, que va doblada. En el demostrativo *ḏālika*, «ese», Ibn ʿArabī dice que la ل anuncia el alejamiento: la letra de lo que está lejos y no se alcanza. La llama además solitaria. Aquí solo se acompaña de sí misma, como en el capítulo 558 el grande y el ínfimo se llaman uno al otro con el mismo nombre. Entre las dos, el molde pone la ي, que en el Aliento lleva el Nombre del Señor. En su cielo, un astro se mueve a la vez hacia oriente y hacia occidente, e Ibn ʿArabī comenta: «Mira, pues, si la reunión de los contrarios tiene existencia» (*Fut.* II 443).
 
 - **Sol:** Es la Majestad que el Sol significa, la luz que no puede mirarse de frente; es la primera mitad de *Ḏū l-Ŷalāl wa-l-Ikrām*, el Nombre del sol al mediodía.
 
@@ -632,7 +632,7 @@ La ي es también la única con puntos, y debajo. Las letras con puntos debajo, 
 
 *Al-Wadūd*, el Amoroso, ama con un amor que se queda. El *Kašf* explica la raíz por la estaca de la tienda, que en árabe se llama igual: el afecto es el amor que arraigó y ya no se mueve. El Nombre se escribe con cuatro trazos sueltos. Es el único de los 265 hecho solo de letras que no se unen a la siguiente, las que Ibn ʿArabī llama santificadas. No se apoyan en otra letra, y otras se apoyan en ellas: el amor que va primero, sin esperar respuesta.
 
-La raíz dobla la د, y Ibn ʿArabī la llama sociable. Lo explica así: «la cosa ama a su semejante» (*Fut.* I 84), y cita la aleya que dice que Dios puso entre los esposos amor y misericordia (30:21). La palabra de la aleya para el amor, *mawadda*, es de la raíz misma de este Nombre. En el capítulo 198, Ibn ʿArabī lee en ella la firmeza: Dios se llamó *al-Wadūd* «por la firmeza de Su amor» (*Fut.* II 428).
+La raíz dobla la د, e Ibn ʿArabī la llama sociable. Lo explica así: «la cosa ama a su semejante» (*Fut.* I 84), y cita la aleya que dice que Dios puso entre los esposos amor y misericordia (30:21). La palabra de la aleya para el amor, *mawadda*, es de la raíz misma de este Nombre. En el capítulo 198, Ibn ʿArabī lee en ella la firmeza: Dios se llamó *al-Wadūd* «por la firmeza de Su amor» (*Fut.* II 428).
 
 La و lleva en el Aliento la mansión de la Luna llamada la cuerda, y «la cuerda es la unión» (*Fut.* II 469). El Nombre alterna la letra que ata y la que acompaña. Y una letra repetida, advierte Ibn ʿArabī, no es dos veces la misma: se renueva, como la existencia que Dios da sin cesar porque no deja de amar.
 

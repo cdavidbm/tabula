@@ -413,7 +413,7 @@ def mundos_de(G_):
 
 # lo que corresponde en el hombre a cada grado (Fut., cap. 6; cap. 9, §7)
 HOMBRE = json.load(open(os.path.join(AQUI, '..', 'datos', 'hombre.json'), encoding='utf-8'))['letras']
-grado_y_hombre = lambda x: x['grado'] + (f'; en el hombre, {HOMBRE[x["letra"]]["hombre"]}' if x['letra'] in HOMBRE else '')
+grado_y_hombre = lambda x: x['grado'] + (', con ' if x['letra'] == 'م' else '; en el hombre, ') + HOMBRE[x['letra']]['hombre']
 
 
 def it_aliento(x, G_, ntr_, falta=lambda t: '; no está en la lista'):
