@@ -171,7 +171,7 @@ Es la alif hecha sonido. La alif se escribe pero no admite vocal, y para decir l
 
 Sale del fondo de la garganta, el lugar más hondo de la voz. Es del mundo del testimonio, lo que perciben los sentidos, y del reino invisible (*Malakūt*). Su esfera es la cuarta, de nueve mil años, la que hizo el pecho (*Fut.* I 66 y 82). Su naturaleza es el calor y la sequedad, y su elemento, el fuego. En otro pasaje es fría y húmeda (*Fut.* I 52): allí habla de las letras antes de sonar, y la entrada, de las ya dichas (Marconi, 2022, n. 105). Su poder aparece en los genios, las plantas y los minerales.
 
-En el Aliento del Misericordioso la hamza es la primera letra. La produce *al-Badīʿ*, el que crea sin modelo, y con ella sale el Primer Intelecto, que es el Cálamo (*Fut.* II 421–422). Es «la primera originada de las letras de la respiración del hombre» (*Fut.* II 422). El capítulo 2 lo dice con la misma raíz: la hamza ocupa el lugar del primer ser originado (*al-mubdaʿ al-awwal*) (*Fut.* I 61).
+En el Aliento del Misericordioso la hamza es la primera letra. La produce *al-Badīʿ*, el que crea sin modelo, y con ella sale el Primer Intelecto, que es el Cálamo (*Fut.* II 421–422). Es «la primera originada de las letras de la respiración del hombre» (*Fut.* II 422). El capítulo 2 lo dice con la misma raíz: la hamza ocupa el lugar del primer ser originado (*al-mubdaʿ al-awwal*) (*Fut.* I 61). En el hombre, al Intelecto le corresponden «la sutileza y el espíritu santo» (*Fut.* I 120).
 
 ### En los Nombres
 
