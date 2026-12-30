@@ -215,6 +215,11 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
 .hoja-baja .cerrar, .pantalla .cerrar { border: 0; background: none; font-size: 1.7rem; color: var(--tinta-2); cursor: pointer; line-height: 1; padding: 6px 10px; }
 .hoja-baja .cerrar { position: absolute; top: 6px; right: 6px; }
 .hoja-baja .atras { position: absolute; top: 6px; left: 6px; border: 0; background: none; font-size: 1.7rem; color: var(--tinta-2); cursor: pointer; line-height: 1; padding: 6px 10px; }
+/* la voz de la ficha: se queda a la vista al bajar, para poder pararla */
+.hoja-baja .voz { position: sticky; top: -16px; z-index: 1; float: right; width: 2.4rem; height: 2.4rem; margin: -16px 26px 0 8px; padding: 0; border: 0; border-radius: 50%;
+  background: var(--hoja); color: var(--tinta-2); cursor: pointer; }
+.hoja-baja .voz[aria-pressed=true] { color: var(--rojo); }
+.hoja-baja .voz svg { width: 1.35rem; height: 1.35rem; fill: currentColor; vertical-align: middle; }
 .hoja-baja .atras:not([hidden]) ~ .cuerpo > h3:first-child { padding-left: 1.9rem; }
 .hoja-baja h3 { margin: 0 0 .5rem; font-weight: normal; font-variant: small-caps; letter-spacing: .1em; color: var(--rojo); font-size: 1rem; }
 .hoja-baja .ar { font-family: var(--arabe); font-size: 2.2rem; text-align: center; margin: .2rem 0; }

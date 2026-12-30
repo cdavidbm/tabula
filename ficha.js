@@ -11,11 +11,11 @@
 function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}</i>`, cercanos = x.cercanos || [],
                          coran = '', tablilla = '', lectura = (r, t) => t} = {}) {
   let primero = true;
-  const sec = (titulo, cuerpo) => {
+  const sec = (titulo, cuerpo, lista) => {   // lista: solo datos y enlaces, que la voz (voz.js) no lee
     if (!cuerpo) return '';
     const abre = primero ? ' open' : '';
     primero = false;
-    return `<details class="ficha-sec"${abre}><summary><${h}>${titulo}</${h}></summary>${cuerpo}</details>`;
+    return `<details class="ficha-sec"${abre}${lista ? ' data-mudo' : ''}><summary><${h}>${titulo}</${h}></summary>${cuerpo}</details>`;
   };
   const vinculo = (k, titulo, rol) => `<p class="rel">${enlace(k, titulo, true)}` +
     `${rol ? ` <span class="papel">(${rol})</span>` : ''}${x.rel?.[k] ? `. ${x.rel[k]}` : ''}</p>`;
@@ -46,16 +46,16 @@ function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}<
     sec('Las letras', x.letras_txt && `<p class="elems" lang="ar" dir="rtl">` +
       x.elementos.map(([l, e]) => `<span class="elem"><b>${l}</b><small lang="es" dir="ltr">${e}</small></span>`).join('') + '</p>' +
       `<p class="datos">${x.letras_datos}</p><div class="significado">${x.letras_txt}</div>`) +
-    sec('En el Corán', coran) +
+    sec('En el Corán', coran, true) +
     sec('Nombres cercanos', juntos.map(([et, g, ts, k]) => `<p class="rel"><b>${k ? enlace(k, et) : et}</b>${g ? ` (${g})` : ''}` +
-      `${ts.length ? `: ${nombres(ts)}` : ''}</p>`).join('')) +
-    sec('En la tablilla', tablilla) +
+      `${ts.length ? `: ${nombres(ts)}` : ''}</p>`).join(''), true) +
+    sec('En la tablilla', tablilla, true) +
     sec('En el cielo y en los arcanos', (x.planeta ? vinculo(x.planeta[0], `${x.planeta[1]} ${x.planeta[0]}`) : '') +
       (x.cartas || []).map(([num, carta, rol]) => vinculo(num, `${num} · ${carta}`, rol)).join('') +
       (x.cielo_prop || []).map(([k, sim, t]) => `<p class="rel"><b>${sim ? sim + ' ' : ''}${k}</b> <span class="papel">(propuesta)</span>. ${t}</p>`).join('')) +
-    sec('En los <i>Awrād</i> de Ibn ʿArabī', x.awrad?.length && '<p class="rel">' + x.awrad.map(([k, t]) => enlace(k, t)).join(' · ') + '</p>') +
+    sec('En los <i>Awrād</i> de Ibn ʿArabī', x.awrad?.length && '<p class="rel">' + x.awrad.map(([k, t]) => enlace(k, t)).join(' · ') + '</p>', true) +
     sec('En el <i>Ŷawšan al-kabīr</i>', (x.jawshan?.length ? '<p class="rel">' + x.jawshan.map(([k, t]) => enlace(k, t)).join(' · ') + '</p>' : '') +
-      (x.jawshan_raiz?.length ? `<p class="rel">De su raíz: ${x.jawshan_raiz.join(' · ')}</p>` : '')) +
-    sec('En el <i>Kitāb al-ʿAbādila</i>', x.abadila?.length && `<p class="rel">${x.abadila.join(' · ')}; según Beneito Arias (1996)</p>`) +
-    sec('En las lecturas de la tablilla', Object.entries(porLectura).map(([l, es]) => `<p class="rel"><b>${l}</b>: ${es.join(' · ')}</p>`).join(''));
+      (x.jawshan_raiz?.length ? `<p class="rel">De su raíz: ${x.jawshan_raiz.join(' · ')}</p>` : ''), true) +
+    sec('En el <i>Kitāb al-ʿAbādila</i>', x.abadila?.length && `<p class="rel">${x.abadila.join(' · ')}; según Beneito Arias (1996)</p>`, true) +
+    sec('En las lecturas de la tablilla', Object.entries(porLectura).map(([l, es]) => `<p class="rel"><b>${l}</b>: ${es.join(' · ')}</p>`).join(''), true);
 }

@@ -237,9 +237,11 @@ caja.querySelector('.cerrar').addEventListener('click', () => fijar(estado.fijo)
 // ← vuelve a la ficha anterior (las que se fueron dejando fijas desde que se abrió; al cerrarla, se olvidan)
 const historial = [], atras = caja.querySelector('.atras');
 atras.addEventListener('click', () => fijar(historial.pop(), true));
+const lector = Voz?.ficha(caja, ficha);   // el icono que lee la ficha en voz alta (voz.js)
+let pintada = null;   // lo que estaba fijo al pintar la ficha
 // la ficha cambia de alto tirando de su borde superior; un toque en el asa la amplía o la devuelve a su alto
 let tiron = null, arrastrada = false;
-asa.addEventListener('pointerdown', e => { tiron = e.target.closest('.cerrar, .atras') ? null : e.clientY; arrastrada = false; });
+asa.addEventListener('pointerdown', e => { tiron = e.target.closest('.cerrar, .atras, .voz') ? null : e.clientY; arrastrada = false; });
 asa.addEventListener('pointermove', e => {
   if (tiron === null || (!arrastrada && Math.abs(e.clientY - tiron) < 6)) return;
   if (!arrastrada) { arrastrada = true; asa.setPointerCapture(e.pointerId); caja.classList.add('tirando'); }
@@ -444,7 +446,8 @@ function pintar() {
     b.classList.toggle('activo', ns.includes(+b.dataset.n));
     b.classList.toggle('fijo', b.dataset.fuera ? estado.fijo?.fuera === +b.dataset.fuera : fijos.includes(+b.dataset.n));
   }
-  rellenar(v);
+  // mientras se lee la ficha fija, pasar el ratón por otra no la cambia
+  if (!lector?.leyendo || estado.fijo !== pintada) { rellenar(v); pintada = estado.fijo; }
   globo();
   // en el móvil la ficha es un panel que sube desde abajo mientras hay algo fijado
   caja.classList.toggle('abierta', !!estado.fijo);

@@ -83,6 +83,31 @@ f.addEventListener('load', async () => {
     madre?.click(); await espera(50);
     const madN = D.querySelector('#ficha h2')?.textContent || '';
     out.push(`relaciones=${/al-Ḥayy.*al-Qayyūm/.test(corN) && /El Viviente/.test(madN) ? 'bien' : `MAL[${corN}|${madN}]`}`);
+    // la voz de la ficha (voz.js, 2026-12-30, a petición del usuario), con una síntesis simulada: el icono lee los textos de
+    // al-Ḥayy hasta el final y despliega sus apartados; no dice árabe, ni referencias entre paréntesis, ni fuentes, ni los
+    // apartados que son listas; pasar el ratón por otro Nombre no la cambia, y abrir otra ficha la calla
+    const S = W.speechSynthesis, dichas = [], voz = caja.querySelector('.voz');
+    let ms = 1;
+    S.getVoices = () => []; S.cancel = () => {}; S.speak = u => { dichas.push(u.text); setTimeout(() => u.onend(), ms); };
+    const h2v = () => D.querySelector('#ficha h2')?.textContent, lee = () => voz?.getAttribute('aria-pressed') === 'true';
+    if (h2v() !== 'al-Ḥayy') hayy.click();
+    await espera(50); caja.scrollTop = 0; voz?.click(); await espera(20);
+    const leia = lee(); filas[0].dispatchEvent(new W.PointerEvent('pointerover', {bubbles: true, pointerType: 'mouse'})); await espera(20);
+    const quieta = h2v() === 'al-Ḥayy'; lista.dispatchEvent(new W.PointerEvent('pointerleave', {pointerType: 'mouse'}));
+    for (let i = 0; i < 200 && lee(); i++) await espera(50);
+    const todo_v = dichas.join(' | '), cuerpo_v = [...D.querySelectorAll('#ficha .significado p')], ultima = dichas.at(-1);
+    const mal_v = {empieza: !leia || dichas[0] !== 'al-Hayy', cambia: !quieta, no_acaba: lee(), pocas: dichas.length < 40,
+      arabe: /[\u0600-\u06FF]/.test(todo_v), referencias: /\([^()]*\d[^()]*\)|\(Fut|Fut\.\s*\|/.test(todo_v), listas: /Fuentes:|Nombres cercanos|En las lecturas/.test(todo_v),
+      plegados: cuerpo_v.some(p => !p.getClientRects().length), vacias: dichas.some(t => !/[a-zá-úñ]/i.test(t))};
+    // desde lo que se ve: con «Las letras» arriba, empieza por ahí; y al abrir otra ficha, se calla
+    ms = 60; dichas.length = 0;
+    const letras_v = [...D.querySelectorAll('#ficha .ficha-sec h3')].find(h => h.textContent === 'Las letras');
+    caja.scrollTop += letras_v.getBoundingClientRect().top - caja.getBoundingClientRect().top - 60;
+    voz?.click(); await espera(30); mal_v.desde = dichas[0] !== 'Las letras' ? dichas[0] || 'nada' : false;
+    hadi.click(); await espera(30); const callada = dichas.length; await espera(300);
+    mal_v.sigue = lee() || dichas.length !== callada;
+    const malos_v = Object.entries(mal_v).filter(([, v]) => v).map(([k, v]) => v === true ? k : `${k}:${v}`);
+    out.push(`voz=${malos_v.length ? `MAL[${malos_v}]` : 'bien'} [acaba: ${ultima}]`);
     // la ficha de una casilla da su letra en las Futūḥāt; una lectura de casillas (sin Nombres) las enciende
     D.querySelector('#tabla .casillas rect').dispatchEvent(new W.MouseEvent('click', {bubbles: true})); await espera(50);
     const fut = /Futūḥāt de Ibn ʿArabī, la .* es de .*; en al-Būnī, de/.test(D.getElementById('ficha').textContent);

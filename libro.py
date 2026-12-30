@@ -492,7 +492,7 @@ def comun(pags, actual, datos):
             f'<template id="t-indice"><h3>Índice</h3><p class="volver"><a href="index.html">El libro</a> · <a href="../tablilla.html">La tablilla</a> · <a href="../grafo.html">El mapa de los Nombres</a></p>'
             f'{indice_html(pags, actual)}</template>\n'
             f'<script type="application/json" id="datos-libro">{json.dumps(datos, ensure_ascii=False, separators=(",", ":"))}</script>\n'
-            f'<script>const SITIO = {json.dumps(SITIO)};</script>\n<script src="../ficha.js"></script>\n<script src="../coran.js"></script>\n<script src="libro.js"></script>\n')
+            f'<script>const SITIO = {json.dumps(SITIO)};</script>\n<script src="../ficha.js"></script>\n<script src="../coran.js"></script>\n<script src="../voz.js"></script>\n<script src="libro.js"></script>\n')
 
 
 def portada_libro(pags, por):

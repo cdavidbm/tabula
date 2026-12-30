@@ -190,11 +190,15 @@ h1 { margin: .1rem 0 .3rem; font-weight: 400; font-size: clamp(1.55rem, 6.4vw, 2
 }
 .asa .ampliar { width: 4rem; height: 1.7rem; border: 0; background: none; cursor: pointer; }
 .asa .ampliar::before { content: ""; display: block; width: 2.6rem; height: 5px; margin: auto; border-radius: 3px; background: var(--regla); }
-.asa .cerrar, .asa .atras {
+.asa .cerrar, .asa .atras, .asa .voz {
   position: absolute; right: .4rem; top: .15rem; width: 2.4rem; height: 2.4rem;
   border: 0; background: none; color: var(--tinta-2); font: inherit; font-size: 1.6rem; line-height: 1; cursor: pointer;
 }
 .asa .atras { right: auto; left: .4rem; }
+.asa .voz { right: 2.9rem; padding: 0; }
+.asa .voz[aria-pressed=true] { color: var(--rojo); }
+.asa .voz svg { width: 1.35rem; height: 1.35rem; fill: currentColor; vertical-align: middle; }
+::highlight(voz) { background-color: rgb(180 134 36 / .28); color: inherit; }   /* la frase que suena */
 body.con-ficha .indice { padding-bottom: 44vh; padding-bottom: 44dvh; }
 
 .ficha p { margin: .25rem 0; }
@@ -334,10 +338,12 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
     flex: 1 1 0; min-height: 0; max-height: none; padding: .9rem 1rem; border-radius: 3px; box-shadow: var(--sombra);
   }
   .asa { display: none; }
-  /* en la pantalla grande la ficha no se cierra: el asa sale solo con la flecha de volver */
-  .asa:has(.atras:not([hidden])) { display: flex; justify-content: flex-start; margin: -.6rem -.6rem 0; padding: 0; cursor: default; touch-action: auto; }
+  /* en la pantalla grande la ficha no se cierra: el asa lleva solo la flecha de volver y la voz */
+  .asa:has(.atras:not([hidden]), .voz:not([hidden])) { display: flex; justify-content: flex-start; top: -.9rem; margin: -.9rem -1rem 0; padding: .1rem .4rem 0; cursor: default; touch-action: auto; }
   .asa .ampliar, .asa .cerrar { display: none; }
-  .asa .atras { position: static; }
+  .asa .atras, .asa .voz { position: static; }
+  .asa .voz { margin-left: auto; }
+  .asa .atras, .asa .voz { height: 2rem; }
   .ficha .cab { flex-wrap: nowrap; padding-right: 0; }
   .ficha h2 { font-size: 1.35rem; }
   .ficha .grande { font-size: 2.3rem; }

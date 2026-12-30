@@ -220,6 +220,26 @@ f.addEventListener('load', async () => {
           out.push(`tapada=${leida.getBoundingClientRect().top < fija.getBoundingClientRect().bottom - 2}`);
         }
       }
+      // la voz de una ficha (2026-12-30): al empezar, el capítulo queda en pausa; al cerrar la hoja, se calla
+      if (bn) {
+        dichas.length = 0;
+        let ms = 1e6;   // el capítulo no acaba mientras tanto: hay apéndices de cuatro frases
+        W.speechSynthesis.speak = u => { dichas.push(u.text); setTimeout(() => u.onend && u.onend(), ms); };
+        const h = D.getElementById('hoja'), pp = D.querySelector('.repro [data-r=pp]');
+        if (D.getElementById('voz').getAttribute('aria-pressed') !== 'true') { W.scrollTo(0, 0); D.getElementById('voz').click(); }
+        else if (pp.getAttribute('aria-label') === 'Seguir') pp.click();
+        bn.click(); await espera(400);
+        const v = h.querySelector('.voz'), antes = pp.getAttribute('aria-label');
+        dichas.length = 0; ms = 40;
+        v?.querySelector('path').dispatchEvent(new W.MouseEvent('click', {bubbles: true}));   // donde toca el dedo: en el dibujo, no en el botón
+        await espera(300);
+        const lee = !h.hidden && v?.getAttribute('aria-pressed') === 'true' && dichas.length > 1 && !dichas.some(t => /tablilla|ficha/.test(t)), cede = antes === 'Pausa' && pp.getAttribute('aria-label') === 'Seguir';
+        h.querySelector('.cerrar').click(); await espera(100);
+        const n = dichas.length; await espera(300);
+        D.getElementById('ind')?.click(); await espera(50);
+        const indice = !v || v.hidden; h.querySelector('.cerrar').click();   // el índice no se lee
+        out.push(`voz_ficha=${lee && cede && dichas.length === n && v.getAttribute('aria-pressed') === 'false' && indice ? 'bien' : `MAL[lee=${lee} cede=${cede} calla=${dichas.length === n} indice=${indice} ${dichas.slice(0, 3)}]`}`);
+      }
       W.document.querySelector('.repro [data-r=fin]').click();
     } else out.push('voz=sin');
   } catch (x) { errores.push(String(x)); }
@@ -230,13 +250,14 @@ f.addEventListener('load', async () => {
 
 
 def probar(pag, puerto, perfil):
-    sonda = os.path.join(AQUI, '_sonda_libro.html')
+    nombre = f'_sonda_libro_{os.getpid()}.html'   # con el número del proceso: se puede partir la prueba y correr las partes a la vez
+    sonda = os.path.join(AQUI, nombre)
     open(sonda, 'w', encoding='utf-8').write(SONDA.replace('PAGINA', pag))
     try:
         r = subprocess.run(['google-chrome', '--headless=new', '--disable-gpu', '--no-sandbox', f'--user-data-dir={perfil}',
                             *(['--force-prefers-reduced-motion'] if os.environ.get('QUIETO') else []),
                             '--enable-logging=stderr', '--v=0', '--virtual-time-budget=120000', '--dump-dom',
-                            f'http://127.0.0.1:{puerto}/_sonda_libro.html'], capture_output=True, text=True, timeout=240)
+                            f'http://127.0.0.1:{puerto}/{nombre}'], capture_output=True, text=True, timeout=240)
     finally:
         os.remove(sonda)
     m = re.search(r'RESULTADO ([^<]*)', r.stdout)

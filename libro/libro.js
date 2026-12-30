@@ -57,7 +57,8 @@ function abrir(html, desde, seguir) {
   cuerpo.innerHTML = html; cuerpo.dataset.tr = ''; hoja.hidden = false; hoja.scrollTop = 0; atras.hidden = !pila.length;
   $('.cerrar', hoja).focus({preventScroll: true});
 }
-function cerrar() { if (hoja.hidden) return; hoja.hidden = true; pila = []; if (quienAbrio) quienAbrio.focus({preventScroll: true}); }
+const lector = Voz?.ficha(hoja, cuerpo);   // el icono que lee la ficha en voz alta
+function cerrar() { if (hoja.hidden) return; lector?.parar(); hoja.hidden = true; pila = []; if (quienAbrio) quienAbrio.focus({preventScroll: true}); }
 atras.addEventListener('click', () => abrirNombre(pila.pop(), null, true));
 $('.cerrar', hoja).addEventListener('click', cerrar);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { cerrar(); cerrarPantalla(); } });
@@ -678,10 +679,9 @@ addEventListener('resize', () => { alDesplazar(); escenas(); });
 alDesplazar(); escenas();
 window.libroEscenas = escenas;   // para arte/prueba_libro.py: actualizar sin esperar al siguiente fotograma
 
-/* ── La voz (como voz.ts del sitio de estudio del Corán) ── */
-const sintesis = 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined' ? speechSynthesis : null;
+/* ── La voz de los capítulos (../voz.js) ── */
 const botonVoz = $('#voz');
-if (sintesis && botonVoz && $('#texto') && !document.body.classList.contains('portada-libro')) {
+if (Voz && botonVoz && $('#texto') && !document.body.classList.contains('portada-libro')) {
   botonVoz.hidden = false;
   const ICO = {
     ant: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5h2v14H6zM20 5v14L9 12z"/></svg>',
@@ -701,63 +701,11 @@ if (sintesis && botonVoz && $('#texto') && !document.body.classList.contains('po
     <button type="button" class="repro__b" data-r="fin" aria-label="Detener">${ICO.fin}</button></div><div class="repro__mas" hidden></div>`;
   document.body.appendChild(repro);
   const etq = $('[data-r=etq]', repro), pp = $('[data-r=pp]', repro), mas = $('.repro__mas', repro);
-  const VEL = [1, 1.15, 1.3, 1.5, 0.85];
-  let vel = 1, vozId = '';
-  try { vel = +(localStorage.getItem('libro:vel') || 1); vozId = localStorage.getItem('libro:voz') || ''; } catch (e) {}
-  if (!VEL.includes(vel)) vel = 1;
-  const SALTA = 'button.nota, [lang="ar"], sup';
-  const limpiar = t => t.replace(/\bn\.º\s*/g, 'número ').replace(/\bn\.os\s*/g, 'números ').replace(/(\d+):(\d+)/g, '$1, $2').replace(/(\d+)·(\d+)/g, '$1 $2').replace(/§§?\s*/g, 'sección ')
-    .normalize('NFD').replace(/[̀̂̄-̇̉-ͯ]/g, '').normalize('NFC')
-    .replace(/\[[EDPOX]\]/g, '').replace(/[ʿʾʻʼ‘’`´]/g, '').replace(/[←↑→↓↖↗↘↙✦]/g, '').replace(/\s+([,.;:!?)])/g, '$1').replace(/\s{2,}/g, ' ').trim();
-  // Las frases de un elemento: lo que se dice y el trozo del documento que se resalta
-  function frases(e) {
-    const nodos = [], w = document.createTreeWalker(e, NodeFilter.SHOW_TEXT);
-    let todo = '';
-    for (let n; (n = w.nextNode());) { if (n.parentElement.closest(SALTA)) continue; nodos.push([n, todo.length]); todo += n.data; }
-    const rango = (a, b) => {
-      const r = document.createRange(); let ok = false;
-      for (const [n, o] of nodos) {
-        if (!ok && a < o + n.data.length) { r.setStart(n, Math.max(0, a - o)); ok = true; }
-        if (ok && b <= o + n.data.length) { r.setEnd(n, Math.max(0, b - o)); return r; }
-      }
-      return r;
-    };
-    // corta tras . ! ? ; : salvo entre cifras (7:180, 1.5) y tras el punto de una abreviatura: lo que sigue va en
-    // minúscula, en cifra o es º (n.º 33, n.os 17, cap. 3, p. 348)
-    const sig = j => { while (/\s/.test(todo[j] || '')) j++; return todo[j] || ''; };
-    const corta = i => /[.!?;:]/.test(todo[i]) && !(/\d/.test(todo[i - 1] || '') && /\d/.test(todo[i + 1] || ''))
-      && !(todo[i] === '.' && /[\p{Ll}\dºª]/u.test(sig(i + 1)));
-    const out = [], cortes = [];
-    for (let i = 0; i < todo.length; i++) if (corta(i)) { let b = i + 1; while (/[.!?;:]/.test(todo[b] || '')) b++; cortes.push(b); i = b - 1; }
-    if (cortes[cortes.length - 1] !== todo.length) cortes.push(todo.length);
-    let a0 = 0;
-    for (const b of cortes) {
-      let a = a0; a0 = b;
-      while (a < b && /\s/.test(todo[a])) a++;
-      if (a >= b) continue;
-      let dicho = limpiar(todo.slice(a, b));
-      // los motores cortan los enunciados muy largos: se parten por las comas
-      const trozos = dicho.length > 260 ? dicho.split(/(?<=,)\s+/) : [dicho];
-      trozos.forEach((x, j) => { if (/\p{L}/u.test(x)) out.push({dicho: x, rango: j === 0 ? rango(a, b) : null}); });
-    }
-    return out;
-  }
   const refs = $('#referencias');
   const recoger = () => $$('#texto h2, #texto h3, #texto p, #texto li').filter(e => !e.closest('.notas, .tabla, figure, .escena.cita, .fija') &&
     !(refs && (refs === e || refs.compareDocumentPosition(e) & Node.DOCUMENT_POSITION_FOLLOWING)) && !(e.matches('li') && e.querySelector('p')) &&
-    limpiar(e.textContent).length > 1);
-  let unidades = [], ui = -1, fr = [], fi = 0, gen = 0, activo = false, pausado = false, cerrojo = null, vivo;
-  const resaltar = r => { if (window.CSS && CSS.highlights) { if (r) CSS.highlights.set('voz', new Highlight(r)); else CSS.highlights.delete('voz'); } };
-  const vocesEs = () => sintesis.getVoices().filter(v => /^es([-_]|$)/i.test(v.lang))
-    .sort((a, b) => (b.localService - a.localService) || a.name.localeCompare(b.name));
-  const vozElegida = () => { const vs = vocesEs(); return vs.find(v => v.voiceURI === vozId) || vs.find(v => /es-(ES|MX|US|419)/i.test(v.lang) && v.localService) || vs[0]; };
-  async function pantallaEncendida(on) {
-    try {
-      if (on && !cerrojo && 'wakeLock' in navigator) { cerrojo = await navigator.wakeLock.request('screen'); cerrojo.addEventListener('release', () => { cerrojo = null; }); }
-      if (!on && cerrojo) { await cerrojo.release(); cerrojo = null; }
-    } catch (e) {}
-  }
-  document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible' && activo && !pausado) pantallaEncendida(true); });
+    Voz.limpiar(e.textContent).length > 1);
+  let unidades = [], ui = -1, fr = [], fi = 0, activo = false, pausado = false;
   function seguir(u) {
     const r = u.getBoundingClientRect(), barra = 52, abajo = 150, paso = u.closest('.paso');
     let meta = barra + (innerHeight - barra - abajo) / 2 - r.height / 2;
@@ -775,42 +723,35 @@ if (sintesis && botonVoz && $('#texto') && !document.body.classList.contains('po
   }
   function decir() {
     if (!activo || pausado) return;
-    const g = ++gen, f = fr[fi];
+    const f = fr[fi];
     if (!f) { irA(ui + 1); return; }
-    if (f.rango) resaltar(f.rango);
-    const u = new SpeechSynthesisUtterance(f.dicho), v = vozElegida();
-    if (v) u.voice = v;
-    u.lang = v ? v.lang : 'es-ES'; u.rate = vel;
-    u.onend = () => { if (g !== gen) return; fi++; decir(); };
-    u.onerror = e => { if (g !== gen || e.error === 'interrupted' || e.error === 'canceled') return; fi++; decir(); };
-    sintesis.speak(u);
+    Voz.decir(f, () => { fi++; decir(); });
   }
   function irA(i) {
-    gen++; sintesis.cancel();
+    Voz.callar();
     if (i < 0) i = 0;
     if (i >= unidades.length) { detener(); return; }
-    ui = i; fr = frases(unidades[ui]); fi = 0; marcar(); decir();
+    ui = i; fr = Voz.frases(unidades[ui]); fi = 0; marcar(); decir();
   }
   function primeraVisible() {
     const i = unidades.findIndex(u => u.getBoundingClientRect().bottom > 52 + 24);
     return i < 0 ? 0 : i;
   }
+  const ceder = () => { if (activo && !pausado) pausar(); };   // si se pone a leer una ficha, el capítulo queda en pausa
   function iniciar() {
     unidades = recoger();
     if (!unidades.length) return;
-    activo = true; pausado = false; pantallaEncendida(true);
+    activo = true; pausado = false; Voz.tomar(ceder);
     botonVoz.setAttribute('aria-pressed', 'true'); repro.classList.add('on'); repro.inert = false;
     irA(primeraVisible());
-    clearInterval(vivo);   // Chrome de escritorio calla a los ~15 s con algunas voces si no se le «despierta»
-    if (!/Android|iPhone|iPad/i.test(navigator.userAgent)) vivo = setInterval(() => { if (sintesis.speaking && !sintesis.paused) { sintesis.pause(); sintesis.resume(); } }, 10000);
   }
   function pausar() {
     if (!activo) return;
-    if (!pausado) { pausado = true; gen++; sintesis.cancel(); pantallaEncendida(false); } else { pausado = false; pantallaEncendida(true); decir(); }
+    if (!pausado) { pausado = true; Voz.soltar(ceder); } else { pausado = false; Voz.tomar(ceder); decir(); }
     pintar();
   }
   function detener() {
-    activo = false; pausado = false; gen++; sintesis.cancel(); pantallaEncendida(false); clearInterval(vivo); resaltar(null);
+    activo = false; pausado = false; Voz.soltar(ceder); Voz.resaltar(null);
     $$('.voz-actual').forEach(e => e.classList.remove('voz-actual'));
     botonVoz.setAttribute('aria-pressed', 'false'); repro.classList.remove('on'); repro.inert = true; mas.hidden = true;
   }
@@ -818,10 +759,10 @@ if (sintesis && botonVoz && $('#texto') && !document.body.classList.contains('po
     pp.innerHTML = activo && !pausado ? ICO.pausa : ICO.play;
     pp.setAttribute('aria-label', activo && !pausado ? 'Pausa' : 'Seguir');
     etq.innerHTML = `${botonVoz.innerHTML}Voz · párrafo ${ui + 1} de ${unidades.length}`;
-    $('[data-r=vel]', repro).textContent = `${String(vel).replace('.', ',')}×`;
+    $('[data-r=vel]', repro).textContent = `${String(Voz.ajustes.vel).replace('.', ',')}×`;
   }
   function listaVoces() {
-    const vs = vocesEs(), act = (vozElegida() || {}).voiceURI;
+    const vs = Voz.voces(), act = (Voz.elegida() || {}).voiceURI;
     mas.innerHTML = '<button type="button" class="repro__op" data-r="aqui">Desde aquí <small>empezar por lo que se ve en pantalla</small></button><p class="repro__sub">Voz</p>' +
       (vs.length ? vs.map(v => `<button type="button" class="voz__voz" data-uri="${esc(v.voiceURI)}" aria-pressed="${v.voiceURI === act}">${esc(v.name)} <small>${esc(v.lang)}${v.localService ? '' : ' · en línea'}</small></button>`).join('')
         : '<p class="voz__nada">Este dispositivo no tiene voces en español. En Android: Ajustes › Idioma › Salida de texto a voz; en Windows: Configuración › Hora e idioma › Voz.</p>');
@@ -831,17 +772,16 @@ if (sintesis && botonVoz && $('#texto') && !document.body.classList.contains('po
     const b = e.target.closest('button'); if (!b) return;
     const r = b.dataset.r;
     if (r === 'pp') pausar();
-    else if (r === 'ant') { pausado = false; pantallaEncendida(true); irA(ui - 1); }
-    else if (r === 'sig') { pausado = false; pantallaEncendida(true); irA(ui + 1); }
+    else if (r === 'ant') { pausado = false; Voz.tomar(ceder); irA(ui - 1); }
+    else if (r === 'sig') { pausado = false; Voz.tomar(ceder); irA(ui + 1); }
     else if (r === 'fin') detener();
     else if (r === 'etq') seguir(unidades[ui]);
     else if (r === 'vel') {
-      vel = VEL[(VEL.indexOf(vel) + 1) % VEL.length]; try { localStorage.setItem('libro:vel', vel); } catch (x) {}
-      pintar(); if (!pausado) { const i = fi; gen++; sintesis.cancel(); fi = i; decir(); }
+      Voz.ajustar('vel', Voz.VEL[(Voz.VEL.indexOf(Voz.ajustes.vel) + 1) % Voz.VEL.length]);
+      pintar(); if (!pausado) { Voz.callar(); decir(); }
     } else if (r === 'mas') { mas.hidden = !mas.hidden; b.setAttribute('aria-expanded', !mas.hidden); if (!mas.hidden) listaVoces(); }
-    else if (r === 'aqui') { pausado = false; mas.hidden = true; unidades = recoger(); irA(primeraVisible()); }
-    else if (b.dataset.uri) { vozId = b.dataset.uri; try { localStorage.setItem('libro:voz', vozId); } catch (x) {} listaVoces(); if (!pausado) irA(ui); }
+    else if (r === 'aqui') { pausado = false; Voz.tomar(ceder); mas.hidden = true; unidades = recoger(); irA(primeraVisible()); }
+    else if (b.dataset.uri) { Voz.ajustar('voz', b.dataset.uri); listaVoces(); if (!pausado) irA(ui); }
   });
-  sintesis.addEventListener('voiceschanged', () => { if (!mas.hidden) listaVoces(); });
-  addEventListener('pagehide', () => sintesis.cancel());
+  speechSynthesis.addEventListener('voiceschanged', () => { if (!mas.hidden) listaVoces(); });
 }
