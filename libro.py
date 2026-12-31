@@ -203,7 +203,7 @@ def lamina_viva(nombre):
         assert rj['lado'] == P['lado']
         rectas = [l[:3] for x in rj['raices'] for l in x['lec'] if l[4]] + [l[0] for x in rj['mas'] for l in x['lec'] if l[2]]
         return {'tipo': 'raices', 'tab': tab, 'rectas': rectas}, {tab}
-    if nombre in ('lamina_mansiones', 'lamina_esferas', 'lamina_trono'):   # su dibujo es el del PDF: lo pone figura()
+    if nombre in ('lamina_voz', 'lamina_cuenta', 'lamina_mansiones', 'lamina_esferas', 'lamina_trono'):   # su dibujo es el del PDF: lo pone figura()
         return {'tipo': 'figura'}, set()
     return None
 
