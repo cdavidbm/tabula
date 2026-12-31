@@ -752,3 +752,7 @@ De la ẓāʾ a la wāw, las letras de la punta de la lengua y de los labios. Co
 ## Los 99 · Tres, siete, diez y doce · Las diez categorías
 
 Las *sefirot* son «diez y no nueve», «diez y no once» (Kaplan, 1990/1994, p. 64). El diez de Ibn ʿArabī es el de las categorías, y cada una depende de algo de Dios (*Fut.* II 435). Siete se pueden decir con un Nombre: la sustancia, con *al-Qayyūm*; el tiempo, con *al-Awwal*; el lugar, con *al-Raḥmān*; la cantidad, con *al-Muḥṣī*; la relación, con *al-Rabb*; el actuar, con *al-Jāliq*, y el padecer, con *al-Muŷīb*, que atiende al que pide.
+
+## Los 99 · Tres, siete, diez y doce · Los dos sonidos de las dobles
+
+El *Sefer Yetsirá* dice que las siete dobles «se rigen a sí mismas con dos lenguas» (Kaplan, 1990/1994, p. 193). Son letras con un sonido duro y otro suave. El árabe tiene letras distintas para casi todos esos sonidos. La *dalet* es la dāl y la ḏāl; la *kaf*, la kāf y la jāʾ; la *tav*, la tāʾ y la ṯāʾ. La *gimel* suave suena como la ŷīm o como la gayn. De la *bet* tiene la dura, la bāʾ; de la *peh*, la suave, la fāʾ, y de la *resh*, una sola rāʾ. El hebreo marca el sonido duro con un punto dentro de la letra. En árabe el punto lo lleva la suave: la dāl y la kāf no tienen, y la ḏāl y la jāʾ, sí.

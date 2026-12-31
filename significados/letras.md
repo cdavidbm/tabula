@@ -161,6 +161,12 @@ La alif nunca lleva vocal. «El *alif*, en cambio, no se vocaliza nunca, ni lo p
 
 Al principio de una palabra se escribe alif y suena la hamza con su vocal (*Fut.* I 61). A veces se escribe y no suena, y a veces suena sin escribirse, como en *ṭāʾ hāʾ* (*Fut.* I 62). En la tablilla, la misma ا vale por todo eso: la *ā* larga de *al-Fattāḥ*, la hamza de *al-Awwal* o la alif muda del artículo de dentro, en *Ḏū l-Ŷalāl wa-l-Ikrām*.
 
+### Tres, siete, diez y doce
+
+No tiene signo ni mansión, porque falta en la serie del Aliento. En cambio está en el tres, en el siete y en el doce. En *alif lām mīm* es un extremo, la unidad. En el *Sefer Yetsirá*, su letra hermana, la *alef*, está en medio: es el aire, entre el agua y el fuego.
+
+En las siete letras de *bismi Llāh*, el medio sí es de la alif, con tres letras a cada lado, y con ella empieza el Nombre *Allāh*. Abre también los dos Nombres de la misericordia. En las doce letras de *lā ilāha illā Llāh* está cinco veces. Y hay letras que se le parecen, como la د, la ذ, la ر y la ز, porque tampoco se unen a la siguiente. Ibn ʿArabī dice que la alif es para el Verdadero, y ellas, para la creación (*Fut.* I 104).
+
 ## ء
 
 ### Lo que es
@@ -191,6 +197,12 @@ Admite las tres vocales, y su soporte principal es la alif (Marconi, 2022, n. 12
 
 La última letra de su nombre, la ة, suena *hāʾ* en la pausa y *tāʾ* cuando se une a lo que sigue; su entrada cuenta las dos (*Fut.* I 66). La sección de las vocales del capítulo 2 no la nombra.
 
+### Tres, siete, diez y doce
+
+Su mansión es la primera de la rueda, al comienzo de Aries, y la de la *wāw*, la última, al final de Piscis. Entre las dos pasan las veintiocho letras y los doce signos, y luego se vuelve a empezar. Ibn ʿArabī lo dice de la cuenta de las letras: «termina la circunferencia y el ciclo vuelve a su comienzo» (*Fut.* I 80). El *Sefer Yetsirá* llama Ciclo al rey del tiempo.
+
+La hamza abre además las siete primeras letras de la serie, que van del Primer Intelecto al Trono.
+
 ## ه
 
 ### Lo que es
@@ -216,6 +228,12 @@ Vale cinco en los dos cómputos, el de las doce esferas y el de las siete. Cuand
 La *hāʾ* de *hāḏā*, «este», admite una vocal. La del pronombre admite dos o tres: «como la *hāʾ* del pronombre en *lahu*, *lahā* y *bihi*» (*Fut.* I 87). La *hāʾ* final de *Allāh* cambia de vocal según su papel: con *u* cuando Él obra, en *qāla llāhu*, «dijo Allah», y con *a* cuando se Le invoca, en *daʿawtu llāha*, «invoqué a Allah» (*Fut.* I 88). Para Ibn ʿArabī, la vocal muestra que cambió la realidad.
 
 En la pausa, la ة del final de una palabra suena *hāʾ* (Marconi, 2022, n. 221), y la tablilla la escribe ه.
+
+### Tres, siete, diez y doce
+
+En las doce letras de *lā ilāha illā Llāh*, «no hay dios sino Dios», la *hāʾ* está dos veces, y cierra las dos mitades de la frase. La primera, «no hay dios», tiene cinco letras y acaba en la *hāʾ* de *ilāh*. La segunda, «sino Dios», tiene siete y acaba en la de *Allāh*. Las doce letras son solo tres repetidas, la alif, la *lām* y la *hāʾ*, las del Nombre *Allāh*.
+
+Cierra también las siete letras de *bismi Llāh*, que abre la *bāʾ*.
 
 ## ع
 
@@ -243,6 +261,12 @@ Vale setenta en los dos órdenes del abŷad; su entrada la llama «la decena del
 
 Sola y con *i* es una palabra entera: *ʿi*, «retén», el imperativo del verbo que significa retener (*Fut.* I 85). Ibn ʿArabī la cuenta entre las palabras de una sola letra.
 
+### Tres, siete, diez y doce
+
+Con la *ʿayn* aparece la Naturaleza, y en ella están las cuatro cualidades: el calor, el frío, la sequedad y la humedad. Ibn ʿArabī las llama madres. El *Sefer Yetsirá* da ese mismo nombre a tres letras, las del aire, el agua y el fuego.
+
+El orden cambia de un libro al otro. En el hebreo, las madres son letras, y de ellas salen los elementos. En las *Futūḥāt*, las madres son las cualidades, y las letras vienen de donde ellas: «de la esfera de la que existieron las primeras madres existieron estas letras» (*Fut.* I 56).
+
 ## ح
 
 ### Lo que es
@@ -268,6 +292,10 @@ Vale ocho en los dos cómputos (*Fut.* I 81). Quien la toma la hace su esencia f
 ### Con vocales
 
 En *Ḥāʾ Mīm* se escribe la ح sola y se dice su nombre, con una *ā* larga que no se escribe. «el *alif* de *ṭāʾ hāʾ*, *ḥāʾ mīm* y *ṭāʾ sīn* existe en la pronunciación y se oculta en la escritura» (*Fut.* I 62). La señala la *fatḥa*, que Ibn ʿArabī llama atributo de la apertura de la existencia.
+
+### Tres, siete, diez y doce
+
+Está dos veces en las doce letras de *al-Raḥmān al-Raḥīm*, siempre en el cuarto lugar. Si esas doce letras se llevan a los signos, de Aries a Piscis, las dos *ḥāʾ* caen en Cáncer y en Capricornio, uno frente a otro. Son los signos de los solsticios, donde el Sol deja de subir y donde deja de bajar. La letra del medio de *r-ḥ-m*, la raíz de la misericordia, está así en los dos puntos en que el año se vuelve.
 
 ## غ
 
@@ -295,6 +323,12 @@ En el cómputo de las siete esferas, para los de oriente es uno, y cierra la ser
 
 Una vocal en la *gayn* cambia el sentido de una aleya. Con *a*, *galabati r-Rūm* dice que los bizantinos vencieron; con *u*, *gulibat*, que fueron vencidos (*Fut.* I 60). Con la primera lectura calcula Ibn ʿArabī la toma de Jerusalén del año 583 de la hégira.
 
+### Tres, siete, diez y doce
+
+El *Sefer Yetsirá* tiene siete letras que se dicen de dos maneras, una dura y otra suave. Una es la *gimel*, y su sonido suave puede ser el de la *gayn*, «una g gutural fricativa profunda», o el de la *ŷīm* (Kaplan, 1990/1994, pp. 193–194). Lo que el hebreo escribe con una sola letra, el árabe lo escribe con dos. Las dos llevan un punto: la *ŷīm*, debajo, y la *gayn*, encima.
+
+En la serie del Aliento, la *gayn* da el cuerpo, y la letra que la sigue, la *jāʾ*, la figura.
+
 ## خ
 
 ### Lo que es
@@ -318,6 +352,12 @@ La regla mira la letra con que empieza el Nombre, pero por las letras simples de
 ### Números
 
 Vale seiscientos, lo mismo en oriente y en occidente. En el cómputo de las siete esferas vale seis, como la *wāw* (*Fut.* I 81). El seis da las seis direcciones, que de Dios se niegan y se afirman a la vez.
+
+### Tres, siete, diez y doce
+
+Con la *jāʾ* aparece la figura, y en esa sección de las *Futūḥāt* está el diez de Ibn ʿArabī: «el mundo está delimitado en diez, por la perfección de su forma» (*Fut.* II 435). Son las diez categorías, la sustancia, el tiempo, el lugar, la cantidad y las demás, y cada una depende de algo de Dios. Es lo que más se acerca a las diez *sefirot* del *Sefer Yetsirá*.
+
+Está también en dos sietes. Es el sonido suave de la *kaf*, una de las siete letras dobles del hebreo. Y es una de las siete que no están en la Fātiḥa: al-Būnī le da el viernes, Venus y *al-Jabīr*, el Conocedor de lo íntimo (*Šams*, pp. 166–170).
 
 ## ق
 
@@ -347,6 +387,10 @@ Vale cien en el cómputo mayor y uno en el menor (*Fut.* I 80). La alif, la *yā
 
 Sola y con *i* es una palabra: *qi*, «protege» (*Fut.* I 85). Con la *lām* da *qul*, «di», y con la *mīm*, *qum*, «levántate» (*Fut.* II 423).
 
+### Tres, siete, diez y doce
+
+Cierra las siete primeras letras de la serie, las de Aries, Tauro y Géminis, y con ella aparece el Trono. El *Sefer Yetsirá* pone un rey en el mundo, otro en el año y otro en el hombre, y el del hombre es el corazón. Ibn ʿArabī une el corazón y el Trono. Al Hombre Perfecto, Dios le puso «un corazón como el Trono», y a su alrededor, los Nombres, «como los ángeles rodean el Trono» (*Fut.* IV 111).
+
 ## ك
 
 ### Lo que es
@@ -372,6 +416,12 @@ Vale veinte en el cómputo mayor, el de los doce signos, y dos en el menor, el d
 ### Con vocales
 
 En *kun* la *kāf* lleva *u*. La *wāw* larga se cae por la rapidez con que se cumple la orden, y vuelve en *kawn*, «el ser» (*Fut.* II 403).
+
+### Tres, siete, diez y doce
+
+Es el sonido duro de la *kaf*, una de las siete letras dobles del hebreo, y el suave es el de la *jāʾ* (Kaplan, 1990/1994, p. 193). El hebreo los escribe con una sola letra, y un punto dentro de ella marca el duro. El árabe tiene dos letras, y el punto lo lleva la suave.
+
+En la serie del Aliento, la *kāf* abre las segundas siete letras, las de Cáncer, Leo y Virgo. Con ellas se baja del Escabel al cielo del Sol.
 
 ## ض
 
@@ -399,6 +449,12 @@ Su número cambia con la región: «su número, noventa para nosotros, y ochocie
 
 Lo muestra *aḍ-Ḍārr*, el que Daña: se escribe con la *lām* del artículo y se lee sin ella.
 
+### Tres, siete, diez y doce
+
+Es una de las cuatro letras cubiertas, las que se dicen en dos lugares de la lengua, y la única sin pareja. Las otras tres, sin ese segundo lugar, serían otra letra. La *ḍād* «saldría del habla» (Sībawayh, *al-Kitāb*, IV 436), porque ninguna otra se dice donde ella. Su Nombre, *al-ʿAlīm*, el que Sabe, también está solo: los de las otras letras del grupo van de dos en dos.
+
+Su cielo, en cambio, tiene otro enfrente. Es el de Júpiter, y el de Mercurio, de la *ṭāʾ*, está al otro lado del Sol. En el hombre son la parte de atrás y la de delante del cerebro: la memoria y la imaginación (*Fut.* I 120).
+
 ## ج
 
 ### Lo que es
@@ -420,6 +476,12 @@ Su entrada dice solo «sus nombres, como se dijo» (*Fut.* I 69): los que empiez
 ### Números
 
 Vale tres en los dos cómputos, en oriente y en occidente. Las letras de la alif a la *ṭāʾ* «son comunes al mayor y al menor en ambos cómputos» (*Fut.* I 80). Cuando el número es tres, quien busca hace de la *ŷīm* su mundo frente a los tres mundos: el visible, el del poder y el invisible (*Fut.* I 80).
+
+### Tres, siete, diez y doce
+
+Con la *ŷīm* aparece el doce, la esfera que se parte en los signos. El *Sefer Yetsirá* da los doce signos a doce letras. Aquí una sola letra trae la rueda entera, y luego las veintiocho se la reparten.
+
+Está también en dos sietes. La *gimel*, una de las siete letras dobles del hebreo, puede sonar suave como ella (Kaplan, 1990/1994, p. 193). Y es una de las siete que no están en la Fātiḥa: al-Būnī le da el lunes, la Luna y *al-Ŷabbār*, el que Recompone (*Šams*, pp. 166–170).
 
 ## ش
 
@@ -447,6 +509,12 @@ Su número cambia con la región: «su número, mil para nosotros y trescientos 
 
 Sola y con *i* es una palabra: *ši*, «borda», del verbo que significa bordar (*Fut.* I 85).
 
+### Tres, siete, diez y doce
+
+Con la *šīn* aparecen las mansiones, y con ellas, la cuenta que une las letras y los signos. Veintiocho no se deja dividir entre doce, y a cada signo le tocan dos mansiones y un tercio. Ibn ʿArabī da la razón: cada signo ha de tener «pie en el número entero y pie en el número quebrado», porque en el mundo hay aumento y mengua (*Fut.* II 440). La mansión de la *šīn* es de las que se parten.
+
+En hebreo, la *shin* es una de las tres madres, la del fuego. En árabe es una de las siete letras que no están en la Fātiḥa, y al-Būnī le da el martes, Marte y *al-Šakūr*, el Muy Agradecido (*Šams*, pp. 166–170).
+
 ## ي
 
 ### Lo que es
@@ -472,6 +540,14 @@ Su entrada da los dos números: «su número, diez para las doce esferas y uno p
 ### Con vocales
 
 A diferencia de la alif, la *yāʾ* admite las tres vocales o el reposo (*Fut.* I 62). Larga, es letra de causa: la causa pide su efecto, la ayuda corre y la letra se alarga. Alargada, la *i* da la *yāʾ* (*Fut.* II 145). En *Yāʾ Sīn* se dice entera y se escribe con una sola letra (*Fut.* I 62). Es también soporte de la hamza, y así escribe la tablilla *al-Bāriʾ* y *al-Mubdiʾ*.
+
+### Tres, siete, diez y doce
+
+Su cielo, el de Saturno, es el primero de los siete, y el de la Luna, de la *dāl*, el último. Están uno a cada lado del Sol, y en el zodiaco sus casas también se miran: Capricornio y Cáncer. En el hombre son la ciencia y los sentidos (*Fut.* I 120), lo que se sabe por dentro y lo que llega de fuera.
+
+En el cielo de la *yāʾ* está la Casa poblada, que en el hombre es el corazón. Para el *Sefer Yetsirá*, el corazón es el rey del hombre, como el Dragón lo es del mundo y el Ciclo, del año.
+
+En la basmala, la *yāʾ* es la única letra de *al-Raḥīm* que no está en *al-Raḥmān*.
 
 ## ل
 
@@ -503,6 +579,14 @@ Su entrada da los dos números: «su número, treinta en las doce esferas y tres
 
 La alif de su nombre suena y no se escribe en las siglas, y esa *ā* larga es el secreto de la petición de ayuda (*Fut.* I 62). Sola y con vocal, *li* o *la*, es una palabra (*Fut.* I 85). Suelta, su curva baja bajo la línea; unida a la siguiente, se queda en ella (*Fut.* I 61).
 
+### Tres, siete, diez y doce
+
+En el tres de la sura 2 es la que une: está entre la alif, la unidad, y la *mīm*, el reino. En el *Sefer Yetsirá* ese lugar es de la *alef*, el aire, y se llama «la lengua del decreto decidiendo entre ellos» (II, 1; Kaplan, 1990/1994, p. 127), la aguja de la balanza.
+
+Abrazada a la alif, en la *lām-alif*, es para Ibn ʿArabī el nodo de la Luna (*Fut.* I 75). Los astrólogos lo llaman el Dragón, y el libro hebreo lo hace rey del mundo.
+
+Su cielo es el de Marte, frente al de Venus, de la *rāʾ*. En las doce letras de *lā ilāha illā Llāh* está cinco veces, tantas como la alif.
+
 ## ر
 
 ### Lo que es
@@ -526,6 +610,14 @@ Es la letra con que acaban más Nombres de la lista: cuarenta y siete de los 265
 ### Números
 
 Su entrada da los dos números: «su número, en las doce esferas, doscientos, y en las siete esferas, dos» (*Fut.* I 69–70). El dos la junta con la *bāʾ* y la *kāf*: el Misterio y el testimonio, la esencia y los atributos, la causa y el efecto (*Fut.* I 80).
+
+### Tres, siete, diez y doce
+
+La *resh* es una de las siete letras dobles del hebreo, pero su sonido duro se perdió: «la pronunciación original de esta letra permanece como un misterio» (Kaplan, 1990/1994, p. 195). El árabe tiene una sola *rāʾ*.
+
+Su cielo, el de Venus, está frente al de Marte, de la *lām*, con el Sol en medio. En el zodiaco sus casas también se miran: Libra y Aries, Tauro y Escorpio. En el hombre son la facultad de suponer y la razón (*Fut.* I 120).
+
+Es la primera letra de *r-ḥ-m*, la raíz de la misericordia, y está en el tercer lugar de los dos Nombres de la basmala.
 
 ## ن
 
@@ -557,6 +649,14 @@ Su entrada da los dos números juntos: «su número, cincuenta y cinco» (*Fut.*
 
 Su nombre se dice entero y se escribe con una letra (*Fut.* I 62). En *Nūn. Wa-l-qalam*, al abrir la sura 68, se dice la *ū* larga y no se escribe.
 
+### Tres, siete, diez y doce
+
+Es la letra de en medio de los siete cielos. El suyo, el del Sol, tiene tres encima, los de Saturno, Júpiter y Marte, y tres debajo, los de Venus, Mercurio y la Luna. El *Sefer Yetsirá* cuenta así el siete: «Tres opuestos a tres y uno es la regla que decide entre ellos» (VI, 5; Kaplan, 1990/1994, p. 285).
+
+Ibn ʿArabī llama a ese cielo «el corazón del mundo y el corazón de los cielos» (*Fut.* II 445). En el hombre es el pensamiento, en el centro del cerebro, con la memoria detrás y la imaginación delante (*Fut.* I 120).
+
+En la basmala cierra *al-Raḥmān*, el Nombre que ocupa la primera mitad de los doce signos.
+
 ## ط
 
 ### Lo que es
@@ -583,6 +683,12 @@ Su entrada da un número: «su número, nueve» (*Fut.* I 70). Vale nueve en los
 
 En *Ṭāʾ Hāʾ* y *Ṭāʾ Sīn*, la alif de su nombre se dice y no se escribe: «el *alif* de *ṭāʾ hāʾ*, *ḥāʾ mīm* y *ṭāʾ sīn* existe en la pronunciación y se oculta en la escritura» (*Fut.* I 62). Su poema juega con palabras que solo separan las vocales: *mulk*, «reino», y *malik*, «rey»; *fulk*, «arca», y *falak*, «esfera». Sin vocales, como las escribe la tablilla, se leen igual.
 
+### Tres, siete, diez y doce
+
+Es una de las cuatro letras cubiertas, las que se dicen en dos lugares de la lengua. Sin el segundo, dice Sībawayh, «la *ṭāʾ* sería *dāl*» (*al-Kitāb*, IV 436). Sus Nombres se ayudan: *al-Muḥṣī* cuenta las cosas una a una, y *al-Mubīn*, el de la *dāl*, las deja claras.
+
+Su cielo, el de Mercurio, está frente al de Júpiter, de la *ḍād*. En el hombre son la parte de delante y la de atrás del cerebro: la imaginación y la memoria (*Fut.* I 120).
+
 ## د
 
 ### Lo que es
@@ -608,6 +714,14 @@ Su entrada da un solo número: «su número, cuatro» (*Fut.* I 70). Vale cuatro
 ### Con vocales
 
 Es el ejemplo de Ibn ʿArabī para la vocal que cambia: la *dāl* final de *Zayd* toma una vocal u otra según su papel en la frase, y la letra no cambia (*Fut.* I 86–87).
+
+### Tres, siete, diez y doce
+
+Es el sonido duro de la *dalet*, una de las siete letras dobles del hebreo, y el suave es el de la *ḏāl* (Kaplan, 1990/1994, pp. 193–194). En árabe las dos tienen el mismo cuerpo, y el punto de encima hace la suave.
+
+Es también la pareja de una letra cubierta, la *ṭāʾ*, que sin su segundo lugar en la lengua sonaría como ella (Sībawayh, *al-Kitāb*, IV 436).
+
+Su cielo, el de la Luna, es el último de los siete, frente al de Saturno, de la *yāʾ*. En el hombre son los sentidos y la ciencia (*Fut.* I 120).
 
 ## ت
 
@@ -637,6 +751,14 @@ Su entrada da los dos números juntos: «su número, cuatro y cuatrocientos» (*
 
 Escrita redonda, ة, al final de una palabra, suena *tāʾ* cuando la palabra sigue y *hāʾ* en la pausa (Marconi, 2022, n. 221). De los 265 Nombres, solo *al-Jalīfa* acaba así, y la lista la cuenta como *hāʾ*, como en la pausa.
 
+### Tres, siete, diez y doce
+
+En la serie del Aliento abre el cuatro de los elementos. Ella es el fuego; la *zāy*, el aire; la *sīn*, el agua, y la *ṣād*, la tierra. El *Sefer Yetsirá* tiene tres letras para eso, las madres, que reinan sobre el aliento, el agua y el fuego.
+
+Es también el sonido duro de la *tav*, una de las siete letras dobles del hebreo, y el suave es el de la *ṯāʾ*. En árabe son dos letras, y las separa un punto más.
+
+Tiene además una pareja entre las letras cubiertas. Los elementos se vuelven unos en otros «como la *tāʾ* se cambia en *ṭāʾ*» (*Fut.* I 56).
+
 ## ص
 
 ### Lo que es
@@ -660,6 +782,12 @@ Lo que más une la *ṣād* con los Nombres está en el capítulo 198. Allí es 
 ### Números
 
 Su número cambia con la región: «su número, sesenta para nosotros y noventa para la gente de las luces» (*Fut.* I 71). La tablilla usa el de oriente: noventa. La *ḍād* va al revés: noventa en occidente y ochocientos en oriente. Las palabras que solo difieren en letras del mismo valor en los dos órdenes se emparentan, como *sūra*, «sura», y *ṣūra*, «forma» (Marconi, 2022, n. 146).
+
+### Tres, siete, diez y doce
+
+Es una *sīn* con un segundo lugar en la lengua. Sin él, dice Sībawayh, «la *ṣād* sería *sīn*» (*al-Kitāb*, IV 436). Las dos llevan un par de contrarios: la *sīn* es de *al-Muḥyī*, el que da la Vida, y la *ṣād*, de *al-Mumīt*, el que da la Muerte. El *Sefer Yetsirá* pone ese mismo par en una sola de sus letras dobles: «Lo transpuesto de la vida es la muerte» (Kaplan, 1990/1994, p. 300).
+
+De los cuatro elementos, la *ṣād* tiene la tierra. En el libro hebreo, la tierra no tiene letra propia. La forma la *mem*, que reina sobre el agua.
 
 ## ز
 
@@ -689,6 +817,14 @@ Su entrada da un número: «su número, siete» (*Fut.* I 73). Vale siete en los
 
 En *Zayd*, la *zāy* es una de las letras que no cambian de vocal (*Fut.* I 86). Su nombre, زاي, lleva una alif larga y una *yāʾ*, sus dos letras.
 
+### Tres, siete, diez y doce
+
+De las cuatro letras de los elementos, la *zāy* es la del aire. En el *Sefer Yetsirá* el aire es de la *alef*, la madre que está entre el agua y el fuego.
+
+Ibn ʿArabī la nombra entre las letras que se parecen a la alif porque no se unen a la siguiente. Son «tantas como las realidades generales y altas, que son las madres» (*Fut.* I 104), y de esas realidades nombra el cuerpo, lo que se nutre, lo que siente y lo que razona.
+
+Es también una de las siete letras que no están en la Fātiḥa, y al-Būnī le da el sábado, Saturno y el Nombre *al-Zakī* (*Šams*, pp. 166–170).
+
 ## س
 
 ### Lo que es
@@ -717,6 +853,14 @@ Su entrada dice: «su número, para la gente de las luces, sesenta y seis, y par
 
 En *Yāʾ Sīn* se escriben dos letras y se dicen dos nombres enteros: «lo encontramos en la pronunciación, que es su manifestación, y no en la escritura, que es su misterio» (*Fut.* I 62). La *ī* larga de su nombre es el ejemplo de *yāʾ* larga tras la *i* (*Fut.* I 62).
 
+### Tres, siete, diez y doce
+
+Con la *ṣād*, su pareja cubierta, lleva un par de contrarios: la *sīn* es de *al-Muḥyī*, el que da la Vida, y la *ṣād*, de *al-Mumīt*, el que da la Muerte. En la boca las separa solo el segundo lugar de la lengua, que la *sīn* no tiene.
+
+De los cuatro elementos, la *sīn* es la del agua. En el *Sefer Yetsirá* el agua es de la *mem*, una de las tres madres.
+
+Es la segunda de las siete letras de *bismi Llāh*, entre la *bāʾ* y la *mīm*, que son de los labios.
+
 ## ظ
 
 ### Lo que es
@@ -740,6 +884,12 @@ Su entrada remite a lo dicho: le tocan los que empiezan por una de sus letras si
 ### Números
 
 Su número cambia con la región: «su número, ocho y ochocientos para nosotros, y novecientos para la gente de las luces» (*Fut.* I 73). En occidente vale ochocientos, y ocho en el cómputo menor; en oriente, novecientos. La tablilla usa el de oriente. Al tratar el nueve, Ibn ʿArabī nombra la *ẓāʾ* entre las centenas que se reducen a nueve, junto a su gemela, la *ṭāʾ* (*Fut.* I 81).
+
+### Tres, siete, diez y doce
+
+Es una de las cuatro letras cubiertas. Sin su segundo lugar en la lengua, dice Sībawayh, «la *ẓāʾ* sería *ḏāl*» (*al-Kitāb*, IV 436). Las dos llevan un par de contrarios: la *ẓāʾ* es de *al-ʿAzīz*, el Inexpugnable, y la *ḏāl*, de *al-Muḏill*, el que Humilla. El *Sefer Yetsirá* tiene ese par en una de sus letras dobles: «lo transpuesto del dominio es el sometimiento» (Kaplan, 1990/1994, p. 300).
+
+Es también una de las siete letras que no están en la Fātiḥa, y al-Būnī le da el jueves, Júpiter y el Nombre *al-Ẓahīr* (*Šams*, pp. 166–170).
 
 ## ذ
 
@@ -769,6 +919,12 @@ La traducción española escribe «setecientos siete», y son dos números: sete
 
 En *ḏālika*, la alif que hace de velo entre la *ḏāl* y la *lām* se pronuncia y no se escribe, o se escribe pequeña, encima. La tablilla no escribe la alif volada.
 
+### Tres, siete, diez y doce
+
+Está en dos parejas. Es el sonido suave de la *dalet*, una de las siete letras dobles del hebreo, y el duro es el de la *dāl*. Y es la *ẓāʾ* sin su segundo lugar en la lengua (Sībawayh, *al-Kitāb*, IV 436). Con la *ẓāʾ* lleva un par de contrarios, el dominio y el sometimiento: *al-ʿAzīz*, el Inexpugnable, y *al-Muḏill*, el que Humilla.
+
+Ibn ʿArabī la nombra entre las letras que se parecen a la alif porque no se unen a la siguiente. La alif es para el Verdadero, y ellas, «para la creación» (*Fut.* I 104).
+
 ## ث
 
 ### Lo que es
@@ -794,6 +950,12 @@ La traducción española escribe «quinientos cinco», y son dos números: cinco
 ### Con vocales
 
 Su figura es el cuerpo de la *bāʾ* con tres puntos encima. Sin los puntos no se distingue de la *bāʾ*, la *tāʾ*, la *nūn* o la *yāʾ* en medio de la palabra (*Fut.* I 59).
+
+### Tres, siete, diez y doce
+
+Es el sonido suave de la *tav*, una de las siete letras dobles del hebreo, el de la *th* inglesa de *thing* (Kaplan, 1990/1994, p. 193). El duro es el de la *tāʾ*. El hebreo los escribe con una sola letra. El árabe tiene dos, con el mismo cuerpo, y las separa un punto más.
+
+Es también una de las siete letras que no están en la Fātiḥa, y al-Būnī le da el miércoles, Mercurio y el Nombre *al-Ṯābit* (*Šams*, pp. 166–170).
 
 ## ف
 
@@ -821,6 +983,12 @@ La traducción española escribe «ochenta y ocho», y son dos números: ochenta
 
 Sola y con vocal, la *fa* que une dos frases es una palabra de una letra (*Fut.* I 85). Y abre *faʿala*, «hizo», el molde con que la gramática mide todas las palabras (*Fut.* II 423).
 
+### Tres, siete, diez y doce
+
+Es la primera de las siete letras que no están en la Fātiḥa. Al-Būnī da a cada una un Nombre que empieza por ella y un día de la semana, con su planeta (*Šams*, pp. 166–170). A la *fāʾ* le tocan el domingo, el Sol y *al-Fard*, el Singular. Las otras seis van del lunes al sábado: la *ŷīm*, la *šīn*, la *ṯāʾ*, la *ẓāʾ*, la *jāʾ* y la *zāy*.
+
+Es también el sonido suave de la *peh*, una de las siete letras dobles del hebreo. El duro es la *p*, que el árabe no tiene.
+
 ## ب
 
 ### Lo que es
@@ -846,6 +1014,12 @@ Su entrada da un número: «su número, dos» (*Fut.* I 74). Vale dos en los dos
 ### Con vocales
 
 Sola y con vocal, *bi*, es una palabra de una letra, pero no dice nada hasta que se le añade otra: *bi-llāh*, «por Dios» (*Fut.* I 85). En *bi-smi*, su vocal pasa a ocupar el lugar de la alif que no se escribe (*Fut.* I 102).
+
+### Tres, siete, diez y doce
+
+Abre las siete letras de *bismi Llāh*, y la *hāʾ* las cierra, con la alif de *Allāh* en medio. Detrás van las doce de los dos Nombres de la misericordia. En la segunda sura siguen las tres de *alif lām mīm*, y en total son veintidós, tantas como las del alfabeto hebreo.
+
+En hebreo, la *bet* es la primera de las siete letras dobles: dura es *b*, y suave, *v* (Kaplan, 1990/1994, p. 193). El árabe tiene solo la dura.
 
 ## م
 
@@ -877,6 +1051,12 @@ La traducción española escribe «cuarenta y cuatro», y son dos números: cuar
 
 Su nombre lleva una *ī* larga, que se dice y no se escribe en las siglas: Ibn ʿArabī habla de la *yāʾ* de la *mīm* de *Ḥāʾ Mīm* (*Fut.* I 62). Esa prolongación, con la de la *lām*, confirma el atributo (*Fut.* I 61).
 
+### Tres, siete, diez y doce
+
+En el tres de la sura 2 es el extremo de abajo, el reino, y la alif es la unidad. En hebreo, la *mem* es también una de las tres madres. Tiene el agua, y enfrente está el fuego de la *shin*.
+
+En las doce letras de *al-Raḥmān al-Raḥīm* está dos veces, y la segunda cierra la basmala. Si las doce se llevan a los signos, esa *mīm* cae en Piscis, el último, donde está también su mansión. La *mīm* acaba así el tres y el doce, y en la serie del Aliento solo tiene detrás la *wāw*.
+
 ## و
 
 ### Lo que es
@@ -906,3 +1086,9 @@ Su entrada da un número: «su número, seis» (*Fut.* I 75). Vale seis en los d
 ### Con vocales
 
 Alargada, la *u* da la *wāw* (*Fut.* II 145). Puede ser vocal larga o consonante, y como consonante toma todas las vocales o ninguna (*Fut.* I 62). En *kun*, «sé», la *wāw* se oculta y vuelve en *kawn*, «ser» (*Fut.* II 403). Es también soporte de la hamza, como en *al-Muʾmin* o *al-Raʾūf*.
+
+### Tres, siete, diez y doce
+
+Su mansión es la última, al final de Piscis, y la siguiente es otra vez la de la hamza, en Aries. Con la *wāw* se cierra la rueda de las veintiocho letras y los doce signos. El *Sefer Yetsirá* pone sobre el tiempo un rey, el Ciclo, y en las *Futūḥāt* las letras también vuelven al comienzo cuando se acaban de contar (*Fut.* I 80).
+
+Es uno de los siete Sustitutos de las letras. En la gramática marca el plural de quien actúa: *al-ʿamrūna*, los que se llaman ʿAmr (*Fut.* I 78).

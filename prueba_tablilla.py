@@ -220,7 +220,7 @@ def main():
         # el tres, el siete, el diez y el doce (cap. 9, §§8–9): los cuatro grupos de signos se reparten las casillas, salvo la alif
         t7 = {re.sub(r'<[^>]+>', '', i['titulo']): i for i in next(x for x in lec if x['titulo'] == 'Tres, siete, diez y doce')['items']}
         sg = [i['celdas'] for t, i in t7.items() if re.match('Aries|Cáncer|Libra|Capricornio', t)]
-        bien7 = (len(t7) == 11 and [len(c) for c in sg] == [33, 46, 42, 57] and len({tuple(p) for c in sg for p in c}) == 196 - 18
+        bien7 = (len(t7) == 12 and [len(c) for c in sg] == [33, 46, 42, 57] and len({tuple(p) for c in sg for p in c}) == 196 - 18
                  and len(t7['Las cubiertas y sus parejas']['ns']) == 6 and len(t7['Las cubiertas y sus parejas']['fuera']) == 1
                  and len(t7['Las diez categorías']['ns']) == 6)
         res += ' tres_siete_doce=' + ('bien' if bien7 else 'MAL')

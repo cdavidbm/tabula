@@ -461,6 +461,18 @@ MANS = json.load(open(os.path.join(AQUI, '..', 'datos', 'mansiones.json'), encod
 _JUICIO = {'propicia': 'propicia', 'mixta': 'mixta', 'maligna': 'maligna', '—': 'sin juicio'}
 
 
+SIGNOS = ['Aries', 'Tauro', 'Géminis', 'Cáncer', 'Leo', 'Virgo', 'Libra', 'Escorpio', 'Sagitario', 'Capricornio', 'Acuario', 'Piscis']
+
+
+def signo_de(k):
+    """Dónde cae la mansión k (desde 0): a cada signo le tocan dos y un tercio (Fut. II 440), o sea siete tercios."""
+    c = [SIGNOS[t // 7] for t in range(3 * k, 3 * k + 3)]
+    return f'en {c[0]}' if len(set(c)) == 1 else ' y '.join(f"{'un tercio' if c.count(s) == 1 else 'dos tercios'} en {s}" for s in dict.fromkeys(c))
+
+
+assert [signo_de(k) for k in (0, 2, 27)] == ['en Aries', 'un tercio en Aries y dos tercios en Tauro', 'en Piscis']
+
+
 def mansiones_de(ntr_):
     """Las veintiocho mansiones en una tablilla (ntr_: transliteración → n de sus Nombres): los que no están en ella, de la
     extensión o del umbral."""
@@ -470,7 +482,7 @@ def mansiones_de(ntr_):
         ia, b_ = m['ibn_arabi'], m['buni']
         ns = [ntr_[t] for t in [ia['tr']] + [x['tr'] for x in m['propuesta']] if t in ntr_]
         desc = (f"<i>{m['tr']}</i>, {m['sentido']} ({m['estrellas']}). Ibn ʿArabī le da la <bdi lang=\"ar\">{ia['letra']}</bdi> "
-                f"y {i_(ia['tr'])}{fuera(ia['tr'])}, el Nombre que produce {ia['grado']}. En al-Būnī, la "
+                f"y {i_(ia['tr'])}{fuera(ia['tr'])}, el Nombre que produce {ia['grado']}. Con dos mansiones y un tercio en cada signo (<i>Fut.</i> II 440), cae {signo_de(m['n'] - 1)}. En al-Būnī, la "
                 f"<bdi lang=\"ar\">{b_['letra']}</bdi>, {_JUICIO[b_['juicio']]}: {b_['uso']}.")
         cursiva = lambda z: re.sub(r'\*([^*]+)\*', r'<i>\1</i>', z)
         largo = f'<p>{desc}</p>' + ''.join(f"<p>{i_(x['tr'])}{fuera(x['tr'])}: {cursiva(x['razon'])}</p>" for x in m['propuesta'])
@@ -523,11 +535,11 @@ USADAS = set()
 # de significado para cada letra, mucho más… los nombres que inician con esa letra, los que tienen esa letra en el interior,
 # los que terminan… sus numeraciones, descomposición, deletreo… cómo cambia o se adapta según tenga o no las vocales»;
 # docs/2026-12-28-fichas-de-las-letras-diseno.md). Los textos, a mano en significados/letras.md («## ر», con «### Lo que
-# es», «### En los Nombres», «### Números», «### Con vocales»; y «## Lo común a las letras»), los comprueba
+# es», «### En los Nombres», «### Números», «### Con vocales», «### Tres, siete, diez y doce»; y «## Lo común a las letras»), los comprueba
 # investigacion/letras_fichas/comprobar.py; lo demás se calcula aquí. Una letra sin texto abre con su entrada del cap. 2, §9.
-SECS_LETRA = ['Lo que es', 'En los Nombres', 'Números', 'Con vocales']
+SECS_LETRA = ['Lo que es', 'En los Nombres', 'Números', 'Con vocales', 'Tres, siete, diez y doce']
 TIT_SECS = {'Lo que es': 'Lo que es', 'En los Nombres': 'En los Nombres', 'Números': 'Números, deletreo y letras simples',
-            'Con vocales': 'Con vocales y sin ellas'}
+            'Con vocales': 'Con vocales y sin ellas', 'Tres, siete, diez y doce': 'Tres, siete, diez y doce'}
 COMUN = 'Lo común a las letras'
 # las tres vocales, cada una con su ficha (2026-12-29, a petición del usuario), en el orden de Ibn ʿArabī (Fut. II 145): su
 # letra latina, su signo y la letra larga que da
@@ -677,6 +689,18 @@ if os.path.exists(_CAP002):   # las frases de las entradas, tal cual y en su pá
         assert _pag == _pg, f'{_l}: «{_f}» está en {_pag}, no en {_pg}'
 
 
+def serie_letra(l, i, items):
+    """Lo calculado del apartado «Tres, siete, diez y doce»: la mansión y el signo de la letra, y las entradas de esa lectura
+    (la i de la tablilla) que la encienden."""
+    ps = []
+    if l in ALF.ORDEN_ALIENTO:
+        m = MANS[ALF.ORDEN_ALIENTO.index(l)]
+        ps.append(f"Su mansión de la Luna es la {m['n']}, <i>{m['tr']}</i>, {signo_de(m['n'] - 1)}.")
+    suyas = [f'<button type="button" class="enlace" data-lectura="{i}.{j}">{x["titulo"]}</button>' for j, x in enumerate(items) if l in x.get('letras', '')]
+    assert suyas, f'{l}: ninguna entrada de «Tres, siete, diez y doce»'
+    return ''.join(f'<p>{p}</p>' for p in ps + [f"Está en {y_(suyas)}."])
+
+
 def completar_alfabeto(lecturas, en99):
     """Las fichas de «El alfabeto»: apartados, listas y la letra de cada entrada; al final de los datos, la hamza, lo común
     y las tres vocales, que la lista muestra primero (`primero`; las direcciones ?l=i.j no cambian)."""
@@ -685,6 +709,7 @@ def completar_alfabeto(lecturas, en99):
     a_comun = f'<button type="button" class="enlace" data-lectura="{comun_ref}">{COMUN}</button>'
     hamza = item(f'{ALF.NOMBRE["ء"]} · <bdi lang="ar">ء</bdi>', [], 'sin casilla propia: la tablilla la escribe sobre su soporte') | {'primero': 1}
     s['items'].append(hamza)
+    i_tsd, tsd = next((i, x['items']) for i, x in enumerate(lecturas) if x['titulo'] == 'Tres, siete, diez y doce')
     for it in s['items']:
         l = it['letra'] = re.search(r'lang="ar">(.)<', it['titulo'])[1]
         t = TXL.get(l, {})
@@ -695,7 +720,10 @@ def completar_alfabeto(lecturas, en99):
             [TIT_SECS['En los Nombres'], html(t.get('En los Nombres', ''))],
             [TIT_SECS['Números'], numeros_letra(l, t.get('Números', '')) + html(t.get('Números', ''))],
             [TIT_SECS['Con vocales'], forma_letra(l, [t for k in ('empiezan', 'dentro', 'terminan') for t in it['listas'][k]]) + html(t.get('Con vocales', '')) +
-             (f'<p>Lo que vale para todas las letras, en {a_comun}.</p>' if COMUN in TXL else '')]]
+             (f'<p>Lo que vale para todas las letras, en {a_comun}.</p>' if COMUN in TXL else '')],
+            [TIT_SECS[SECS_LETRA[4]], html(t[SECS_LETRA[4]]) + serie_letra(l, i_tsd, tsd)]]
+    for x in tsd:
+        x.pop('letras', None)
     if COMUN in TXL:
         s['items'].append(item(COMUN, [], 'las vocales, los números y los Nombres de cada letra') | {'largo': html(TXL[COMUN]['']), 'primero': 0})
         assert f'{i_alf}.{len(s["items"]) - 1}' == comun_ref
@@ -1510,7 +1538,7 @@ def tres_siete_doce(T):
     def it(titulo, ls, nota, trs=()):
         cs = celdas_en(G_, lambda l: l in ls)
         return it_libro(titulo, [por_tr[t] for t in trs if t in por_tr], f'{ar_(list(ls))}: {len(cs)} casillas; {nota}') | {
-            'celdas': cs, 'trs': list(trs)}
+            'celdas': cs, 'trs': list(trs), 'letras': ls}   # letras: para la ficha de cada una (serie_letra)
     serie = [x['letra'] for x in ALF.ALIENTO.values()]
     de = lambda ls: [ALF.ALIENTO[l]['tr'] for l in ls]
     signos = [('Aries, Tauro y Géminis', 'del Primer Intelecto al Trono'), ('Cáncer, Leo y Virgo', 'del Escabel al cielo del Sol'),
@@ -1526,7 +1554,8 @@ def tres_siete_doce(T):
            ['al-Fard', 'al-Ŷabbār', 'al-Šakūr', 'al-Jabīr']),
         *[it(s_, ''.join(serie[7 * k:7 * k + 7]), g_) for k, (s_, g_) in enumerate(signos)],
         it('<i>Lā ilāha illā Llāh</i>, las doce', 'اله', 'doce letras, de tres distintas'),
-        it_libro('Las diez categorías', [por_tr[t] for t in diez if t in por_tr], 'siete de las diez, cada una con un Nombre') | {'trs': diez}]}
+        it_libro('Las diez categorías', [por_tr[t] for t in diez if t in por_tr], 'siete de las diez, cada una con un Nombre') | {'trs': diez},
+        it('Los dos sonidos de las dobles', 'بجغدذكخفرتث', 'las que dan los sonidos de las siete dobles hebreas')]}
 
 
 TABLILLAS['noventa']['lecturas'].append(tres_siete_doce(TABLILLAS['noventa']))

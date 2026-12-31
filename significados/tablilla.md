@@ -28,9 +28,10 @@ casillas, su Nombre y lo que le corresponde en el hombre (capítulo 9, §7).
 
 ## Tres, siete, diez y doce
 
-El *Sefer Yetsirá* reparte las letras hebreas en tres madres, siete dobles y doce elementales, y les pone delante diez
-números, las *sefirot*. En las letras árabes hay también un tres, un siete, un diez y un doce, y salen por varios
-caminos: las suras, la gramática, la serie del Aliento y las categorías. Cada entrada enciende sus letras.
+El *Sefer Yetsirá*, un libro hebreo antiguo sobre las letras, las reparte en tres madres, siete dobles y doce
+elementales, y les pone delante diez números, las *sefirot*. En las letras árabes hay también un tres, un siete, un diez
+y un doce, y salen por varios caminos: las suras, la gramática, los sonidos, la serie del Aliento y las categorías. Cada
+entrada enciende sus letras, y la ficha de cada letra, en «El alfabeto», dice qué lugar tiene en todo esto.
 
 ## Las mansiones de la Luna
 

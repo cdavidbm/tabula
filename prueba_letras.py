@@ -1,5 +1,6 @@
 # Prueba de las fichas de las letras (lectura «El alfabeto» de la tablilla de los 99; docs/2026-12-28-fichas-de-las-letras-
-# diseno.md) en Chrome sin cabeza: cuatro apartados plegables, el primero abierto; en «En los Nombres», las listas de los que
+# diseno.md) en Chrome sin cabeza: cinco apartados plegables, el primero abierto (el quinto, «Tres, siete, diez y doce», con la
+# mansión, el signo y enlaces que encienden la letra); en «En los Nombres», las listas de los que
 # empiezan con la letra, la llevan dentro o acaban en ella, las mismas que se calculan aquí desde build/lista.json (al-Wadūd
 # una sola vez en «dentro» de la wāw; Mālik al-Mulk empieza con la mīm y lleva la alif dentro); un Nombre de fuera tocado
 # abre su ficha y la flecha vuelve a la letra; la hamza no apaga la tablilla; la ficha de una casilla enlaza con la de su
@@ -44,6 +45,26 @@ def repetidas(L):
             for t, h in it.get('secs', []):
                 cs = [c for c in re.findall(r'«([^«»]{12,})»', re.sub(r'<[^>]+>', '', h))]
                 out += [(it.get('letra'), t, c[:40]) for c in set(cs) if cs.count(c) > 1]
+    return out
+
+
+def serie(L):
+    """El apartado «Tres, siete, diez y doce»: en las 29 letras, con su mansión y su signo (la alif no tiene) y enlaces que
+    existen y encienden la letra (la hamza no tiene casillas)."""
+    out = []
+    ls = [it for s in L for it in s['items'] if len(it.get('letra') or '') == 1 and len(it.get('secs', [])) == 5]
+    if len(ls) != 29:
+        out.append(f'«Tres, siete, diez y doce» en {len(ls)} letras')
+    for it in ls:
+        h = it['secs'][4][1]
+        refs = [tuple(map(int, r)) for r in re.findall(r'data-lectura="(\d+)\.(\d+)"', h)]
+        if ('Su mansión de la Luna' in h) != (it['letra'] != 'ا'):
+            out.append(f'{it["letra"]}: su mansión')
+        for i, j in refs:
+            if L[i]['titulo'] != 'Tres, siete, diez y doce' or it['letra'] != 'ء' and it['letra'] not in L[i]['items'][j]['nota']:
+                out.append(f'{it["letra"]}: el enlace {i}.{j}')
+        if not refs:
+            out.append(f'{it["letra"]}: sin enlaces')
     return out
 
 
@@ -137,13 +158,13 @@ def main():
         os.remove(sonda)
     m = re.search(r'RESULTADO (\{.*?\})</pre>', r.stdout.replace('&quot;', '"').replace('&amp;', '&'), re.S)
     R = json.loads(m[1]) if m else {}
-    mal = [f'cita repetida en un apartado: {x}' for x in repetidas(L)] + contradice(L)
+    mal = [f'cita repetida en un apartado: {x}' for x in repetidas(L)] + contradice(L) + serie(L)
     if not R or 'excepcion' in R:
         mal.append(f'la sonda no acabó: {R.get("excepcion", "sin resultado")}')
     else:
         for l in 'روم':
             x = R[l]
-            if x['secs'] != 4 or not x['abierto']:
+            if x['secs'] != 5 or not x['abierto']:
                 mal.append(f'{l}: {x["secs"]} apartados, el primero abierto: {x["abierto"]}')
             for k, v in esperado(l).items():
                 if sorted(x['listas'].get(k, [])) != v:
@@ -155,7 +176,7 @@ def main():
             mal.append('al-Wadūd no sale una vez en «dentro» de la wāw')
         if 'Mālik al-Mulk' not in R['م']['listas'].get('empiezan', []) or 'Mālik al-Mulk' not in R['ا']['listas'].get('dentro', []):
             mal.append('Mālik al-Mulk: no empieza con la mīm o no lleva la alif dentro')
-        if R['ء']['svg_enfoque_vacio'] or R['ء']['secs'] != 4:
+        if R['ء']['svg_enfoque_vacio'] or R['ء']['secs'] != 5:
             mal.append(f'la hamza: {R["ء"]}')
         hz = R['ء']['listas']
         falta = [t for t in inicial_alif() if t not in hz.get('empiezan', [])]
