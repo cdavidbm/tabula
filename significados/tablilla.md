@@ -24,14 +24,16 @@ clases van de las seis comunes, que no abren ni cierran ninguna sura, a las cato
 
 En el capítulo 198 de las *Futūḥāt*, cada letra sale del Aliento del Misericordioso con un Nombre que se orienta a
 producirla y un grado del cosmos: del Cálamo y la Tabla al hombre, de la garganta a los labios. Cada una, con sus
-casillas, su Nombre y lo que le corresponde en el hombre (capítulo 9, §7).
+casillas, su Nombre y lo que le corresponde en el hombre (capítulo 9, §8).
 
 ## Tres, siete, diez y doce
 
-El *Sefer Yetsirá*, un libro hebreo antiguo sobre las letras, las reparte en tres madres, siete dobles y doce
+Dar a las letras planetas, signos y elementos es una costumbre griega, más vieja que la cábala y que la ciencia árabe de
+las letras. El *Sefer Yetsirá*, un libro hebreo antiguo, la recoge: reparte las suyas en tres madres, siete dobles y doce
 elementales, y les pone delante diez números, las *sefirot*. En las letras árabes hay también un tres, un siete, un diez
-y un doce, y salen por varios caminos: las suras, la gramática, los sonidos, la serie del Aliento y las categorías. Cada
-entrada enciende sus letras, y la ficha de cada letra, en «El alfabeto», dice qué lugar tiene en todo esto.
+y un doce, y salen por sus propios caminos: las suras, la gramática, los sonidos, la serie del Aliento y las categorías.
+Aquí se comparan los dos alfabetos. Cada entrada enciende sus letras, y la ficha de cada letra, en «El alfabeto», dice
+qué lugar tiene en todo esto.
 
 ## Las mansiones de la Luna
 

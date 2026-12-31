@@ -411,7 +411,7 @@ def mundos_de(G_):
                 {'celdas': cs(lambda x: x not in ALF.PUNTOS)}]}
 
 
-# lo que corresponde en el hombre a cada grado (Fut., cap. 6; cap. 9, §7)
+# lo que corresponde en el hombre a cada grado (Fut., cap. 6; cap. 9, §8)
 HOMBRE = json.load(open(os.path.join(AQUI, '..', 'datos', 'hombre.json'), encoding='utf-8'))['letras']
 grado_y_hombre = lambda x: x['grado'] + (', con ' if x['letra'] == 'م' else '; en el hombre, ') + HOMBRE[x['letra']]['hombre']
 
@@ -689,16 +689,18 @@ if os.path.exists(_CAP002):   # las frases de las entradas, tal cual y en su pá
         assert _pag == _pg, f'{_l}: «{_f}» está en {_pag}, no en {_pg}'
 
 
-def serie_letra(l, i, items):
-    """Lo calculado del apartado «Tres, siete, diez y doce»: la mansión y el signo de la letra, y las entradas de esa lectura
+def serie_letra(l, i, items, texto):
+    """El apartado «Tres, siete, diez y doce»: de dónde viene la costumbre, su texto y lo calculado, la mansión y el signo de la letra, y las entradas de esa lectura
     (la i de la tablilla) que la encienden."""
-    ps = []
+    vieja = next(j for j, x in enumerate(items) if x['titulo'] == 'Una costumbre más antigua')
+    ps = [f'El hebreo y el árabe heredaron <button type="button" class="enlace" data-lectura="{i}.{vieja}">una costumbre más antigua</button>, la de dar a las letras planetas, signos y elementos. Aquí se comparan.']
     if l in ALF.ORDEN_ALIENTO:
         m = MANS[ALF.ORDEN_ALIENTO.index(l)]
         ps.append(f"Su mansión de la Luna es la {m['n']}, <i>{m['tr']}</i>, {signo_de(m['n'] - 1)}.")
     suyas = [f'<button type="button" class="enlace" data-lectura="{i}.{j}">{x["titulo"]}</button>' for j, x in enumerate(items) if l in x.get('letras', '')]
     assert suyas, f'{l}: ninguna entrada de «Tres, siete, diez y doce»'
-    return ''.join(f'<p>{p}</p>' for p in ps + [f"Está en {y_(suyas)}."])
+    p_ = [f'<p>{p}</p>' for p in ps + [f"Está en {y_(suyas)}."]]
+    return p_[0] + texto + ''.join(p_[1:])
 
 
 def completar_alfabeto(lecturas, en99):
@@ -721,7 +723,7 @@ def completar_alfabeto(lecturas, en99):
             [TIT_SECS['Números'], numeros_letra(l, t.get('Números', '')) + html(t.get('Números', ''))],
             [TIT_SECS['Con vocales'], forma_letra(l, [t for k in ('empiezan', 'dentro', 'terminan') for t in it['listas'][k]]) + html(t.get('Con vocales', '')) +
              (f'<p>Lo que vale para todas las letras, en {a_comun}.</p>' if COMUN in TXL else '')],
-            [TIT_SECS[SECS_LETRA[4]], html(t[SECS_LETRA[4]]) + serie_letra(l, i_tsd, tsd)]]
+            [TIT_SECS[SECS_LETRA[4]], serie_letra(l, i_tsd, tsd, html(t[SECS_LETRA[4]]))]]
     for x in tsd:
         x.pop('letras', None)
     if COMUN in TXL:
@@ -1531,7 +1533,7 @@ TABLILLAS['noventa']['lecturas'] += relaciones99(TABLILLAS['noventa'])
 
 
 # ---- el reparto de las letras en tres, siete, diez y doce (2026-12-30, a petición del usuario: «¿no existe en el árabe algo
-# parecido?»; libro, cap. 9, §§8–9): lo que en árabe responde a las madres, las dobles, las elementales y las sefirot
+# parecido?»; libro, cap. 9, §§9–10): lo que en árabe responde a las madres, las dobles, las elementales y las sefirot
 def tres_siete_doce(T):
     G_, por_tr = [list(f) for f in NOV['tablilla']], {x['tr']: x['n'] for x in T['nombres']}
 
@@ -1555,7 +1557,8 @@ def tres_siete_doce(T):
         *[it(s_, ''.join(serie[7 * k:7 * k + 7]), g_) for k, (s_, g_) in enumerate(signos)],
         it('<i>Lā ilāha illā Llāh</i>, las doce', 'اله', 'doce letras, de tres distintas'),
         it_libro('Las diez categorías', [por_tr[t] for t in diez if t in por_tr], 'siete de las diez, cada una con un Nombre') | {'trs': diez},
-        it('Los dos sonidos de las dobles', 'بجغدذكخفرتث', 'las que dan los sonidos de las siete dobles hebreas')]}
+        it('Los dos sonidos de las dobles', 'بجغدذكخفرتث', 'las que dan los sonidos de las siete dobles hebreas'),
+        it_libro('Una costumbre más antigua', [], 'de Babilonia y Grecia al hebreo y al árabe') | {'primero': 0}]}   # la lista la muestra la primera
 
 
 TABLILLAS['noventa']['lecturas'].append(tres_siete_doce(TABLILLAS['noventa']))
@@ -1693,7 +1696,7 @@ completar99(TABLILLAS['noventa'])
 GRUPO99 = {'El alfabeto': ('letras', 0), 'Los mundos y las clases': ('letras', 2), 'Las letras en las Futūḥāt': ('letras', 4),
            'Kun, kawn y huwa': ('letras', 6), 'El Aliento del Misericordioso': ('letras', 7),
            'Las coordenadas de la orla': ('letras', 4), 'Los elementos en las Futūḥāt': ('letras', 5),
-           'La Tabla y el Cálamo': ('letras', 1), 'Tres, siete, diez y doce': ('letras', 8),
+           'La Tabla y el Cálamo': ('letras', 1), 'Tres, siete, diez y doce': ('letras', 9),
            'Figuras de los sellos': ('lugares', 3), 'Los ecos': ('lugares', 6), 'Los encuentros': ('lugares', 2),
            'Las esquinas y el centro': ('lugares', 3), 'Las parejas': ('lugares', 3),
            'Los parientes por el número': ('numero', 2), 'Las rimas del número': ('numero', 3), 'La basmala, 786': ('numero', 7),

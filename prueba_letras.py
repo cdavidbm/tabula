@@ -60,10 +60,12 @@ def serie(L):
         refs = [tuple(map(int, r)) for r in re.findall(r'data-lectura="(\d+)\.(\d+)"', h)]
         if ('Su mansión de la Luna' in h) != (it['letra'] != 'ا'):
             out.append(f'{it["letra"]}: su mansión')
-        for i, j in refs:
+        if [L[i]['items'][j]['titulo'] for i, j in refs[:1]] != ['Una costumbre más antigua']:
+            out.append(f'{it["letra"]}: sin la costumbre')
+        for i, j in refs[1:]:
             if L[i]['titulo'] != 'Tres, siete, diez y doce' or it['letra'] != 'ء' and it['letra'] not in L[i]['items'][j]['nota']:
                 out.append(f'{it["letra"]}: el enlace {i}.{j}')
-        if not refs:
+        if len(refs) < 2:
             out.append(f'{it["letra"]}: sin enlaces')
     return out
 
