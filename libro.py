@@ -203,7 +203,24 @@ def lamina_viva(nombre):
         assert rj['lado'] == P['lado']
         rectas = [l[:3] for x in rj['raices'] for l in x['lec'] if l[4]] + [l[0] for x in rj['mas'] for l in x['lec'] if l[2]]
         return {'tipo': 'raices', 'tab': tab, 'rectas': rectas}, {tab}
+    if nombre in ('lamina_mansiones', 'lamina_esferas', 'lamina_trono'):   # su dibujo es el del PDF: lo pone figura()
+        return {'tipo': 'figura'}, set()
     return None
+
+
+# los colores de scripts/dibujar.py → los del tema
+TEMA = {'#1a1a1a': '--tinta', '#8b1e1e': '--rojo', '#a0750c': '--oro', '#6e6150': '--tinta-2', '#cbbd9f': '--tinta-3',
+        '#f7f1e4': '--banda', '#ecd9a6': '--resalte', '#fff': '--hoja'}
+
+
+def figura(nombre):
+    """El SVG de una lámina del PDF para la página: con los colores del tema, sin fondo, y tocables los Nombres que tienen ficha."""
+    svg = open(os.path.join(PROY, 'diagramas', nombre + '.svg'), encoding='utf-8').read()
+    svg = re.sub(r'<rect [^>]*fill="#fff"/>', '', svg, count=1)
+    svg = re.sub(r'<tspan font-family="Gentium Plus">(.)</tspan>', r'\1', svg)   # la cursiva de la página ya trae esos signos (fuentes.py)
+    svg = re.sub(r'"(#[0-9a-f]+)"', lambda m: f'"var({TEMA[m[1]]})"', svg)
+    con_ficha = todos_los_nombres()
+    return re.sub(r'<g class="nombre" data-tr="([^"]*)">', lambda m: m[0] if html.unescape(m[1]) in con_ficha else '<g>', svg)
 
 
 def laminas(h, n_lam, usadas):
@@ -215,7 +232,7 @@ def laminas(h, n_lam, usadas):
             d, tabs = viva
             usadas.update(tabs)
             return (f'<figure class="lamina viva-fig" data-lamina="{d["tipo"]}"><div class="viva" role="img" aria-label="'
-                    + html.escape(re.sub('<[^>]+>', '', m[2])) + f'"></div><figcaption>{m[3]}</figcaption>'
+                    + html.escape(re.sub('<[^>]+>', '', m[2])) + f'">{figura(nombre) if d["tipo"] == "figura" else ""}</div><figcaption>{m[3]}</figcaption>'
                     f'<script type="application/json" class="datos">{json.dumps(d, ensure_ascii=False, separators=(",", ":"))}</script></figure>')
         print(f'libro: aviso: {nombre} no tiene versión viva; va el SVG del PDF', file=sys.stderr)
         svg = open(os.path.join(PROY, 'diagramas', nombre + '.svg'), encoding='utf-8').read()

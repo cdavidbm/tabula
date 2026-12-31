@@ -351,6 +351,11 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
 .viva-fig { position: relative; }
 .viva { background: var(--hoja); border: 1px solid var(--regla); border-radius: 6px; padding: 8px; }
 .viva svg.tab { display: block; width: 100%; height: auto; cursor: pointer; }
+/* las que traen el dibujo del PDF (figura, en libro.py): ampliadas, sus Nombres también se tocan y la ficha sube por encima */
+.viva.figura { --banda: color-mix(in srgb, var(--oro) 9%, var(--hoja)); }
+.figura .nombre:hover { fill: var(--rojo); text-decoration: underline; }
+.pantalla.viva-p > .viva.figura { width: max(96vmin, 1080px); background: none; }
+body:has(.pantalla) .hoja-baja { z-index: 60; }
 .viva.varias { display: grid; grid-template-columns: repeat(auto-fill, minmax(140px, 1fr)); gap: 14px 10px; align-items: end; }
 .viva .mini .tit { display: block; text-align: center; font-variant: small-caps; letter-spacing: .05em; color: var(--rojo); text-decoration: none; margin-bottom: 4px; font-size: .95rem; }
 .tab .num-n { font-family: var(--latin); font-style: italic; font-size: 3.4px; text-anchor: middle; stroke: var(--hoja); stroke-width: .9; paint-order: stroke; }

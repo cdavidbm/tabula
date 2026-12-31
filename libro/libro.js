@@ -63,7 +63,7 @@ atras.addEventListener('click', () => abrirNombre(pila.pop(), null, true));
 $('.cerrar', hoja).addEventListener('click', cerrar);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') { cerrar(); cerrarPantalla(); } });
 document.addEventListener('click', e => {
-  const b = e.target.closest('button');
+  const b = e.target.closest('button, .figura .nombre');
   if (!hoja.hidden && !e.target.closest('#hoja') && !(b && b.matches('.nota, .nombre, .ind'))) cerrar();
   if (e.target.closest('#hoja a')) cerrar();   // un enlace de la hoja (una sección de esta página) no debe quedar tapado
   if (!b) return;
@@ -550,6 +550,7 @@ $$('.escena[data-tipo]').forEach(montar);
 /* ── Las láminas del libro, dibujadas con sus datos (libro.py: lamina_viva) ── */
 const leyenda = items => `<p class="leyenda">${items.join('')}</p>`;
 const VIVAS = {
+  figura(caja) { caja.classList.add('figura'); },   // ya viene dibujada (libro.py: figura)
   tablillas(caja, d) {   // una o varias tablillas enteras (la de los 99)
     caja.classList.add(d.ids.length > 1 ? 'varias' : 'una');
     for (const id of d.ids) {

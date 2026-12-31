@@ -118,7 +118,7 @@ f.addEventListener('load', async () => {
     }
     // las láminas: todas vivas (dibujadas con los datos, ninguna imagen del PDF), y una casilla tocada abre su ficha
     const vivas = [...D.querySelectorAll('figure.viva-fig')], estaticas = D.querySelectorAll('figure.lamina:not(.viva-fig)').length;
-    const vacias = vivas.filter(v => !v.querySelector('.viva svg.tab, .viva .sello-b')).length;
+    const vacias = vivas.filter(v => !v.querySelector('.viva svg.tab, .viva .sello-b, .viva.figura svg text')).length;
     let casilla = 'sin';
     const tv = vivas.map(v => v.querySelector('.viva svg.tab')).find(Boolean);
     if (tv) {
@@ -130,9 +130,9 @@ f.addEventListener('load', async () => {
       casilla = !h.hidden && h.querySelector('h3') ? 'bien' : 'MAL'; if (!h.hidden) h.querySelector('.cerrar').click();
     }
     if (vivas.length || estaticas) out.push(`laminas=${vivas.length} casilla=${casilla}` + (estaticas || vacias ? ` estaticas=${estaticas} vacias=${vacias} MAL` : ''));
-    const abre = sel => { const b = D.querySelector(sel); if (!b) return 'sin'; b.click(); const h = D.getElementById('hoja');
+    const abre = sel => { const b = D.querySelector(sel); if (!b) return 'sin'; b.dispatchEvent(new W.MouseEvent('click', {bubbles: true})); const h = D.getElementById('hoja');
       const ok = !h.hidden && h.textContent.trim().length > 8; h.querySelector('.cerrar').click(); return ok ? 'bien' : 'MAL'; };
-    out.push(`nota=${abre('button.nota')} marca=${D.querySelector('button.marca') || /\\[[EDPOX]\\]/.test(D.body.innerText) ? 'MAL' : 'invisible'} nombre=${abre('button.nombre')} indice=${abre('button.ind')}`);
+    out.push(`nota=${abre('button.nota')} marca=${D.querySelector('button.marca') || /\\[[EDPOX]\\]/.test(D.body.innerText) ? 'MAL' : 'invisible'} nombre=${abre('button.nombre')} figura=${abre('.figura .nombre')} indice=${abre('button.ind')}`);
     // el índice con secciones: los 18 capítulos con su flecha; en el ☰, el capítulo de la página desplegado; otro se
     // despliega y su primera sección lleva a NN.html#s1; en la portada, la lista de capítulos también
     {

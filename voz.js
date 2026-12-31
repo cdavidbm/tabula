@@ -30,11 +30,11 @@ const Voz = 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== '
       return r;
     };
     // corta tras . ! ? ; : salvo entre cifras (7:180, 1.5), dentro de lo que se calla y tras el punto de una abreviatura:
-    // lo que sigue va en minúscula, en cifra o es º (n.º 33, n.os 17, cap. 3, p. 348)
+    // lo que sigue va en minúscula, en cifra o es º (n.º 33, n.os 17, cap. 3, p. 348); tras «cap.», nunca (cap. VI)
     const mudo = calla ? [...todo.matchAll(calla)].map(m => [m.index, m.index + m[0].length]) : [];
     const sig = j => { while (/\s/.test(todo[j] || '')) j++; return todo[j] || ''; };
     const corta = i => /[.!?;:]/.test(todo[i]) && !(/\d/.test(todo[i - 1] || '') && /\d/.test(todo[i + 1] || ''))
-      && !(todo[i] === '.' && /[\p{Ll}\dºª]/u.test(sig(i + 1))) && !mudo.some(([a, b]) => i >= a && i < b);
+      && !(todo[i] === '.' && (/[\p{Ll}\dºª]/u.test(sig(i + 1)) || /\bcap$/.test(todo.slice(Math.max(0, i - 5), i)))) && !mudo.some(([a, b]) => i >= a && i < b);
     const out = [], cortes = [];
     for (let i = 0; i < todo.length; i++) if (corta(i)) { let b = i + 1; while (/[.!?;:]/.test(todo[b] || '')) b++; cortes.push(b); i = b - 1; }
     if (cortes[cortes.length - 1] !== todo.length) cortes.push(todo.length);
