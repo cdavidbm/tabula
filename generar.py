@@ -1702,7 +1702,7 @@ GRUPO99 = {'El alfabeto': ('letras', 0), 'Los mundos y las clases': ('letras', 2
            'Los parientes por el número': ('numero', 2), 'Las rimas del número': ('numero', 3), 'La basmala, 786': ('numero', 7),
            'El cielo': ('cielo', 4), 'La semana': ('cielo', 5), 'Los arcanos': ('cielo', 6), 'Las mansiones de la Luna': ('cielo', 8),
            'El Ŷawšan al-kabīr': ('lista', 4), 'Las madres de los Nombres': ('lista', 3), 'Lo que enlazan las fuentes': ('lista', 4),
-           'Las parejas del Corán': ('lista', 8)}
+           'Las parejas del Corán': ('lista', 7)}
 assert set(GRUPO99) == {s['titulo'] for s in TABLILLAS['noventa']['lecturas']}, 'GRUPO99 no cubre las lecturas de los 99'
 for s in TABLILLAS['noventa']['lecturas']:
     s['grupo'], s['sec'] = GRUPO99[s['titulo']]
