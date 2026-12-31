@@ -60,7 +60,7 @@ entrada: Leer en la figura es leer signos; que el signo esté puesto con intenci
 ## 11
 
 gigante: ٧٨٦
-entrada: En árabe, como en hebreo y en griego, las letras fueron números antes de que hubiera cifras.
+entrada: En árabe, como en hebreo y en griego, cada letra vale un número.
 
 ## 12
 

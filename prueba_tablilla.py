@@ -207,7 +207,7 @@ def main():
         lec = TAB['noventa']['lecturas']
         h2 = lambda q: re.sub(r'<[^>]+>', '', (re.search(r'<h2[^>]*>(.*?)</h2>', abre[q][0]) or [None, ''])[1])
         tit = lambda q: re.sub(r'<[^>]+>', '', (lambda i, j: lec[i]['items'][j]['titulo'])(*map(int, q.split('=')[-1].split('.'))))
-        bien99 = ([x['titulo'] for x in lec[:7]] == SIETE and len(lec) == 24 and all(x.get('cap') for x in lec)
+        bien99 = ([x['titulo'] for x in lec[:7]] == SIETE and len(lec) == 25 and all(x.get('cap') for x in lec)
                   and all(h2(q) == tit(q) for q in L99))
         res += ' lecturas99=' + ('bien' if bien99 else f'MAL{[(h2(q), tit(q)) for q in L99]}')
         # los cinco apartados de la de los 99 (2026-12-22): en cada uno, por capítulo y sección; tabla.js los conoce todos
@@ -217,6 +217,13 @@ def main():
                     and all(f"['{g}', " in js for g in ('lugares', 'numero', 'cielo'))
                     and orden('cielo') == ['El cielo', 'La semana', 'Los arcanos', 'Las mansiones de la Luna']
                     and orden('letras')[0] == 'El alfabeto' and orden('lista') == ['El Ŷawšan al-kabīr', 'Las madres de los Nombres', 'Lo que enlazan las fuentes', 'Las parejas del Corán'])
+        # el tres, el siete, el diez y el doce (cap. 9, §§8–9): los cuatro grupos de signos se reparten las casillas, salvo la alif
+        t7 = {re.sub(r'<[^>]+>', '', i['titulo']): i for i in next(x for x in lec if x['titulo'] == 'Tres, siete, diez y doce')['items']}
+        sg = [i['celdas'] for t, i in t7.items() if re.match('Aries|Cáncer|Libra|Capricornio', t)]
+        bien7 = (len(t7) == 11 and [len(c) for c in sg] == [33, 46, 42, 57] and len({tuple(p) for c in sg for p in c}) == 196 - 18
+                 and len(t7['Las cubiertas y sus parejas']['ns']) == 6 and len(t7['Las cubiertas y sus parejas']['fuera']) == 1
+                 and len(t7['Las diez categorías']['ns']) == 6)
+        res += ' tres_siete_doce=' + ('bien' if bien7 else 'MAL')
         res += ' apartados99=' + ('bien' if bienAp99 else f"MAL{sorted({str(x.get('grupo')) for x in lec})}")
         # cada categoría de los 99, completa con los 265 (2026-12-22, a petición del usuario): los que no están en ella van
         # en su lista «Fuera de esta tablilla» (los 67 de la extensión, los 95 del umbral y los 4 del Corán)

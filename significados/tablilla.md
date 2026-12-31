@@ -26,6 +26,12 @@ En el capítulo 198 de las *Futūḥāt*, cada letra sale del Aliento del Miseri
 producirla y un grado del cosmos: del Cálamo y la Tabla al hombre, de la garganta a los labios. Cada una, con sus
 casillas, su Nombre y lo que le corresponde en el hombre (capítulo 9, §7).
 
+## Tres, siete, diez y doce
+
+El *Sefer Yetsirá* reparte las letras hebreas en tres madres, siete dobles y doce elementales, y les pone delante diez
+números, las *sefirot*. En las letras árabes hay también un tres, un siete, un diez y un doce, y salen por varios
+caminos: las suras, la gramática, la serie del Aliento y las categorías. Cada entrada enciende sus letras.
+
 ## Las mansiones de la Luna
 
 La Luna se aloja cada noche en una de las veintiocho mansiones. Ibn ʿArabī da a cada una un Nombre, una letra y un

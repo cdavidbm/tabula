@@ -1500,6 +1500,36 @@ def relaciones99(T):
 
 
 TABLILLAS['noventa']['lecturas'] += relaciones99(TABLILLAS['noventa'])
+
+
+# ---- el reparto de las letras en tres, siete, diez y doce (2026-12-30, a petición del usuario: «¿no existe en el árabe algo
+# parecido?»; libro, cap. 9, §§8–9): lo que en árabe responde a las madres, las dobles, las elementales y las sefirot
+def tres_siete_doce(T):
+    G_, por_tr = [list(f) for f in NOV['tablilla']], {x['tr']: x['n'] for x in T['nombres']}
+
+    def it(titulo, ls, nota, trs=()):
+        cs = celdas_en(G_, lambda l: l in ls)
+        return it_libro(titulo, [por_tr[t] for t in trs if t in por_tr], f'{ar_(list(ls))}: {len(cs)} casillas; {nota}') | {
+            'celdas': cs, 'trs': list(trs)}
+    serie = [x['letra'] for x in ALF.ALIENTO.values()]
+    de = lambda ls: [ALF.ALIENTO[l]['tr'] for l in ls]
+    signos = [('Aries, Tauro y Géminis', 'del Primer Intelecto al Trono'), ('Cáncer, Leo y Virgo', 'del Escabel al cielo del Sol'),
+              ('Libra, Escorpio y Sagitario', 'del cielo de Venus a la tierra'),
+              ('Capricornio, Acuario y Piscis', 'de los minerales a los rangos')]
+    diez = ['al-Qayyūm', 'al-Awwal', 'al-Raḥmān', 'al-Muḥṣī', 'al-Rabb', 'al-Jāliq', 'al-Muŷīb']
+    return {'titulo': 'Tres, siete, diez y doce', 'cap': 9, 'texto': escrito('Tres, siete, diez y doce'), 'items': [
+        it('<i>Alif lām mīm</i>, las tres', 'الم', 'el comienzo de seis suras'),
+        it('La basmala, siete y doce', ''.join(dict.fromkeys(''.join(BASM))), 'sus diez letras distintas', ['al-Raḥmān', 'al-Raḥīm']),
+        it('Las cubiertas y sus parejas', 'سصذظدطض', 'las siete que responden a las dobles', de('سصذظدطض')),
+        it('Los siete Sustitutos', 'اويتنكه', 'las de la flexión y los pronombres'),
+        it('Las siete que faltan en la Fātiḥa', 'فجشثظخز', 'una por día y por planeta en al-Būnī',
+           ['al-Fard', 'al-Ŷabbār', 'al-Šakūr', 'al-Jabīr']),
+        *[it(s_, ''.join(serie[7 * k:7 * k + 7]), g_) for k, (s_, g_) in enumerate(signos)],
+        it('<i>Lā ilāha illā Llāh</i>, las doce', 'اله', 'doce letras, de tres distintas'),
+        it_libro('Las diez categorías', [por_tr[t] for t in diez if t in por_tr], 'siete de las diez, cada una con un Nombre') | {'trs': diez}]}
+
+
+TABLILLAS['noventa']['lecturas'].append(tres_siete_doce(TABLILLAS['noventa']))
 # en la ficha, en «Nombres cercanos»: con quién lo dice el Corán seguido, quién lo enlaza en las fuentes y, si es una de las
 # madres, las otras. Cada fila: [cómo, dónde, [Nombre o [Nombre, nota, clave de su entrada]…], clave de la entrada]
 _cor, _enl = defaultdict(list), defaultdict(list)
@@ -1634,7 +1664,7 @@ completar99(TABLILLAS['noventa'])
 GRUPO99 = {'El alfabeto': ('letras', 0), 'Los mundos y las clases': ('letras', 2), 'Las letras en las Futūḥāt': ('letras', 4),
            'Kun, kawn y huwa': ('letras', 6), 'El Aliento del Misericordioso': ('letras', 7),
            'Las coordenadas de la orla': ('letras', 4), 'Los elementos en las Futūḥāt': ('letras', 5),
-           'La Tabla y el Cálamo': ('letras', 1),
+           'La Tabla y el Cálamo': ('letras', 1), 'Tres, siete, diez y doce': ('letras', 8),
            'Figuras de los sellos': ('lugares', 3), 'Los ecos': ('lugares', 6), 'Los encuentros': ('lugares', 2),
            'Las esquinas y el centro': ('lugares', 3), 'Las parejas': ('lugares', 3),
            'Los parientes por el número': ('numero', 2), 'Las rimas del número': ('numero', 3), 'La basmala, 786': ('numero', 7),

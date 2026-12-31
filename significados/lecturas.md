@@ -708,3 +708,47 @@ Saber y poder. *Al-ʿAlīm*, el que Sabe, conoce; *al-Qadīr*, el Todopoderoso, 
 ## Las parejas del Corán · Una o dos veces
 
 Las parejas que el Corán dice una o dos veces. Muchas salen de la cadena del final de la sura de la Concentración, donde los Nombres van uno tras otro, de *al-Malik* a *al-Mutakabbir* (59:23) y de *al-Jāliq* a *al-Muṣawwir* (59:24). Otras son las cuatro de la sura del Hierro: el Primero y el Último, el Manifiesto y el Oculto (57:3), que son las cuatro esquinas del Trono de «Las parejas».
+
+## Los 99 · Tres, siete, diez y doce · Alif lām mīm, las tres
+
+La segunda sura empieza con estas tres letras sueltas. Ibn ʿArabī las lee como dos extremos y un medio: la alif es la unidad; la mīm, el reino, y la lām está entre las dos «para que sea vínculo entre ellas» (*Fut.* I 61). Las tres madres hebreas hacen la misma balanza, con el agua y el fuego en los platillos y el aire en medio. En la tablilla ocupan casi una casilla de cada cuatro: 18 la alif, 18 la mīm y 10 la lām.
+
+## Los 99 · Tres, siete, diez y doce · La basmala, siete y doce
+
+La basmala tiene diecinueve letras: siete de *bismi Llāh* y doce de *al-Raḥmān al-Raḥīm*. Ibn ʿArabī las pone en correspondencia con «los doce signos y los siete astros» (*Fut.* I 180). En las siete primeras, la del medio es la alif de *Allāh*, con tres a cada lado. Las doce siguientes dan medio año a cada Nombre de la misericordia. Con las tres letras que abren la segunda sura son veintidós, las del alfabeto hebreo. Aquí se encienden las diez que son distintas, que ocupan más de la mitad de la tablilla.
+
+## Los 99 · Tres, siete, diez y doce · Las cubiertas y sus parejas
+
+Las dobles hebreas suenan de dos maneras. En árabe hay cuatro letras que se dicen en dos sitios de la lengua a la vez, la ṣād, la ḍād, la ṭāʾ y la ẓāʾ, y tres tienen una pareja que se dice en uno solo: la sīn, la dāl y la ḏāl. Son siete. Para Ibn ʿArabī, «las letras cubiertas son, en el Aliento divino, la existencia de los siete cielos en estratos» (*Fut.* II 391). Sus Nombres en el Aliento forman parejas: *al-Muḥyī* y *al-Mumīt*, la vida y la muerte; *al-ʿAzīz* y *al-Muḏill*, el dominio y el sometimiento; *al-Muḥṣī* y *al-Mubīn*, que cuenta y que aclara. *Al-ʿAlīm*, el de la ḍād, está solo.
+
+## Los 99 · Tres, siete, diez y doce · Los siete Sustitutos
+
+Ibn ʿArabī ordena las letras como a los santos. Los siete Sustitutos (*abdāl*) son la alif, la wāw, la yāʾ y la nūn, que marcan el oficio de cada palabra en la frase, y la tāʾ, la kāf y la hāʾ de los pronombres, que se ponen en lugar de un nombre (*Fut.* I 78). Entre los hombres, los siete Sustitutos guardan los siete climas de la tierra y conocen los secretos de los siete astros (*Fut.* II 7). En la tablilla ocupan una casilla de cada tres.
+
+## Los 99 · Tres, siete, diez y doce · Las siete que faltan en la Fātiḥa
+
+La Fātiḥa, la primera sura, se escribe sin siete letras. Al-Būnī da a cada una un Nombre y un día de la semana, con su planeta: la fāʾ, el domingo y el Sol, con *al-Fard*; la ŷīm, el lunes y la Luna, con *al-Ŷabbār*; la šīn, el martes y Marte, con *al-Šakūr*; la ṯāʾ, el miércoles y Mercurio; la ẓāʾ, el jueves y Júpiter; la jāʾ, el viernes y Venus, con *al-Jabīr*, y la zāy, el sábado y Saturno (*Šams*, pp. 166–170).
+
+## Los 99 · Tres, siete, diez y doce · Aries, Tauro y Géminis
+
+Cada signo tiene dos mansiones de la Luna y un tercio de otra (*Fut.* II 440), y cada mansión, una letra. A cada tres signos les tocan siete letras justas. Las siete primeras de la serie del Aliento van de la hamza a la qāf, de lo hondo de la garganta a la raíz de la lengua. Con ellas aparece lo primero del mundo: el Intelecto, el Alma, la Naturaleza y, al final, el Trono. Son las que menos casillas tienen de los cuatro grupos.
+
+## Los 99 · Tres, siete, diez y doce · Cáncer, Leo y Virgo
+
+Son las siete letras siguientes de la serie del Aliento, de la kāf a la nūn. Con ellas aparecen el Escabel, la esfera de los signos y la de las mansiones, y luego los cuatro primeros cielos, de Saturno al Sol. El grupo acaba en la nūn, la letra del cielo que Ibn ʿArabī llama «el corazón de los cielos» (*Fut.* II 445). A cada signo le tocan dos letras y un tercio.
+
+## Los 99 · Tres, siete, diez y doce · Libra, Escorpio y Sagitario
+
+De la rāʾ a la ṣād. Con las tres primeras aparecen los cielos que quedan, los de Venus, Mercurio y la Luna, y con las otras cuatro, los elementos: el fuego, el aire, el agua y la tierra. Es el grupo que pasa de lo que gira a lo que está debajo. A cada signo le tocan dos letras y un tercio.
+
+## Los 99 · Tres, siete, diez y doce · Capricornio, Acuario y Piscis
+
+De la ẓāʾ a la wāw, las letras de la punta de la lengua y de los labios. Con ellas aparece lo que nace y habita en el mundo: los minerales, las plantas, los animales, los ángeles, los genios, el hombre y, al final, los rangos de todas las cosas. Es el grupo con más casillas de los cuatro, por la mīm, la wāw y la bāʾ, que juntas tienen 44.
+
+## Los 99 · Tres, siete, diez y doce · Lā ilāha illā Llāh, las doce
+
+«No hay dios sino Dios» se escribe en árabe con doce letras. Para al-Būnī son «según el número de las doce constelaciones zodiacales» (*Šams*, p. 24). Ibn ʿArabī las compara con los doce nombres simples de los números, de los que salen todos los demás (*Fut.* II 406). Las doce son tres repetidas, la alif, la lām y la hāʾ, las mismas del Nombre *Allāh*.
+
+## Los 99 · Tres, siete, diez y doce · Las diez categorías
+
+Las *sefirot* son «diez y no nueve», «diez y no once» (Kaplan, 1990/1994, p. 64). El diez de Ibn ʿArabī es el de las categorías, y cada una depende de algo de Dios (*Fut.* II 435). Siete se pueden decir con un Nombre: la sustancia, con *al-Qayyūm*; el tiempo, con *al-Awwal*; el lugar, con *al-Raḥmān*; la cantidad, con *al-Muḥṣī*; la relación, con *al-Rabb*; el actuar, con *al-Jāliq*, y el padecer, con *al-Muŷīb*, que atiende al que pide.
