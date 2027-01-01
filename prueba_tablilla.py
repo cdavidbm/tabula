@@ -225,11 +225,12 @@ def main():
                  and len(t7['Las cubiertas y sus parejas']['ns']) == 6 and len(t7['Las cubiertas y sus parejas']['fuera']) == 1
                  and len(t7['Las diez categorías']['ns']) == 6)
         res += ' tres_siete_doce=' + ('bien' if bien7 else 'MAL')
-        # las figuras de varios Nombres (cap. 7, §7): las nueve bordadas, sus cruces; las doce geométricas, sus esquinas, y se quitan al salir
+        # las figuras de varios Nombres (cap. 7, §7): las nueve bordadas, sus cruces; las doce geométricas y las doce que suman, sus esquinas, y se quitan al salir
         i7 = next(i for i, x in enumerate(lec) if x['titulo'] == 'Figuras de varios Nombres')
         fg = [i['figura'] for i in lec[i7]['items']]
         corazon, circulos = (re.search(r'<g class="dibujo">(.*?)</g>', abre[q][0], re.S) for q in LF)
-        bienF = ([f'?l={i7}.6', f'?l={i7}.20'] == LF and [len(f.get('cruces', [])) for f in fg] == [5, 7, 7, 5, 7, 9, 14, 15, 17] + [0] * 12
+        bienF = ([f'?l={i7}.6', f'?l={i7}.20'] == LF and [len(f.get('cruces', [])) for f in fg] == [5, 7, 7, 5, 7, 9, 14, 15, 17] + [0] * 24
+                 and [len(f.get('puntos', [])) for f in fg[21:]] == [4] + [3] * 8 + [4] * 3 and [i for i, f in enumerate(fg[21:]) if f.get('centro')] == [0, 10, 11]
                  and corazon and corazon[1].count('<path') == 4 * 14 and circulos and circulos[1].count('class="forma"') == 2
                  and circulos[1].count('class="vertice"') == 6 and 'class="dibujo"' not in abre['?n=1'][0])
         res += ' figuras=' + ('bien' if bienF else 'MAL')

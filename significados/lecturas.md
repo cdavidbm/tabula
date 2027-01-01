@@ -763,7 +763,7 @@ Dar a las letras planetas, signos y elementos no lo inventaron ni los hebreos ni
 
 ## Los 99 · Figuras de varios Nombres · La T
 
-*Al-Wāḥid*, el Uno, pone el brazo de la letra, las tres casillas de arriba, y *al-Aḥad*, el Único, sube desde el pie hasta el final del brazo. En el camino comparten la ح y la د, las dos letras en que acaban ambos. Ibn ʿArabī les da una misma presencia (*Fut.* IV 293). El Uno es el que abre la cuenta, y detrás de él vienen los demás números; el Único no tiene segundo. En la figura, el uno con el que se empieza a contar se extiende hacia los lados, y lo sostiene desde abajo el que no entra en ninguna cuenta.
+*Al-Wāḥid*, el Uno, pone el brazo de la letra, las tres casillas de arriba, y *al-Aḥad*, el Único, sube desde el pie hasta el final del brazo. En el camino comparten la ح y la د, las dos letras en que acaban ambos. Ibn ʿArabī les da una misma presencia (*Fut.* IV 293). El Uno es el que abre la cuenta, y detrás de él vienen los demás números; el Único no tiene segundo. En la figura, el uno con el que se empieza a contar se extiende hacia los lados, y lo sostiene desde abajo el que no entra en ninguna cuenta. Las cinco letras de la figura suman 20, el valor de *al-Wadūd*, el Amoroso, y de *al-Hādī*, el Guía.
 
 ## Los 99 · Figuras de varios Nombres · Un escudo
 
@@ -844,3 +844,51 @@ Ibn ʿArabī dice que «la más excelente y más sólida de las figuras es el he
 ## Los 99 · Figuras de varios Nombres · Dos círculos
 
 Son iguales, y cada uno pasa por el centro del otro. El centro de uno es *al-Raḥīm*, el Misericordioso, con *al-Hādī*, el Guía, y *al-Ḥakīm*, el Sabio, en su borde; el del otro, *al-Wadūd*, el Amoroso, con *al-Maŷīd*, el Glorioso, y *al-Tawwāb*, el que siempre Vuelve. El Corán dice juntos a los dos centros (11:90). El espacio que comparten los círculos lo cierran dos arcos, y el Corán mide con dos arcos la cercanía a que llegó el Profeta (53:9). Ibn ʿArabī explica que, cuando se quita la raya que los separa, «no queda sino un círculo, y no se determinan los dos arcos» (*Fut.* IV 40). La misericordia y el amor se distinguen mientras se los mira como dos, y cada uno pasa por el corazón del otro.
+
+## Los 99 · Figuras de varios Nombres · El cuadrado de Júpiter
+
+Los números de sus cuatro casillas suman 136, el valor de *al-Muʾmin*, el que Da Seguridad. Para estar seguro hace falta alguien que vigile (*al-Ḥafīẓ*, el Guardián), que sea bueno (*al-Barr*, el Bondadoso), que gobierne bien (*al-Wālī*, el Gobernador) y que sea amigo (*al-Walī*, el Amigo). Los cinco Nombres son de Júpiter, y Agripa da a ese planeta un cuadrado de números en que cada línea suma 34 y la tabla entera, 136. Aquí las esquinas suman 136, y en el centro está la casilla 34.
+
+## Los 99 · Figuras de varios Nombres · El triángulo del que Permanece
+
+Los números de sus casillas suman 113, el valor de *al-Bāqī*, el que Permanece. Meyer et al. ponen a los cuatro Nombres en una misma familia, la de lo temporal y lo eterno. Solo permanece de verdad lo que estaba antes de todo (*al-Awwal*, el Primero), vive (*al-Ḥayy*, el Viviente) y no depende de que lo vean (*al-Bāṭin*, el Oculto). El triángulo suma otra vez por sus letras: la ن, la ي y la و valen 50, 10 y 6, y 66 es el valor de *Allāh*. Por sus casillas dice que alguien permanece, y por sus letras dice quién.
+
+## Los 99 · Figuras de varios Nombres · El triángulo del Justo
+
+Los números de sus casillas suman 104, el valor de *al-ʿAdl*, el Justo. Las tres esquinas salen en dos aleyas seguidas (3:26–27): la primera invoca al dueño del dominio (*Mālik al-Mulk*, el Dueño del Reino), que humilla a quien quiere (*al-Muḏill*, el que Humilla), y la segunda dice que saca al vivo del muerto (*al-Muḥyī*, el que da la Vida). Para Meyer et al., *al-ʿAdl* es la balanza que equilibra los Nombres opuestos. Humillar y dar la vida parecen obras contrarias, y el que puede las dos tiene que pesarlas.
+
+## Los 99 · Figuras de varios Nombres · El triángulo del Sabio
+
+Los números de sus casillas suman 78, el valor de *al-Ḥakīm*, el Sabio. El triángulo cuenta cómo llega alguien a sabio. Conoce las cosas por dentro (*al-Jabīr*, el Conocedor de lo íntimo), alcanza lo que en ellas está oculto (*al-Bāṭin*, el Oculto) y lo recibe como un regalo (*al-Wahhāb*, el Dador), porque nadie lo consigue por su cuenta. El Corán dice juntos al Sabio y al Conocedor de lo íntimo en cuatro aleyas, y de la sabiduría dice que Dios la da a quien quiere (2:269).
+
+## Los 99 · Figuras de varios Nombres · El triángulo del Grande
+
+Los números de sus casillas suman 232, el valor de *al-Kabīr*, el Grande, y los cuatro Nombres son del Sol. Una aleya que empieza diciendo que Dios es la Verdad acaba llamándolo el Grande (22:62). Meyer et al. entienden esa grandeza en el tiempo y en el espacio, más antigua que el primer suceso del universo y mayor que toda su extensión. *Al-Awwal*, el Primero, la pone en el tiempo; *al-Nūr*, la Luz, que llega a todas partes, en el espacio, y *al-Ḥaqq*, la Verdad, dice que es real.
+
+## Los 99 · Figuras de varios Nombres · El triángulo del que Provee
+
+Los números de sus casillas suman 308, el valor de *al-Razzāq*, el que Provee, y Meyer et al. relacionan con él a los tres de las esquinas. Lo explican con el agua: *al-Fattāḥ*, el que Abre, es el fruto, y *al-Razzāq*, el agua de las acequias, el medio de llegar a él. Para que haya pan en una casa hace falta alguien generoso que lo dé (*al-Karīm*, el Generoso), un camino abierto por donde llegue (*al-Fattāḥ*) y que llegue todos los días (*al-Muqīt*, el Sustentador).
+
+## Los 99 · Figuras de varios Nombres · El testimonio
+
+Las letras de sus esquinas suman 66, el valor de *Allāh*: una ي, 10; una و, 6, y una ن, 50. El Corán dice que Dios mismo atestigua que no hay más dios que Él (3:18), y en otra aleya, que es un Dios Uno, *al-Raḥmān*, *al-Raḥīm* (2:163). Las dos aleyas dicen la primera parte de la profesión de fe, y el triángulo la tiene en sus esquinas: alguien da testimonio (*al-Šahīd*, el Testigo), atestigua que es uno (*al-Wāḥid*, el Uno), y ese uno es misericordioso (*al-Raḥmān*, el Omnicompasivo).
+
+## Los 99 · Figuras de varios Nombres · Los tres que dan
+
+Las letras de sus esquinas suman 66, el valor de *Allāh*: una ط, 9; una ز, 7, y una ن, 50. Cada Nombre tiene su contrario en la lista: *al-Bāsiṭ*, el que Expande, a *al-Qābiḍ*, el que Contrae; *al-Muʿizz*, el que Ennoblece, a *al-Muḏill*, el que Humilla; *al-Nāfiʿ*, el que Beneficia, a *al-Ḍārr*, el que Daña. Los tres del triángulo son, en su pareja, el lado que da. *Allāh* es el Nombre que reúne a los contrarios, y en esta figura se llega a él por el lado del don.
+
+## Los 99 · Figuras de varios Nombres · El triángulo del Altísimo
+
+Las letras de sus esquinas suman 110, el valor de *al-ʿAlī*, el Altísimo: una ل, 30; una ك, 20, y una س, 60. *Al-Mutaʿālī*, el Sublime, es de su misma raíz; *al-Kabīr*, el Grande, va con él en cinco aleyas, y Meyer et al. ponen a los cuatro, con *al-Wāsiʿ*, el Inmenso, en una misma familia. Alto, grande y ancho son las medidas con que se dice el tamaño de una cosa. Aquí se dicen de quien no tiene tamaño, y las tres juntas dan el Nombre de la altura que pasa de toda medida.
+
+## Los 99 · Figuras de varios Nombres · El rectángulo del que siempre Vuelve
+
+Las letras de sus esquinas suman 409, el valor de *al-Tawwāb*, el que siempre Vuelve, porque son sus cuatro letras en otro orden: ت, 400; ا, 1; و, 6, y ب, 2. Los cinco Nombres son de la carta del Juicio, y las esquinas dicen lo que pasa ese día: Dios resucita a los muertos (*al-Bāʿiṯ*, el que Resucita), los reúne (*al-Ŷāmiʿ*, el que Reúne), cumple lo que tenía decretado (*al-Muqtadir*, el que Cumple su designio) y perdona (*al-Gafūr*, el Perdonador). El Nombre que suman dice cómo acaba: Dios se vuelve otra vez hacia ellos.
+
+## Los 99 · Figuras de varios Nombres · El rombo del Indulgente
+
+Sus esquinas llevan las letras de *al-Ḥalīm*, el Indulgente. Se leen dando la vuelta desde la derecha: ح, ل, ي, م. Valen 8, 30, 10 y 40, y suman 88. En el centro está la casilla número 88, y por ella pasa *al-Ṣabūr*, el Paciente, al que Meyer et al. relacionan con el Indulgente. La indulgencia está dibujada alrededor de la paciencia, y el número de la una señala el lugar de la otra.
+
+## Los 99 · Figuras de varios Nombres · El rectángulo del Grande
+
+Sus esquinas llevan las letras de *al-Kabīr*, el Grande. Se leen desde arriba a la izquierda: ك, ب, ي, ر. Valen 20, 2, 10 y 200, y suman 232. El centro es la casilla en que acaba el camino del propio *al-Kabīr*, con su ر. El Grande está escrito dos veces en el mismo sitio, una vez con su camino y otra con las esquinas, y una escritura rodea a la otra.

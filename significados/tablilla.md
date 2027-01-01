@@ -30,7 +30,8 @@ casillas, su Nombre y lo que le corresponde en el hombre (capítulo 9, §8).
 
 Como las estrellas, que juntas son un carro o un cazador, varios Nombres juntos dibujan figuras en la tablilla. Las nueve
 primeras están bordadas: llenan todas las casillas de los caminos de sus Nombres, como en el punto de cruz. Las doce
-siguientes toman una casilla de cada Nombre y las unen con líneas. El dibujo lo pone quien las une, y sirve para pensar
+siguientes toman una casilla de cada Nombre y las unen con líneas. Las doce últimas, además, suman: los números de sus
+casillas, o los valores de sus letras, dan el valor de otro Nombre. El dibujo lo pone quien las une, y sirve para pensar
 juntos unos Nombres y preguntarse qué tienen que ver.
 
 ## Tres, siete, diez y doce

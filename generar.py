@@ -755,7 +755,7 @@ def explicar(lecturas, prefijo=''):
                 for v in _VICIOS:
                     assert not re.search(v, t, re.I), f'lecturas.md, {k}: estilo: {re.search(v, t, re.I)[0]}'
                 assert 15 <= len(re.findall(r'\w+', t)) <= 220, f'lecturas.md, {k}: largo'
-                it['largo'] = html(t) + it.get('largo', '')
+                it['largo'] = re.sub(r'[\u0621-\u064a]+(?: [\u0621-\u064a]+)*', lambda m: ar_([m[0]]), html(t)) + it.get('largo', '')
             assert it.get('largo') or s['titulo'] in EXENTAS or (s['titulo'], it['titulo']) in SIN_TEXTO, f'lecturas.md: falta «## {k}»'
 
 
@@ -1577,6 +1577,13 @@ def figuras_de_varios(T):
         its.append(it_libro(t, [por_tr[x] for x, _ in todos], f"casillas {y_([str(n) for _, n in todos])} de la cuenta") | {
             'papel': papel, 'figura': {'puntos': [list(FIG.casilla(n)) for _, n in vs]} | ({'centro': list(FIG.casilla(c[1]))} if c else {})
             | ({'radio': FIG.RADIO} if t == 'Dos círculos' else {})})
+    for t, m, que, vs, c in FIG.SUMAS:
+        k = FIG.sumandos(que, vs)
+        papel = {por_tr[x]: f'casilla {n}' if que == 'números' else f'{ar_([FIG.letra(n)])}, {v} (casilla {n})' for (x, n), v in zip(vs, k) if x}
+        if m in por_tr:
+            papel[por_tr[m]] = f'la suma, {FIG.VALOR[m]}' if vs[0][0] else f"sus letras, en las casillas {y_([str(n) for _, n in vs])}"
+        its.append(it_libro(t, list(papel), f"{' + '.join(map(str, k))} = {FIG.VALOR[m]}, el valor de <i>{m}</i>") | {
+            'papel': papel, 'figura': {'puntos': [list(FIG.casilla(n)) for _, n in vs]} | ({'centro': list(FIG.casilla(c))} if c else {})})
     return {'titulo': 'Figuras de varios Nombres', 'cap': 7, 'texto': escrito('Figuras de varios Nombres'), 'items': its}
 
 
@@ -1683,6 +1690,10 @@ def completar99(T):
         items.append(poner(it, fuera_))
     assert not viejos and len(items) == 44
     lec['Los parientes por el número']['items'] = items
+    # las figuras que suman 66: Allāh no está en la tablilla
+    for it in lec['Figuras de varios Nombres']['items']:
+        if it['titulo'] in [x[0] for x in FIG.SUMAS if x[1] == 'Allāh'] + [FIG.SUMAS[1][0]]:
+            poner(it, ['Allāh'], {'Allāh': 'la suma, 66' if it['titulo'] != FIG.SUMAS[1][0] else 'la suma de las letras, 66'})
     # la semana: los Nombres de la lista que invoca cada oración
     for it in lec['La semana']['items']:
         poner(it, [t for t in SEM.ORACION[it['clave']]['nombres'] if t not in en99 and t in FI])
