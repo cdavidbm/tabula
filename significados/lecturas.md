@@ -789,14 +789,6 @@ Tiene una boca de cinco casillas, dos paredes que se cierran y un pie. Ibn ʿAra
 
 Está al lado de la copa y la toca. Ibn ʿArabī dice que la copa del amor es «el corazón del amante» (*Fut.* II 113), y en la tablilla las dos figuras son vecinas. Sus cuatro Nombres dicen cómo es ese lugar: está oculto en el pecho (*al-Bāṭin*, el Oculto), reúne lo que le llega (*al-Ŷāmiʿ*, el que Reúne), permanece mientras todo cambia (*al-Bāqī*, el que Permanece) y en él nace lo que antes no estaba (*al-Badīʿ*, el Originador).
 
-## Los 99 · Figuras de varios Nombres · El arco y la flecha
-
-El arco lo hacen *al-Matīn*, el Firme; *al-Mumīt*, el que da la Muerte; *al-Muqīt*, el Sustentador, y *al-Qayyūm*, el Subsistente. La flecha es de *al-Qawiyy*, el Fuerte, y de *al-Raqīb*, el Vigilante, con dos letras que pone el arco. Sus dos plumas están a la derecha, y apunta a la izquierda, hacia donde avanza la escritura árabe. El que tira necesita un arco firme, fuerza en el brazo y la vista puesta en el blanco: el Firme, el Fuerte y el Vigilante. Los otros tres dicen lo que hace un arco. En la caza da la muerte a uno y el sustento a otro, y después de cada tiro vuelve a su forma y sigue siendo el mismo.
-
-## Los 99 · Figuras de varios Nombres · La flor
-
-Es la figura más grande, con diecisiete casillas: dos pétalos abiertos, un estambre arriba y el tallo debajo. Una flor es lo primero que da el año (*al-Awwal*, el Primero). Antes de abrirse estuvo encogida en el botón (*al-Qābiḍ*, el que Contrae), abierta da su olor sin pedir nada (*al-Karīm*, el Generoso) y tiene los días contados (*al-Ḥasīb*, el que Pide Cuentas). Al año siguiente, aunque se haya arrancado la anterior, la planta vuelve a darla (*al-Gaffār*, el que Perdona sin cesar).
-
 ## Los 99 · Figuras de varios Nombres · Triángulo isósceles
 
 Tiene dos lados iguales. *Al-Nāfiʿ*, el que Beneficia, y *al-Ḍārr*, el que Daña, son contrarios y están en la misma columna; *al-Raḥmān*, el Omnicompasivo, queda a la misma distancia de los dos. Al-Tilimsānī lo dice con palabras (§§69–70): el que Beneficia recorre todos los grados de *al-Raḥmān*, y una de las dos vías del daño viene también de Él, de un exceso de misericordia, como en la lluvia que mata. El provecho y el daño están en la figura igual de cerca de la misericordia.

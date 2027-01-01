@@ -272,7 +272,7 @@ En las lenguas hermanas no aparece ningún pariente seguro. Los diccionarios heb
 
 De esta raíz es El Cairo, *al-Qāhira*, la que vence, fundada en el año 969 por un general del califa al-Muʿizz. Al-Maqrīzī recoge dos explicaciones del nombre, las dos como cosa que se dice. En una, el planeta Marte, el que domina la esfera, estaba en el ascendente cuando se echaron los cimientos. En la otra, los astrólogos esperaban la hora buena con una cuerda de campanillas, y un cuervo se posó en ella y las hizo sonar antes de tiempo. El mismo autor cuenta lo del cuervo de Alejandría.
 
-En el Corán sale diez veces, con un reparto muy regular. *Al-Qahhār* va siempre detrás de *al-Wāḥid*, el Uno, y *qāhir*, siempre con *fawqa*, por encima. Dos de los tres *qāhir* son de Dios; el otro lo dice Faraón de los suyos, cuando anuncia que matará a los hijos de Israel (Corán 7:127). El verbo sale una sola vez, y es una prohibición: al huérfano, no lo oprimas (Corán 93:9). Dominar es de Dios; en el hombre, el Corán lo muestra como soberbia o como abuso del débil.
+En el Corán sale diez veces, con un reparto muy regular. *Al-Qahhār* va siempre detrás de *al-Wāḥid*, el Uno, y *qāhir*, siempre con *fawqa*, por encima. Dos de los tres *qāhir* son de Dios; el otro lo dice Faraón de los suyos, cuando anuncia que matará a los hijos varones de los israelitas (Corán 7:127). El verbo sale una sola vez, y es una prohibición: al huérfano, no lo oprimas (Corán 93:9). Dominar es de Dios; en el hombre, el Corán lo muestra como soberbia o como abuso del débil.
 
 Fuentes: Lane (1863–1893, pp. 2569–2570), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-Zaŷŷāŷ (s. f.), al-ʿAskarī (s. f.), al-Zamajšarī (s. f.), Dozy (1881), al-Ṭabarī (s. f.), al-Gazālī (1992), Ibn al-Qayyim (s. f.), al-Maqrīzī (s. f.), BDB (1906), Jastrow (1903), Klein (1987), Leslau (1987) y Sabaweb (s. f.).
 
@@ -374,7 +374,7 @@ Fuentes: Lane (1863–1893, pp. 2481–2483), al-Rāgib (s. f.), Ibn Fāris (s. 
 
 ### al-Qābiḍ
 
-*Al-Qābiḍ* está en el molde *fāʿil*, el de quien hace la acción. El Corán solo da el verbo; el Nombre sale en un hadiz sobre la carestía. Piden al Profeta que fije los precios, y contesta que quien los fija es Dios, *al-Qābiḍ*, *al-Bāsiṭ*. Al-Ṭabarī explica con ese hadiz la aleya del que retiene y extiende (Corán 2:245). Los dos sentidos del Nombre son las dos maneras de cerrar la mano: Él toma, como toma los espíritus en la muerte, y retiene, como retiene el sustento. La raíz guarda un tercero, el del pastor que junta el rebaño para llevarlo a otro pasto.
+*Al-Qābiḍ* está en el molde *fāʿil*, el de quien hace la acción. El Corán no da el Nombre, que sale en un hadiz sobre la carestía. Piden al Profeta que fije los precios, y contesta que quien los fija es Dios, *al-Qābiḍ*, *al-Bāsiṭ*. Al-Ṭabarī explica con ese hadiz la aleya del que retiene y extiende (Corán 2:245). Los dos sentidos del Nombre son las dos maneras de cerrar la mano: Él toma, como toma los espíritus en la muerte, y retiene, como retiene el sustento. La raíz guarda un tercero, el del pastor que junta el rebaño para llevarlo a otro pasto.
 
 ## ب س ط
 
@@ -622,7 +622,7 @@ Los parientes parecen lejanos: el hebreo *ḥāp̄ēṣ*, deleitarse en algo, qu
 
 En español hay *hafiz*, que el DLE define como guarda o conservador. *Ḥāfiẓ* de Šīrāz, el poeta persa, se llamó así porque sabía el Corán de memoria.
 
-En el Corán, Dios guarda el Recuerdo (Corán 15:9), y guardar los cielos y la tierra no Le pesa (Corán 2:255). Esa aleya dice antes que ni la somnolencia ni el sueño se apoderan de Él, como el Salmo del guardián de Israel, que no duerme (Salmo 121:4). El Profeta no es guardián de nadie (Corán 42:48). Los ángeles sí guardan al hombre, y guardan por escrito lo que hace (Corán 82:10). Y los hombres guardan la oración (Corán 2:238). El hadiz junta las dos partes: guarda a Dios y Él te guardará.
+En el Corán, Dios guarda el Recuerdo (Corán 15:9), y guardar los cielos y la tierra no Le pesa (Corán 2:255). Esa aleya dice antes que ni la somnolencia ni el sueño se apoderan de Él, como el Salmo del guardián de Israel, que no duerme (Salmo 121:4). El Profeta no es guardián de nadie (Corán 42:48). Los ángeles sí guardan al hombre, y guardan por escrito lo que hace (Corán 82:10–11). Y los hombres guardan la oración (Corán 2:238). El hadiz junta las dos partes: guarda a Dios y Él te guardará.
 
 Fuentes: Lane (1863–1893, pp. 601–603), Ibn Fāris (s. f.), al-Rāgib (s. f.), Ibn Manẓūr (s. f.), al-ʿAskarī (s. f.), al-Zaŷŷāŷī (s. f.), al-Bayhaqī (s. f.), al-Ṭabarī (s. f.), al-Gazālī (1992), Sinai (2023, *kitāb* y *malak*), Reynolds (2018), Delitzsch (1886, pp. 168–169), BDB (1906), Klein (1987), Payne Smith (1903, p. 153) y Real Academia Española (s. f.).
 
@@ -694,7 +694,7 @@ Fuentes: Lane (1863–1893, pp. 436–438), Ibn Fāris (s. f.), al-Rāgib (s. f.
 
 ## ك ر م
 
-*Karam* es ser noble y ser generoso, las dos cosas a la vez. Lo contrario de *karīm* es *laʾīm*, el vil y tacaño. Todo lo que es noble en su género se llama *karīm*, dice al-Rāgib: el caballo de raza, la piedra preciosa, los ojos, que son *al-karīmatān*, las dos preciadas. En las personas hay que mostrarlo, y en cosas grandes, como pagar una deuda de sangre. *Karīm* es también lo que da mucho y se deja alcanzar: la camella de mucha leche, la palmera a la que se sube sin esfuerzo. *Karāma* es el honor, y el prodigio que Dios concede a un santo. El profeta debe mostrar el suyo; el santo, esconderlo.
+*Karam* es ser noble y ser generoso, las dos cosas a la vez. Lo contrario de *karīm* es *laʾīm*, el vil y tacaño. Todo lo que es noble en su género se llama *karīm*, dice al-Rāgib: el caballo de raza, la piedra preciosa, los ojos, que son *al-karīmatān*, las dos preciadas. A una persona solo se la llama así si lo muestra, y en cosas grandes, como pagar una deuda de sangre. *Karīm* es también lo que da mucho y se deja alcanzar: la camella de mucha leche, la palmera a la que se sube sin esfuerzo. *Karāma* es el honor, y el prodigio que Dios concede a un santo. El profeta debe mostrar el suyo; el santo, esconderlo.
 
 *Karm* es la viña. El Profeta pidió que no se llamara así a la uva, porque *karm* es el corazón del creyente. Al-Azharī une las dos palabras: la viña da mucho, está a la mano y no tiene espinas. Ibn Fāris las separa, y pone la viña con el collar, que se llama igual, porque el racimo lleva los granos ensartados. Gesenius acercó la viña hebrea al verbo árabe de ser noble, y a BDB le parece poco seguro. La cuestión sigue abierta.
 
@@ -1084,7 +1084,7 @@ La raíz, dice Ibn Fāris, indica el estar solo, y de ahí salen ser uno y no te
 
 En las lenguas semíticas, la misma palabra dice el único y el que está solo. En acadio, *wēdu* es el hijo único, y también el solitario, como un álamo en la orilla. Había nombres de persona que eran una súplica: Marduk, da un compañero al que está solo. En hebreo, *yāḥîd* es Isaac, el hijo único (Génesis 22:2), y es el salmista que se siente solo (Salmo 25:16). *Yəḥîdātî*, mi única, es la vida (Salmo 22:21). En siríaco, *īḥîdāyā* es el monje, el solo, y es también el Hijo Unigénito. En etiópico, *tawāḥədo* es la unión, y ha llegado a ser la palabra de su ortodoxia. Los rabinos llamaron *yiḥēd* a declarar que Dios es uno, que es lo que en árabe dice *tawḥīd*.
 
-En el Corán, la frase más repetida es que vuestro dios es un Dios único, *ilāh wāḥid* (Corán 2:163). Va contra el tercero de tres (Corán 5:73) y contra los dos dioses (Corán 16:51). Los de La Meca se extrañan de que haya hecho de los dioses uno solo (Corán 38:5). Qatāda explica su duda: uno solo, ¿va a oír lo que piden todos? También hay cosas unas en la creación: un ser del que salen todos los hombres (Corán 4:1), y un agua única que da frutos distintos (Corán 13:4). *Waḥīd*, el solo, se dice una vez, y de un hombre: Dios lo creó solo, sin bienes ni hijos (Corán 74:11).
+En el Corán, la frase más repetida es que vuestro dios es un Dios único, *ilāh wāḥid* (Corán 2:163). Va contra el tercero de tres (Corán 5:73) y contra los dos dioses (Corán 16:51). Los de La Meca se extrañan de que haya hecho de los dioses uno solo (Corán 38:5). Qatāda explica su duda: uno solo, ¿va a oír lo que piden todos? También hay cosas unas en la creación: un ser del que salen todos los hombres (Corán 4:1), y un agua única que da frutos distintos (Corán 13:4). *Waḥīd*, el solo, se dice una vez, y de un hombre: Dios lo creó solo, y después le dio bienes e hijos (Corán 74:11–13).
 
 El español *almohade* viene de *muwaḥḥid*, el que declara que Dios es uno.
 
@@ -1184,7 +1184,7 @@ Las lenguas hermanas hacen el mismo camino. En hebreo, *ʾaḥēr* es otro, como
 
 Isaías hace decir a Dios que Él es el primero y el último, y que fuera de Él no hay dios (Isaías 44:6). Reynolds pone ese versículo, y el Apocalipsis, al lado de la aleya que dice de Dios que es el Primero y el Último (Corán 57:3). Sinai ve en *al-yawm al-ājir*, el último día, la misma expresión que en el Evangelio siríaco.
 
-En el Corán, la otra vida es mejor y más duradera (Corán 87:17). Quien aplaza es casi siempre Dios: da un plazo a los injustos (Corán 14:42), y llegado el término de un alma, no lo retrasa (Corán 63:11). El que va a morir pide un poco más de tiempo para dar limosna (Corán 63:10). Una aleya junta lo otro y lo último: no invoques con Dios a otro dios, porque todo perece salvo Su rostro (Corán 28:88).
+En el Corán, la otra vida es mejor y más duradera (Corán 87:17). Quien aplaza es casi siempre Dios: da un plazo a los injustos (Corán 14:42), y llegado el término de un alma, no lo retrasa (Corán 63:11). El que va a morir pide un poco más de tiempo para dar limosna (Corán 63:10). Una aleya junta las dos palabras, lo otro y el final: no invoques con Dios a otro dios, porque todo perece salvo Su rostro (Corán 28:88).
 
 La estrella Achernar lleva la raíz en su nombre, *ājir al-nahr*, el final del río, que es la constelación de Erídano.
 
@@ -1328,7 +1328,7 @@ Fuentes: Lane (1863–1893, p. 996), Ibn Fāris (s. f.), Ibn Manẓūr (s. f.), 
 
 *Ḏū* es una palabra muy corta, y no sale de un verbo. Quiere decir el de, el dueño de, y siempre lleva detrás aquello que se tiene. Es hermana de los demostrativos *hāḏā* y *ḏālika*, este y aquel, y de *allaḏī*, el que. En la tribu de los Ṭayyiʾ, *ḏū* era también el que: mi pozo, *ḏū ḥafartu*, el que cavé. Con ella se hacen títulos. Jonás es *ḏū l-nūn*, el del pez, y el rey viajero de la sura 18, *ḏū l-qarnayn*, el de los dos cuernos. Los reyes del Yemen se llamaban *Ḏū Yazan* o *Ḏū Nuwās*, y la espada de ʿAlī, *ḏū l-faqār*, por sus muescas. El femenino es *ḏāt*. Los filósofos lo dejaron solo, sin nada detrás, y así *al-Ḏāt* pasó a ser la Esencia, lo que una cosa es en sí misma.
 
-Al-Suhaylī la compara con *ṣāḥib*, compañero o dueño, y la encuentra más noble. *Ṣāḥib* se pone ante alguien mayor: Abū Hurayra es *ṣāḥib* del Profeta, y no al revés. *Ḏū* se pone ante lo que depende de uno. Por eso, cuando el Corán alaba a Jonás lo llama *ḏū l-nūn* (Corán 21:87), y cuando avisa de su impaciencia, *ṣāḥib al-ḥūt*, el compañero del pez.
+Al-Suhaylī la compara con *ṣāḥib*, compañero o dueño, y la encuentra más noble. *Ṣāḥib* se pone ante alguien mayor: Abū Hurayra es *ṣāḥib* del Profeta, y no al revés. *Ḏū* se pone ante lo que depende de uno. Por eso, cuando el Corán alaba a Jonás lo llama *ḏū l-nūn* (Corán 21:87), y cuando avisa de su impaciencia, *ṣāḥib al-ḥūt*, el compañero del pez, en la sura del Cálamo.
 
 La palabra está en todas las lenguas semíticas, y varias la usan para nombrar a un dios por lo suyo. En hebreo es *zeh* y *zû*. El cántico de Débora llama al Señor *zeh Sînay*, que muchos estudiosos leen como el del Sinaí (Jueces 5:5). En Ugarit, El es el de la misericordia. *Dushara*, el dios de los nabateos, es el de Šarā, el nombre de unas montañas. En las inscripciones del sur de Arabia hay un *ḏ-s¹mwy*, el del Cielo. En arameo es *dî*; en acadio, *ša*, y en etiópico, *za-*.
 
@@ -1494,7 +1494,7 @@ Fuentes: Lane (1863–1893, p. 3042), al-Jalīl (s. f.), Ibn Fāris (s. f.), al-
 
 La raíz parece solo árabe. Su vecina, *badaʾa*, empezar, tiene en hebreo un pariente que significa inventar: Jeroboam celebra una fiesta en un mes que *bādāʾ*, que había sacado de su propio corazón (1 Reyes 12:33). Los léxicos árabes explican a veces una palabra por la otra, porque quien hace algo sin modelo es también el primero que lo hace.
 
-En el Corán sale poco. Dos veces es Dios, *badīʿ* de los cielos y de la tierra, y las dos responden a quienes dicen que ha tenido un hijo: a quien crea sin modelo le basta decir sé (Corán 2:117; 6:101). El Profeta declara que no es el primero de los enviados (Corán 46:9). Y del monacato se dice que lo inventaron los cristianos, sin que se les mandara, por buscar el agrado de Dios (Corán 57:27).
+En el Corán sale poco. Dos veces es Dios, *badīʿ* de los cielos y de la tierra, y las dos responden a quienes dicen que ha tenido un hijo (Corán 2:117; 6:101). La primera añade que a quien crea sin modelo le basta decir sé. El Profeta declara que no es el primero de los enviados (Corán 46:9). Y del monacato se dice que lo inventaron los cristianos, sin que se les mandara, por buscar el agrado de Dios (Corán 57:27).
 
 Los filósofos tomaron de aquí *ibdāʿ*. Al-Ŷurŷānī lo distingue de *jalq*: *ibdāʿ* es sacar una cosa de la nada, y *jalq*, hacerla de otra.
 

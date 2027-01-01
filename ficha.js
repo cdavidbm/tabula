@@ -36,7 +36,7 @@ function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}<
         `(la adopción).`) + (x.kasf.glosa ? `<p class="rel"><i>${x.kasf.glosa}</i></p>` : '') +
       `<div class="significado">${x.kasf.s}</div>`) +
     sec('En al-Tilimsānī', x.til && fuente(`Su comentario de los Nombres del Corán (al-Tilimsānī, ca. 1291/2023, ${x.til.secs}), ` +
-        `en lenguaje claro.`) + `<div class="significado">${x.til.s}</div>`) +
+        `en lenguaje claro. Al empezar dice cuáles de los tres sabios que consulta, al-Bayhaqī, al-Gazālī e Ibn Barraŷān, cuentan el Nombre entre los de Dios, y de qué aleya lo saca él, que a veces trae solo su verbo o su raíz.`) + `<div class="significado">${x.til.s}</div>`) +
     sec('En Meyer et al.', x.meyer && fuente(`<i>Physicians of the Heart</i> (Meyer et al., 2011${x.meyer.n ? `, n.º ${x.meyer.n}` : ''}), ` +
         `en lenguaje claro.`) + `<div class="significado">${x.meyer.s}</div>`) +
     sec('La raíz y su etimología', (x.etim || []).map(e => `<p class="elems" lang="ar" dir="rtl">` +

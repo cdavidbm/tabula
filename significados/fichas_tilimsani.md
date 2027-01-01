@@ -6,7 +6,7 @@ Los tres sabios cuentan a *al-ʿAfuww* entre los Nombres, y aparece en la sura d
 
 En el del conocimiento, Dios perdona al siervo no castigándolo. El peor pecado es asociar a Dios otros dioses, que Dios no perdona (Corán 4:48): quien se atribuye un acto afirma que hay otro autor además de Dios. La raíz del perdón es la unidad de Dios, como lo es de las buenas obras según la fórmula «no hay fuerza ni poder sino por Dios» (§58.3). Quien pide perdón se descarga del acto ante Dios, y eso es como atribuírselo a Él. Vivir esa fórmula es lo más alto que alcanzan los que conocen solo por la razón.
 
-En el del conocimiento directo, los que conocen por visión interior ven que todo es de Dios, y la cuenta del Juicio no les alcanza. Cuando se les revela que solo hay un acto, el de Dios, piden perdón de verse a sí mismos. Esta invocación conviene a los creyentes comunes, porque los corrige, y no al caminante, porque menciona el pecado. Al-Niffarī oyó decir a Dios: «pon tus pecados bajo tus pies, y pon tus obras bellas bajo tus pecados» (§58.5).
+En el del conocimiento directo, los que conocen por visión interior ven que todo es de Dios, y la cuenta del Juicio no les alcanza. Cuando se les revela que solo hay un acto, el de Dios, piden perdón de verse a sí mismos. Invocar *al-ʿAfuww* conviene a los creyentes comunes, porque los corrige, y no al caminante, porque menciona el pecado. Al-Niffarī oyó decir a Dios: «pon tus pecados bajo tus pies, y pon tus obras bellas bajo tus pecados» (§58.5).
 
 ## al-Aḥad
 
@@ -30,11 +30,11 @@ Quien contempla este Nombre lo encuentra en todo lo que sobresale, en rango o en
 
 Al-Bayhaqī, al-Gazālī e Ibn Barraŷān coinciden en que *al-ʿAlīm* es un Nombre de Dios. Aparece en la sura de la Vaca: «*Ciertamente, Tú eres el que Sabe*» (Corán 2:32). Su forma árabe es enfática y parece decir más saber que *al-ʿĀlim*, el Conocedor. En realidad no dice más: el conocimiento de Dios no crece ni mengua, porque abarca todo lo que se sabe, en cada instante y sin división. El énfasis es una manera de hablar a la gente como acostumbra, para consolarla.
 
-El conocimiento está más cerca de la Esencia que el poder. Dios sabe, luego quiere y luego ejerce el poder; por encima del conocimiento solo está la vida. Por eso *al-Ḥayy*, el Viviente, es más eminente que *al-ʿAlīm*, aunque esa eminencia depende del punto de vista, como en todos los nombres. El saber de Dios lo abarca todo, y el de cada sabedor es una parte de él. Dios sabe cada cosa con el saber de quien la sabe: con conceptos, por experiencia o por gusto.
+El conocimiento está más cerca de la Esencia que el poder. Dios sabe, luego quiere y luego ejerce el poder; por encima del conocimiento solo está la vida. Por eso *al-Ḥayy*, el Viviente, es más eminente que *al-ʿAlīm*, aunque esa eminencia depende del punto de vista, como en todos los nombres. El saber de Dios lo abarca todo, y el de cada sabedor es una parte de él. Dios sabe cada cosa con el saber de quien la sabe: con conceptos, por experiencia o por haberla saboreado.
 
 Para al-Tilimsānī nada carece de conocimiento, ni siquiera lo que se suele llamar inerte. Su ejemplo es el agua. Busca bajar y evita subir; entra en las grietas, pasa por encima de lo que no la deja entrar y moja lo que admite humedad. Nunca hace nada contrario a lo que es, y en eso consiste su saber. El fuego sube por un conocimiento de su propia naturaleza, y lo mismo el aire, la tierra y sus mezclas, porque Dios dio a cada cosa su creación y luego la guio (Corán 20:50). Tampoco los sentidos mienten: el bizco que ve doble ve con verdad, porque eso es lo que ve un bizco; mentiría quien viera doble sin serlo.
 
-De ahí saca una consecuencia: todo saber es verdadero en su grado. La opinión que los velados llaman vana cumple lo que pide el grado en que está quien la tiene, porque en la creación no hay desproporción (Corán 67:3). En un verso suyo pide no negar lo falso en su grado, porque también es parte de la manifestación de Dios. Si alguien pregunta cómo el saber de una criatura puede ser el del Creador, responde con el poder. Dios puede manifestarse incluso en lo impotente, y si no pudiera no sería Todopoderoso. Así Su conocimiento se extiende a todo lo que obra en cada grado, porque Él sabe todas las cosas (Corán 2:29).
+De ahí saca una consecuencia: todo saber es verdadero en su grado. La opinión que los velados llaman vana cumple lo que pide el grado en que está quien la tiene, porque en la creación no hay desproporción (Corán 67:3). En un verso suyo pide no negar lo falso en su grado, porque también es parte de la manifestación de Dios. Si alguien pregunta cómo el saber de una criatura puede ser el del Creador, responde con el poder. Dios puede manifestarse incluso como impotente, y si no pudiera no sería Todopoderoso. Así Su conocimiento se acomoda a lo que obra en cada grado, porque Él sabe todas las cosas (Corán 2:29).
 
 ## al-ʿĀlim
 
@@ -44,7 +44,7 @@ Solo al-Bayhaqī menciona a *al-ʿĀlim*. Aparece en la aleya «Conocedor de lo 
 
 Solo Ibn Barraŷān cuenta a *al-Alīm al-Ajḏ* entre los Nombres divinos. Aparece en la sura de Hūd: «su apresamiento es doloroso, severo» (Corán 11:102). Doloroso quiere decir aquí que causa dolor. El apresamiento viene de pedir cuentas por los pecados y del cautiverio: el apresado es un cautivo. Un hadiz dice que Dios da plazo al injusto, pero cuando lo apresa no lo suelta. El Nombre equivale a *al-Šadīd al-ʿAḏāb*, el Severo en el Castigo.
 
-Actúa sobre todo en los grados de Allāh, y solo se une a *al-Raḥmān* en cuanto este lo abarca todo. Dios da a cada ser una medida propia, que lo distingue, y otra común, que es la existencia. Cuando una manifestación de *al-Qahhār*, el que Todo lo Vence, toca lo común de un ser, este la recibe con gusto, y ese deleite se atribuye a *al-Raḥmān*. Cuando toca lo propio, le resulta contraria, y *al-Wāqī*, el que Preserva, no puede apartarla. El dolor es sentir lo contrario: ante los Nombres divinos, se sufre en la medida en que uno no concuerda con ellos.
+Actúa sobre todo en los grados del Nombre *Allāh*, y a *al-Raḥmān* solo se une en cuanto este lo abarca todo. Dios da a cada ser una medida propia, que lo distingue, y otra común, que es la existencia. Cuando una manifestación de *al-Qahhār*, el que Todo lo Vence, toca lo común de un ser, este la recibe con gusto, y ese deleite se atribuye a *al-Raḥmān*. Cuando toca lo propio, le resulta contraria, y *al-Wāqī*, el que Preserva, no puede apartarla. El dolor es sentir lo contrario: ante los Nombres divinos, se sufre en la medida en que uno no concuerda con ellos.
 
 El más castigado de los moradores del Fuego es el que menos concuerda; pero cuando prevalece la misericordia, es el que más disfruta en él. Todo castigo, aquí y en la otra vida, viene de un desacuerdo. Quien llega a concordar disfruta de lo que agrada y de lo que castiga.
 
@@ -62,7 +62,7 @@ Cada uno reclama además ciertos nombres. *Allāh* reúne los de los grados, que
 
 ## al-ʿAllām
 
-Solo al-Bayhaqī menciona a *al-ʿAllām*. Aparece en la sura de Sabaʾ: «mi Señor lanza la verdad; Él es el que siempre conoce lo oculto» (Corán 34:48). Significa lo mismo que *al-ʿAlīm*, el que Sabe. El saber de Dios es su Esencia, y el de cada ser es el suyo en su grado. Todo lo que existe tiene un saber propio; la ignorancia solo afecta a sus relaciones con lo demás. Las propiedades de minerales, plantas y animales, que observan los médicos, muestran ese saber sin palabras. Invocar este Nombre despierta de la negligencia y enseña cortesía en el examen de sí. Fortalece la intimidad de los que viven en la belleza y renueva el temor de los que viven en la majestad.
+Solo al-Bayhaqī menciona a *al-ʿAllām*. Aparece en la sura de Sabaʾ: «mi Señor lanza la verdad; Él es el que siempre conoce lo oculto» (Corán 34:48). Significa lo mismo que *al-ʿAlīm*, el que Sabe. El saber de Dios es Su Esencia, y el saber de cada ser es el de Dios en el grado de ese ser. Todo lo que existe tiene un saber propio; la ignorancia solo afecta a sus relaciones con lo demás. Las propiedades de minerales, plantas y animales, que observan los médicos, muestran ese saber sin palabras. Invocar este Nombre despierta de la negligencia y enseña cortesía en el examen de sí. Fortalece la intimidad de los que viven en la belleza y renueva el temor de los que viven en la majestad.
 
 ## al-Awwal
 
@@ -74,7 +74,7 @@ Al-Bayhaqī, al-Gazālī e Ibn Barraŷān, los tres sabios que al-Tilimsānī co
 
 En la lengua del saber exterior, Dios es magnífico por tres razones. Se vela a las inteligencias, que no alcanzan su fondo. Domina su asunto, como dice el Corán (12:21). Y se muestra a los devotos como el Adorado y como su Señor. Se dice también que la magnificencia está en todos sus Nombres.
 
-En la lengua del conocimiento directo, quien contempla a *al-Muḥīṭ*, el Abarcador, siente una magnificencia que casi le enloquece de éxtasis. Otro contempla a Dios en los signos de los horizontes, es decir, en el mundo visible, donde Dios desciende: «luego se acercó y descendió» (Corán 53:8). Este tiene los cuerpos por más excelentes que los espíritus y pone lo invisible al servicio de lo visible. Para él la forma humana es magnífica, sobre todo cuando sabe, conoce a Dios o se aniquila en Él. Honra a jueces, emires, reyes y califas sin preferir ninguna escuela. Para él, los ángeles son más excelentes, y los hombres, más completos. Vive velado entre la gente y contempla a *al-ʿAẓīm* con los cinco sentidos.
+En la lengua del conocimiento directo, quien contempla a *al-Muḥīṭ*, el Abarcador, siente una magnificencia que casi le enloquece de éxtasis. Otro contempla a Dios en los signos de los horizontes, es decir, en el mundo visible, donde Dios desciende: «luego se acercó y descendió» (Corán 53:8). Este tiene los cuerpos por más excelentes que los espíritus y pone lo invisible al servicio de lo visible. Para él la forma humana es magnífica, sobre todo cuando sabe, conoce a Dios o se aniquila en Él. Honra a jueces, emires, reyes y califas sin preferir ninguna escuela. Los ángeles le parecen más excelentes que los hombres, y los hombres, más completos. Vive velado entre la gente y contempla a *al-ʿAẓīm* con los cinco sentidos.
 
 El Nombre se muestra también en las distancias que imagina la mente, y en la infinitud de los números y de las cosas contadas. Los sabios de las ciencias racionales y de la tradición rechazan esta infinitud; la gente del éxtasis la acepta. *Al-ʿAẓīm* predomina en la gente de la majestad, su contrario en la de la belleza, y los dos por igual en la gente de la perfección.
 
@@ -82,13 +82,13 @@ El Nombre se muestra también en las distancias que imagina la mente, y en la in
 
 Al-Bayhaqī, al-Gazālī e Ibn Barraŷān, los tres sabios que al-Tilimsānī consulta, cuentan este Nombre entre los de Dios. Aparece en la sura de la Vaca: «En verdad, Tú eres el Inexpugnable» (Corán 2:129). Viene de poderío, y al-Tilimsānī le da dos sentidos. El primero es ser inexpugnable, como lo usa al-Niffarī. Para al-Tilimsānī, esa inexpugnabilidad es la unicidad de Dios: nada puede existir junto a Él, y así queda a salvo de todo lo demás. Por eso el Nombre incluye a *al-Aḥad*, el Único.
 
-El segundo sentido es dominar, como en el dicho árabe «quien domina, triunfa». También aquí está el Único. Al-Niffarī pone en boca de Dios que se da a conocer por el dominio a quien Le alcanza con el conocimiento. Ese dominio es la aniquilación, el desaparecer de todo lo que no es Dios, y eso deja ver que Dios es único.
+El segundo sentido es dominar, como en el dicho árabe «quien domina, triunfa». También aquí está el Único. Al-Niffarī pone en boca de Dios que a quien Lo alcanza por el reconocimiento se le da a conocer por el dominio. Ese dominio es la aniquilación, el desaparecer de todo lo que no es Dios, y eso deja ver que Dios es único.
 
 Todo lo que existe, también lo inexpugnable, existe por *al-Raḥmān*, el Omnicompasivo, y todo ser inexpugnable es una manifestación de *al-ʿAzīz*. La inexpugnabilidad del rango más alto, en cambio, la reclama *Allāh*. Así el Nombre vuelve por un lado a *al-Raḥmān* y por otro a *Allāh*, las dos raíces de todos los Nombres.
 
 Dios es inexpugnable a los sentidos: «la vista no Le percibe» (Corán 6:103), y lo mismo los demás. Lo es a la imaginación, porque una imagen Le pondría límites. Lo es a la memoria, que solo guarda lo que fija la creencia. Tampoco Le alcanza la inteligencia, que solo conoce cualidades y las aprende de los sentidos. Es como el ciego de nacimiento, que sabe el nombre de los colores sin haberlos visto.
 
-Cada grupo conoce el Nombre a su manera. Para filósofos, teólogos y tradicionistas significa el inexpugnable, porque lo que se recibe por transmisión es creencia y no visión. Los devotos y los sufíes, lo mejor de los creyentes comunes, tampoco llegan a su fondo. La élite espiritual, la de quienes contemplan a Dios y están en parte aniquilados en Él, Le conoce por el dominio. La unidad borra en ellos la multiplicidad, grado a grado, como la luz borra la tiniebla.
+Cada grupo conoce el Nombre a su manera. Para filósofos, teólogos y tradicionistas significa el inexpugnable, porque unos se quedan en el límite del intelecto, y otros, en lo que se recibe por transmisión, que es creencia y no visión. Los devotos y los sufíes, lo mejor de los creyentes comunes, tampoco llegan a su fondo. La élite espiritual, la de quienes contemplan a Dios y están en parte aniquilados en Él, Le conoce por el dominio. La unidad borra en ellos la multiplicidad, grado a grado, como la luz borra la tiniebla.
 
 El caminante anhela ver a Dios, y cuando Le ve, la visión aniquila su deseo de ver, como a Moisés, que cayó desvanecido ante el monte (Corán 7:143). En quienes se aniquilan sin dejar huella, el dominio arrolla y el Nombre se muestra todavía más. En quienes vuelven a subsistir tras la aniquilación, *al-ʿAzīz* se manifiesta como todos los Nombres juntos, porque allí solo está la Esencia.
 
@@ -100,11 +100,11 @@ Al-Tilimsānī lee con este Nombre la aleya «*nada es como Su semejante*» (Cor
 
 *Al-Badīʿ*, original en Sí mismo, lo es en cada grado de la existencia, porque ningún ser se parece a otro en todo. Cuando la manifestación de Dios borra a un pensador velado, el señorío lo viste con los nombres más bellos, y también con este. Los que alcanzan el grado del hombre perfecto son uno solo, aunque fueran un millón: los separan tiempos, lugares y nombres, pero responderían igual a una misma pregunta. Los de abajo difieren de él, y nada es más original que quien no se parece a nada.
 
-Alguien objeta que, si nada se parece al hombre perfecto ni al Señor, no pueden parecerse entre sí. Al-Tilimsānī responde que Dios, en cuanto Señor, tiene un semejante: el lugarteniente que pone en la tierra (Corán 2:30), porque quien representa a otro es de su misma especie. El hombre perfecto, en lo que tiene de oculto, está por encima incluso de eso y abarca el señorío y la servidumbre. Es aquel por quien ora el Señor, según el dicho: detente, Muḥammad, que tu Señor está orando. Si la existencia cupiera en las nueve esferas del cielo, el hombre también cabría, y cualquier partícula se le parecería. Por eso la existencia no cabe en ellas, y *al-Badīʿ* entra en *al-Wāsiʿ*. Al-Tilimsānī cierra con un aviso: «comprende el secreto del Originador y no seas un innovador en la religión» (§17.12).
+Alguien objeta que, si nada se parece al hombre perfecto ni al Señor, no pueden parecerse entre sí. Al-Tilimsānī responde que Dios, en cuanto Señor, tiene un semejante: el lugarteniente que pone en la tierra (Corán 2:30), porque quien representa a otro es de su misma especie. El hombre perfecto, en lo que tiene de oculto, está por encima incluso de eso y abarca el señorío y la servidumbre. Es aquel a quien bendice el Señor, según el dicho: detente, Muḥammad, que tu Señor está orando. Si la existencia cupiera en las nueve esferas del cielo, el hombre también cabría, y cualquier partícula se le parecería. Por eso la existencia no cabe en ellas, y *al-Badīʿ* entra en *al-Wāsiʿ*. Al-Tilimsānī cierra con un aviso: «comprende el secreto del Originador y no seas un innovador en la religión» (§17.12).
 
 ## al-Bādiʾ
 
-Entre los tres sabios, solo al-Bayhaqī cuenta a *al-Bādiʾ* entre los Nombres, y aparece en la sura de las Alturas: volveréis tal como Él os originó (Corán 7:29–30). Es el que inicia la creación sin precedente, y contiene el sentido de *al-Badīʿ*, el Originador.
+Entre los tres sabios, solo al-Bayhaqī cuenta a *al-Bādiʾ* entre los Nombres, y aparece en la sura de las Alturas: volveréis tal como Él os originó (Corán 7:29). Es el que inicia la creación sin precedente, y contiene el sentido de *al-Badīʿ*, el Originador.
 
 Cada cosa tiene un comienzo, y las cosas son infinitas, aunque los hombres dudan de una nueva creación (Corán 50:15). Originar, en cambio, no tiene comienzo, porque Dios crea sin cesar. La aleya solo habla de nuestro mundo, que empezó en el tiempo. Calla lo que no tiene comienzo porque los profetas hablan según la capacidad de la gente. Cada universo tiene un origen, pero «los universos no tienen totalidad» (§65.2). Eso no quiere decir que el universo sea eterno: el único eterno es el Creador.
 
@@ -122,7 +122,7 @@ El descenso de Dios es el de su respuesta al que pide, y los absortos en la Esen
 
 ## al-Bāqī
 
-Los tres sabios cuentan a *al-Bāqī* entre los Nombres divinos. Aparece en la sura de Ṭā Hā: «Dios es mejor y permanente» (Corán 20:73). Su permanencia no tiene principio ni fin. Un hadiz la llama el tiempo: «No insultéis al tiempo, porque Dios es el tiempo». El tiempo se mide por las vueltas de las esferas, y las esferas no tienen por qué durar. Lo único que dura siempre es la existencia pura, y esa es de Dios.
+Los tres sabios cuentan a *al-Bāqī* entre los Nombres divinos. Aparece en la sura de Ṭā Hā: «Dios es mejor y permanente» (Corán 20:73). Su permanencia no tiene principio ni fin. Un hadiz la llama *dahr*, el tiempo sin fin: «No insultéis al *dahr*, porque Dios es el *dahr*». El tiempo que se mide por las vueltas de las esferas es otro, y las esferas no tienen por qué durar. Lo único que dura siempre es la existencia pura, y esa es de Dios.
 
 Los filósofos y los astrónomos lo niegan. Para al-Tilimsānī, Dios es la existencia y no un existente, y entre los dos hay la misma distancia que entre lo necesario y lo posible. Los que han realizado la verdad solo hablan de lo necesario y de lo imposible. Lo imposible es lo que nunca fue ni será, la pura inexistencia, y no les gusta tratarlo, porque son gente de la existencia. La expresión inexistencia pura no nombra nada: solo sirve para negar.
 
@@ -150,9 +150,9 @@ El hombre es el último en aparecer, y los nombres que lo preceden lo buscan par
 
 ## al-Bāsiṭ
 
-Al-Bayhaqī, al-Gazālī e Ibn Barraŷān, los tres sabios que al-Tilimsānī consulta, cuentan este Nombre entre los de Dios. En la sura de la Vaca aparece primero en la aleya «Dios contrae y expande» (Corán 2:245). Los sabios lo limitan a dar el sustento (Corán 13:26); quienes saben por experiencia directa le dan un sentido más amplio. Es la otra cara de *al-Qābiḍ*, el que Contrae: lo que se dice de uno se dice al revés del otro.
+Al-Bayhaqī, al-Gazālī e Ibn Barraŷān, los tres sabios que al-Tilimsānī consulta, cuentan este Nombre entre los de Dios. En la sura de la Vaca aparece por primera vez en la aleya «Dios contrae y expande» (Corán 2:245). Los sabios lo limitan a dar el sustento (Corán 13:26); quienes saben por experiencia directa le dan un sentido más amplio. Es la otra cara de *al-Qābiḍ*, el que Contrae: lo que se dice de uno se dice al revés del otro.
 
-*Al-Bāsiṭ* abarca el reino de la belleza. Es la estación de Jesús, que solo vio belleza y nunca obró con los Nombres de la venganza. *Al-Qābiḍ* sostiene el reino de la majestad, la estación de Moisés. Moisés hizo morir a setenta mil hombres con una sola orden (Corán 2:54), y Jesús mandó poner la otra mejilla. La perfección reúne las dos estaciones, y en ella está *al-Muhaymin*, el Custodio.
+*Al-Bāsiṭ* abarca el reino de la belleza. Es la estación de Jesús, que solo vio belleza y nunca obró con los Nombres de la venganza. *Al-Qābiḍ* sostiene el reino de la majestad, la estación de Moisés. Moisés mandó a los suyos que se dieran muerte (Corán 2:54), y murieron setenta mil; Jesús mandó poner la otra mejilla. La perfección reúne las dos estaciones, y en ella está *al-Muhaymin*, el Custodio.
 
 *Al-Qadīr*, el Todopoderoso, ayuda a *al-Bāsiṭ* al comienzo de cada creación y a mitad de camino. Al final, *al-Qābiḍ* detiene su crecimiento en la plenitud, para que el poder no se desvíe hacia lo dañino. Por eso *al-Wahhāb*, el Dador, pertenece a *al-Bāsiṭ*, y el que priva, a *al-Qābiḍ*.
 
@@ -170,7 +170,7 @@ Solo Ibn Barraŷān cuenta a *al-Ḏāriʾ* entre los Nombres divinos. Aparece e
 
 ## al-Ḍārr
 
-Los tres sabios cuentan a *al-Ḍārr* entre los Nombres, y aparece en la sura de Jonás: si Dios toca a alguien con un daño, nadie puede quitárselo (Corán 10:107). Antes de comentarlo, al-Tilimsānī pide refugio en Dios de Él, como el Profeta. Es el opuesto de *al-Nāfiʿ*, el que Beneficia.
+Los tres sabios cuentan a *al-Ḍārr* entre los Nombres, y aparece en la sura de Jonás: si Dios toca a alguien con un daño, nadie sino Él puede quitárselo (Corán 10:107). Antes de comentarlo, al-Tilimsānī pide refugio en Dios de Él, como el Profeta. Es el opuesto de *al-Nāfiʿ*, el que Beneficia.
 
 El daño viene por dos vías. Por la de *Allāh*, que ordena los grados, lo sufre quien no puede recibir el beneficio que necesita: es un daño por falta. Por la de *al-Raḥmān*, viene de un exceso de misericordia, como en quien come de más o en la lluvia que mata. La misericordia es existencia y busca el beneficio, pero en sus grados se une a lo que determina el que Daña. Quien tiene luz sabe llevar cada daño a su raíz. Como *al-Muḍill*, el Extraviador, este Nombre es del mundo del mandato y no del de la creación, porque el daño no forma parte del designio creador.
 
@@ -190,7 +190,7 @@ Solo al-Bayhaqī cuenta *Ḏū l-Faḍl* entre los Nombres de Dios. Aparece prim
 
 Este Nombre va unido a *al-Jallāq*, el que Crea sin cesar: *al-Jallāq* da a cada ser su creación, y *Ḏū l-Faḍl* añade el exceso. En la cadena de nuestro mundo se manifiesta primero en el Cálamo supremo, en lo más alto de la cadena. Creado el Cálamo, este da su exceso: los seres que vienen después en la cadena, que ya estaban en él en potencia. Así ocurre en cada peldaño de la escala. Lo que está en potencia en un grado nace en los siguientes como exceso, y eso es lo que preside *Ḏū l-Faḍl*. Nada sale de la nada: todo procede de otra cosa.
 
-Al-Tilimsānī distingue el mundo de la creación, la cadena de los seres, y el mundo de la orden, que transmite a cada ser lo que le corresponde. Los velados solo ven la creación; los que se han perdido en la unidad de Dios no ven nada de ella. Quienes ven las dos cosas conocen la realidad de las cosas: han llegado al final del segundo viaje y son la gente del equilibrio. La cadena acaba en el hombre perfecto, y desde él *al-Jallāq* emprende la vuelta. En los conocedores crea, por la invocación y no por el pensamiento, los estados del camino. Unido a *al-Hādī*, el Guía, produce en el alma la manifestación de Dios. Unido a *al-Muḍill*, el Extraviador, produce en los velados lo que toman por saber y es conjetura, duda o ilusión.
+Al-Tilimsānī distingue el mundo de la creación, la cadena de los seres, y el mundo de la orden, que transmite a cada ser lo que le corresponde. Los velados solo ven la creación; los que se han perdido en la unidad de Dios no ven nada de ella. Quienes ven los dos mundos conocen la realidad: han acabado el segundo de los cuatro viajes y son la gente del equilibrio. La cadena acaba en el hombre perfecto, y desde él *al-Jallāq* emprende la vuelta. En los conocedores crea, por la invocación y no por el pensamiento, los estados del camino. Unido a *al-Hādī*, el Guía, produce en el alma la manifestación de Dios. Unido a *al-Muḍill*, el Extraviador, produce en los velados lo que toman por saber y es conjetura, duda o ilusión.
 
 Por eso el caminante necesita un maestro que haya hecho el segundo viaje y esté en el tercero. El maestro aparta al discípulo de lo que escribe en su mente la tinta de *al-Muḍill* y aviva lo que escribe *al-Hādī*. Guía a cada uno según su disposición, y cada discípulo entiende sus palabras a su modo, porque en la existencia nada se repite. *Ḏū l-Faḍl* preside también el exceso de dicha de la gente del Jardín y de la del Fuego. A la gente del Fuego, cuando *al-Raḥmān* se le manifiesta en una forma que reconoce, la envuelve la misericordia, y el Fuego le resulta tan grato como el Jardín a los suyos.
 
@@ -200,7 +200,7 @@ Solo Ibn Barraŷān menciona a *Ḏū l-Maʿāriŷ*. Aparece en una aleya conoci
 
 ## Ḏū l-Ṭawl
 
-Solo Ibn Barraŷān menciona a *Ḏū l-Ṭawl*. Aparece en la sura de Gāfir: «el Severo en el castigo, el Abundante» (Corán 40:3). La abundancia es el favor de Dios, que Él da a quien quiere (Corán 57:21). Con nosotros, ese favor es la sumisión a Dios, la fe y la excelencia. Es también la calma, la rectitud, el sufismo y el conocimiento de Dios. Y es la estación de la detención, la realización de los grados del ser y el ser representante de Dios. Esta invocación acelera la apertura espiritual.
+Solo Ibn Barraŷān menciona a *Ḏū l-Ṭawl*. Aparece en la sura de Gāfir: «el Severo en el castigo, el Abundante» (Corán 40:3). La abundancia es el favor de Dios, que Él da a quien quiere (Corán 57:21). Con nosotros, ese favor es la sumisión a Dios, la fe y la excelencia. Es también la calma, la rectitud, el sufismo y el conocimiento de Dios. Y es también el final del camino, la estación de la detención, y la realización de los grados del ser, y el ser representante de Dios. Esta invocación acelera la apertura espiritual.
 
 ## Ḏū l-Ŷalāl wa-l-Ikrām
 
@@ -210,7 +210,7 @@ Los tres sabios cuentan a *Ḏū l-Ŷalāl wa-l-Ikrām* entre los Nombres divino
 
 Solo al-Bayhaqī cuenta a *al-Faʿʿāl* entre los Nombres divinos. Aparece en la sura de Hūd: «tu Señor hace plenamente lo que quiere» (Corán 11:107). La voluntad es una inclinación invisible hacia lo que se quiere, y necesita que la cosa querida se deje hacer. Cuando además cae el obstáculo, el acto se cumple necesariamente. Así *al-Faʿʿāl* sigue a *al-Murīd*, el que Quiere, y *al-Qādir*, el Capaz, queda dentro de él. Todo esto nace de la luz, que es la existencia.
 
-Eso vale cuando se mira el Nombre unido a *al-Raḥmān*, que da la existencia. Más allá hay otras dos perspectivas. En la primera, el Nombre toca a Allāh y a los rangos. Que los contrarios ni se junten ni se separen, o que los opuestos coincidan en una cosa indivisible, es obra suya por el rango y no por la existencia.
+Eso vale cuando se mira el Nombre unido a *al-Raḥmān*, que da la existencia. Más allá hay otras dos perspectivas. En la primera, el Nombre se atribuye a los rangos de las cosas, y por eso toca a *Allāh*. Que los contrarios ni se junten ni se separen, o que los opuestos coincidan en una cosa indivisible, es obra suya por el rango y no por la existencia.
 
 En la segunda, se atribuye a la Esencia misma, por encima de la existencia. Allí *al-Faʿʿāl* es la fuerza de la Esencia en sí, y lo que le responde es también la Esencia. La respuesta va antes que el acto y hace agente al agente. Las cosas parecen invertidas, aunque no lo están.
 
@@ -248,7 +248,7 @@ Al-Gazālī y al-Bayhaqī cuentan a *al-Fattāḥ* entre los Nombres divinos. Ap
 
 Solo al-Gazālī cuenta a *al-Gaffār* entre los Nombres divinos. Aparece en la sura de Ṭā Hā: «Yo encubro a quien se vuelve arrepentido» (Corán 20:82). Perdonar, en árabe, es cubrir. *Al-Gaffār*, *al-Gafūr* y *Gāfir al-ḏanb*, el que encubre el pecado, protegen al siervo del castigo o le cubren la falta. Hasta ahí llegan los sabios de lo exterior. Al-Tilimsānī añade otros sentidos.
 
-En el primero, el que se vuelve lo hace hacia sí mismo, sin salir del velo. Entonces Dios le cubre el temor a *al-Šadīd al-ʿAḏāb*, el Severo en el Castigo. No siente temor reverencial, que solo tiene quien percibe algo temible. Dios lo encubre así, porque es el digno de perdonar (Corán 74:56). Esta es la acción de *al-Muḍill*, el Extraviador, que aquí incluye a *al-Gaffār*.
+En el primero, el que se vuelve lo hace hacia sí mismo, sin salir del velo. Entonces Dios le cubre el temor a *al-Šadīd al-ʿAḏāb*, el Severo en el Castigo. No siente temor reverencial, que solo tiene quien percibe algo temible. Dios lo encubre así, porque la aleya que lo llama digno de perdonar se entiende también, por la raíz, como digno de encubrir (Corán 74:56). Esta es la acción de *al-Muḍill*, el Extraviador, que aquí incluye a *al-Gaffār*.
 
 En el segundo, el que se vuelve pasa de la desobediencia a la obediencia. A este, Dios le cubre las propiedades del Extraviador y le muestra las de *al-Hādī*, el Guía. Así despierta su temor y le cubre los deseos ilícitos. Es lo que ven los sabios de lo exterior.
 
@@ -268,9 +268,9 @@ Al-Bayhaqī, al-Gazālī e Ibn Barraŷān, los tres sabios que al-Tilimsānī co
 
 Este Nombre obra a través de todos los demás. Con *al-Hādī*, el Guía, oculta a los amigos de Dios los deseos bajos y este mundo. A los sufíes les oculta los malos rasgos, que acaban olvidando. A los amantes les oculta la otra vida, porque solo piensan en el Amado. A los que conocen la realidad les oculta todo lo que no es Dios, y solo ven su Rostro.
 
-Con *al-Muḍill*, el Extraviador, oculta a los extraviados lo que les conviene. Es un encubrimiento con misericordia por dentro y castigo por fuera (Corán 57:13). A unos les oculta la otra vida; a otros, el arrepentimiento, y se quedan en el remordimiento; a otros, los caminos de subida, y se detienen.
+Con *al-Muḍill*, el Extraviador, oculta a los extraviados lo que les conviene. Es un encubrimiento con misericordia por dentro y castigo por fuera (Corán 57:13). A unos les oculta la otra vida; a otros, el arrepentimiento; a algunos de los que se arrepienten, la belleza de las buenas obras, y se quedan en el remordimiento; a otros, los caminos de subida, y se detienen.
 
-Este encubrimiento puede no dejarles ni un átomo de bien. Esos tendrán la dicha más intensa después del castigo, cuando la misericordia lo abarque todo y se cumpla la aleya: «Dios cambiará sus malas obras en buenas obras» (Corán 25:70). Es una dicha que la gente del Jardín no conoce, y que para ella sería un castigo, porque el Dador de la dicha es uno, pero las percepciones difieren. Quien no tiene ningún bien tendrá una dicha igual a la de quien lo tiene en plena medida.
+Este encubrimiento puede no dejarles ni un átomo de bien. Esos tendrán la dicha más intensa después del castigo, cuando la misericordia lo abarque todo. Entonces se cumplirá también para ellos lo que una aleya promete a quien se arrepiente: «Dios cambiará sus malas obras en buenas obras» (Corán 25:70). Es una dicha que la gente del Jardín no conoce, y que para ella sería un castigo, porque el Dador de la dicha es uno, pero las percepciones difieren. Quien no tiene ningún bien tendrá una dicha igual a la de quien lo tiene en plena medida.
 
 Esa plena medida del bien es la que buscó el Mesías cuando pidió a Juan el Bautista que lo bautizara, aunque Juan debía ser su discípulo. Es la estación de la belleza. A quienes la alcanzan, Dios los arrebata hasta el borde del castigo severo. Allí el Fuego que sube sobre los corazones (Corán 104:7) se vuelve para ellos frescor y salvación, como para Abraham (Corán 21:69). Luego pasan por los Nombres de la seguridad, el honor y la grandeza, hasta una presencia donde este Nombre les cubre todo lo que no es Dios.
 
@@ -304,7 +304,7 @@ La raíz de todo es que Dios se preserva a sí mismo, porque su existencia es ne
 
 ## al-Ḥāfiẓ
 
-Solo al-Bayhaqī cuenta a *al-Ḥāfiẓ* entre los Nombres divinos. Aparece en la sura de José: «Dios es el mejor en preservar» (Corán 12:64). Se distingue de *al-Ḥafīẓ*, el Guardián, solo en que aquel tiene forma intensiva.
+Solo al-Bayhaqī cuenta a *al-Ḥāfiẓ* entre los Nombres divinos. Aparece en la sura de José: «Dios es el mejor en preservar» (Corán 12:64). Se distingue de *al-Ḥafīẓ*, el Guardián, solo en que este último tiene forma intensiva.
 
 Para al-Tilimsānī, este Nombre preserva la materia de fondo del mundo. Según su escuela, esa materia es la luz en que se formó el universo, es decir, la existencia. Cuando una cosa se deshace y pierde su forma, otra forma ocupa su lugar, mejor, igual o peor. La materia nunca se destruye ni vuelve a la nada: permanece bajo las formas que perecen. *Al-Ḥāfiẓ* la preserva haciendo actuar a *al-Muṣawwir*, el Formador, que le da una forma nueva.
 
@@ -358,7 +358,7 @@ La ternura es misericordia, de grados sin fin. Dios creó cien partes de miseric
 
 *Al-Raḥmān* es la raíz de la ternura, y la ternura, la de la nostalgia. Quien la siente se apiada de su alma desterrada, ve la unidad en todo rostro de lo real y anhela la Esencia. Los débiles prefieren la patria del cuerpo.
 
-La ternura embellece. El Profeta dijo que los más cercanos a él serían los de mejor carácter, afables y que unen a la gente. La ternura da origen al amor, la estación más noble de los creyentes comunes, por encima de la adoración y del sufismo. El amor del siervo brota del de su Señor, como recompensa adecuada (Corán 78:26). En el retiro, este Nombre fortalece la intimidad hasta el amor divino.
+La ternura embellece. El Profeta dijo que los más cercanos a él serían los de mejor carácter, afables y que unen a la gente. La ternura da origen al amor, la estación más noble de los creyentes comunes, por encima de la adoración y del sufismo. El amor del siervo brota del que su Señor le tiene, como «recompensa adecuada», palabras que el Corán dice de un castigo (Corán 78:26). En el retiro, este Nombre fortalece la intimidad hasta el amor divino.
 
 ## al-Ḥaqq
 
@@ -372,7 +372,7 @@ Fuera de la mente no hay ideas generales, solo individuos. El existente y el ine
 
 ## al-Ḥasīb
 
-Los tres sabios cuentan a *al-Ḥasīb* entre los Nombres, y aparece en la sura de las Mujeres, donde Dios basta como contable (Corán 4:6). Al-Tilimsānī le da tres sentidos. Puede ser el que da lo suficiente, como *al-Kāfī*, el Suficiente. Puede ser el que pide cuentas, sentido que ya explicó en *al-Sarīʿ al-Ḥisāb*, el Rápido en el Cómputo. Y puede ser el Poderoso, que puede sobre todas las cosas (Corán 4:86).
+Los tres sabios cuentan a *al-Ḥasīb* entre los Nombres, y aparece en la sura de las Mujeres, donde Dios basta como contable (Corán 4:6). Al-Tilimsānī le da tres sentidos. Puede ser el que da lo suficiente, como *al-Kāfī*, el Suficiente. Puede ser el que pide cuentas, sentido que ya explicó en *Sarīʿ al-Ḥisāb*, el Rápido en el Cómputo. Y puede ser el Poderoso, que puede sobre todas las cosas (Corán 4:86).
 
 Como el que da lo suficiente, se une a otros Nombres según lo que da. Si basta en la forma exterior de las criaturas, entra en *al-Jāliq*, el Creador; si da un rasgo de carácter, en *al-Wahhāb*, el Dador. Si da el sustento, entra en *al-Rāziq*, el que Da el Sustento. Para la escuela de al-Tilimsānī, Dios basta porque no hay nadie más con Él. Por eso se une también a *al-Wakīl*, el Fiduciario: solo se confía en quien basta.
 
@@ -404,7 +404,7 @@ Quien recorre todas las estaciones adora en cada grado y recoge en un solo alien
 
 ## al-Jabīr
 
-Al-Bayhaqī, al-Gazālī e Ibn Barraŷān, los tres sabios que al-Tilimsānī consulta, cuentan este Nombre entre los de Dios. Según al-Tilimsānī, aparece por primera vez en la sura de la Vaca: «temed a Dios y sabed que Dios está enterado de lo que hacéis». Casewit advierte que esa aleya no existe tal cual: probablemente junta de memoria partes de varias, como Corán 2:194 y 2:234. Estar enterado es una forma particular del conocimiento, que llega a lo interior y a lo exterior.
+Al-Bayhaqī, al-Gazālī e Ibn Barraŷān, los tres sabios que al-Tilimsānī consulta, cuentan este Nombre entre los de Dios. Según al-Tilimsānī, aparece por primera vez en la sura de la Vaca: «temed a Dios y sabed que Dios está enterado de lo que hacéis». Casewit, su traductor al inglés, advierte que esa aleya no existe tal cual: probablemente junta de memoria partes de varias, como Corán 2:194 y 2:234. Estar enterado es una forma particular del conocimiento, que llega a lo interior y a lo exterior.
 
 Los de inteligencia velada concluyen que Dios está enterado porque creó el mundo, como dice la aleya: «¿No va a saber el que creó?». La aleya sigue: «Él es el Sutil, el Enterado» (Corán 67:14). Al-Tilimsānī explica por qué el Corán une los dos Nombres. Dios sostiene todas las cosas, las sutiles y las densas, y lo denso se percibe con más facilidad. Por eso su saber se llama sutil: llega también a lo que no se ve. En el uso corriente, sutil es quien bucea en lo escondido; eso no conviene a Dios, salvo porque nos habla según nuestra inteligencia velada.
 
@@ -500,7 +500,7 @@ En *al-Mawlā* cabe también la amistad: Dios es el amigo de los que lo temen (C
 
 Su señorío se muestra distinto en cada grado. Los adoradores se parecen a siervos sin serlo del todo, y solo reciben un reflejo de su señorío. Los sufíes son siervos de verdad: no esperan recompensa, como haría un hombre libre a sueldo, y Dios es su amo. No es su auxiliador, porque no piden ayuda, ni a Él ni a otros. Y son sus vecinos porque han cortado todo apego.
 
-De los que conocen a Dios es vecino mientras queda en ellos una huella de sí. Cuando se aniquilan en la unidad, quedan libres, igual que el esclavo que se rescata sigue siéndolo mientras debe un solo dírham. Por encima de los que han llegado a la estación de la detención están los que se ocupan de las etapas del camino. Sus cuerpos son siervos, y sus corazones están por encima del señorío y la servidumbre; a ellos toca ordenar la jerarquía. Solo los adoradores invocan este Nombre; si lo invocan otros, es con el sentido de otro Nombre.
+De los que conocen a Dios es vecino mientras queda en ellos una huella de sí. Cuando se aniquilan en la unidad, quedan libres, igual que el esclavo que se rescata sigue siéndolo mientras debe un solo dírham. Por encima de los que han llegado a la estación de la detención, el final del camino, están los que se ocupan de sus etapas. Sus cuerpos son siervos, y sus corazones están por encima del señorío y la servidumbre; a ellos toca ordenar la jerarquía. Solo los adoradores invocan este Nombre; si lo invocan otros, es con el sentido de otro Nombre.
 
 ## al-Maŷīd
 
@@ -516,13 +516,13 @@ Los principiantes en el retiro no deben invocar este Nombre. Los de grado interm
 
 Los tres sabios cuentan a *al-Mubdiʾ* entre los Nombres divinos. Aparece en la sura de los Bizantinos: «Él es quien inicia (*yabdaʾ*) la creación» (Corán 30:27). Con hamza, el verbo significa hacer; sin ella, manifestar. Aquí el Nombre equivale a *al-Jāliq*, el Creador. El Corán habla así para los intelectos velados, porque para los que contemplan Dios es *al-Ẓāhir*, el Manifiesto.
 
-El intelecto que razona solo ve al Artífice y su obra, y todas las escuelas dan por evidente que la creación necesita un Creador. Lo único que hace sufrir a quienes se retiran del mundo para buscar a Dios es librarse de esa idea. Pulen el espejo de su intelecto, pero los nudos de esa creencia vuelven. Se les vela *al-Muʿṭī*, el que Concede, y solo ven tinieblas sobre tinieblas (Corán 24:40). Pasan años sin alcanzar ni una sombra. Cuanto más se dan al escrúpulo y a las mezquitas, más se apegan a sus obras y se jactan. Ningún corazón se une a Dios mientras guarda una huella de lo creado, ni lo alcanza quien desea el Jardín o librarse del Fuego.
+El intelecto que razona solo ve al Artífice y su obra, y todas las escuelas dan por evidente que la creación necesita un Creador. Quienes se retiran del mundo para buscar a Dios sufren mucho al intentar librarse de esa idea. Pulen el espejo de su intelecto, pero los nudos de esa creencia vuelven. Se les vela *al-Muʿṭī*, el que Concede, y solo ven tinieblas sobre tinieblas (Corán 24:40). Pasan años sin alcanzar ni una sombra. Cuanto más se dan al escrúpulo y a las mezquitas, más se apegan a sus obras y se jactan. Ningún corazón se une a Dios mientras guarda una huella de lo creado, ni lo alcanza quien desea el Jardín o librarse del Fuego.
 
 ## al-Mubīn
 
 Solo Ibn Barraŷān menciona a *al-Mubīn*. Aparece en la sura de la Luz: «sabrán que Dios es la verdad clara» (Corán 24:25). Al-Tilimsānī le ve dos sentidos generales, de los que se derivan realidades sin fin.
 
-El primero va unido a *al-Nūr*, la Luz, y al Nombre que da la existencia. Al hacer existir y manifestar las cosas, Dios aclara lo que no estaba claro. El segundo se conoce por experiencia. El ser humano que aclara un sentido con palabras, por escrito o con un gesto es claro con la claridad de su Señor, porque la existencia es de Dios. Así Dios es *al-Mubīn* en el grado humano. El maestro prescribe este Nombre al discípulo de preparación mezclada, cuando la nota agitada.
+El primero va unido a *al-Nūr*, la Luz, y al Nombre que da la existencia. Al hacer existir y manifestar las cosas, Dios aclara lo que no estaba claro. El segundo se conoce por experiencia. El ser humano que aclara un sentido con palabras, por escrito o con un gesto es claro con la claridad de su Señor, porque la existencia es de Dios. Así Dios es *al-Mubīn* en el grado humano. El maestro prescribe este Nombre al discípulo de disposición desigual, cuando la nota agitada.
 
 ## al-Mubtalī
 
@@ -550,7 +550,7 @@ Cada cosa que se manifiesta lleva la marca de la unidad, porque el que dice «yo
 
 Entre los tres sabios, solo al-Bayhaqī cuenta a *al-Muḍill* entre los Nombres, y aparece en la sura de las Alturas: aquellos a quienes Dios extravía son los perdedores (Corán 7:178). Antes de comentarlo, al-Tilimsānī pide refugio con las palabras del Profeta: «En Ti nos refugiamos de Ti» (§67).
 
-El extravío es lo contrario de la conducta recta, y su raíz es perder de vista la propia meta. Para los que conocen por experiencia directa, es una desviación que nace en el mundo de la creación y se da en el del mandato, que la acompaña por necesidad. Los dos vienen de Dios por *al-Raḥmān*, porque Suyos son la creación y el mandato (Corán 7:54). Pero el Corán atribuye la excelencia solo a la creación, cuando llama a Dios el mejor de los creadores (Corán 23:14), porque la desviación ocurre en el mandato.
+El extravío es lo contrario de la conducta recta, y su raíz es perder de vista la propia meta. Para los que conocen por experiencia directa, es una desviación que nace en el mundo de la creación y se da en el del mandato, que acompaña al de la creación por necesidad. Los dos vienen de Dios por *al-Raḥmān*, porque Suyos son la creación y el mandato (Corán 7:54). Pero el Corán atribuye la excelencia solo a la creación, cuando llama a Dios el mejor de los creadores (Corán 23:14), porque la desviación ocurre en el mandato.
 
 Al caminante la Verdad se le muestra desde todos los horizontes, donde los contrarios se juntan. Unos versos de al-Tilimsānī lo explican con la escritura árabe: la *lām* del artículo, sola, se opone a la *alif*, pero cuando la *alif* la abraza forman una sola figura. El Extraviador está frente al Guía en cada grado, y para siempre. En nuestro universo, esa oposición acaba en el Jardín eterno; pero los cosmos son infinitos, y el Uno, para abarcar lo infinito, tiene que ser idéntico a él.
 
@@ -560,11 +560,11 @@ Los extraviados se hunden en su extravío creyendo que es guía, y no ven lo con
 
 Los tres sabios cuentan a *al-Muḏill* entre los Nombres, y aparece en la misma aleya que *al-Muʿizz*: Dios ennoblece a quien quiere y humilla a quien quiere (Corán 3:26). Este Nombre mira al rango y no a la existencia. Cuando una cosa es elevada sobre otra, la segunda queda humillada respecto de ella. Esa humillación es una consecuencia, aunque tampoco queda fuera del designio de Dios.
 
-Como en la existencia solo obran los Nombres, toda humillación viene de este: la del súbdito ante el rey, la del pobre ante el rico, la del ignorante ante el que comprende, aunque no la sienta. La más verdadera es no comprender la verdad de Dios. Así, los sabios de la ciencia exterior están por debajo de los conocedores, los que conocen a Dios de forma directa. Estos, a su vez, están por debajo de los que han llegado a la estación de la detención. En lo más alto están los que realizan la verdad, y entre ellos, los mensajeros. Lo mismo ocurre del devoto al sufí, del sufí al amante y del amante al conocedor.
+Como en la existencia solo obran los Nombres, toda humillación viene de este: la del súbdito ante el rey, la del pobre ante el rico, la del ignorante ante el que comprende, aunque no la sienta. La más verdadera es no comprender la verdad de Dios. Así, los sabios de la ciencia exterior están por debajo de los conocedores, los que conocen a Dios de forma directa. Estos, a su vez, están por debajo de los que han llegado a la estación de la detención, el final del camino. En lo más alto están los que realizan la verdad, y entre ellos, los mensajeros. Lo mismo ocurre del devoto al sufí, del sufí al amante y del amante al conocedor.
 
 Los amantes sienten esta humillación tras un velo fino y se aferran a ella, porque solo conceden nobleza al Amado. Él la tiñe con Su grandeza, y por eso la toman por la raíz de todo, aunque en la Ley es una rama. Los conocedores entran en ella sin confundirla con la nobleza. Otros se humillan por cautela ante los que niegan. Al-Ŷunayd decía que los suyos eran gente cuyos espíritus usa Dios para limpiar estercoleros.
 
-La tierra está humillada (Corán 67:15), y los demás reinos lo están ante el hombre. Quien ataca a un hombre solo alcanza su cuerpo, y el hombre es su alma. Por eso los profetas, heridos en el cuerpo, no perdieron la nobleza que Dios puso en ellos. En algunos grados, la humillación se vuelve causa de nobleza: «¡Cuánta nobleza se ha ganado con la humillación!», dijo un poeta (§45.7). La servidumbre es como el precio del señorío de Dios: quien la realiza del todo recibe a cambio la nobleza de ese señorío. De ahí las palabras de al-Ḥallāŷ, que se atribuyó el señorío, y el «¡Gloria a mí!» de al-Basṭāmī (§45.8).
+El Corán llama a la tierra dócil, con una palabra de la raíz de humillar (Corán 67:15), y los demás reinos están humillados ante el hombre. Quien ataca a un hombre solo alcanza su cuerpo, y el hombre es su alma. Por eso los profetas, heridos en el cuerpo, no perdieron la nobleza que Dios puso en ellos. En algunos grados, la humillación se vuelve causa de nobleza: «¡Cuánta nobleza se ha ganado con la humillación!», dijo un poeta (§45.7). La servidumbre es como el precio del señorío de Dios: quien la realiza del todo recibe a cambio la nobleza de ese señorío. De ahí las palabras de al-Ḥallāŷ, que se atribuyó el señorío, y el «¡Gloria a mí!» de al-Basṭāmī (§45.8).
 
 Al-Niffarī oye a Dios pedirle que no adopte ningún nombre. El siervo deja el suyo para quedar en la servidumbre absoluta, que es no ser nada, y volverse «una cosa no recordada» (Corán 76:1). Así el humillado queda reemplazado por el ennoblecido: al llegar al fondo del que Humilla, el siervo se encuentra frente al que Ennoblece.
 
@@ -576,7 +576,7 @@ El creyente debe reconocer el favor de Dios para quedar bajo él, porque Dios es
 
 El Nombre pide también venerar el favor de Dios dondequiera que haya que honrarlo, y apartarse de quien, una vez enseñado, siga reprochándolo. Al-Tilimsānī lee así la aleya de los alimentos prohibidos (Corán 5:3). La carroña es quien no tiene disposición para contemplar a Dios; la sangre, los iracundos, porque la ira es la sangre que hierve en el corazón. Lo estrangulado son quienes se ahogan cargándose de más obligaciones de las que pueden llevar. Lo devorado por las fieras es quien deja a un maestro que sabe guiar por otro que parece más piadoso y es ignorante.
 
-Dios favorece según el merecimiento, y para eso creó a los hombres (Corán 11:118–119). Por eso hay que preferir a quien se ve más favorecido, aunque esté en un plano inferior: así adoran los conocedores. Ibn ʿArabī escribió para ellos *Los siervos de Dios*, donde da a cada siervo un nombre según el Nombre divino de su grado. Quien reconoce a Dios por un nombre pierde la huella de servidumbre que corresponde a ese nombre; quien las pierde todas llega a la parada. De ella dice Ibn ʿArabī: «El Señor es señor, y el siervo es señor; ¡ojalá supiera quién está obligado por la Ley!» (§11.8). Cada objeto de adoración es preferido a quien lo adora, y así *al-Mufḍil* circula por el señorío y por la servidumbre.
+Dios favorece según el merecimiento, y al-Tilimsānī lo lee en la aleya que dice que para eso los creó (Corán 11:118–119). Por eso hay que preferir a quien se ve más favorecido, aunque esté en un plano inferior: así adoran los conocedores. Ibn ʿArabī escribió para ellos *Los siervos de Dios*, donde da a cada siervo un nombre según el Nombre divino de su grado. Quien reconoce a Dios por un nombre pierde la huella de servidumbre que corresponde a ese nombre; quien las pierde todas llega a la estación de la detención, el final del camino. De ella dice Ibn ʿArabī: «El Señor es señor, y el siervo es señor; ¡ojalá supiera quién está obligado por la Ley!» (§11.8). Cada objeto de adoración es preferido a quien lo adora, y así *al-Mufḍil* circula por el señorío y por la servidumbre.
 
 ## al-Mugīṯ
 
@@ -592,7 +592,7 @@ Al-Gazālī y al-Bayhaqī cuentan a *al-Mugnī* entre los Nombres divinos. Apare
 
 ## al-Muhaymin
 
-Los tres sabios cuentan a *al-Muhaymin* entre los Nombres divinos. Aparece en la sura de la Reunión: «el Fiel, el Custodio» (Corán 59:23). Su raíz es *āmana*, dar seguridad: la palabra era *muʾaymin*, y la hamza se volvió *hāʾ*. Contiene el sentido del Nombre anterior, *al-Muʾmin*, y el de *al-Muḥīṭ*, el Abarcador. Por eso está incluido en todos los Nombres, y todos están incluidos en él. Ese es el sentido del Uno y del Único. Referido a *al-Raḥmān*, este Nombre es el alcance de su cualidad que todo lo abarca en la existencia. Referido a Allāh, custodia el Grado de los Grados y la Realidad de las Realidades. Es la alta naturaleza humana del mundo oculto, cuyas propiedades se manifiestan sin fin.
+Los tres sabios cuentan a *al-Muhaymin* entre los Nombres divinos. Aparece en la sura de la Reunión: «el Fiel, el Custodio» (Corán 59:23). Su raíz es *āmana*, dar seguridad: la palabra era *muʾaymin*, y la hamza se volvió *hāʾ*. Contiene el sentido del Nombre anterior, *al-Muʾmin*, y el de *al-Muḥīṭ*, el Abarcador. Por eso está incluido en todos los Nombres, y todos están incluidos en él. Ese es el sentido del Uno y del Único. Referido a *al-Raḥmān*, este Nombre es el alcance de su cualidad que todo lo abarca en la existencia. Referido a Allāh, custodia el Grado de los Grados y la Realidad de las Realidades, que es la alta naturaleza humana del mundo oculto, cuyas propiedades se manifiestan sin fin.
 
 ## al-Muḥīṭ
 
@@ -626,11 +626,11 @@ Los ejemplos son muchos. Es dar la vida revivir la tierra muerta y hacerla brota
 
 Los tres sabios cuentan a *al-Muʿīd* entre los Nombres divinos. Aparece en la sura de los Bizantinos: «Él es quien inicia la creación y luego la hace volver» (Corán 30:27). Hacer volver es devolver la creación a su estado original. Dios la sacó de Sí y la devuelve a Sí, porque todo viene de Él (Corán 45:13). El Corán lo dice también: volveréis tal como os inició (Corán 7:29).
 
-Desde la estación de la detención se ve otra cosa: las criaturas nunca salieron, y por eso no tienen que volver. Son actos de Dios; sus actos vienen de sus cualidades, y sus cualidades, de su Esencia. El maestro da este Nombre al discípulo al que quiere velar, si teme que el desvelamiento lo confunda.
+Desde la estación de la detención, el final del camino, se ve otra cosa: las criaturas nunca salieron, y por eso no tienen que volver. Son actos de Dios; sus actos vienen de sus cualidades, y sus cualidades, de su Esencia. El maestro da este Nombre al discípulo al que quiere velar, si teme que el desvelamiento lo confunda.
 
 ## al-Muʿizz
 
-Los tres sabios cuentan a *al-Muʿizz* entre los Nombres, y aparece en la sura de la familia de ʿImrān, donde Dios ennoblece a quien quiere (Corán 3:26). Para al-Tilimsānī, este Nombre pertenece a la presencia de *al-ʿAzīz*, el Inexpugnable, pero obra de otro modo. El que Ennoblece da nobleza a otros, y así admite, desde cierto punto de vista, que hay cosas distintas de Dios. El Inexpugnable reclama toda la nobleza para sí.
+Los tres sabios cuentan a *al-Muʿizz* entre los Nombres. Su verbo está en la sura de la familia de ʿImrān, donde Dios ennoblece a quien quiere (Corán 3:26). Para al-Tilimsānī, este Nombre pertenece a la presencia de *al-ʿAzīz*, el Inexpugnable, pero obra de otro modo. El que Ennoblece da nobleza a otros, y así admite, desde cierto punto de vista, que hay cosas distintas de Dios. El Inexpugnable reclama toda la nobleza para sí.
 
 El primer grado de este Nombre es el del velo: está en cada caso en que alguien recibe nobleza. Dios ennoblece a reyes y gente de rango, y a profetas, sabios y devotos con la nobleza de la obediencia. A los conocedores, los que conocen a Dios de forma directa, los ennoblece haciéndolos volver a Él. Más arriba están quienes pierden el sentimiento de su propio yo y pasan a la presencia del Inexpugnable. Al-Niffarī oyó decir a Dios que, si no hace al siervo testigo de Su nobleza, lo deja en la humillación. Quien la contempla se vuelve noble con la nobleza misma de Dios. Es la nobleza de los que han llegado a la detención, la estación de quien ha terminado el viaje hacia Dios, más allá del conocimiento directo.
 
@@ -644,7 +644,7 @@ Solo al-Bayhaqī cuenta a *al-Mukarrim* entre los Nombres divinos. Aparece en la
 
 Para al-Tilimsānī, esa tierra son las letras, es decir, los seres. La *alif* es el fondo de las letras, como la existencia lo es de los seres. Ser representante en la tierra es serlo sobre todo lo que existe.
 
-El intelecto da al hijo de Adán una nobleza general. Hay otra, particular, que el intelecto velado no alcanza cuando razona, aunque sí cuando recibe. El intelecto velado es representante sobre los velados; el polo, sobre los que han llegado a la estación de la detención y los que conocen a Dios.
+El intelecto da al hijo de Adán una nobleza general. Hay otra, particular, que el intelecto velado no alcanza cuando razona, aunque sí cuando recibe. El intelecto velado es representante sobre los velados; el polo, sobre los que conocen a Dios y los que han llegado a la estación de la detención, el final del camino.
 
 Uno de los honores de *al-Mukarrim* es nombrar al Mensajero para que legisle. El Mensaje no tiene condiciones, y el Mensajero fija sus normas según el tiempo, las circunstancias y la capacidad de quienes las reciben. De ahí que unas leyes reveladas reemplacen a otras. Para al-Tilimsānī, los judíos se equivocaron al llamar alteración a ese reemplazo, y no escucharon la llamada de Muḥammad. Nadie es más noble que quien confía la Ley a su Mensajero, que no habla por capricho (Corán 53:3–4). Quien no lo toma por juez y no se somete del todo no es creyente (Corán 4:65).
 
@@ -656,7 +656,7 @@ Los tres sabios cuentan a *al-Muʾmin* entre los Nombres divinos. Aparece en la 
 
 ## al-Mumīt
 
-Los tres sabios cuentan a *al-Mumīt* entre los Nombres, y aparece en la misma aleya que *al-Muḥyī*, el que da la Vida (Corán 3:156). Al-Tilimsānī lo resume así: «El que da la Muerte es coextensivo con el que da la Vida; reclama todo lo que este deja atrás» (§49.1). En cada grado desata lo que el que da la Vida ató. Es un nombre de rango y no de existencia, y por eso remite a *Allāh*. Mientras un ser vivo sigue dispuesto a recibir la existencia que Dios le renueva, rige el que da la Vida. Cuando deja de estarlo, se rompe la proporción que lo sostenía, cesa el soplo del espíritu y pasa al que da la Muerte.
+Los tres sabios cuentan a *al-Mumīt* entre los Nombres. Su verbo está en la misma aleya que el de *al-Muḥyī*, el que da la Vida (Corán 3:156). Al-Tilimsānī lo resume así: «El que da la Muerte es coextensivo con el que da la Vida; reclama todo lo que este deja atrás» (§49.1). En cada grado desata lo que el que da la Vida ató. Es un nombre de rango y no de existencia, y por eso remite a *Allāh*. Mientras un ser vivo sigue dispuesto a recibir la existencia que Dios le renueva, rige el que da la Vida. Cuando deja de estarlo, se rompe la proporción que lo sostenía, cesa el soplo del espíritu y pasa al que da la Muerte.
 
 A este Nombre le tocan la mengua, la corrupción y la descomposición, el fin de los tiempos y de los movimientos, y la pobreza que sigue a la riqueza. Le toca el paso de una forma que existe a lo que no existe. El paso a otra forma, en cambio, es del que da la Vida. Cuando una cosa se corrompe y de ello nace otra, la corrupción es del que da la Muerte y lo que nace, del que da la Vida.
 
@@ -670,7 +670,7 @@ Solo Ibn Barraŷān menciona a *al-Mumtaḥin*. Aparece en la sura de los Aposen
 
 ## al-Muntaqim
 
-Los tres sabios que al-Tilimsānī consulta cuentan este Nombre entre los de Dios. Es el primer Nombre de la sura de la familia de ʿImrān: «Dios es Excelso, Dueño de la venganza» (Corán 3:4). Al-Tilimsānī lo lee por el sentido de su raíz, la venganza, que es castigo. Es un Nombre de la majestad y pertenece por sí mismo a *Allāh*. A *al-Raḥmān*, el Omnicompasivo, solo le toca de modo indirecto, porque la misericordia excluye la venganza.
+Los tres sabios que al-Tilimsānī consulta cuentan este Nombre entre los de Dios. Es el primer Nombre que al-Tilimsānī saca de la sura de la familia de ʿImrān: «Dios es Excelso, Dueño de la venganza» (Corán 3:4). Al-Tilimsānī lo lee por el sentido de su raíz, la venganza, que es castigo. Es un Nombre de la majestad y pertenece por sí mismo a *Allāh*. A *al-Raḥmān*, el Omnicompasivo, solo le toca de modo indirecto, porque la misericordia excluye la venganza.
 
 Por misericordia, *al-Raḥmān* da a alguien más fuerza. Esa fuerza le lleva a enfrentarse a los violentos y a los opresores, a aplicar las penas o a vencer en la lucha. Su venganza nace de la misericordia que recibió. Así se entienden las guerras, y también los choques de las fuerzas de la naturaleza: las olas, los vientos, las fieras, los terremotos, y hasta el dolor del pensamiento.
 
@@ -694,7 +694,7 @@ Al alma le da gusto aquello con que tiene afinidad: las inspiraciones, los estad
 
 ## al-Muqsiṭ
 
-De los tres sabios que al-Tilimsānī consulta, Ibn Barraŷān no cuenta este Nombre entre los de Dios. Aparece en la sura de la familia de ʿImrān: «Manteniendo la equidad, no hay dios sino Él» (Corán 3:18). La equidad es el equilibrio. El Corán dice que «Dios ama a los equitativos» (Corán 5:42). Para al-Tilimsānī, los ama porque realizan en sí la cualidad de *al-Muqsiṭ*, y Dios solo ama su propia cualidad. Es el amor de Dios a Sí mismo, que corre por toda la creación. Por eso ninguna criatura ama, en el fondo, más que a sí misma.
+De los tres sabios que al-Tilimsānī consulta, Ibn Barraŷān no cuenta este Nombre entre los de Dios. Su raíz está en la sura de la familia de ʿImrān: «Manteniendo la equidad, no hay dios sino Él» (Corán 3:18). La equidad es el equilibrio. El Corán dice que «Dios ama a los equitativos» (Corán 5:42). Para al-Tilimsānī, los ama porque realizan en sí la cualidad de *al-Muqsiṭ*, y Dios solo ama su propia cualidad. Es el amor de Dios a Sí mismo, que corre por toda la creación. Por eso ninguna criatura ama, en el fondo, más que a sí misma.
 
 Los que se desvían, en cambio, «son leña del Fuego» (Corán 72:15). Desviarse es salir del medio del camino, que es el equilibrio. La manifestación de la unidad los obliga a volver a ella, y esa vuelta forzada es el castigo, que los limpia y les devuelve el equilibrio. Dios también los ama, desde otro Nombre: *al-Muḥīṭ*, el Abarcador. Todo movimiento, recto o torcido, se hace con su ayuda y va hacia Él (Corán 11:123). Respecto de Él, todo desequilibrio está en equilibrio, porque nada Le es contrario.
 
@@ -718,7 +718,7 @@ Lo mismo ocurre con el giro natural de las esferas, que es su obediencia a quien
 
 Entre los tres sabios, solo Ibn Barraŷān cuenta a *al-Mursil* entre los Nombres, y aparece en la sura de las Mujeres: todo mensajero fue enviado para ser obedecido (Corán 4:64). El mensaje viene de Dios por *al-Hādī*, el Guía, y los mensajeros van a los grados donde se manifiesta *al-Muḍill*, el Extraviador (Corán 13:27). Entre los dos Nombres hay «una guerra suprasensible» (§54.1) que nunca acaba, porque sus sentidos se oponen. Los extraviados también reciben ayuda del Extraviador; por eso, advirtió el Profeta, el enemigo también es auxiliado.
 
-Los hombres siguen discrepando para que se manifiesten todos los Nombres (Corán 11:118), salvo aquellos de quienes el Señor tiene misericordia (Corán 11:119). A estos la misericordia les llega de tres maneras. Desde el velo, siguen a los mensajeros. Desde la contemplación del conocedor, siguen a Dios sin intermediario. Desde el grado del polo, el santo más alto, viajan por lo oculto de Dios y los Nombres quedan por debajo: es el final del segundo viaje. En el tercer viaje, el de vuelta, el polo llama a Dios con clarividencia (Corán 12:108), es decir, al Guía. Fuera de la época de los mensajeros, todos se salvan por él, porque todo vuelve a Dios (Corán 42:53).
+Los hombres siguen discrepando para que se manifiesten todos los Nombres (Corán 11:118), salvo aquellos de quienes el Señor tiene misericordia (Corán 11:119). A estos la misericordia les llega de tres maneras. Desde el velo, siguen a los mensajeros. Desde la contemplación del conocedor, siguen a Dios sin intermediario. Desde el grado del polo, el santo más alto, viajan por lo oculto de Dios y los Nombres quedan por debajo: es el final del segundo viaje. En el tercer viaje, el de vuelta, el polo llama a los demás hacia Dios con clarividencia (Corán 12:108), es decir, hacia el Guía. Fuera de la época de los mensajeros, todos se salvan por él, porque todo vuelve a Dios (Corán 42:53).
 
 Ibn ʿArabī escribe en *al-ʿAbādila* que lo recto incluye lo que fija la Ley. Así, el que Envía pertenece al Guía. El mensajero está por encima del profeta, y el profeta, por encima del amigo de Dios; el mensajero reúne los tres grados. Según Ibn ʿArabī, la profecía está entre el amigo y el mensajero, como un umbral.
 
@@ -734,7 +734,7 @@ Su trascendencia es invisible en la Esencia y visible en ciertos grados, por *al
 
 El Nombre contiene el sentido de *al-Mutakabbir*, el Altivo, de *al-Quddūs*, el Santo, y de *al-ʿAzīz*, el Inexpugnable. Contiene el de «glorificado sea Dios por encima de lo que asocian» (Corán 52:43), y así incluye al Uno. Incluye a *al-Kabīr*, el Grande, por el *Allāhu akbar*, Dios es más grande, con que empieza la oración. Dios trasciende las cualidades de sus siervos, salvo cuando desciende en su oración y toma la descripción que el siervo le da.
 
-Su trascendencia es que solo Él tiene las cualidades de todo lo que las tiene. Él determina, y las criaturas son determinaciones que en sí no existen. Como *al-Kabīr*, este Nombre hace volver en sí a quien la cercanía de Dios casi hace perder el equilibrio.
+Su trascendencia es que toda cualidad que tienen las cosas es en verdad solo Suya. Él determina, y las criaturas son determinaciones que en sí no existen. Como *al-Kabīr*, este Nombre hace volver en sí a quien la cercanía de Dios casi hace perder el equilibrio.
 
 ## al-Mutakabbir
 
@@ -764,11 +764,11 @@ Otra respuesta es la que Dios dio a Jonás: «Jonás clamó en las tinieblas: �
 
 Solo Ibn Barraŷān cuenta a *al-Muzakkī* entre los Nombres divinos, y una de las copias del texto lee *al-Zakī*. *Al-Muzakkī* concuerda con la aleya «Dios purifica a quien quiere» (Corán 24:21). *Al-Zakī* es más conocido y significa el alabado; de ahí la expresión alabarse a sí mismo. El Corán dice: no os alabéis, que Él conoce mejor a quienes lo temen (Corán 53:32). Toda alabanza es de Dios.
 
-Si la palabra *zakāh* se entiende como aumento, el Nombre toca a *al-Jallāq*, el que Crea sin cesar, porque su creación crece siempre. Si se entiende como el alabado, toda alabanza de los mundos infinitos es de Dios en verdad. Solo en la presencia del velo se atribuye a otros, y por metáfora.
+Si la palabra *zakāh* se entiende como aumento, el Nombre toca a *al-Jallāq*, el que Crea sin cesar, porque su creación crece siempre. Si se entiende como alabanza, toda la de los mundos infinitos es de Dios en verdad. Solo en la presencia del velo se atribuye a otros, y por metáfora.
 
 ## al-Nāfiʿ
 
-Los tres sabios cuentan a *al-Nāfiʿ* entre los Nombres, y aparece en la sura de Jonás: nadie puede impedir el favor que Dios quiere para alguien (Corán 10:107). El que Beneficia recorre todos los grados de *Allāh* y de *al-Raḥmān*, los dos Nombres raíz, y esos grados no tienen fin. Llega también a los de su opuesto, *al-Ḍārr*, el que Daña, porque todo daño es un beneficio. Hasta la muerte lo es: los cadáveres abonan la tierra, y así la muerte se vuelve vida.
+Los tres sabios cuentan a *al-Nāfiʿ* entre los Nombres, y al-Tilimsānī lo saca de la sura de Jonás: nadie puede impedir el favor que Dios quiere para alguien (Corán 10:107). El que Beneficia recorre todos los grados de *Allāh* y de *al-Raḥmān*, los dos Nombres raíz, y esos grados no tienen fin. Llega también a los de su opuesto, *al-Ḍārr*, el que Daña, porque todo daño es un beneficio. Hasta la muerte lo es: los cadáveres abonan la tierra, y así la muerte se vuelve vida.
 
 En el fondo, para al-Tilimsānī el daño no existe, porque en cada grado de la existencia hay beneficio. Por eso el sentido de este Nombre abarca tanto como *al-Jāliq*, el Creador, *al-Muḥyī*, el que da la Vida, *al-Mumīt*, el que da la Muerte, y otros Nombres sin número. Lo explica con un ejemplo: los goces del Jardín son infinitos, y en cada goce Dios tiene un sentido propio que merece un nombre. Cada cosa que existe o no existe guarda con Dios una relación propia, que le da derecho a un Nombre divino.
 
@@ -788,7 +788,7 @@ También auxilia a los que adoran contra la pereza, a los buenos pensamientos co
 
 Entre los tres sabios, solo al-Bayhaqī cuenta a *al-Nāṣir* entre los Nombres, y aparece en la sura de la familia de ʿImrān, que llama a Dios el mejor de los que auxilian (Corán 3:150). Al-Tilimsānī distingue dos clases de auxilio. Una da existencia y viene de *al-Raḥmān*: la lluvia que auxilia a la tierra seca, el alimento que auxilia al cuerpo flaco, el remedio contra la enfermedad, la unión que sustituye a la separación. La otra es de rango, viene de *Allāh* y es la inversa: auxiliar a la sequía es negar la fertilidad. Las dos proceden del pronombre divino «Él», que para algunos abarca más que la existencia y la inexistencia. Por eso el que Auxilia da una cosa y su contraria, y hace de los opuestos sus tropas.
 
-Para al-Tilimsānī, la forma más bella de este auxilio es la que recibe el caminante. Un obstáculo lo detiene. Pide a Dios ayuda contra lo que no es Dios y contra sus caprichos, pierde de vista su meta y cae. Si el auxilio le llega, vence la separación y encuentra la unión, y el recuerdo del Amado le hace olvidar sus obras y sus pecados. Esa unión es el auxilio que llega cuando el recuerdo le aprovecha (Corán 80:4). Si no llega, seguir clamando ya es un auxilio. La desesperanza, en cambio, lo pierde, porque «embarcarse en la nave de la esperanza es ser llevado sobre un océano» (§47.3).
+Para al-Tilimsānī, la forma más bella de este auxilio es la que recibe el caminante. Un obstáculo lo detiene. Pide a Dios ayuda contra lo que no es Dios y contra sus caprichos, pierde de vista su meta y cae. Si el auxilio le llega, vence la separación y encuentra la unión, y el recuerdo del Amado le hace olvidar sus obras y sus pecados. Esa unión es el auxilio que llega cuando el recuerdo le aprovecha (Corán 80:4). Si no llega, seguir clamando ya es un auxilio. La desesperanza, en cambio, lo pierde. La esperanza lo salva: «embarcarse en la nave de la esperanza es ser llevado sobre un océano» (§47.3).
 
 También es suyo el auxilio en la guerra, ganen los creyentes o los incrédulos, porque todo auxilio viene de Dios (Corán 3:126). A Abū Madyan le anunciaron que los francos habían vencido a los musulmanes, y alabó a Dios sin alterarse. Ante la extrañeza de los presentes, mostró dos dedos: uno era el Guía y el otro, el Extraviador. Señaló el punto en que se unen, en el dorso de la mano, y dijo: «Mi corazón está aquí» (§47.5). Quien tiene el corazón con Dios no se confunde ante los Nombres. El auxilio es imperfecto en lo imperfecto y perfecto en lo perfecto, y los dos son aspectos de la perfección última.
 
@@ -810,7 +810,7 @@ Contraer también completa la obra del poder. Lo que el poder crea, si siguiera 
 
 ## al-Qāḍī
 
-Al-Bayhaqī e Ibn Barraŷān cuentan a *al-Qāḍī* entre los Nombres, y al-Gazālī no; aparece en la aleya en que Dios juzga con la verdad (Corán 40:20). Al-Tilimsānī la sitúa por error en la sura del Ganado, y añade otra en que Dios juzga entre ellos (Corán 27:78). Significa aquel cuyo decreto se obedece. En él se apoyan los jueces veraces, que según el Profeta son uno de cada tres: los otros dos van al Fuego.
+Al-Bayhaqī e Ibn Barraŷān cuentan a *al-Qāḍī* entre los Nombres, y al-Gazālī no; aparece en la aleya en que Dios juzga con la verdad (Corán 40:20). Al-Tilimsānī la sitúa por error en la sura del Ganado, y añade otra en que Dios juzga entre ellos (Corán 27:78). Significa aquel cuyo decreto se obedece. En él se apoyan los jueces veraces. Según el Profeta, hay tres clases de jueces: una va al Jardín y las otras dos, al Fuego.
 
 El que Decreta procede de *al-ʿAlīm*, el que Sabe, y de *al-Qāhir*, el Dominador. Su decreto llega a los elementos, a los temperamentos y a los rasgos de carácter, que retribuye según sus cualidades (Corán 6:139). Entre los hombres juzga por boca de califas, sultanes y jueces. Cuando juzgan con verdad, su juicio es el de Dios. Cuando juzgan con falsedad, los mueve la cualidad de los juzgados, porque «como seáis, así se os gobernará» (§62.3). Por eso quien ve que Dios es el Juez no es hostil a ningún juez.
 
@@ -850,7 +850,7 @@ Ibn Barraŷān y al-Bayhaqī cuentan a *al-Qāhir* entre los Nombres, y aparece 
 
 Predomina también sobre los que Le hacen una guerra figurada (Corán 2:279), y los castiga. Vence por mano de Su mensajero, porque el partido de Dios es el vencedor (Corán 5:56). En los devotos da al ángel la victoria sobre Satanás. A los sufíes les da fuerza para cambiar sus defectos por virtudes, y a los amantes, para no distraerse con los reproches ni con la atracción de las formas.
 
-A los conocedores Dios se les muestra y los hace desaparecer de sí mismos, de golpe o poco a poco, hasta la estación de la detención: es el triunfo de la luz sobre la separación. En el segundo viaje, el que se hace en Dios, la lucha sigue dentro del caminante, hasta que la detención cede ante la estación del polo, el santo más alto. Quien invoca este Nombre en el retiro logra que su meta se imponga a su contraria.
+A los conocedores Dios se les muestra y los hace desaparecer de sí mismos, de golpe o poco a poco, hasta la estación de la detención, el final del camino: es el triunfo de la luz sobre la separación. En el segundo viaje, el que se hace en Dios, la lucha sigue dentro del caminante, hasta que la detención cede ante la estación del polo, el santo más alto. Quien invoca este Nombre en el retiro logra que su meta se imponga a su contraria.
 
 ## al-Qarīb
 
@@ -938,9 +938,9 @@ Los tres sabios cuentan a *al-Raqīb* entre los Nombres, y aparece en la sura de
 
 En la excelencia espiritual se ve más claro. Según el hadiz, la excelencia es «adorar a Dios como si Lo vieras, porque, si tú no Lo ves, Él te ve» (§51.2). Si Lo adoras como si Lo vieras, tú Lo vigilas a Él; si no, Él te vigila a ti. Los sufíes Lo tienen presente cuando cambian sus defectos por virtudes, para hacerlo solo por Dios y no por el aprecio de la gente. El amante sabe que el Amado, que nunca falta de su corazón, vigila cada uno de sus movimientos y de sus quietudes.
 
-Los conocedores, que conocen por visión interior, ven a Dios vigilando su propia vigilancia, y no reconocen otro vigilante que Él. Para ellos, Dios vigila a través de la mirada de cada hombre, animal, planta o mineral, y no ven nada sin ver antes a Dios. Al-Niffarī oyó decir a Dios que el conocimiento más bajo de la cercanía es «ver las huellas de Mi mirada en todas las cosas» (§51.7). Así, el Vigilante entra en *al-Muḥīṭ*, el Abarcador, en *al-Muhaymin*, el Custodio, y en *al-Ẓāhir*, el Manifiesto. Solo entra en *al-Bāṭin*, el Oculto, para los que creen en él sin verlo: el común de los creyentes, los descuidados y la gente del Libro.
+Los conocedores, que conocen por visión interior, ven a Dios vigilando su propia vigilancia, y no reconocen otro vigilante que Él. Para ellos, Dios vigila a través de la mirada de cada hombre, animal, planta o mineral, y no ven nada sin ver antes a Dios. Al-Niffarī oyó decir a Dios que el conocimiento más bajo de la cercanía es «ver las huellas de Mi mirada en todas las cosas» (§51.7). Así, el Vigilante entra en *al-Muḥīṭ*, el Abarcador, en *al-Muhaymin*, el Custodio, y en *al-Ẓāhir*, el Manifiesto. Solo entra en *al-Bāṭin*, el Oculto, para los que creen en lo invisible sin contemplarlo: el común de los creyentes, los descuidados y la gente del Libro.
 
-Al-Muḥāsibī enseñó a examinar el alma, y ese examen exige saber que Dios vigila. Algunos maestros hacían repetir a sus discípulos, con la lengua y por dentro: «Dios me mira. En verdad, Dios me ve» (§51.10). Querían curarles el descuido y darles presencia ante Dios por la cortesía. Los más perfectos, la gente de los alientos, no respiran sin tener el corazón presente con Dios. Invocar este Nombre despierta al descuidado, hace perseverar al despierto y limpia al devoto de la pretensión. Los conocedores ya no lo necesitan, y los que han llegado a la detención están más allá de los Nombres.
+Al-Muḥāsibī enseñó a examinar el alma, y ese examen exige saber que Dios vigila. Algunos maestros hacían repetir a sus discípulos, con la lengua y por dentro: «Dios está conmigo. Dios me mira. En verdad, Dios me ve» (§51.10). Querían curarles el descuido y darles presencia ante Dios por la cortesía. Los más perfectos, la gente de los alientos, no respiran sin tener el corazón presente con Dios. Invocar este Nombre despierta al descuidado, hace perseverar al despierto y limpia al devoto de la pretensión. Los conocedores ya no lo necesitan, y los que han llegado a la detención están más allá de los Nombres.
 
 ## al-Rātiq
 
@@ -1006,13 +1006,13 @@ Entre los tres sabios, solo al-Bayhaqī cuenta a *al-Šākir* entre los Nombres,
 
 Que la planta crezca es el agradecimiento de la tierra a la lluvia, y el fruto, el de las ramas a sus raíces. Agradecen el Cálamo Supremo, que recibe de lo oculto, y la Tabla, que recibe del Cálamo. Agradecen las esferas al girar, la hembra al recibir al macho, el que habla con su palabra y lo que calla con su silencio. Hasta el movimiento de la Esencia divina es un agradecimiento.
 
-Nada está vacío de agradecimiento, ni siquiera el ingrato. Su ingratitud muestra lo que se esperaba de él, y en ese sentido también agradece. Lo propio de la existencia sin límites es recibir efectos, porque la reacción precede a la acción; al-Tilimsānī dice que este secreto solo se cuenta de palabra. Dios se agradece a Sí mismo, porque solo Él merece el agradecimiento y solo Él es digno de agradecer. El agradecimiento y la censura los hace reales el polo, el santo más alto, porque por su grado en el cosmos salen de él todas las propiedades.
+Nada está vacío de agradecimiento, ni siquiera el ingrato. Su ingratitud muestra lo que se esperaba de él, y en ese sentido también agradece. Lo propio de la existencia sin límites es recibir efectos, porque la reacción precede a la acción; al-Tilimsānī dice que este secreto solo se cuenta de palabra. Dios se agradece a Sí mismo, porque solo Él merece el agradecimiento y solo Él es digno de agradecer. El agradecimiento, e incluso la censura, que también es una forma de agradecer, los hace reales el polo, el santo más alto, porque por su grado en el cosmos salen de él todas las propiedades.
 
-Invocar este Nombre da al sufí la estación del amor, al conocedor la de la detención y al que ha llegado a la detención, la del polo. Al-Tilimsānī lo describe como «una presencia de santidad envuelta en intimidad» (§57.6), y dice que su beneficio en el retiro es grande.
+Invocar este Nombre da al sufí la estación del amor, al conocedor la de la detención, el final del camino, y al que ya ha llegado a ella, la del polo. Al-Tilimsānī lo describe como «una presencia de santidad envuelta en intimidad» (§57.6), y dice que su beneficio en el retiro es grande.
 
 ## al-Šakūr
 
-Los tres sabios cuentan a *al-Šakūr* entre los Nombres divinos. Aparece en la sura de Fāṭir: «Él es Encubridor, Agradecido» (Corán 35:30). Puede significar aquel a quien se agradece, como en árabe la camella lechera es la que se ordeña. También puede entenderse que Dios se agradece a sí mismo en nombre de su siervo. Lo recompensa como a quien reconoce que no es capaz de agradecer bastante. Los que conocen a Dios lo ven presente en todo agradecimiento, también en el de unos siervos con otros. Es la unidad de los actos: para ellos, nadie agradece salvo Él. Es una invocación propia de la élite que se ha aniquilado en Dios.
+Los tres sabios cuentan a *al-Šakūr* entre los Nombres divinos. Aparece en la sura de Fāṭir: «Él es Encubridor, Agradecido» (Corán 35:30). Puede significar aquel a quien se agradece, igual que en árabe una misma palabra nombra la camella que da leche y la que se ordeña. También puede entenderse que Dios se agradece a sí mismo en nombre de su siervo. Lo recompensa como a quien reconoce que no es capaz de agradecer bastante. Los que conocen a Dios lo ven presente en todo agradecimiento, también en el de unos siervos con otros. Es la unidad de los actos: para ellos, nadie agradece salvo Él. Es una invocación propia de la élite que se ha aniquilado en Dios.
 
 ## al-Salām
 
@@ -1020,7 +1020,7 @@ Los tres sabios cuentan a *al-Salām* entre los Nombres divinos. Aparece en la s
 
 ## al-Ṣamad
 
-Los tres sabios cuentan a *al-Ṣamad* entre los Nombres divinos, y la aleya es conocida (Corán 112:2). En la lengua, *ṣamad* puede significar lo que no tiene hueco por dentro, y entonces se acerca a *al-Aḥad*, el Único. También puede significar aquel a quien se acude en la necesidad. En ese sentido aparecen en él los de *al-Mugnī*, el que Enriquece, y *al-Muḥsin*, el que Hace el Bien.
+Los tres sabios cuentan a *al-Ṣamad* entre los Nombres divinos, y la aleya es conocida (Corán 112:2). En la lengua, *ṣamad* puede significar lo que no tiene hueco por dentro, y entonces se acerca a *al-Aḥad*, el Único. También puede significar aquel a quien se acude en la necesidad. En ese sentido aparecen en él los significados de *al-Mugnī*, el que Enriquece, y *al-Muḥsin*, el que Hace el Bien.
 
 ## al-Samīʿ
 
@@ -1036,7 +1036,7 @@ Las cosas hablan sin palabras, con su estado; solo el cuerpo humano vuelve ese l
 
 ## al-Sarīʿ al-Ḥisāb
 
-De los tres sabios que al-Tilimsānī consulta, al-Gazālī no cuenta este Nombre entre los de Dios. Aparece por primera vez en la sura de la Vaca: «Dios es Rápido en el cómputo» (Corán 2:202). Para los sabios, Dios conoce el estado de sus siervos y por eso les pide cuentas enseguida. Para al-Tilimsānī y los suyos, la cuenta la hacen los siervos mismos. La verdad se muestra a cada uno, y cada cual ve si está en ella o preso de lo falso. Quien está preso tiene que limpiarse de su escoria para ser formado de nuevo, «en otra configuración» (Corán 29:20).
+De los tres sabios que al-Tilimsānī consulta, al-Gazālī no cuenta este Nombre entre los de Dios. Aparece por primera vez en la sura de la Vaca: «Dios es Rápido en el cómputo» (Corán 2:202). Para los sabios, Dios conoce el estado de sus siervos y por eso les pide cuentas enseguida. Para al-Tilimsānī y los suyos, la cuenta la hacen los siervos mismos. La verdad se muestra a cada uno, y cada cual ve si está en ella o preso de lo falso. Quien está preso tiene que limpiarse de su escoria para ser formado de nuevo, «en otra configuración», palabras tomadas del Corán (29:20).
 
 Los seguidores de *al-Hādī*, el Guía, y los de *al-Muḍill*, el Extraviador, acaban todos en la dicha. Los primeros, desde el principio; los segundos, tras limpiarse, y a eso se le llama castigo. Ese castigo es misericordia, aunque visto desde el Guía se llama venganza. El Profeta lo llama castigo porque habla desde la presencia del Guía. La gente de Dios habla en la lengua de cada grado y por eso parece contradecirse.
 
@@ -1044,7 +1044,7 @@ Si cada uno hace la cuenta de su propia alma, la suma de todas esas cuentas es l
 
 ## al-Ṭāhir
 
-Solo Ibn Barraŷān menciona a *al-Ṭāhir*. Aparece en la sura de los Aliados: «os purifica por completo» (Corán 33:33). El Puro en su Esencia santa es también el que purifica. Pureza y santidad son lo mismo, y por eso este Nombre puede significar *al-Quddūs*, el Santo. Su pureza consiste en que no hay nada fuera de Él. El maestro da este Nombre a quienes están obsesionados con los credos: el Puro se les abre y los devuelve a reconocer la trascendencia de Dios.
+Solo Ibn Barraŷān menciona a *al-Ṭāhir*. Aparece en la sura de los Aliados: «os purifica por completo» (Corán 33:33). El Puro en su Esencia santa es también el que purifica. Pureza y santidad son lo mismo, y por eso este Nombre puede significar *al-Quddūs*, el Santo. Su pureza consiste en que no hay nada fuera de Él. El maestro espiritual da este Nombre a quienes están obsesionados con los credos: el Puro se les abre y los devuelve a reconocer la trascendencia de Dios.
 
 ## al-Tawwāb
 
@@ -1068,7 +1068,7 @@ Otros creen que Dios solo ama a los piadosos o a los musulmanes. Al-Tilimsānī 
 
 ## al-Wafī
 
-Solo al-Bayhaqī cuenta a *al-Wafī* entre los Nombres divinos. Aparece en la sura de la Luz: «el Día en que Dios les cumpla su justo pago» (Corán 24:25). Dios cumple con lo que puede existir cuando le da la existencia, y los detalles de ese cumplimiento no tienen fin. El Corán dice que Dios le saldó su cuenta (Corán 24:39) y que les cumplirá sus recompensas (Corán 3:57). Dios cumple también a través de sus siervos: ellos cumplen lo que Él quiso, y su cumplimiento viene del de Dios, que lo hizo existir. Invocado en el retiro, da la mayor preparación posible. Es la invocación de los de grado intermedio.
+Solo al-Bayhaqī cuenta a *al-Wafī* entre los Nombres divinos. Aparece en la sura de la Luz: «el Día en que Dios les cumpla su justo pago» (Corán 24:25). Dios cumple con lo que puede existir cuando le da la existencia, y los detalles de ese cumplimiento no tienen fin. El Corán dice que Dios le saldó su cuenta al que no creyó (Corán 24:39) y que cumplirá sus recompensas a los creyentes que hacen el bien (Corán 3:57). Dios cumple también a través de sus siervos: ellos cumplen lo que Él quiso, y su cumplimiento viene del de Dios, que lo hizo existir. Invocado en el retiro, da la mayor preparación posible. Es la invocación de los de grado intermedio.
 
 ## al-Wahhāb
 
@@ -1096,25 +1096,25 @@ Por encima vienen dos estaciones que todavía son de quienes buscan. En la del s
 
 Más arriba está la *wilāya* de quienes contemplan los nombres, los siervos que describe Ibn ʿArabī en *Los siervos de Dios*. A quien se le manifiesta *al-Muʿṭī* se le llama siervo de *al-Muʿṭī*, y cada nombre tiene sus siervos. Al-Tilimsānī añade que la disposición del siervo da a Dios el rango de Señor en cada grado. Eso no pone al siervo por encima de Dios: señorío y servidumbre son dos nombres de excelsitud, y en la unidad de Dios quien ocupa uno ocupa el otro. Más allá no hay *wilāya*, porque no hay señor ni vasallo.
 
-*Al-Walī* tiene también un sentido inverso: el polo, la cabeza de los santos, es amigo de su Señor, porque está junto a Él sin intermediario. En su tercer viaje, el de vuelta hacia los grados de abajo, no ve en ellos nada ajeno a Dios. Halla al Señor poderoso en la bajeza y al Todopoderoso en la impotencia, como en el dicho divino «tuve hambre y no me diste de comer» (§14.9). El Señor halla intimidad en cada grado por medio de Su siervo, Su compañero de viaje. Él mismo lo canta en un verso: cada vez que el amante besa la Piedra Negra, encuentra en ella escondida a su amada Sulaymā.
+*Al-Walī* tiene también un sentido inverso: el polo, la cabeza de los santos, es amigo de su Señor, porque está junto a Él sin intermediario. En su tercer viaje, el de vuelta hacia los grados de abajo, no ve en ellos nada ajeno a Dios. Halla al Señor poderoso en la bajeza y al Todopoderoso en la impotencia, como en el dicho divino «tuve hambre y no me diste de comer» (§14.9). El Señor halla intimidad en cada grado por medio de Su siervo, Su compañero de viaje. Ese amigo de Dios lo canta en un verso: cada vez que besa la Piedra Negra, encuentra escondida en ella a su amada Sulaymā.
 
 ## al-Wāqī
 
-Solo al-Bayhaqī cuenta a *al-Wāqī* entre los Nombres divinos. Al-Tilimsānī cita una aleya de la sura del Trueno, «no tendrán quien los proteja de Dios» (Corán 13:34), y advierte que no prueba que sea un Nombre de Dios. Lo prueba otra: «Dios los protegió del mal de aquel día» (Corán 76:11). Puede significar lo mismo que *al-Ḥāfiẓ* y *al-Ḥafīẓ*.
+Solo al-Bayhaqī cuenta a *al-Wāqī* entre los Nombres divinos. Al-Tilimsānī cita una aleya de la sura del Trueno, «no tendrán quien los proteja de Dios» (Corán 13:34), y advierte que no prueba que sea un Nombre de Dios. Lo prueba otra: «Dios los protegió del mal de aquel día» (Corán 76:11). Puede significar lo mismo que *al-Ḥāfiẓ*, el Preservador, y *al-Ḥafīẓ*, el Guardián.
 
 Los vestidos que protegen del calor y de la violencia (Corán 16:81) protegen por Dios: vienen de su generosidad, y su fuerza es la suya (Corán 2:165). Dios protege del hambre como *al-Rāziq*, el que Da el Sustento; de la humillación, como *al-Muʿizz*, el que Ennoblece; de la enfermedad, como *al-Šāfī*, el Sanador. Las murallas protegen por *al-Māniʿ*, el que Impide. Con su perdón apaga la ira. Es *al-Nūr*, la Luz, y los males son tinieblas; su misericordia va antes que su ira.
 
-El mal acaba llevando al bien, que no tiene fin. Por eso el Profeta decía: «Me refugio en Ti de Ti». Dios protege de todo aquello de lo que uno se refugia en Él.
+El mal acaba llevando al bien, que no tiene fin, y Dios se manifiesta en los dos. Por eso el Profeta decía: «Me refugio en Ti de Ti». Dios protege de todo aquello de lo que uno se refugia en Él.
 
 Al-Tilimsānī cuenta un recuerdo. Viajaba de Egipto a la tumba de Abraham con el maestro Ŷamāl al-Dīn ibn al-Nuwayrī. Cuando se sentaron en la arena, unos insectos empezaron a picarles. Al-Tilimsānī los apartaba invocando a *al-Wāqī*; el maestro aguantaba, para no mostrar debilidad humana. Al-Tilimsānī le dijo que no era él quien protegía: invocaba al verdadero Protector. El maestro reconoció su error, dejó a sus discípulos y entró en retiro bajo su guía. Este Nombre no se invoca en el retiro, porque el retiro exige entregar el alma de buen grado.
 
 ## al-Wāriṯ
 
-Solo al-Gazālī cuenta a *al-Wāriṯ* entre los Nombres divinos. Aparece en la sura de María: «heredaremos la tierra y lo que hay en ella, y a Nosotros volverán» (Corán 19:40). Los sabios dicen que Dios hereda la tierra cuando mueren sus habitantes, y los hereda a ellos cuando vuelven a Él. Es el sentido más obvio, y al-Tilimsānī añade otros dos.
+Solo al-Gazālī cuenta a *al-Wāriṯ* entre los Nombres divinos. Aparece en la sura de María: «heredaremos la tierra y lo que hay sobre ella, y a Nosotros volverán» (Corán 19:40). Los sabios dicen que Dios hereda la tierra cuando mueren sus habitantes, y los hereda a ellos cuando vuelven a Él. Es el sentido más obvio, y al-Tilimsānī añade otros dos.
 
 Antes aclara que aquí heredar es una metáfora. El reino es de Dios al principio y al final. Nos ha hecho representantes en él (Corán 57:7), pero eso no nos lo traspasa, porque solo Él subsiste de verdad. Además, la gente de Dios ve que las tierras son infinitas y que la nuestra es solo una de ellas. Por eso su herencia se renueva sin cesar.
 
-En el primero de los otros dos sentidos, Dios hereda las formas. Cuando una forma se deshace, no cae en la nada absoluta, que no tiene realidad: vuelve a Él. Las formas se disuelven en la materia que las recibía. Esa materia es lo necesario de su existencia, y las formas son lo que puede ser o no ser. Esta herencia toca a los rangos y remite a Allāh.
+En el primero de los otros dos sentidos, Dios hereda las formas. Cuando una forma se deshace, no cae en la nada absoluta, que no tiene realidad: vuelve a Él. Las formas se disuelven en la materia que las recibía. Esa materia es lo necesario de su existencia, y las formas son lo que puede ser o no ser. Esta herencia es solo de los grados del ser, y vuelve al Heredero en cuanto es Allāh.
 
 En el segundo sentido, Dios hereda mientras las formas siguen ahí. Al dicho «Dios era y nada había con Él», los sufíes añaden que ahora es como era. No hay formas ni recipientes de formas fuera de Él. Dios es idéntico a las cosas, y no las cosas idénticas a Él. El primer sentido habla la lengua del saber velado, que distingue al Dueño y lo poseído; el segundo, la del desvelamiento.
 

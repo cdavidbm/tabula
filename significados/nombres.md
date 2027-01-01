@@ -275,7 +275,7 @@ La ي la pone el molde y no añade saber. Alarga la vocal, y para Ibn ʿArabī t
 
 Abre la ق, que en el Aliento lleva el Nombre del que Rodea, en el grado del Trono, y para Ibn ʿArabī el Trono es lo reunido. Las cosas que están en Su puño empiezan por la letra que las rodea y las junta. A la ق le corresponden los estados, como a la ض que cierra, y la contracción es un estado que va y viene. Las dos letras de los estados envuelven a la alif, libre de ellos, y a la ب, del lado de las obras: la limosna y el préstamo que Dios recibe en la mano.
 
-Cierra la ض, una letra fría, de la que existe lo frío y húmedo. El Nombre acaba en lo que retiene. Su poema dice que en ella hay un secreto que, si se revelara, mostraría el secreto de Dios en Su omnipotencia. El *Kašf* pide a quien adopta este Nombre que guarde lo que Dios no quiere que se difunda.
+Cierra la ض, una letra fría, de la que existe lo frío y húmedo. El Nombre acaba en lo que retiene. Su poema dice que en ella hay un secreto que, si se revelara, mostraría el secreto de Dios en Su omnipotencia. En el *Kašf*, este Nombre guarda también lo que Dios no quiere que se difunda.
 
 - **Saturno:** Es la polaridad de Saturno con Júpiter: contraer frente a expandir; en Júpiter, contener el crecimiento es misericordia.
 - **IV · El Emperador:** Es el retraimiento de Dios para dejar sitio a la libertad, el cinturón apretado del Emperador.
@@ -326,7 +326,7 @@ La vocal u se llama en árabe con una palabra de esta raíz, y para Ibn ʿArabī
 
 La ع y la م no llevan punto. Para Ibn ʿArabī, las letras sin punto vienen de la contemplación, que libra de toda cualidad, y cita a Abū Yazīd: «yo no tengo cualidad» (*Fut.* I 83). Es la mayor inexpugnabilidad que da el capítulo 558: que no quede en el siervo ningún atributo de Dios como propio. El *Kašf* da la gloria a quien se apoya en Él, por humilde que sea.
 
-La ز cierra, doblada. Es de la Presencia divina y lleva el punto encima, del lado de los caracteres: la gloria se recibe como un carácter. En el Aliento le corresponde el Viviente, en el grado del aire. Ibn ʿArabī dice que nada es más fuerte que el aire sino el hombre. Mandar le viene de la forma en que fue creado; de ser posible, en cambio, «la pobreza y la humillación le son esenciales» (*Fut.* II 451). Si su pobreza vence a su deseo de mandar, no hay criatura más fuerte. La gloria está dentro de la humillación.
+La ز cierra, doblada. Es de la Presencia divina y lleva el punto encima, del lado de los caracteres: la gloria se recibe como un carácter. En el Aliento le corresponde el Viviente, en el grado del aire. Ibn ʿArabī dice que nada es más fuerte que el aire sino el hombre. Mandar le viene de la forma en que fue creado; de su condición de criatura, en cambio, que «la pobreza y la humillación le son esenciales» (*Fut.* II 451). Si su pobreza vence a su deseo de mandar, no hay criatura más fuerte. La gloria está dentro de la humillación.
 
 - **Sol:** Es uno de los Nombres del luminar: la gloria del Sol frente a *al-Muḏill*, Saturno; también tempera el defecto solar, la identidad débil.
 - **VII · El Carro:** Con *al-Muḏill*, corrige la inflación del triunfador.
@@ -522,7 +522,7 @@ Cierra la ظ. Su poema dice que, cuando se ausenta de su ser, no aparece formaci
 
 *Al-Muqīt*, el Sustentador, da a cada ser la ración concreta que lo mantiene, y la da medida: qué alimento, cuánto y cuándo. Su raíz, q-w-t, tiene las mismas letras que *waqt*, el tiempo. En el capítulo 559, Ibn ʿArabī dice que el que da el sustento pide la fijación de los tiempos. Y el capítulo 558: de esta presencia procede «la fijación de los tiempos de los sustentos y sus pesos» (*Fut.* IV 248).
 
-La raíz acababa en una *wāw*, y el molde la volvió ي. Para Ibn ʿArabī, la primera es la letra del enviado angélico, de la altura, y la segunda, la del enviado humano, que socorre al mundo compuesto de cuerpos. El mandato del cielo baja y se vuelve alimento en la tierra. En el Aliento, la ي lleva el Nombre del Señor, que hace existir el primer cielo. Allí puso Dios un astro con un movimiento «según una medida conocida» (*Fut.* II 443).
+La *wāw* del medio de la raíz se volvió ي en el molde. Para Ibn ʿArabī, la primera es la letra del enviado angélico, de la altura, y la segunda, la del enviado humano, que socorre al mundo compuesto de cuerpos. El mandato del cielo baja y se vuelve alimento en la tierra. En el Aliento, la ي lleva el Nombre del Señor, que hace existir el primer cielo. Allí puso Dios un astro con un movimiento «según una medida conocida» (*Fut.* II 443).
 
 Cierra la ت. De ella dice el capítulo 2: «y su reino son la Tabla, los cálamos y la *nūn*» (*Fut.* I 70). La ración está escrita antes de bajar, como la cadena que al-Tilimsānī tiende del Cálamo a la Tabla. Abre la م del molde, la letra del hombre: quien adopta este Nombre da a cada uno su medida.
 
@@ -550,7 +550,7 @@ La ي del molde vale diez y, en el cómputo menor, uno: el diez vuelve a la unid
 
 Abre la ج. Su poema la llama el siervo de pura servidumbre, y el árabe usa un diminutivo, el pequeño siervo. Dice también que eleva a quien desea unirse a ella. La primera letra del Majestuoso es la del siervo pequeño que eleva.
 
-Sigue la ل, que va doblada. En el demostrativo *ḏālika*, «ese», Ibn ʿArabī dice que la ل anuncia el alejamiento: la letra de lo que está lejos y no se alcanza. La llama además solitaria. Aquí solo se acompaña de sí misma, como en el capítulo 558 el grande y el ínfimo se llaman uno al otro con el mismo nombre. Entre las dos, el molde pone la ي, que en el Aliento lleva el Nombre del Señor. En su cielo, un astro se mueve a la vez hacia oriente y hacia occidente, e Ibn ʿArabī comenta: «Mira, pues, si la reunión de los contrarios tiene existencia» (*Fut.* II 443).
+Sigue la ل, que va doblada. En el demostrativo *ḏālika*, «ese», Ibn ʿArabī dice que la ل anuncia el alejamiento: la letra de lo que está lejos y no se alcanza. La llama además solitaria. Aquí solo se acompaña de sí misma, como en el capítulo 558 el grande y el ínfimo se llaman uno al otro con el mismo nombre. Entre las dos, el molde pone la ي, que en el Aliento lleva el Nombre del Señor. En el cielo de la ي, un astro se mueve a la vez hacia oriente y hacia occidente, e Ibn ʿArabī comenta: «Mira, pues, si la reunión de los contrarios tiene existencia» (*Fut.* II 443).
 
 - **Sol:** Es la Majestad que el Sol significa, la luz que no puede mirarse de frente; es la primera mitad de *Ḏū l-Ŷalāl wa-l-Ikrām*, el Nombre del sol al mediodía.
 
@@ -614,7 +614,7 @@ Ibn ʿArabī lee también las letras que hay dentro del nombre de cada letra, y 
 
 *Al-Ḥakīm*, el Sabio, pone cada cosa en su lugar, en su tiempo y en su rango. Abre la ح, que en el Aliento hace existir el Polvo, la materia que acepta todas las formas. Poco después, en el mismo capítulo 198, este Nombre hace existir la Figura. Ibn ʿArabī explica que la figura es una traba, como la cuerda que sujeta la pata de la bestia. La materia admite cualquier orden; la sabiduría le da uno y lo sujeta.
 
-Tiene la raíz de *al-Ḥakam*, y lo distingue la ي del molde. Es la única de sus letras cuyo poema nombra la sabiduría: «Cuando quiere conversar con vosotros con su sabiduría» (*Fut.* I 69), dice, recita. El capítulo 558 muestra esa sabiduría en el habla: el sabio dice breve o largo según quien lo oye, y repite hasta hacerse entender.
+Tiene la raíz de *al-Ḥakam*, y lo distingue la ي del molde. Es la única de sus letras cuyo poema nombra la sabiduría: «Cuando quiere conversar con vosotros con su sabiduría» (*Fut.* I 69), la letra recita. El capítulo 558 muestra esa sabiduría en el habla: el sabio dice breve o largo según quien lo oye, y repite hasta hacerse entender.
 
 La ي es también la única con puntos, y debajo. Las letras con puntos debajo, dice Ibn ʿArabī, salen «cuando gira la esfera de las obras» (*Fut.* I 83). Con ella la sabiduría pasa a la práctica, como la leen Meyer et al. Cierra la م, la letra del hombre, y su letra, dice el capítulo 2, es la ي que va justo antes y la completa.
 
@@ -645,7 +645,7 @@ La و lleva en el Aliento la mansión de la Luna llamada la cuerda, y «la cuerd
 
 ### Las letras
 
-*Al-Maŷīd*, el Glorioso, es noble por Sí mismo, y toda otra gloria viene de Él. Abre la م, y aquí es de la raíz. Ibn ʿArabī da a cada letra los Nombres que empiezan por las letras que componen su nombre. La ج, la ي y la د llevan la م entre ellas, así que este Nombre es de las tres; la م misma no lo tiene. La primera letra pasa el Nombre a las que la siguen y no se lo queda. Lo dice el capítulo 558: «No le dio la gloria sino la existencia del siervo» (*Fut.* IV 261).
+*Al-Maŷīd*, el Glorioso, es noble por Sí mismo, y toda otra gloria viene de Él. Abre la م, y aquí es de la raíz. Ibn ʿArabī da a cada letra los Nombres que empiezan por las letras que componen su nombre, y por las que componen los nombres de esas. Así la ج, la ي y la د llegan a la م, y este Nombre es de las tres; la م misma no lo tiene. La primera letra pasa el Nombre a las que la siguen y no se lo queda. Lo dice el capítulo 558: «No le dio la gloria sino la existencia del siervo» (*Fut.* IV 261).
 
 De la ج dice su poema que «se ha realizado en la realidad de la preferencia por el otro» (*Fut.* I 68). Es la gloria que se da: Dios da su gloria a todo glorioso, como lo lee al-Tilimsānī.
 
@@ -790,7 +790,7 @@ La م del molde, la que hace del Nombre un agente, es la letra del hombre. El ho
 
 Ibn ʿArabī da este Nombre a la alif: es el primero de sus Nombres de los actos. Pero la alif no se escribe aquí, y con ella no empieza nada. El capítulo 2 lo explica a propósito de la ب, con la que empiezan las suras y la Torá: «con el *alif* no se comienza en absoluto» (*Fut.* I 83). La que inicia es la ب, que vale dos y es la primera letra de la raíz. Lo iniciado tiene el segundo rango, y el Primero, *al-Awwal*, también es de la alif.
 
-Las letras del Nombre van de la última criatura a la primera. La م que pone el molde es la del hombre, la última especie que apareció. Al final va la hamza de la raíz, que la tablilla escribe en su soporte, la ي. En el Aliento es la primera letra que sale, como el Intelecto fue lo primero creado. El Nombre se recorre del segundo al primero, que es como Ibn ʿArabī dice que se concibe el comienzo.
+Las letras del Nombre van de la última criatura a la primera. La م que pone el molde es la del hombre, la última especie que apareció. Al final va la hamza de la raíz, escrita sobre su soporte, la ي. En el Aliento la hamza es la primera letra que sale, como el Intelecto fue lo primero creado. El Nombre se recorre del segundo al primero, que es como Ibn ʿArabī dice que se concibe el comienzo.
 
 - **Luna:** Con *al-Muʿīd*, es el comienzo y el retorno de los ciclos lunares; la Luna rige el inicio de todas las obras.
 - **I · El Mago:** Es el que inicia: la primera letra y el niño que juega.
@@ -896,7 +896,7 @@ La alif está además dentro del nombre de las otras tres letras: el capítulo 2
 - **Sol:** El Sol es uno e ilumina el mundo entero: la unidad que se manifiesta, frente al *al-Aḥad* saturnino.
 - **I · El Mago:** Rige la carta: la unidad de los mundos natural, humano y divino, que funda la analogía.
 - **XVII · La Estrella:** Es el Uno del que todas las cosas nacen por adaptación.
-- **XXII · El Mundo:** Trasciende las polaridades de la carta: el Nombre divino es uno aunque conste de cuatro.
+- **XXII · El Mundo:** Trasciende las polaridades de la carta: el Nombre divino es uno aunque conste de cuatro letras.
 
 ## al-Aḥad
 
@@ -1188,7 +1188,7 @@ El Nombre empieza por la غ, y el capítulo 2 pone al Rico a la cabeza de los No
 
 La ي final es doble: la de la raíz y la larga del molde, escritas como una sola, y no cae nunca. En el Aliento, esa letra sale con *al-Rabb*, el Señor, un Nombre que siempre va unido a lo que señorea. Ibn ʿArabī da la razón: «el mundo lo necesita más que a los otros nombres» (*Fut.* II 442). El que no necesita de nada acaba en la letra del Nombre que el mundo más necesita.
 
-Para Ibn ʿArabī la غ es la letra de la distancia, porque «es la primera letra de ghayr (otro)», y sin su punto queda la ʿayn de la Esencia. La víspera del martes, en la que se invoca a *al-Ganī*, pide llegar adonde «el punto del ghayn es retirado de mí y el Uno retorna al dos». Las notas dan a la ŷīm la misma relación: «Esta letra manifiesta el Nombre divino al-Ghanī». (Ibn ʿArabī, en Beneito y Hirtenstein, víspera del martes y notas)
+Para Ibn ʿArabī la غ es la letra de la distancia, porque «es la primera letra de ghayr (otro)», y sin su punto queda la ʿayn de la Esencia. La víspera del martes, en la que se invoca a *al-Ganī*, pide llegar adonde «el punto del ghayn es retirado de mí y el Uno retorna al dos». Y en el Aliento del Misericordioso, la letra que corresponde a este Nombre es la ŷīm: «Esta letra manifiesta el Nombre divino al-Ghanī». (Ibn ʿArabī, en Beneito y Hirtenstein, víspera del martes y notas)
 
 ## al-Mugnī
 
@@ -1196,7 +1196,7 @@ Para Ibn ʿArabī la غ es la letra de la distancia, porque «es la primera letr
 
 *Al-Mugnī*, el que Enriquece, hace rico a otro y lo libra de la necesidad. Solo quien es rico por Sí mismo puede enriquecer. El *Kašf* dice que el Enriquecedor «enriquece a otro haciendo que éste no tenga necesidad alguna que le ocupe distrayéndole de Él» (Ibn ʿArabī, 1224/1996, n.º 88–89, p. 448).
 
-Tiene las letras de *al-Ganī*: la غ, la letra del Rico, con la ن y la ي que la completan. La riqueza queda entera en la raíz. La forma del verbo pone delante la م, la única letra que no está en el nombre de la غ. Viene de fuera de la raíz: en el participio marca al que hace la acción, y esta forma del verbo la hace pasar a otro. Con ella, la riqueza de *al-Ganī* se vuelve hacia fuera.
+Tiene las letras de *al-Ganī*: la غ, la letra del Rico, con la ن y la ي que la completan. La riqueza queda entera en la raíz. La forma del verbo pone delante la م, la única letra que no está en *gayn*, el nombre de la غ. Viene de fuera de la raíz: en el participio marca al que hace la acción, y esta forma del verbo la hace pasar a otro. Con ella, la riqueza de *al-Ganī* se vuelve hacia fuera.
 
 La ي final es sencilla, y sin el artículo ni siquiera se escribe. El capítulo 2 dice que la *wāw* y la *yāʾ*, «vocalizadas o no, son contingentes» (*Fut.* I 62). Cuando alargan una vocal, como la alif, eso no les viene de sí mismas: les viene del Primordial. Así es la riqueza que llega a la criatura: va y viene, y no es suya. En *al-Ganī* la ي es doble y no cae nunca.
 
@@ -1228,7 +1228,7 @@ En el reparto de al-Būnī, con un elemento por letra, la م y la ط son de fueg
 
 ### Las letras
 
-*Al-Ḍārr*, el que Daña, es Aquel de quien viene lo que contraría el propósito de alguien. Dañar, dice Ibn ʿArabī, es impedir que un propósito se cumpla. Y pone la raíz del daño entre Dios y el Hombre perfecto. Son como dos coesposas, *ḍarratān*, una palabra de la misma raíz: nadie le disputó a Dios su rango, sino el que hizo a Su forma.
+*Al-Ḍārr*, el que Daña, es Aquel de quien viene lo que contraría el propósito de alguien. Dañar, dice Ibn ʿArabī, es impedir que un propósito se cumpla. Y pone la raíz del daño entre Dios y el Hombre perfecto. Son como dos coesposas, *ḍarratān*, una palabra de la misma raíz: nadie le disputó a Dios su rango, sino aquel a quien hizo a Su forma.
 
 El Nombre abre con la ض, y el capítulo 2 la cuenta entre las tres letras de la Presencia humana: la *nūn*, la *ṣād* y la ض. La Presencia divina tiene también tres, la alif, la *zāy* y la *lām*. Coinciden en el número y se separan por la materia. Tras la ض va la alif, letra de la Presencia divina: las dos Presencias, una junto a la otra, como las dos coesposas.
 
@@ -1437,7 +1437,7 @@ En el reparto de al-Būnī, con un elemento por letra, la ن, la ص y la ي son 
 
 Cierra la ي, que escribe la última letra de la raíz. En el Aliento es la letra de *al-Rabb*, el Señor, y del cielo de Abraham (*Fut.* II 442). Al-Tilimsānī abre este Nombre con la aleya en que su Señor probó a Abraham con unas palabras (2:124). El Señor que prueba y el probado están en la letra que cierra el Nombre.
 
-La forma del verbo añade a la raíz dos letras, la م y la ت, y cada una vale cuatro en el cómputo menor. Del cuatro dice Ibn ʿArabī que con esas dos letras «aparecen aspectos de lo buscado que le corresponde; y lo perfecto y lo más perfecto en ello va según la predisposición» (*Fut.* I 81). De la ت dice su poema: «Se muestra, y manifiesta de sus secretos maravillas» (*Fut.* I 70). Lo que la forma añade es lo que hace salir lo de dentro y distingue lo más perfecto.
+La forma derivada añade a la raíz dos letras, la م y la ت, y cada una vale cuatro en el cómputo menor. Del cuatro dice Ibn ʿArabī que con esas dos letras «aparecen aspectos de lo buscado que le corresponde; y lo perfecto y lo más perfecto en ello va según la predisposición» (*Fut.* I 81). De la ت dice su poema: «Se muestra, y manifiesta de sus secretos maravillas» (*Fut.* I 70). Lo que la forma añade es lo que hace salir lo de dentro y distingue lo más perfecto.
 
 ## al-Kāfī
 
@@ -1445,7 +1445,7 @@ La forma del verbo añade a la raíz dos letras, la م y la ت, y cada una vale 
 
 *Al-Kāfī*, el Suficiente, basta. Al-Tilimsānī dice que basta a toda la creación para darle la existencia y el sustento, y que basta a quien confía en Él, que ya no necesita a otro. Por eso bastar trae consigo a *al-Wakīl*: solo se confía en quien basta.
 
-La alif que añade el molde cuenta entre sus Nombres al Creador, al Sustentador, al que Enriquece y al Rico (*Fut.* I 65). Son los sentidos que al-Tilimsānī da a este Nombre: la existencia, el sustento y la riqueza del que ya no necesita a otro.
+La alif que añade el molde cuenta entre sus Nombres al Creador, al Sustentador, al que Enriquece y al Rico (*Fut.* I 65). Son sentidos que al-Tilimsānī da a este Nombre: Dios basta a las cosas porque les da la existencia y el sustento, y basta a quien confía en Él.
 
 El Nombre escribe primero la ك y, tras ella, la alif y la ف, las letras de su propio nombre, *kāf*. El capítulo 2 lo dice: «Sus letras son el *alif* y la *fāʾ*» (*Fut.* I 68). Y llama letras de una letra a «las realidades que completan su esencia» (*Fut.* I 84). Se puede leer así: lo que basta está completo antes de dar, y la ي de la raíz cierra con lo que da.
 
@@ -1611,7 +1611,7 @@ Al final va la hamza, que la tablilla escribe sobre su ي. Ibn ʿArabī dice que
 
 *Al-Muḍill*, el Extraviador, deja que se pierda de vista la meta. Al-Tilimsānī lo pone frente a *al-Hādī*, el Guía, en cada grado y para siempre. Pero dice también que los contrarios se juntan en un horizonte más alto. Los extraviados toman su extravío por guía, y aun así vuelven a Dios por *al-Ŷāmiʿ*, el que Reúne.
 
-La raíz es la ض y la ل, dos letras que el Aliento explica seguidas. La ض es la alargada, porque se estira hasta el lugar de la ل. Así los seres «se alargaron sobre el Aliento divino con la pretensión y el gobierno» (*Fut.* II 392). La ل es la desviada. Con las Leyes hubo un camino recto y «algo que sale de esta rectitud determinada, que se llama desviación» (*Fut.* II 392). Se puede leer en ellas la historia del extravío: primero la pretensión y luego el desvío.
+La raíz, ḍ-l-l, se escribe con la ض y la ل, dos letras que el Aliento explica seguidas. La ض es la alargada, porque se estira hasta el lugar de la ل. Así los seres «se alargaron sobre el Aliento divino con la pretensión y el gobierno» (*Fut.* II 392). La ل es la desviada. Con las Leyes hubo un camino recto y «algo que sale de esta rectitud determinada, que se llama desviación» (*Fut.* II 392). Se puede leer en ellas la historia del extravío: primero la pretensión y luego el desvío.
 
 El mismo pasaje dice adónde va lo desviado: «aunque se multiplique, el Aliento lo reúne». El molde pone delante de la raíz la م, que en el Aliento es la letra de *al-Ŷāmiʿ* (*Fut.* II 468). Es el Nombre por el que vuelven los extraviados.
 
@@ -1619,7 +1619,7 @@ El mismo pasaje dice adónde va lo desviado: «aunque se multiplique, el Aliento
 
 ### Las letras
 
-*Al-Mugīṯ*, el Socorredor, acude a quien pide socorro en la angustia. Al-Tilimsānī dice que no hay más socorro que el Suyo, y que toma el Nombre de lo que falta. El hambriento Lo llama como *al-Rāziq*, y el pobre, como *al-Mugnī*. Nadie pide sin recibir, en esta vida o en la otra.
+*Al-Mugīṯ*, el Socorredor, acude a quien pide socorro en la angustia. Al-Tilimsānī dice que no hay más socorro que el Suyo, y que al socorrer toma el sentido del Nombre que remedia lo que falta. El hambriento Lo llama como *al-Rāziq*, y el pobre, como *al-Mugnī*. Nadie pide sin recibir, en esta vida o en la otra.
 
 La raíz lleva una *wāw*, que en este molde se escribe ي larga. El capítulo 2 hace de esa ي la letra del enviado humano, que vive en el mundo de los cuerpos. A él «se le dio la petición de ayuda y la ayuda con la que socorre» a ese mundo (*Fut.* I 62). En medio del Nombre está una letra que pide y que socorre.
 
@@ -1632,7 +1632,7 @@ Cierra la ث, que en el Aliento es la letra de *al-Razzāq*, el que Provee. En s
 
 ### Las letras
 
-*Al-Alīm al-Ajḏ*, el de Doloroso Apresamiento, da plazo al injusto, pero cuando lo apresa no lo suelta (11:102). Al-Tilimsānī explica ese dolor. La misma manifestación de *al-Qahhār*, el Dominador, deleita a un ser por lo que tiene en común con todos y le duele por lo que tiene de propio.
+*Al-Alīm al-Ajḏ*, el de Doloroso Apresamiento, toma el Nombre de una aleya: el apresamiento de Dios es doloroso, severo (11:102). Un hadiz añade que Dios da plazo al injusto, pero que cuando lo apresa no lo suelta. Al-Tilimsānī explica ese dolor. La misma manifestación de *al-Qahhār*, el Dominador, deleita a un ser por lo que tiene en común con todos y le duele por lo que tiene de propio.
 
 Las dos palabras empiezan por la hamza, que la tablilla escribe sobre su alif. A la hamza le son propios, entre los Nombres de los atributos, «el Dominador (*al-qahhār*, *al-qāhir*), el Potentísimo, el Fuerte y el Poderoso» (*Fut.* I 66). Cada palabra abre con la letra del Nombre cuya manifestación duele.
 
@@ -1668,7 +1668,7 @@ La alif que añade el molde cuenta a *al-Ḥāfiẓ* entre sus Nombres, y tambi�
 
 Abre la م, la letra del hombre. En el Aliento, Ibn ʿArabī dice que al hombre «le es válido el califato, el regimiento del mundo y su detalle» (*Fut.* II 468). Son las dos palabras de la aleya, regir y detallar. El Nombre del que rige empieza en la letra de quien rige el mundo como lugarteniente.
 
-La raíz empieza en la د y acaba en la ر. Las dos son del mundo que el capítulo 2 llama así: «El mundo que depende de Allah y del que dependen las criaturas» (*Fut.* I 58). Es el lugar que Ibn ʿArabī da a este Nombre, entre el Rey y el mundo. En medio, la ب vale dos, y el capítulo 2 le contrapone «el mundo del Misterio y el del testimonio» (*Fut.* I 80). Se puede leer como los dos planos que el Regulador hace concordar, la orden y la creación.
+La raíz empieza en la د y acaba en la ر. Las dos son del mundo que el capítulo 2 llama así: «El mundo que depende de Allah y del que dependen las criaturas» (*Fut.* I 58). Es el lugar que Ibn ʿArabī da a este Nombre, entre el Rey y el mundo. En medio, la ب vale dos, y a ese número el capítulo 2 le da «el mundo del Misterio y el del testimonio» (*Fut.* I 80). Se puede leer como los dos planos que el Regulador hace concordar, la orden y la creación.
 
 - **IV · El Emperador:** Es el gobierno por la autoridad: Dios dispone sin forzar.
 - **X · La Rueda de la Fortuna:** Es la Providencia que impide que el círculo se cierre.
@@ -1790,7 +1790,7 @@ En el reparto de al-Būnī, con un elemento por letra, la ز y la ك son de agua
 
 ### Las letras
 
-En *wafī* se lee *fī*, «en»: tras la و (w), la ف (f) y la ي (y) escriben esa preposición. El capítulo 2 dice de la ف que «Tiene con la *yāʾ* una mezcla en la existencia» (*Fut.* I 74). La raíz w-f-y es la de cumplir y estar completo, y el Nombre no tiene otras letras. En la forma completa, *wafiyy*, la y de la forma *faʿīl* se funde con la de la raíz, y la tablilla escribe una sola: no hay letra añadida. Las vocales son la a de la و, que aquí es consonante, y la i larga de la ف. Ibn ʿArabī da la y que alarga una i al enviado humano, el que socorre al mundo de los cuerpos (*Fut.* I 62).
+En *wafī* se lee *fī*, «en»: tras la و (w), la ف (f) y la ي (y) escriben esa preposición. El capítulo 2 dice de la ف que «Tiene con la *yāʾ* una mezcla en la existencia» (*Fut.* I 74). La raíz w-f-y es la de cumplir y estar completo, y el Nombre no tiene otras letras. En la forma completa, *wafiyy*, la y de la forma *faʿīl* se funde con la de la raíz, y la tablilla escribe una sola: por escrito no hay letra añadida. Las vocales son la a de la و, que aquí es consonante, y la i larga de la ف. Ibn ʿArabī da la y que alarga una i al enviado humano, el que socorre al mundo de los cuerpos (*Fut.* I 62).
 
 La و es de aire. La ف es de agua, con el aire como secundario, y en el capítulo 198, donde las letras hacen el mundo, hace existir a los ángeles. La ي es de fuego, con el agua como secundario. Aire, agua y fuego tienen una letra cada uno. Los elementos secundarios dejan empatados el aire y el agua, y decide el reparto del párrafo siguiente: el Nombre es del aire.
 
@@ -1816,9 +1816,9 @@ Cierra la ن. Su poema dice: «Mira con tu ojo la mitad de la entidad de su exis
 
 ### Las letras
 
-*Al-Muqaddir*, el Determinador, da a cada cosa su medida: Dios lo ha creado todo y lo ha determinado (25:2). Al-Tilimsānī dice que esa medida sigue a la sabiduría, y que se ve en el trabajo del geómetra y del artesano. Primero viene la medida, y después la existencia.
+*Al-Muqaddir*, el Determinador, da a cada cosa su medida: Dios lo ha creado todo y lo ha determinado (25:2). Al-Tilimsānī dice que esa medida sigue a la sabiduría, y que se ve en el trabajo del geómetra y del artesano. Mientras la naturaleza está bajo este Nombre, añade, no se equivoca.
 
-El molde dobla la د, y con esa doblez *qadara*, poder, pasa a ser *qaddara*, fijar la medida. En el Aliento, la د es la letra del cielo de la Luna (*Fut.* II 445–446). El Corán dice de la luna este mismo verbo: Dios le ha determinado fases (36:39). Y el capítulo 198 da a *al-Muqaddir* las veintiocho mansiones, que la luna recorre en veintiocho días (*Fut.* II 440–441). La letra que hace medir es la del astro con que se miden los meses.
+El molde dobla la د, y con esa letra doble *qadara*, poder, pasa a ser *qaddara*, fijar la medida. En el Aliento, la د es la letra del cielo de la Luna (*Fut.* II 445–446). El Corán dice de la luna este mismo verbo: Dios le ha determinado fases (36:39). Y el capítulo 198 da a *al-Muqaddir* las veintiocho mansiones, que la luna recorre en veintiocho días (*Fut.* II 440–441). La letra que hace medir es la del astro con que se miden los meses.
 
 Cierran la د y la ر, dos letras que el capítulo 2 llama deficientes. Cada una existió «a partir de una parte del ciclo» de su esfera, y no del ciclo entero (*Fut.* I 84). También las mansiones se reparten por fracciones: a cada signo le tocan dos y un tercio (*Fut.* II 440). La medida da a cada cosa una parte, la que le corresponde.
 
@@ -2030,7 +2030,7 @@ En el reparto de al-Būnī, con un elemento por letra, la س es de agua, la خ d
 
 ### Las letras
 
-*Ṭayyib* no tiene ninguna vocal larga. La raíz ṭ-y-b es la de lo bueno, lo agradable y lo que huele bien. La forma *fayʿil* pone otra y delante de la de la raíz, y las dos se funden en una ي (y) doble, que se pronuncia dos veces y se escribe una. La primera, la de la forma, va sin vocal tras la a de la ط (ṭ); la segunda, la de la raíz, lleva una i. No hay letra añadida. Ibn ʿArabī dice que la w y la y, además de alargar, «pueden quedar quiescentes con la quiescencia viva» (*Fut.* I 62), es decir, callar sin estar muertas. Su ejemplo, *mayyit*, muerto, tiene la forma de este Nombre, y la primera y de *ṭayyib* es de esas.
+*Ṭayyib* no tiene ninguna vocal larga. La raíz ṭ-y-b es la de lo bueno, lo agradable y lo que huele bien. La forma *fayʿil* pone otra y delante de la de la raíz, y las dos se funden en una ي (y) doble, que se pronuncia dos veces y se escribe una. La primera, la de la forma, va sin vocal tras la a de la ط (ṭ); la segunda, la de la raíz, lleva una i. Por escrito no hay letra añadida. Ibn ʿArabī dice que la w y la y, además de alargar, «pueden quedar quiescentes con la quiescencia viva» (*Fut.* I 62), es decir, callar sin estar muertas. Su ejemplo, *mayyit*, muerto, tiene la forma de este Nombre, y la primera y de *ṭayyib* es de esas.
 
 La ط es de agua y, en el capítulo 198, donde las letras hacen el mundo, hace existir el sexto cielo con *al-Muḥṣī*, el que Enumera. La ي es de fuego, con el agua como secundario, y sale con *al-Rabb*, el Señor, en el cielo de Saturno. La ب (b) es de fuego y produce a los genios con *al-Laṭīf*, el Sutil; su poema dice que «en su puntito hay un recuerdo para el corazón» (*Fut.* I 74). El agua solo tiene la ط, y el fuego, dos letras: el Nombre es del fuego.
 
@@ -2074,7 +2074,7 @@ La ه escribe aquí la *tāʾ* final, que se lee t o h. Entre las letras que el 
 
 ### Las letras
 
-*Al-Ŷamīl* y *al-Ŷalīl*, el Majestuoso, tienen las mismas vocales, una a y una i larga, y se diferencian en una letra. *Ŷalīl* lleva dos ل (l), y *Ŷamīl* pone la م (m) en el lugar de la primera. La raíz ŷ-m-l es la de la belleza, y la forma *faʿīl*, la de las cualidades, le añade la ي (y), una de las diez letras de aumento. Ibn ʿArabī lee en la y que alarga una i el socorro que baja al mundo de lo compuesto (*Fut.* I 62). En los dos Nombres la vocal es la misma, y la diferencia la hace la letra.
+*Al-Ŷamīl* y *al-Ŷalīl*, el Majestuoso, tienen las mismas vocales, una a y una i larga, y se diferencian en una letra. *Ŷalīl* lleva dos ل (l), y *Ŷamīl* pone la م (m) en el lugar de la primera. La raíz ŷ-m-l es la de la belleza, y la forma *faʿīl*, la de las cualidades, le añade la ي (y), una de las diez letras de aumento. Ibn ʿArabī lee en la y que alarga una i el socorro que baja al mundo de lo compuesto (*Fut.* I 62).
 
 La م es de tierra, y su dominio aparece en el hombre. Su poema dice: «La *nūn* es para el Verdadero, y la noble *mīm*, para mí» (*Fut.* I 74). La ج (ŷ) es de tierra, con el fuego como secundario; la ي, de fuego, con el agua como secundario, y la ل, de fuego, con la tierra como secundario. La tierra y el fuego tienen dos letras cada uno, y también un secundario cada uno, y el reparto del párrafo siguiente tampoco decide. Decide el sentido: la belleza se muestra y atrae, irradia hacia fuera, y eso es del fuego. El Nombre es del fuego.
 
@@ -2111,7 +2111,7 @@ En el Aliento, la ق es la letra del Trono, de donde baja *al-Qarīb*. La ب, qu
 
 ### Las letras
 
-*Al-Fard*, el Singular, es Dios solo e impar, sin un par que lo preceda. El capítulo 558 lo pone en una presencia con *al-Witr* y *al-Aḥad*, y lo distingue del segundo. En lo singular y en lo impar cabe la comunidad; en la unicidad de *al-Aḥad*, no. Por eso el siervo puede ser singular, pero no uno.
+*Al-Fard*, el Singular, es Dios solo e impar. El capítulo 558 lo pone en una presencia con *al-Witr* y *al-Aḥad*, y lo distingue del segundo. En lo singular y en lo impar cabe la comunidad; en la unicidad de *al-Aḥad*, no. Por eso el siervo puede ser singular, pero no uno.
 
 Sus tres letras son la raíz, sin ninguna añadida, y el capítulo 2 clasifica las letras con esa misma raíz. En árabe llama singular a la letra cuya esfera da un solo ciclo, y binaria a la de dos (*Fut.* I 84). La ف, que abre, es la única de las tres «singular y binaria, sociable y solitaria» (*Fut.* I 74). El Nombre empieza por una letra singular que no deja de entrar en pareja.
 
@@ -2123,7 +2123,7 @@ La ر y la د no se unen a la letra que las sigue. Así el Nombre se escribe en 
 
 ### Las letras
 
-Ibn ʿArabī abre el tratado de las vocales con un poema: «Las vocales de las letras son seis» (*Fut.* I 84), tres que cambian con la frase y tres fijas. El Impar se dice con una, la i de la و (w); la ت (t) va sin vocal y la ر (r) recibe la vocal final, que cambia según la frase. La raíz w-t-r es la de lo impar y la de la cuerda del arco, y la forma *fiʿl*, la más simple, no le añade ninguna letra. La و, que en otros Nombres alarga una vocal, aquí lleva una i.
+Ibn ʿArabī abre el tratado de las vocales con un poema: «Las vocales de las letras son seis» (*Fut.* I 84), tres que cambian con la frase y tres fijas. El Impar se dice con una de las fijas, la i de la و (w); la ت (t) va sin vocal y la ر (r) recibe la vocal final, que cambia según la frase. La raíz w-t-r es la de lo impar y la de la cuerda del arco, y la forma *fiʿl*, la más simple, no le añade ninguna letra. La و, que en otros Nombres alarga una vocal, aquí lleva una i.
 
 Las tres letras son del rango de los ángeles. La ت es de tierra y, en el capítulo 198, donde las letras hacen el mundo, hace existir el éter con *al-Qābiḍ*, el que Contrae. La ر es de fuego y produce el quinto cielo con *al-Muṣawwir*, el Formador, y la و es de aire y reparte los rangos. Son tres letras de tres elementos, sin secundarios. Decide el reparto del párrafo siguiente: el Nombre es del aire.
 

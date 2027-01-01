@@ -163,7 +163,7 @@ f.addEventListener('load', async () => {
 # la de los 99: las siete de antes (índices 0 a 6) y, de las del libro, la primera y la última
 SIETE = ['El alfabeto', 'Los encuentros', 'Las parejas', 'Los parientes por el número', 'Los ecos', 'El cielo', 'Los arcanos']
 L99 = ('?t=noventa&l=0.0', '?t=noventa&l=7.4', '?t=noventa&l=18.26')
-LF = ['?l=25.6', '?l=25.14']   # el corazón y los dos círculos
+LF = ['?l=25.6', '?l=25.12']   # el corazón y los dos círculos
 _d = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
 TAB = json.loads(re.search(r'^const TABLILLAS = (.*?);$', _d, re.M | re.S)[1])
 _NL = len(TAB['noventa']['lecturas'])   # las lecturas de datos.js; detrás, las agrupaciones de la lista y «Fuera de esta tablilla»
@@ -229,8 +229,8 @@ def main():
         i7 = next(i for i, x in enumerate(lec) if x['titulo'] == 'Figuras de varios Nombres')
         fg = [i['figura'] for i in lec[i7]['items']]
         corazon, circulos = (re.search(r'<g class="dibujo">(.*?)</g>', abre[q][0], re.S) for q in LF)
-        bienF = ([f'?l={i7}.6', f'?l={i7}.14'] == LF and [len(f.get('cruces', [])) for f in fg] == [5, 7, 7, 5, 7, 9, 14, 15, 17] + [0] * 9
-                 and [len(f.get('puntos', [])) for f in fg[15:]] == [4, 3, 4] and [i for i, f in enumerate(fg[15:]) if f.get('centro')] == [0, 2]
+        bienF = ([f'?l={i7}.6', f'?l={i7}.12'] == LF and [len(f.get('cruces', [])) for f in fg] == [5, 7, 7, 5, 7, 9, 14] + [0] * 9
+                 and [len(f.get('puntos', [])) for f in fg[13:]] == [4, 3, 4] and [i for i, f in enumerate(fg[13:]) if f.get('centro')] == [0, 2]
                  and corazon and corazon[1].count('<path') == 4 * 14 and circulos and circulos[1].count('class="forma"') == 2
                  and circulos[1].count('class="vertice"') == 6 and 'class="dibujo"' not in abre['?n=1'][0])
         res += ' figuras=' + ('bien' if bienF else 'MAL')

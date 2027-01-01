@@ -136,7 +136,7 @@ Depender de *al-Wahhāb* es necesitarlo para obrar sin buscar provecho propio.
 
 Este Nombre es el de Dios que da por pura gracia, sin ninguno de los fines interesados que suelen acompañar al acto de dar. Ibn ʿArabī afirma que ese dar puede concebirse y darse tanto en Dios como en el ser humano.
 
-Por eso el siervo puede alcanzar este grado. Si la alcanza, se le llama *wahhāb*, el que da con largueza. Es aquel cuyos dones se multiplican sin pedir nada a cambio y sin interés propio.
+Por eso el siervo puede alcanzar este grado. Si lo alcanza, se le llama *wahhāb*, el que da con largueza. Es aquel cuyos dones se multiplican sin pedir nada a cambio y sin interés propio.
 
 ## 18
 
@@ -200,7 +200,7 @@ Depender de *al-Samīʿ* y de *al-Baṣīr* es necesitarlos para tener un oído 
 
 Dios oye todo lo que se puede oír y ve todo lo que se puede ver, dondequiera que esté, cerca o lejos, exista o no exista.
 
-Adoptarlos es recibir un oído y una vista sin límites de lugar ni de tiempo. Con ellos el siervo escucha lo que se le manda escuchar, y obedece; mira lo que se le manda mirar, y reflexiona. Si lo hace, Dios lo ama. Y a quien Dios ama, Él mismo es su oído y su vista, como dice el hadiz. Quien ve y oye así, por Dios, no teme nada de lo que oye ni de lo que ve.
+Adoptarlos es recibir un oído y una vista sin límites de lugar ni de tiempo. Con ellos el siervo escucha lo que se le manda escuchar, y obedece; mira lo que se le manda mirar, y reflexiona. Si lo hace, Dios lo ama. Y a quien Dios ama, Él mismo es su oído y su vista, como dice el hadiz. Quien ve y oye así, por medio de Dios, no teme nada de lo que oye ni de lo que ve.
 
 ## 29
 
@@ -312,7 +312,7 @@ Adoptarlo es cumplir lo que Dios manda y bastarse para gobernarse a sí mismo. E
 
 Depender de *al-Ŷalīl* es pedir dos cosas a la vez. La primera, una morada tan alta que nadie alcance al siervo aunque lo desee. La segunda, tanta humildad que hasta la cosa más pequeña encuentre en él delicadeza y misericordia.
 
-Realizarlo es ver esas dos caras en Dios. Por un lado, «No hay nada que se Le asemeje» (Corán 42:11). Por otro, Dios desciende hacia Sus siervos. Según un hadiz, busca a quien se arrepiente para perdonarlo. Está con quienes se reúnen (Corán 58:7), y más cerca del hombre que su vena yugular (Corán 50:16).
+Realizarlo es ver esas dos caras en Dios. Por un lado, «No hay nada que se Le asemeje» (Corán 42:11). Por otro, Dios desciende hacia Sus siervos. Según un hadiz, busca a quien se arrepiente para perdonarlo. Está con quienes hablan en secreto (Corán 58:7), y más cerca del hombre que su vena yugular (Corán 50:16).
 
 Adoptarlo es quedarse a solas con Dios en el retiro interior. Allí no hay dónde, ni cuándo, ni cómo. El siervo se entrega por entero y se pierde en Él.
 
@@ -492,9 +492,9 @@ Adoptarlo es hacerse cargo de otros. Ibn ʿArabī lo apoya en la aleya que dice 
 
 ## 65
 
-Depender de *al-Wāŷid* es pedir a Dios un estado en el que no se sienta ninguna necesidad.
+Depender de *al-Wāŷid* es pedir a Dios un estado en el que no haya necesidad alguna.
 
-Realizarlo es comprender que este Nombre nunca carece de nada. Es el grado más alto entre los que tienen lo que necesitan.
+Realizarlo es comprender que a Dios, por este Nombre, nunca le falta nada. Ese es el grado más alto entre los que tienen lo que necesitan.
 
 Adoptarlo es llegar a un estado en que al siervo no le falta nada. Ha tomado a Dios como administrador, *wakīl* en árabe, y le ha confiado sus asuntos. Sabe por experiencia que todo lo suyo está guardado para él junto a Dios. Se siente como quien sabe que su administrador le ha llenado la casa con todo lo que necesitará durante el año. Ese año, explica Ibn ʿArabī, es aquí la eternidad. Quien reúne estos rasgos merece el nombre de *wāŷid*, el que tiene cuanto necesita.
 
