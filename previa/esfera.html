@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabula Nominum · la esfera de los Nombres</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect x='1' y='1' width='14' height='14' rx='1' fill='%23f6efe1' stroke='%238b1e1e' stroke-width='1.4'/%3E%3Cpath d='M4 11.5 7 6.5 9.5 9.5 12 4.5' fill='none' stroke='%238b1e1e' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="estilo.css">
+<link rel="stylesheet" href="grafo.css">
+<link rel="stylesheet" href="esfera.css">
+<script>/* el tema, antes de pintar: el elegido o, si no, el del sistema */
+try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); } catch (e) {}</script>
+</head>
+<body class="pagina-grafo pagina-esfera">
+<header class="cabecera">
+  <button type="button" class="tema" id="tema" aria-label="Tema oscuro" aria-pressed="false"></button>
+  <p class="rubrica">Tabula Nominum</p>
+  <h1>La esfera de los Nombres</h1>
+  <p class="sub"><a href="libro/">El libro</a> · <a href="tablilla.html">La tablilla</a> · <a href="grafo.html">El mapa</a></p>
+</header>
+<main class="mapa">
+  <figure class="lienzo" id="lienzo">
+    <div class="vistas" role="group" aria-label="Desde dónde se mira"><button type="button" data-vista="fuera" aria-pressed="true">Desde fuera</button><button type="button" data-vista="centro" aria-pressed="false">Desde el centro</button><button type="button" data-vista="hemisferios" aria-pressed="false">Dos hemisferios</button><button type="button" id="caminos" aria-pressed="false">Caminos</button></div>
+    <canvas id="esfera" role="img" aria-label="Una esfera con 786 letras árabes y, sobre ellas, los caminos de los 265 Nombres"></canvas>
+    <div class="zoom" role="group" aria-label="Acercar y alejar">
+      <button type="button" data-zoom="1" aria-label="Acercar">+</button>
+      <button type="button" data-zoom="-1" aria-label="Alejar">−</button>
+      <button type="button" data-zoom="0" aria-label="Volver al principio">⟲</button>
+    </div>
+  </figure>
+  <aside class="panel">
+    <input type="search" class="busca" id="busca" placeholder="Buscar un Nombre" aria-label="Buscar un Nombre" autocomplete="off" spellcheck="false">
+    <div id="ficha" class="ficha-grafo" aria-live="polite"></div>
+    <div class="intro">
+      <p>Los 265 Nombres de la lista, escritos sobre una esfera. La recorren 28 meridianos y 28 paralelos, que con los dos polos
+        hacen 786 nodos, el número de la basmala. Cada nodo lleva una letra, y cada letra es de uno o de varios Nombres.</p>
+      <p>Gírala con el dedo o con el ratón. Toca una letra para ver qué Nombres pasan por ella, o busca un Nombre. «Desde el
+        centro» la muestra por dentro, vista desde el punto que queda a la misma distancia de todas las letras.</p>
+      <p>«Dos hemisferios» la abre por el ecuador en dos círculos, cada uno visto desde su polo, como en los mapas antiguos del
+        cielo. Acércate para leer las letras, y arrastra para recorrerlos.</p>
+      <details class="como"><summary>Cómo está hecha</summary>
+        <p><b>El número da el lugar.</b> Los nodos se cuentan de vuelta en vuelta, desde abajo y de derecha a izquierda, como se
+          cuentan las casillas de la tablilla, y cada Nombre parte del que señala su valor. <span data-c="exactas"></span> de los
+          265 parten justo de ese nodo. Los demás suben por su mismo meridiano hasta otra vuelta. Ninguno sale de su meridiano.
+          Tres Nombres valen 66, <i>Allāh</i>, <i>Nāhī</i> y <i>al-Wakīl</i>, y en un nodo solo cabe una letra: el 66 es de <i>Allāh</i>.</p>
+        <p><b>Cada letra va a un nodo vecino.</b> Donde dos Nombres comparten una letra, se cruzan: <span data-c="cruces"></span>
+          nodos son de dos o más Nombres.</p>
+        <p><b>Los contrarios van en espejo.</b> Las doce parejas de contrarios, y con ellas <i>al-Raḥmān</i> y <i>al-Raḥīm</i>, parten a la misma
+          altura, uno en cada hemisferio. En los dos círculos, a la misma distancia del centro.</p>
+        <p><b>La alif es el eje.</b> En los dos polos solo hay alif. Ibn ʿArabī dice de ella que «tiene el movimiento recto»
+          (<i>Fut.</i> II 122) y que es «el punto central del círculo y su circunferencia» (<i>Fut.</i> I 65).</p>
+        <p><b>No sobra ningún nodo.</b> Los 786 llevan la letra de algún Nombre.</p>
+        <p><b>Los hermanos parten juntos.</b> Seis parejas tienen la misma raíz y las mismas letras, y por eso el mismo número y el mismo nodo:
+          <i>al-Qāhir</i> y <i>al-Qahhār</i>, <i>al-Gāfir</i> y <i>al-Gaffār</i>, <i>al-Jāliq</i> y <i>al-Jallāq</i>, <i>al-Rāziq</i> y <i>al-Razzāq</i>, <i>al-ʿĀlim</i> y
+          <i>al-ʿAllām</i>, <i>Sātir</i> y <i>Sattār</i>.</p>
+        <p>Repartidos los números al azar entre los Nombres, también se hallan esferas completas. En tres repartos, con una búsqueda de cinco minutos, parten de su nodo 159, 160 y 169 Nombres; con los números
+          verdaderos y en el mismo tiempo, 179 y 187 en dos intentos.</p>
+      </details>
+    </div>
+  </aside>
+</main>
+<script src="three/three.min.js"></script>
+<script src="esfera_datos.js"></script>
+<script src="buscar.js"></script>
+<script src="esfera.js"></script>
+</body>
+</html>
