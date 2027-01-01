@@ -551,6 +551,7 @@ function montar(esc_) {
   ESCENAS.push(E);
 }
 $$('.escena[data-tipo]').forEach(montar);
+$$('.juego').forEach(j => JUEGOS[j.dataset.juego]($('.caja', j), JSON.parse($('script.datos', j).textContent)));
 
 /* ── Las láminas del libro, dibujadas con sus datos (libro.py: lamina_viva) ── */
 const leyenda = items => `<p class="leyenda">${items.join('')}</p>`;

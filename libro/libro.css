@@ -439,4 +439,95 @@ span .sw.nudo { background: currentColor; }
 @media (min-width: 1000px) {
   .escena:not(.cita):not(.tapa) .marco { height: calc(82vh - var(--alto-barra)); }
 }
+/* los contrarios: la luz y la noche son del escenario, no del tema */
+.escena[data-tipo=contrarios] > .fija { padding-inline: 0; }
+.contra { position: relative; height: min(calc(54svh - var(--alto-barra)), 104vw); overflow: hidden; }
+.contra > div { position: absolute; inset: 0; overflow: hidden; }
+.contra .noche { background: #0b0a0f; color: #ece4d4; }
+.contra .luz { background: #f6efdf; color: #241c14; }
+:root[data-tema=oscuro] .contra .luz { background: #d9caa9; }
+.contra span { position: absolute; display: block; text-align: center; white-space: nowrap; will-change: transform; }
+.contra b { display: block; font: 400 clamp(3rem, 15vw, 5.4rem)/1.5 var(--arabe); }
+.contra i { display: block; font-size: 1.05rem; line-height: 1.2; opacity: .75; }
+.contra .medio { position: absolute; inset: 0; margin: 0; padding: 0 10px; display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 0 .6em;
+  font: .78rem/1.75 var(--arabe); color: #8a6a1c; }
+.contra[data-gesto=llueve]::after { content: ''; position: absolute; inset: -60px 0 0; background: repeating-linear-gradient(97deg, transparent 0 25px, rgb(125 140 160 / .5) 25px 26px);
+  mask: repeating-linear-gradient(transparent 0 22px, #000 30px 44px, transparent 60px); animation: lluvia .9s linear infinite; pointer-events: none; }
+@keyframes lluvia { to { transform: translateY(60px); } }
+/* la palabra que se arma */
+.escena[data-tipo=palabra] .pie-fig { font-size: 1.12rem; color: var(--tinta); }
+.palabra { height: min(calc(46svh - var(--alto-barra)), 84vw); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+.palabra .fila { display: flex; justify-content: center; align-items: center; gap: .14em; font: 400 min(calc(84vw / var(--n)), 8rem)/1.6 var(--arabe); }
+.palabra b { position: relative; font-weight: 400; min-width: .62em; text-align: center; transition: color .6s, opacity .6s; }
+.palabra .vieja { position: absolute; inset: 0; }
+.palabra .callada { opacity: .2; }
+.palabra .puesta { color: var(--oro); }
+.palabra .junta { font: 2.3rem/1.7 var(--arabe); min-height: 1.7em; color: var(--rojo); }
+/* la galería de las presencias: se pasa de lado, de sala en sala */
+.juego { margin: 2.4rem -24px; }
+.tira { position: relative; }
+.juego .que { margin: 0 28px 4px; text-align: center; font-size: .95rem; color: var(--tinta-2); }
+.salas { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; }
+.salas::-webkit-scrollbar { display: none; }
+.sala { flex: 0 0 100%; scroll-snap-align: center; scroll-snap-stop: always; box-sizing: border-box; padding: 0 28px; display: flex; flex-direction: column; align-items: center; }
+.arco { box-sizing: border-box; width: min(100%, 300px); height: 340px; padding: 70px 18px 20px; display: flex; flex-direction: column; justify-content: center; gap: 14px; color: #ece4d4;
+  background: radial-gradient(ellipse at 50% 78%, #4b3a18, #14110d 72%); border: 1px solid var(--oro); border-radius: 50% 50% 4px 4px / 42% 42% 4px 4px;
+  box-shadow: 0 0 0 7px var(--papel), 0 0 0 8px var(--oro), 0 0 0 15px var(--papel), 0 0 0 16px color-mix(in oklab, var(--oro) 45%, var(--papel)); margin: 18px 0 84px;
+  opacity: .35; transform: scale(.86); transition: opacity .7s, transform .7s; }
+.sala.dentro .arco { opacity: 1; transform: none; }
+.arco .nombre { border: 0; text-align: center; color: inherit; }
+.arco b { display: block; font: 400 3.5rem/1.55 var(--arabe); white-space: nowrap; }
+.dos .arco b { font-size: 2.3rem; line-height: 1.5; }
+.arco i { display: block; font-size: 1.15rem; }
+.arco span { display: block; font-size: .95rem; color: #c9b98f; }
+.frase { max-width: 34em; text-align: center; }
+.pasa { position: absolute; left: 0; right: 0; top: 408px; display: flex; justify-content: center; align-items: center; gap: 18px; color: var(--tinta-2); font-size: .95rem; }
+.pasa span { min-width: 6em; text-align: center; }
+.juego .pasa button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--regla); background: var(--hoja); color: var(--tinta); font-size: 1.4rem; line-height: 1; cursor: pointer; }
+.juego .pasa button:disabled { opacity: .35; cursor: default; }
+/* los dos juegos de la tablilla: trazar y barajar */
+.tablero svg.tab { display: block; width: 100%; max-height: 62svh; margin: 0 auto; cursor: pointer; touch-action: manipulation; }
+.cuentas text { font-family: var(--latin); fill: var(--rojo); stroke: none; }
+.escribe { display: flex; justify-content: center; gap: .5em; font: 2rem/1.6 var(--arabe); color: var(--tenue); }
+.escribe .ya { color: var(--tinta); } .escribe .va { color: var(--rojo); }
+.dice { min-height: 6.4em; max-width: 30em; margin: 4px auto 0; padding: 0 28px; text-align: center; line-height: 1.5; }
+.dice b { font-family: var(--arabe); font-weight: 400; font-size: 1.15em; }
+.mandos { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 10px; }
+.juego .mandos button { min-height: 44px; padding: 0 18px; border: 1px solid var(--regla); border-radius: 22px; background: var(--hoja); color: var(--tinta); font: inherit; cursor: pointer; }
+.juego .mandos button:disabled { opacity: .35; cursor: default; }
+.juego .letras text { transition: transform .9s cubic-bezier(.6,0,.2,1); }
+.tanteo { max-width: 25em; margin: 8px auto 0; padding: 0 28px; }
+.tanteo div { display: grid; grid-template-columns: 2.4em 1fr auto 5em; align-items: baseline; gap: 8px; white-space: nowrap; border-bottom: 1px solid var(--regla); padding: 3px 0; }
+.tanteo b { font: 1.4rem/1.5 var(--arabe); } .tanteo strong { font-weight: 400; color: var(--rojo); } .tanteo small { text-align: right; font-size: .95rem; color: var(--tinta-2); }
+/* quiénes hablan y qué contestan */
+.linea { height: min(calc(50svh - var(--alto-barra)), 100vw); padding-top: 6px; display: flex; flex-direction: column; }
+.linea .filas { position: relative; flex: 1; }
+.linea .marca { position: absolute; top: 0; bottom: 0; border-left: 1px solid var(--regla); }
+.linea:not(.postura) .filas { margin-top: 1.2em; }
+.linea .marca span { position: absolute; top: -1.5em; left: 0; transform: translateX(-50%); font-size: .78rem; font-style: normal; color: var(--tenue); }
+.fila-l { position: absolute; left: 0; right: 0; opacity: .22; transition: opacity .6s; }
+.fila-l.on { opacity: 1; }
+.fila-l u { position: absolute; top: 50%; height: 7px; margin-top: -3.5px; min-width: 7px; border-radius: 4px; background: var(--oro); }
+.fila-l span { position: absolute; top: 50%; transform: translateY(-50%); padding: 0 10px; white-space: nowrap; line-height: 1.1; }
+.fila-l b { font-weight: 400; } .fila-l small { color: var(--tinta-2); font-size: .82rem; }
+.polos { display: flex; justify-content: space-between; gap: 20px; font-size: .92rem; font-style: italic; color: var(--tinta-2); border-bottom: 1px solid var(--regla); }
+.polos span:last-child { text-align: right; }
+.linea.postura { height: min(calc(40svh - var(--alto-barra)), 90vw); }
+.escena[data-tipo=linea] .pie-fig { display: block; height: auto; min-height: 6em; line-height: 1.35; overflow: visible; }
+.escena[data-tipo=linea] .pie-fig b { font-weight: 400; font-style: italic; color: var(--tinta); }
+/* las lenguas que llaman y el silencio */
+.escena[data-tipo=lenguas] > .fija, .escena[data-tipo=callan] > .fija { padding-inline: 0; }
+.lenguas, .callan { position: relative; height: min(calc(54svh - var(--alto-barra)), 104vw); background: #0b0a0f; color: #ece4d4; overflow: hidden; }
+.llama { position: absolute; transform: translate(-50%, -50%); text-align: center; white-space: nowrap; animation: llama .8s both; }
+.llama b { display: block; font-weight: 400; font-style: italic; font-size: 1.35rem; line-height: 1.2; } .llama small { color: #a99c80; }
+.contesta { position: absolute; left: 50%; top: 52%; transform: translate(-50%, -50%); font-size: 1.9rem; line-height: 1.15; white-space: nowrap; color: #e3c67a; animation: llama 1.2s both; }
+@keyframes llama { from { opacity: 0; } }
+.callan { box-sizing: border-box; display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 0 .75em; padding: 0 14px; font: clamp(.9rem, 4vw, 1.5rem)/1.75 var(--arabe);
+  background: radial-gradient(circle at 50% 50%, rgb(246 226 170 / calc(.85 * var(--luz, 0))), rgb(227 198 122 / calc(.3 * var(--luz, 0))) 34%, transparent 72%), #0b0a0f; }
+.callan span { transition: opacity 1.1s; } .callan .calla { opacity: 0; }
+@media (min-width: 1000px) { .linea { height: 66vh; } .linea.postura { height: 46vh; } .lenguas, .callan { height: calc(82vh - var(--alto-barra)); } }
+@media (prefers-reduced-motion: reduce) { .llama, .contesta { animation: none; } .juego .letras text, .callan span, .fila-l { transition: none; } }
+@media (min-width: 1000px) { .palabra { height: 62vh; } .palabra .fila { font-size: min(calc(38vw / var(--n)), 9rem); } }
+@media (min-width: 1000px) { .contra { height: calc(82vh - var(--alto-barra)); } }
+@media (prefers-reduced-motion: reduce) { .contra::after { animation: none !important; } .arco { transition: none; } }
 @media (prefers-reduced-motion: reduce) { .lam .zoom, .lam [data-p] { transition: none; } }

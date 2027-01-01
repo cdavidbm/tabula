@@ -26,7 +26,7 @@ f.addEventListener('load', async () => {
       // como un lector: primero se llega a la escena (se prepara en su estado inicial), luego se baja hasta su último párrafo
       W.scrollTo(0, e.getBoundingClientRect().top + W.scrollY - 300); W.libroEscenas();
       await espera(700);
-      if (fija.querySelector('svg.tab, svg.lam, .grande, .letra-grande')) dibujadas++;
+      if (fija.querySelector('svg.tab, svg.lam, .grande, .letra-grande, .contra b, .palabra b, .fila-l, .contesta, .callan span')) dibujadas++;
       const antes = fija.innerHTML.length + '|' + fija.textContent;
       const pasos = e.querySelectorAll('.paso');
       if (!pasos.length) { cambian++; continue; }
@@ -34,7 +34,8 @@ f.addEventListener('load', async () => {
       W.scrollTo(0, ult.getBoundingClientRect().top + W.scrollY - 200); W.libroEscenas();
       await espera(1600);
       const g = fija.querySelector('.zoom'), despues = fija.innerHTML.length + '|' + fija.textContent;
-      if (despues !== antes || (g && g.style.transform)) cambian++; else quietas.push(e.dataset.tipo + '@' + Math.round(ult.getBoundingClientRect().top));
+      const sola = e.dataset.tipo === 'cifras' && pasos.length === 1 && W.matchMedia('(prefers-reduced-motion: reduce)').matches;   // sin movimiento, ya está en su cifra final
+      if (despues !== antes || sola || (g && g.style.transform)) cambian++; else quietas.push(e.dataset.tipo + '@' + Math.round(ult.getBoundingClientRect().top));
     }
     out.push(`escenas=${escenas.length} dibujadas=${dibujadas} cambian=${cambian}` + (quietas.length ? ` quietas=${quietas.join(',')}` : ''));
     // las láminas que se explican solas: en cada párrafo, encendidas las partes que pide (todas, al acabar una cascada) y ninguna más
@@ -49,6 +50,45 @@ f.addEventListener('load', async () => {
       }
     }
     if (lams.length) out.push(`lamina=${mal_.length ? 'MAL ' + mal_.join(',') : 'bien'} (${lams.length})`);
+    // las otras que se mueven con la lectura: al acabar cada párrafo, lo que pide su grupo
+    const ACABA = {
+      contrarios: (e, d, i) => [...e.querySelectorAll('.noche > span')].map(x => x.dataset.tr).join() === [d.parejas[i].a[0], d.parejas[i].b[0]].join(),
+      palabra: (e, d, i) => [...e.querySelectorAll('.fila b')].map(b => b.dataset.l).join('') === d.formas[i].at(-1)[0].join('').replace(/[(),+]/g, '') && e.querySelector('.pie-fig').textContent === d.formas[i].at(-1)[1],
+      linea: (e, d, i) => [...e.querySelectorAll('.fila-l.on')].map(x => x.dataset.q).sort().join() === [...d.grupos[i]].sort().join(),
+      lenguas: (e, d) => e.querySelectorAll('.llama').length === d.voces.at(-1)[0].length && e.querySelector('.contesta').textContent === d.voces.at(-1)[1],
+      callan: e => !e.querySelector('.callan span:not(.calla)'),
+    };
+    for (const [tipo, bien] of Object.entries(ACABA)) {
+      const es = escenas.filter(e => e.dataset.tipo === tipo), malas = [];
+      for (const e of es) {
+        const d = JSON.parse(e.querySelector('script.datos').textContent), ps = [...e.querySelectorAll('.paso p')];
+        for (let i = 0; i < ps.length; i++) {
+          W.scrollTo(0, ps[i].getBoundingClientRect().bottom - W.innerHeight * .74 + W.scrollY); W.libroEscenas(); await espera(30);
+          if (!bien(e, d, i)) malas.push(`${es.indexOf(e)}.${i}`);
+        }
+      }
+      if (es.length) out.push(`${tipo}=${malas.length ? 'MAL ' + malas.join(',') : 'bien'} (${es.length})`);
+    }
+    // los juegos: lo que toca el lector
+    for (const j of D.querySelectorAll('.juego')) {
+      const caja = j.querySelector('.caja'), tipo = j.dataset.juego, d = JSON.parse(j.querySelector('script.datos').textContent), fallos = [];
+      if (tipo === 'presencias') {
+        const tira = caja.querySelector('.salas'); tira.style.scrollBehavior = 'auto';   // sin ventana, Chrome no siempre avisa del desplazamiento: se avisa aquí
+        W.scrollTo(0, j.getBoundingClientRect().top + W.scrollY - 70);
+        for (const k of [1, d.salas.length - 1]) { tira.scrollLeft = k * tira.clientWidth; await espera(200); tira.dispatchEvent(new W.Event('scroll')); if (!caja.querySelector('.pasa span').textContent.startsWith(k + 1 + ' de ')) fallos.push('sala ' + k); }
+        if (!caja.querySelectorAll('.pasa button')[1].disabled) fallos.push('la última');
+      } else if (tipo === 'traza') {   // las reglas de escenas.js llevan a los 99 por su camino, y lo que se contesta en el ejemplo del texto
+        const g = caja.traza, dice = () => caja.querySelector('.dice').textContent;
+        d.orden.forEach((_, n) => { g.empezar(n); while (g.quedan().length) { const ops = g.opciones(); if (ops && !ops.includes(g.quedan()[0].join())) { fallos.push('Nombre ' + n); break; } g.tocar(g.quedan()[0]); } if (!/Escrito/.test(dice())) fallos.push('sin acabar ' + n); });
+        g.empezar(d.primeros[0]);
+        for (const [c, debe] of [[[0, 0], 'Esa es la 195'], [[8, 3], 'es la 145, la 9·11'], [[9, 2], 'el cruce va antes'], [[9, 3], 'Cruce: la 10·11'], [[10, 4], 'vuelve atrás'], [[9, 2], 'giro de cuatro octavos'], [[8, 3], 'Por esa ya pasó'], [[8, 2], 'en su dirección'], [[9, 1], 'giro de tres octavos']]) { g.tocar(c); if (!dice().includes(debe)) fallos.push(`«${debe}»: ${dice()}`); }
+      } else if (tipo === 'baraja') {   // las cuentas del 2 §6: huwa, cuatro de cada cinco; kun, tres de cada cinco; kawn, una de cada tres
+        const cien = caja.querySelectorAll('.mandos button')[1]; for (let i = 0; i < 10; i++) cien.click();
+        const q = [...caja.querySelectorAll('.tanteo small')].map(x => parseInt(x.textContent) / 1000);
+        [.8, .6, .333].forEach((m, i) => { if (!(Math.abs(q[i] - m) < .07)) fallos.push(`${q[i]} por ${m}`); });
+      }
+      out.push(`juego_${tipo}=${fallos.length ? 'MAL ' + fallos.slice(0, 4).join('; ') : 'bien'}`);
+    }
     // la escena de las letras: en cada tarjeta, la letra grande es la de su párrafo; ninguna ficha con huecos; tarjetas opacas
     const el_ = D.querySelector('.escena[data-tipo="letras"]');
     if (el_) {

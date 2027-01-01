@@ -289,6 +289,54 @@ def pasos_de_parte(g):
     return {'v': v} | ({'z': z} if z else {})
 
 
+def rotulo_de(tr):
+    """Un Nombre de la lista como lo enseña una escena: [transliteración, árabe con vocales, glosa]."""
+    x = PRINCIPAL.get(llano(tr))
+    if not x:
+        raise SystemExit(f'libro: «{tr}» no está en la lista')
+    voc = next(y['voc'] for y in T['noventa']['nombres'] + T['noventa']['fuera'] if y['tr'] == x['tr'])
+    return [x['tr'], voc, TEXTOS[x['tr']]['glosa']]
+
+
+def salas():
+    """Las salas de la galería del 15 §1.1: cada Nombre de la presencia de las presencias con su frase, los 99 primero y en el orden de la
+    tradición; los que comparten frase, en la misma sala."""
+    orden = {x['tr']: x['num'] for x in T['noventa']['nombres']}
+    de = {}
+    for tr in sorted((t for t in TEXTOS if 'futuhat100' in TEXTOS[t]), key=lambda t: (orden.get(t, 999), t)):
+        de.setdefault(TEXTOS[tr]['futuhat100'], []).append(rotulo_de(tr))
+    return [[ns, frase] for frase, ns in de.items()]
+
+
+# las escenas que no siguen el texto: el lector las toca (sin párrafos dentro; escenas.js las arma)
+def mano():
+    """La mano del lector (4 §4): los 99 en el orden de trazado, con su valor, y los tres del texto primero."""
+    sys.path.insert(0, os.path.join(PROY, 'scripts'))
+    import alfabeto as A
+    xs = sorted(T['noventa']['nombres'], key=lambda x: TRAZA['noventa'][x['tr']])
+    return {'orden': [[x['n'], x['valor']] for x in xs], 'valor': A.VALOR,
+            'primeros': [[x['tr'] for x in xs].index(tr) for tr in ('al-Muhaymin', 'al-Fattāḥ', 'al-Aḥad')]}
+
+
+JUEGOS = {'presencias': ('Las presencias, de sala en sala', lambda: {'salas': salas()}),
+          'traza': ('Traza un Nombre con las reglas', mano),
+          'baraja': ('Baraja las letras de la tablilla', lambda: {})}
+# las líneas de la escena «linea»: quién habla y cuándo (1 §5), y qué contesta (13 §5; el orden entre los extremos es del libro [P])
+LINEAS = {
+    'tiempo': {'de': 480, 'a': 2040, 'marcas': [500, 1000, 1500, 2000], 'filas': [
+        ['Dionisio Areopagita', 490, 510, 'h. 500'], ['al-Kindī', 800, 870, 'm. h. 870'], ['Picatrix', 900, 1000, 's. X'],
+        ['al-Gazālī', 1058, 1111, 'm. 1111'], ['Ibn ʿArabī', 1165, 1240, '1165–1240'], ['al-Būnī', 1165, 1225, 'm. 1225'],
+        ['al-Tilimsānī', 1213, 1291, 'h. 1213–1291'], ['Agripa', 1486, 1535, '1486–1535'], ['Guénon y Burckhardt', 1900, 1999, 's. XX'],
+        ['McGrath', 2000, 2027, 'hoy'], ['Meyer et al.', 2000, 2027, 'hoy'], ['los estudiosos', 1990, 2027, 'hoy']]},
+    'postura': {'de': 0, 'a': 100, 'polos': ['solo lo que Dios ha dicho', 'también lo que se deriva'], 'filas': [
+        ['al-Ašʿarī', 0, 8, 'pide para todo la autorización de la revelación'],
+        ['Ibn ʿArabī', 10, 30, 'solo con lo que Dios se nombró a Sí mismo, y dos puertas abiertas: el verbo y el desvelamiento'],
+        ['al-Gazālī', 35, 60, 'nombrar a Dios, no; describirlo con una cualidad verdadera, sí'],
+        ['la tablilla', 20, 60, 'la lista que fijó la tradición, con Nombres que salen de un verbo'],
+        ['al-Bāqillānī', 70, 88, 'todo lo que la razón admite y la revelación no prohíbe'],
+        ['al-Kindī', 92, 100, 'los nombres de Dios se los atribuyen los hombres']]}}
+
+
 def escena(m, pag, texto_plano, usadas):
     a = atributos(m[1])
     cuerpo = m[2]
@@ -307,6 +355,12 @@ def escena(m, pag, texto_plano, usadas):
             raise SystemExit(f'libro: {donde}: la cita «{txt[:60]}…» no está tal cual en el capítulo')
         return (f'<section class="escena cita"><blockquote><p>{html.escape(txt)}</p><footer>{html.escape(a.get("fuente", ""))}'
                 f'</footer></blockquote></section>')
+    if tipo in JUEGOS:
+        if ps:
+            raise SystemExit(f'libro: {donde}: no lleva párrafos')
+        nombre, datos = JUEGOS[tipo]
+        return (f'<section class="juego" data-juego="{tipo}" aria-label="{nombre}"><div class="caja"></div>'
+                f'<script type="application/json" class="datos">{json.dumps(datos(), ensure_ascii=False)}</script></section>')
     if not ps:
         raise SystemExit(f'libro: {donde}: sin párrafos')
     tab = a.get('tablilla', 'noventa')
@@ -356,6 +410,42 @@ def escena(m, pag, texto_plano, usadas):
         if any(len(v) != len(q) for v, q in zip(d['valores'], d['quien'])):
             raise SystemExit(f'libro: {donde}: cada valor, con su rótulo')
         del d['tab']
+    elif tipo == 'palabra':
+        del d['tab']
+        d['formas'] = []   # «letras ×3 = rótulo»: la forma dura tres partes de la lectura del párrafo; con comas, las letras no hacen palabra
+        for g in grupos_de(a.get('formas', '')):
+            fs = [re.fullmatch(r'(.+?)(?: ×(\d+))? = (.+)', f.strip()) for f in g.split('>')]
+            if None in fs:
+                raise SystemExit(f'libro: {donde}: una forma no es «letras = rótulo»: {g}')
+            d['formas'].append([[f[1].split(), f[3]] for f in fs for _ in range(int(f[2] or 1))])
+        if len(d['formas']) != len(ps):
+            raise SystemExit(f'libro: {donde}: {len(d["formas"])} grupos de formas para {len(ps)} párrafos')
+        if mal := [t for g in d['formas'] for ls, _ in g for t in ls if not re.fullmatch(r'\+?[\u0621-\u064a]|\([\u0621-\u064a]\)|,', t)]:
+            raise SystemExit(f'libro: {donde}: no son una letra: {mal}')
+    elif tipo == 'linea':
+        del d['tab']
+        d |= LINEAS[a.get('linea', '')]
+        d['grupos'] = [[f[0] for f in d['filas']] if g.strip() == 'todos' else [n.strip() for n in g.split(';')] for g in grupos_de(a.get('grupos', ''))]
+        if len(d['grupos']) != len(ps) or {n for g in d['grupos'] for n in g} - {f[0] for f in d['filas']}:
+            raise SystemExit(f'libro: {donde}: {len(d["grupos"])} grupos para {len(ps)} párrafos, o alguien que no está en la línea')
+    elif tipo == 'lenguas':   # «quién: qué llama; … = respuesta ×n > …», de un solo párrafo
+        del d['tab']
+        fs = [re.fullmatch(r'(.+) = (.+?)(?: ×(\d+))?', f.strip()) for f in a.get('voces', '').split('>')]
+        if None in fs or len(ps) != 1:
+            raise SystemExit(f'libro: {donde}: pide un párrafo y «quién: qué llama = respuesta»')
+        d['voces'] = [[[v.strip().split(': ') for v in f[1].split(';')], f[2]] for f in fs for _ in range(int(f[3] or 1))]
+    elif tipo == 'callan':
+        del d['tab']
+        d['nombres'] = [x['ar'] for x in T['noventa']['nombres']]
+    elif tipo == 'contrarios':
+        del d['tab']
+        gs = [[t.strip() for t in g.split(';')] for g in grupos_de(a.get('parejas', ''))]
+        if len(gs) != len(ps) or any(len(g) != 3 for g in gs):
+            raise SystemExit(f'libro: {donde}: {len(gs)} parejas («A; B; gesto») para {len(ps)} párrafos')
+        if falta := {g[2] for g in gs} - set(re.findall(r'^    (\w+): ', open(os.path.join(SAL, 'escenas.js'), encoding='utf-8').read().split('const GESTOS')[1].split('\n};')[0], re.M)):
+            raise SystemExit(f'libro: {donde}: gestos que escenas.js no tiene: {sorted(falta)}')
+        d['parejas'] = [{'a': rotulo_de(x), 'b': rotulo_de(y), 'gesto': z} for x, y, z in gs]
+        d['medio'] = [x['ar'] for x in T['noventa']['nombres'] if x['tr'] not in ('al-Awwal', 'al-Ājir')]
     elif tipo == 'lamina':
         del d['tab']
         dibujo = figura(lam[1])
@@ -375,6 +465,11 @@ def escena(m, pag, texto_plano, usadas):
     pasos = ''.join(f'<section class="paso" data-i="{i}">{p}</section>' for i, p in enumerate(ps))
     fig = {'cifras': '<div class="cifra-fija"><div class="grande">0</div><div class="quien"></div><div class="regla"></div></div>',
            'letras': '<div class="letras-fija"></div>',   # la de las letras la llena libro.js; las nuevas, escenas.js
+           'palabra': '<div class="palabra"></div>',
+           'linea': '<div class="linea"></div>',
+           'lenguas': '<div class="lenguas"></div>',
+           'callan': '<div class="callan" aria-hidden="true"></div>',
+           'contrarios': '<div class="contra"></div>',
            'lamina': lam and f'<div class="viva figura marco" role="img" aria-label="{html.escape(re.sub("<[^>]+>", "", lam[2]))}">{dibujo}</div>'
                      '<button type="button" class="ampliar ampliar-v" aria-label="Ver a pantalla completa">⤢</button>'}.get(tipo, '')
     noche = tipo == 'letras' or 'noche' in a
