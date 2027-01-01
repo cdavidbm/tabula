@@ -1251,16 +1251,16 @@ def lecturas_libro99(T, info):
     assert {frozenset((por9[a_]['tr'], por9[b_]['tr'])) for a_, b_ in p786} == {frozenset(q) for q in P786}
     assert V9['al-ʿAfuww'] == V9['al-Qayyūm'] == VB - V9['al-Muntaqim'] == 156
     notas[co9(c786)] = (f"<b>La casilla del 786.</b> La basmala vale 786; en esta tablilla, de {L9} de lado, señala esta casilla. Aquí "
-                        f"empieza {i_('al-Jāfiḍ')}, el que Rebaja, y pasa {i_('al-Ājir')}, el Último: la fórmula con que se empieza cae en el "
-                        "Nombre del final.")
+                        f"empieza {i_('al-Jāfiḍ')}, el que Rebaja, y pasa {i_('al-Ājir')}, el Último: la fórmula con que se empieza lleva a "
+                        "una letra del Último.")
     notas['1·13'] = (f"<b>La ب de <i>bism</i>.</b> Aquí empieza {ig('al-Bāʿiṯ')}, y aquí empieza la única lectura de «en el nombre»: "
                      f"1·13, 2·13, 3·14, con la س y la م de {ig('al-Samīʿ')}.")
     basmala9 = {'titulo': 'La basmala, 786', 'cap': 11,
                 'texto': escrito('La basmala, 786', basmala=VB, bism=vb("بسم"),
                                  allah=vb("الله"), rahman=vb("الرحمن"), rahim=vb("الرحيم")),
                 'items': [it_libro('Los dos Nombres de la misericordia', ns_('al-Raḥmān', 'al-Raḥīm'),
-                                   'las dos palabras de la misericordia suman 618, las cifras de la proporción áurea; las dos '
-                                   'primeras, 168, las horas de una semana. <i>Allāh</i> no está entre los noventa y nueve',
+                                   'las dos palabras de la misericordia suman 618; las dos primeras, 168, las horas de '
+                                   'una semana. <i>Allāh</i> no está entre los noventa y nueve',
                                    largo=f'<p>La basmala escribe diecinueve letras, pero solo diez distintas: '
                                          f'<span lang="ar">{" ".join(dif)}</span>. Suman 406, la suma de los números del 1 al 28: '
                                          f'el triángulo del alfabeto. La orla de esta tablilla escribe esas veintiocho letras una a '
@@ -1547,7 +1547,7 @@ def tres_siete_doce(T):
     signos = [('Aries, Tauro y Géminis', 'del Primer Intelecto al Trono'), ('Cáncer, Leo y Virgo', 'del Escabel al cielo del Sol'),
               ('Libra, Escorpio y Sagitario', 'del cielo de Venus a la tierra'),
               ('Capricornio, Acuario y Piscis', 'de los minerales a los rangos')]
-    diez = ['al-Qayyūm', 'al-Awwal', 'al-Raḥmān', 'al-Muḥṣī', 'al-Rabb', 'al-Jāliq', 'al-Muŷīb']
+    diez = ['al-Qayyūm', 'al-Awwal', 'al-Raḥmān', 'al-Ḥasīb', 'al-Rabb', 'al-Jāliq', 'al-Muŷīb']
     return {'titulo': 'Tres, siete, diez y doce', 'cap': 9, 'texto': escrito('Tres, siete, diez y doce'), 'items': [
         it('<i>Alif lām mīm</i>, las tres', 'الم', 'el comienzo de seis suras'),
         it('La basmala, siete y doce', ''.join(dict.fromkeys(''.join(BASM))), 'sus diez letras distintas', ['al-Raḥmān', 'al-Raḥīm']),

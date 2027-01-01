@@ -603,7 +603,7 @@ Lo más propio del Nombre es la ي. La raíz tenía una *wāw*, y el molde la es
 
 Abre la و, que vale seis, el número de las direcciones. Al contemplar el seis, Ibn ʿArabī pide hacer de la و las direcciones conocidas. Allí se entiende, añade, la aleya que dice que Dios está con nosotros dondequiera que estemos (57:4). El Nombre de la amplitud empieza por la letra de todas las direcciones.
 
-Ibn ʿArabī lee también las letras que hay dentro del nombre de cada letra. Las de la س y la ع, las dos últimas, incluyen la و y la alif, las dos primeras. El final del Nombre guarda su comienzo. Se puede leer con la paradoja del *Kašf* y de Meyer et al.: lo que no cabe en los cielos ni en la tierra cabe en el corazón del creyente.
+Ibn ʿArabī lee también las letras que hay dentro del nombre de cada letra, y las que hay dentro de los nombres de esas. Por ese camino, la س y la ع, las dos últimas del Nombre, llevan dentro la و y la alif, las dos primeras. El final del Nombre guarda su comienzo. Se puede leer con la paradoja del *Kašf* y de Meyer et al.: lo que no cabe en los cielos ni en la tierra cabe en el corazón del creyente.
 
 - **Júpiter:** Resuelve la pareja de Júpiter y Saturno: la expansión de *al-Bāsiṭ* y la contracción de *al-Qābiḍ* se juntan en la vastedad.
 - **X · La Rueda de la Fortuna:** Trasciende la polaridad de la carta: el círculo abierto.
@@ -735,7 +735,7 @@ Cierra la ي, que va doble. La de la raíz y la del molde se funden en una sola,
 
 *Al-Matīn*, el Firme, no vacila: nada Lo mueve ni influye en Él. El *Kašf* lo distingue del Fuerte: el fuerte influye, y el firme no se deja influir. El capítulo 2 pone esa firmeza en las letras mismas. Las vocales cambian y las letras no: «las letras son firmes en su estación, sin alteración, fijas, invariables, todas quiescentes en su estado» (*Fut.* I 87). La tablilla escribe los Nombres sin vocales, con las letras en ese estado.
 
-Al declinar este Nombre, la م, la ت y la ي guardan siempre su vocal. Solo la ن toma la del caso, y sigue siendo la ن. Es lo que dice el capítulo 558: la entidad queda fija mientras cambian las formas. Y el capítulo 2 lo dice de quien habla: «El que habla imagina que ha alterado la letra, y no la ha alterado» (*Fut.* I 87).
+Al declinar este Nombre, como tantos otros, solo cambia la vocal de la última letra, y la ن sigue siendo la ن. Es lo que dice el capítulo 558: la entidad queda fija mientras cambian las formas. Y el capítulo 2 lo dice de quien habla: «El que habla imagina que ha alterado la letra, y no la ha alterado» (*Fut.* I 87).
 
 En el centro, la ت es la letra de la variación. Para Ibn ʿArabī, la estabilidad verdadera es la que se mantiene en la variación (Marconi, 2022, n. 253). La ي del molde es la única mezclada de las cuatro; las otras son puras, hechas de una sola cosa. La raíz de la firmeza no tiene mezcla, y la mezcla la trae el molde.
 
@@ -1168,7 +1168,7 @@ La raíz dice la reunión, y el molde añade una alif que la dice otra vez. El c
 
 En el centro va la م. En el Aliento es la letra del hombre, y el hombre existió por este Nombre. Como tiene en sí el Nombre que reúne, dice Ibn ʿArabī, se corresponde con las dos presencias, la divina y la del mundo, y por eso le vale el califato. La letra del que lo reúne todo está en el centro del Nombre que lo hizo.
 
-Ibn ʿArabī asocia la ج, la primera letra del Nombre, con «la esfera sin estrellas, la más elevada de las esferas celestes», la que contiene a todas las demás. (Beneito y Hirtenstein, notas)
+Ibn ʿArabī asocia la ج, la primera letra del Nombre, con «la esfera sin estrellas, la más elevada de las esferas celestes», la que contiene a todas las demás (Beneito y Hirtenstein, notas).
 
 - **Mercurio:** Es el Nombre de mediación de Mercurio, el planeta sin pareja: el que reúne lo que separan los demás.
 - **II · La Papisa:** Guarda la tradición como un organismo completo.
@@ -1336,11 +1336,11 @@ En el Aliento, la ش sale con *al-Muqaddir*, el que Determina, y hace la esfera 
 
 ### Las letras
 
-*Al-Ṣabūr*, el Paciente, recibe la ofensa, puede castigarla y se contiene: no apresa en el acto a quien lo ofende. El *Kašf* dice que, «aun siendo muy molestado, se contiene a sí mismo absteniéndose por su mansedumbre, aunque tenga capacidad para tomarla, de cualquier posible represalia» (Ibn ʿArabī, 1224/1996, n.º 99, p. 468). *Al-Ḥalīm* da luego el plazo; *al-Ṣabūr* es la ofensa soportada.
+*Al-Ṣabūr*, el Paciente, recibe la ofensa, puede castigarla y se contiene: no apresa en el acto a quien lo ofende. El *Kašf* dice que el Paciente, aunque lo molesten mucho y pueda tomar represalias, «se contiene a sí mismo absteniéndose por su mansedumbre» (Ibn ʿArabī, 1224/1996, n.º 99, p. 468). *Al-Ḥalīm* da luego el plazo; *al-Ṣabūr* es la ofensa soportada.
 
 El Nombre abre con la ص, que en el Aliento hace existir la tierra. Ibn ʿArabī la llama el más poderoso de los cuerpos, y añade: «Cada elemento manifiesta en ella su poderío; y ella es la paciente, la receptiva, la firme, la asentada» (*Fut.* II 455). En árabe, «la paciente» es *al-ṣabūr*, la palabra misma del Nombre. La tierra recibe la fuerza de los otros elementos y no la devuelve.
 
-La ص es además la única letra del Nombre que pertenece al Misterio. El capítulo 2 dice que sobre esas letras descendió la aleya de los siervos del Misericordioso. Caminan con mansedumbre, y cuando los ignorantes les hablan, responden con la paz (25:63). La palabra que ofende no se devuelve. Le sigue la و del molde intensivo, que alarga la paciencia hasta llevar las cosas a término.
+La ص es además la única letra del Nombre que pertenece al Misterio. El capítulo 2 dice que sobre esas letras descendió la aleya de los siervos del Misericordioso. Caminan con mansedumbre, y cuando los ignorantes les hablan, responden con la paz (25:63). La palabra que ofende no se devuelve. La و del molde intensivo alarga la paciencia hasta llevar las cosas a término.
 
 - **Saturno:** Rige Saturno: el que confiesa la unidad con mucha paciencia y lleva las cosas hasta el final.
 - **III · La Emperatriz:** Es la longanimidad de Dios, que se invoca contra toda aflicción.
@@ -1885,7 +1885,7 @@ Los tres Nombres tienen la raíz غ ف ر, y los separa dónde va la alif. Aquí
 
 La غ es además una de las seis letras que el capítulo 2 llama comunes, porque no abren ni cierran ninguna sura (*Fut.* I 82; Marconi, 2022, n. 130). El Nombre que se da al común empieza por una de ellas.
 
-Ibn ʿArabī lee la غ como una ʿayn, «esencia» u «ojo», «velada por un punto», y la raíz de este Nombre es la de cubrir. (Beneito y Hirtenstein, notas)
+Ibn ʿArabī lee la غ como una ʿayn, «esencia» u «ojo», «velada por un punto», y la raíz de este Nombre es la de cubrir (Beneito y Hirtenstein, notas).
 
 - **XIV · La Templanza:** Es el ángel que cubre a su protegido con las alas.
 

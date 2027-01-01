@@ -40,7 +40,7 @@ entrada: La escuela de Ibn ʿArabī habla de las «presencias» (ḥaḍarāt) d
 ## 16
 
 gigante: جمال
-entrada: La tablilla no junta a los contrarios.
+entrada: La tablilla separa lo que Dios reúne.
 
 ## 17
 

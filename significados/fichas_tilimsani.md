@@ -490,7 +490,7 @@ En el retiro, beneficia a quien ha renunciado al interés propio y daña a quien
 
 Los tres sabios cuentan a *al-Matīn* entre los Nombres divinos. Aparece en la sura de los que Dispersan: «el Dueño de la fuerza, el Firme» (Corán 51:58). Firme quiere decir sólido, y aquí es una metáfora de la fuerza extrema. Nadie vence a Dios salvo Él mismo, porque domina sobre sus siervos (Corán 6:18) y suyo es el argumento decisivo (Corán 6:149).
 
-Dominar, que en otros es feo, en Él es bello, porque la fealdad es un accidente y en principio no hay mal. Toda firmeza viene del Firme. Así la de la religión, que según el Profeta es firme y hay que tomar con suavidad, y que viene de *Dayyān*, el que Retribuye. Esta invocación daña a los asiduos del retiro y, invocada mucho tiempo, devuelve al temor a quien se burla de la religión.
+Dominar, que en otros es feo, en Él es bello, porque la fealdad es un accidente y en principio no hay mal. Toda firmeza viene del Firme. Así la de la religión, que según el Profeta es firme y hay que tomar con suavidad, y que viene de *Dayyān*, el que Retribuye. Esta invocación daña a los asiduos del retiro e, invocada mucho tiempo, devuelve al temor a quien se burla de la religión.
 
 ## al-Mawlā
 
@@ -1142,7 +1142,7 @@ A los que esperan, Dios se les mostrará en la forma de sus creencias, y entonce
 
 Los castigos conocidos son para los que creyeron en credos que dan socios a Dios. Para al-Tilimsānī, dar socios a Dios es como el aceite de una mecha: el fuego lo sigue hasta consumirlo, y así la asociación se transforma en unidad. El castigo es, pues, una purificación. Para quienes conocen esta realidad, la palabra *ʿaḏāb*, castigo, viene de *ʿuḏūba*, el agua dulce. Y hubo quien cantó que ama a Dios por el castigo, y no por la recompensa.
 
-La Reunión junta a todos en la unidad de Dios, a unos por afinidad y a otros a su pesar. Los más castigados son los que dieron socios a Dios. Luego, los hipócritas, en «lo más hondo del Fuego» (Corán 4:145), porque su falta estaba dentro. Luego, los de credos verdaderos, hasta que se purifican. Los de credos falsos se quedan para siempre: cuando les llega la misericordia, se vuelven ellos mismos Fuego y ya no querrían salir. Al final la cuenta los abarca a todos, y todos quedan reunidos en la contemplación de la unidad.
+La Reunión junta a todos en la unidad de Dios, a unos por afinidad y a otros a su pesar. Los más castigados son los que dieron socios a Dios. Luego, los hipócritas, en «lo más hondo del Fuego» (Corán 4:145), porque su falta estaba dentro. Luego, los de credos verdaderos, hasta que se purifican. Los de credos falsos se quedan para siempre, pero la misericordia les llega allí: se vuelven ellos mismos Fuego, el Fuego les es grato y ya no querrían salir. Al final la cuenta los abarca a todos, y todos, también ellos, quedan reunidos en la contemplación de la unidad.
 
 ## al-Ẓāhir
 

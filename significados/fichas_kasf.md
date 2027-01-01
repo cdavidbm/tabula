@@ -12,7 +12,7 @@ Nadie invoca a *Allāh* en general: cada uno Lo invoca desde un estado concreto,
 
 ## 2
 
-Depender de *al-Raḥmān* es necesitarlo para hacer realidad en uno un nombre que ignora el mundo de lo creado, pero no el del mandato divino.
+Depender de *al-Raḥmān* es necesitarlo para hacer realidad un nombre propio de uno, que el mundo de lo creado no conoce y el del mandato divino, sí.
 
 Este Nombre, como *Allāh*, funciona como un nombre propio: admite adjetivos, pero no sirve de adjetivo a otro. Al oírlo, los árabes de la época del Profeta preguntaron: «¿qué es al-Raḥmān?» (Corán 25:60). Si la palabra hubiera sido de su lengua, o tan familiar como *Allāh*, no la habrían ignorado.
 
@@ -344,7 +344,7 @@ Depender de *al-Wāsiʿ* es necesitar que Dios allane al siervo todas las cosas 
 
 Realizarlo es saber que Dios abarca todas las cosas y que nada Lo abarca.
 
-Adoptarlo es llegar a lo que Dios dice: ni Su tierra ni Su cielo Lo contienen, pero sí el corazón del creyente. Abū Yazīd al-Basṭāmī decía que el Trono, multiplicado cien millones de veces, cabría en un rincón del corazón de quien conoce a Dios sin que lo notara. También es soportar con entereza el daño y el desprecio, viendo que todas las cosas tienen un rostro vuelto hacia Dios.
+Adoptarlo es llegar a lo que Dios dice en un hadiz: ni Su tierra ni Su cielo Lo contienen, pero sí el corazón del creyente. Abū Yazīd al-Basṭāmī decía que el Trono, multiplicado cien millones de veces, cabría en un rincón del corazón de quien conoce a Dios sin notarse. También es soportar con entereza el daño y el desprecio, viendo que todas las cosas tienen un rostro vuelto hacia Dios.
 
 ## 47
 
