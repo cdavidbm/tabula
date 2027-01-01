@@ -202,7 +202,7 @@ def main():
                             and re.search(r'<a href="\?t=raices99" aria-current="page">Raíces', abre['?t=raices99'][0]) else 'MAL')
         # los botones, en el orden que pidió el usuario; el pie, con su cursiva y sin etiquetas a la vista
         nav = re.findall(r'<(?:a|button)[^>]*>([^<]+)<', re.search(r'<nav class="capas".*?</nav>', abre[''][0], re.S)[0])
-        res += ' botones=' + ('bien' if nav == ['Mapa', 'Caminos', 'Nombres', 'Raíces'] else f'MAL{nav}')
+        res += ' botones=' + ('bien' if nav == ['Mapa', 'Esfera', 'Caminos', 'Nombres', 'Raíces'] else f'MAL{nav}')
         pie = re.search(r'<footer class="pie".*?</footer>', abre[''][0], re.S)[0]
         res += ' pie=' + ('bien' if '<i>Futūḥāt</i>' in pie and '&lt;' not in pie else 'MAL')
         lec = TAB['noventa']['lecturas']

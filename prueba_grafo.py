@@ -27,7 +27,8 @@ def main():
                           ('Jaliq', 'al-Jāliq'), ('ar-rahman', 'al-Raḥmān'), ('ghafur', 'al-Gafūr'), ('ash-shakur', 'al-Šakūr'),
                           ('dhul jalal', 'Ḏū l-Ŷalāl wa-l-Ikrām'), ('mumin', 'al-Muʾmin'), ('muhaimin', 'al-Muhaymin'),
                           ('zahir', 'al-Ẓāhir'), ('allah', 'Allāh'), ('baith', 'al-Bāʿiṯ'), ('qayyoum', 'al-Qayyūm'),
-                          ('viviente', 'al-Ḥayy'), ('الحي', 'al-Ḥayy')]:
+                          ('viviente', 'al-Ḥayy'), ('الحي', 'al-Ḥayy'),
+                          ('al-Muḏill', 'al-Muḏill'), ('al-Muḍill', 'al-Muḍill')]:
                 casos[f'?a={q}'] = [f'<h2>{re.escape(tr)}</h2>']
             # el mapa de los 99 (?m=99): solo los de la tablilla, con su disposición; uno de fuera no se abre en él
             casos[''] = [r'data-vista="99" aria-pressed="true"', ('oculto', 166)]

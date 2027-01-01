@@ -36,7 +36,7 @@ const Buscar = (() => {
       const sinArt = simple(l.replace(/^(?:[aiu]l|a([tdrsln])\1)/, ''));   // por si escribió el artículo
       const g = llano(q), nota = [];
       claves.forEach((cs, i) => {
-        let p = cs.some(c => c === k) ? 0 : cs.some(c => c.startsWith(k)) ? 1
+        let p = lista[i].tr === q ? -1 : cs.some(c => c === k) ? 0 : cs.some(c => c.startsWith(k)) ? 1
           : sinArt.length >= 3 && cs.some(c => c === sinArt) ? 1 : sinArt.length >= 3 && cs.some(c => c.startsWith(sinArt)) ? 2
           : k.length >= 2 && cs.some(c => c.includes(k)) ? 3 : g.length >= 3 && glosas[i].includes(g) ? 4 : null;
         if (p !== null) nota.push([p, i]);
@@ -51,5 +51,30 @@ const Buscar = (() => {
       return nota.sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(([, i]) => i);
     };
   }
-  return {preparar};
+  // las sugerencias bajo una casilla (el mapa y la esfera): buscarN, lo escrito → índices de N; alElegir(i), al tomar una
+  function sugerir(input, N, buscarN, alElegir) {
+    const ul = document.createElement('ul');
+    ul.className = 'sugerencias'; ul.hidden = true;
+    input.after(ul);
+    const tomar = i => { input.value = N[i].tr; ul.hidden = true; alElegir(i); };
+    input.addEventListener('input', () => {
+      const r = buscarN(input.value).slice(0, 8);
+      ul.innerHTML = r.map(i => `<li><button type="button" data-i="${i}">${N[i].tr} <small>${N[i].glosa}</small></button></li>`).join('');
+      ul.hidden = !r.length;
+    });
+    ul.addEventListener('click', e => { const b = e.target.closest('button'); if (b) tomar(+b.dataset.i); });
+    input.addEventListener('keydown', e => {
+      if (e.key === 'Escape') ul.hidden = true;
+      else if (e.key === 'ArrowDown' && !ul.hidden) { e.preventDefault(); ul.querySelector('button').focus(); }
+      else if (e.key === 'Enter' && !ul.hidden) { e.preventDefault(); tomar(+ul.querySelector('button').dataset.i); }
+    });
+    ul.addEventListener('keydown', e => {
+      const li = e.target.closest('li');
+      if (e.key === 'ArrowDown') { e.preventDefault(); li.nextElementSibling?.querySelector('button').focus(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); (li.previousElementSibling?.querySelector('button') || input).focus(); }
+      else if (e.key === 'Escape') { ul.hidden = true; input.focus(); }
+    });
+    input.closest('.panel').addEventListener('focusout', () => setTimeout(() => { if (!ul.contains(document.activeElement) && document.activeElement !== input) ul.hidden = true; }));
+  }
+  return {preparar, sugerir};
 })();

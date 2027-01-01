@@ -144,32 +144,9 @@ svg.addEventListener('pointerup', soltar);
 svg.addEventListener('pointercancel', soltar);
 document.addEventListener('keydown', e => { if (e.key === 'Escape') soltarTodo(); });
 
-// buscar un Nombre sin exigir la ortografía exacta (buscar.js), con su lista de sugerencias bajo cada casilla
+// buscar un Nombre sin exigir la ortografía exacta, con su lista de sugerencias bajo cada casilla (buscar.js)
 const buscarTodos = Buscar.preparar(N), buscarN = v => buscarTodos(v).filter(dentro), buscar = v => buscarN(v)[0] ?? -1;
-function sugerir(input, alElegir) {
-  const ul = document.createElement('ul');
-  ul.className = 'sugerencias'; ul.hidden = true;
-  input.after(ul);
-  const tomar = i => { input.value = N[i].tr; ul.hidden = true; alElegir(i); };
-  input.addEventListener('input', () => {
-    const r = buscarN(input.value).slice(0, 8);
-    ul.innerHTML = r.map(i => `<li><button type="button" data-i="${i}">${N[i].tr} <small>${N[i].glosa}</small></button></li>`).join('');
-    ul.hidden = !r.length;
-  });
-  ul.addEventListener('click', e => { const b = e.target.closest('button'); if (b) tomar(+b.dataset.i); });
-  input.addEventListener('keydown', e => {
-    if (e.key === 'Escape') ul.hidden = true;
-    else if (e.key === 'ArrowDown' && !ul.hidden) { e.preventDefault(); ul.querySelector('button').focus(); }
-    else if (e.key === 'Enter' && !ul.hidden) { e.preventDefault(); tomar(+ul.querySelector('button').dataset.i); }
-  });
-  ul.addEventListener('keydown', e => {
-    const li = e.target.closest('li');
-    if (e.key === 'ArrowDown') { e.preventDefault(); li.nextElementSibling?.querySelector('button').focus(); }
-    else if (e.key === 'ArrowUp') { e.preventDefault(); (li.previousElementSibling?.querySelector('button') || input).focus(); }
-    else if (e.key === 'Escape') { ul.hidden = true; input.focus(); }
-  });
-  input.closest('.panel').addEventListener('focusout', () => setTimeout(() => { if (!ul.contains(document.activeElement) && document.activeElement !== input) ul.hidden = true; }));
-}
+const sugerir = (input, alElegir) => Buscar.sugerir(input, N, buscarN, alElegir);
 sugerir($('busca'), i => { elegir(i); encuadrar(vecindad(i)); });
 sugerir($('desde'), () => $('hasta').focus());
 sugerir($('hasta'), () => {});
