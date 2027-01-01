@@ -387,6 +387,7 @@ def letra_fut(l):
 # capítulo 10, «Las letras» (scripts/alfabeto.py): el alfabeto, los mundos y las clases, el Aliento del Misericordioso, y la
 # ficha de la letra de cada casilla
 import alfabeto as ALF
+import figuras as FIG
 MUNDO_TXT = {'la Inmensidad': 'del mundo de la Inmensidad', 'el Malakūt': 'del <i>Malakūt</i>', 'el mundo intermedio':
              'del mundo intermedio', 'el Mulk': 'del <i>Mulk</i>', 'la mezcla de lo sensible y lo intermedio':
              'de la mezcla de lo sensible y lo intermedio', 'las débiles': 'de las letras débiles'}
@@ -1562,6 +1563,24 @@ def tres_siete_doce(T):
 
 
 TABLILLAS['noventa']['lecturas'].append(tres_siete_doce(TABLILLAS['noventa']))
+
+
+def figuras_de_varios(T):
+    """Las del cap. 7, §7 (scripts/figuras.py). `figura`, lo que tabla.js dibuja: las casillas bordadas (`cruces`) o una de cada Nombre
+    (`puntos`, con su `centro` si lo tiene; en los dos círculos, `radio`: sus centros son los dos primeros)."""
+    por_tr = {x['tr']: x['n'] for x in T['nombres']}
+    its = [it_libro(t, [por_tr[x] for x in ns], f'{len(FIG.bordada(ns))} casillas bordadas') | {
+           'figura': {'cruces': [list(p) for p in FIG.bordada(ns)]}} for t, ns in FIG.BORDADAS]
+    for t, vs, c in FIG.GEOMETRICAS:
+        todos = vs + [c] * bool(c)
+        papel = {por_tr[x]: f'casilla {n}' + (', el centro' if (x, n) == c or t == 'Dos círculos' and i < 2 else '') for i, (x, n) in enumerate(todos)}
+        its.append(it_libro(t, [por_tr[x] for x, _ in todos], f"casillas {y_([str(n) for _, n in todos])} de la cuenta") | {
+            'papel': papel, 'figura': {'puntos': [list(FIG.casilla(n)) for _, n in vs]} | ({'centro': list(FIG.casilla(c[1]))} if c else {})
+            | ({'radio': FIG.RADIO} if t == 'Dos círculos' else {})})
+    return {'titulo': 'Figuras de varios Nombres', 'cap': 7, 'texto': escrito('Figuras de varios Nombres'), 'items': its}
+
+
+TABLILLAS['noventa']['lecturas'].append(figuras_de_varios(TABLILLAS['noventa']))
 # en la ficha, en «Nombres cercanos»: con quién lo dice el Corán seguido, quién lo enlaza en las fuentes y, si es una de las
 # madres, las otras. Cada fila: [cómo, dónde, [Nombre o [Nombre, nota, clave de su entrada]…], clave de la entrada]
 _cor, _enl = defaultdict(list), defaultdict(list)
@@ -1698,7 +1717,7 @@ GRUPO99 = {'El alfabeto': ('letras', 0), 'Los mundos y las clases': ('letras', 2
            'Las coordenadas de la orla': ('letras', 4), 'Los elementos en las Futūḥāt': ('letras', 5),
            'La Tabla y el Cálamo': ('letras', 1), 'Tres, siete, diez y doce': ('letras', 9),
            'Figuras de los sellos': ('lugares', 3), 'Los ecos': ('lugares', 6), 'Los encuentros': ('lugares', 2),
-           'Las esquinas y el centro': ('lugares', 3), 'Las parejas': ('lugares', 3),
+           'Las esquinas y el centro': ('lugares', 3), 'Las parejas': ('lugares', 3), 'Figuras de varios Nombres': ('lugares', 7),
            'Los parientes por el número': ('numero', 2), 'Las rimas del número': ('numero', 3), 'La basmala, 786': ('numero', 7),
            'El cielo': ('cielo', 4), 'La semana': ('cielo', 5), 'Los arcanos': ('cielo', 6), 'Las mansiones de la Luna': ('cielo', 8),
            'El Ŷawšan al-kabīr': ('lista', 4), 'Las madres de los Nombres': ('lista', 3), 'Lo que enlazan las fuentes': ('lista', 4),

@@ -396,7 +396,7 @@ function seleccion(b) {  // lo que nombra un botón: un Nombre, un grupo de seme
   if (b.dataset.unicos) return {ns: unicos(b.dataset.unicos), unicos: b.dataset.unicos};
   const [s, it] = lectura(b.dataset.lectura);
   return {ns: it.ns, lectura: b.dataset.lectura, ...(s.grupo === 'letras' && {letras: true}), ...(it.casilla && {casilla: it.casilla}), ...(it.traza?.length && {traza: it.traza}),
-    ...(it.celdas?.length && {celdas: it.celdas})};
+    ...(it.celdas?.length && {celdas: it.celdas}), ...(it.figura && {figura: it.figura})};
 }
 const lectura = k => { const [i, j] = k.split('.'), s = TABULA.lecturas[i]; return [s, s.items[j]]; };
 const SELECCIONABLE = 'button[data-n], button[data-fuera], button[data-grupo], button[data-unicos], button[data-lectura], button[data-intro]';
@@ -418,6 +418,21 @@ function fijar(v, volver) {
   pintar();
 }
 
+// lo que dibujan varios Nombres juntos (cap. 7, §7): sus casillas en punto de cruz, o una de cada uno unida con líneas
+function dibujarFigura({cruces = [], puntos = [], centro: medio, radio}) {
+  const g = el('g', {class: 'dibujo'}, caminos), q = T / 2, xy = p => { const [cx, cy] = centro(p); return {cx, cy}; };
+  for (const p of cruces) {
+    const [x, y] = centro(p);
+    for (const [i, j] of [[-1, -1], [0, -1], [-1, 0], [0, 0]]) el('path', {d: `M${x + i * q + 2},${y + j * q + 2} l18,18 m0,-18 l-18,18`}, g);
+  }
+  if (radio) for (const p of puntos.slice(0, 2)) el('circle', {...xy(p), r: radio * T, class: 'forma'}, g);
+  else if (puntos.length) el('polygon', {points: puntos.map(centro).join(' '), class: 'forma'}, g);
+  if (medio) for (const p of puntos) el('polyline', {points: [medio, p].map(centro).join(' '), class: 'radio'}, g);
+  const vertices = medio ? [...puntos, medio] : puntos;
+  for (const p of vertices) el('circle', {...xy(p), r: 19, class: 'vertice'}, g);
+  for (const p of [...cruces, ...vertices]) letra[p].classList.add('lit');
+}
+
 function pintar() {
   const v = vista(), ns = v.ns;
   svg.classList.toggle('enfoque', ns.length > 0 || !!v.celdas);
@@ -432,8 +447,11 @@ function pintar() {
     el('circle', {cx: x, cy: y, r: 5, style: estilo}, capaEcos);
     for (const p of e) letra[p].classList.add('eco');
   }
-  for (const n of ns) for (const p of porN[n].camino) letra[p].classList.add('lit');
+  if (!v.figura) for (const n of ns) for (const p of porN[n].camino) letra[p].classList.add('lit');
   caminos.querySelector('.traza')?.remove();
+  caminos.querySelector('.dibujo')?.remove();
+  svg.classList.toggle('con-figura', !!v.figura);
+  if (v.figura) dibujarFigura(v.figura);
   if (v.traza) {  // una palabra leída en la tablilla (bism, lawḥ, qalam): una banda, encima de los caminos y bajo las letras
     el('polyline', {points: v.traza.map(centro).join(' '), class: 'traza'}, caminos);
     for (const p of v.traza) letra[p].classList.add('lit');

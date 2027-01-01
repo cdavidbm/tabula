@@ -163,6 +163,7 @@ f.addEventListener('load', async () => {
 # la de los 99: las siete de antes (índices 0 a 6) y, de las del libro, la primera y la última
 SIETE = ['El alfabeto', 'Los encuentros', 'Las parejas', 'Los parientes por el número', 'Los ecos', 'El cielo', 'Los arcanos']
 L99 = ('?t=noventa&l=0.0', '?t=noventa&l=7.4', '?t=noventa&l=18.26')
+LF = ['?l=25.6', '?l=25.20']   # el corazón y los dos círculos
 _d = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
 TAB = json.loads(re.search(r'^const TABLILLAS = (.*?);$', _d, re.M | re.S)[1])
 _NL = len(TAB['noventa']['lecturas'])   # las lecturas de datos.js; detrás, las agrupaciones de la lista y «Fuera de esta tablilla»
@@ -186,7 +187,7 @@ def main():
             # la raíz del sitio lleva al libro; una dirección vieja de la tablilla (index.html?n=…), a la tablilla
             raiz, vieja = (abrir(f'http://127.0.0.1:{puerto}/{q}', perfil)[0] for q in ('', '?n=1'))
             abre = {q: abrir(f'http://127.0.0.1:{puerto}/tablilla.html{q}', perfil)
-                    for q in ('', '?n=1', '?n=9', '?t=principal', '?t=principal&n=9', '?t=raices', '?t=raices99', FUEGO, FUERA) + L99}
+                    for q in ('', '?n=1', '?n=9', '?t=principal', '?t=principal&n=9', '?t=raices', '?t=raices99', FUEGO, FUERA) + L99 + tuple(LF)}
         m = re.search(r'RESULTADO ([^<]*)', r.stdout)
         res = m[1] if m else 'SIN RESULTADO'
         res += ' raiz=' + ('libro' if 'tapa-libro' in raiz else 'MAL') + ' vieja=' + ('tablilla' if 'id="tabla"' in vieja else 'MAL')
@@ -207,7 +208,7 @@ def main():
         lec = TAB['noventa']['lecturas']
         h2 = lambda q: re.sub(r'<[^>]+>', '', (re.search(r'<h2[^>]*>(.*?)</h2>', abre[q][0]) or [None, ''])[1])
         tit = lambda q: re.sub(r'<[^>]+>', '', (lambda i, j: lec[i]['items'][j]['titulo'])(*map(int, q.split('=')[-1].split('.'))))
-        bien99 = ([x['titulo'] for x in lec[:7]] == SIETE and len(lec) == 25 and all(x.get('cap') for x in lec)
+        bien99 = ([x['titulo'] for x in lec[:7]] == SIETE and len(lec) == 26 and all(x.get('cap') for x in lec)
                   and all(h2(q) == tit(q) for q in L99))
         res += ' lecturas99=' + ('bien' if bien99 else f'MAL{[(h2(q), tit(q)) for q in L99]}')
         # los cinco apartados de la de los 99 (2026-12-22): en cada uno, por capítulo y sección; tabla.js los conoce todos
@@ -224,6 +225,14 @@ def main():
                  and len(t7['Las cubiertas y sus parejas']['ns']) == 6 and len(t7['Las cubiertas y sus parejas']['fuera']) == 1
                  and len(t7['Las diez categorías']['ns']) == 6)
         res += ' tres_siete_doce=' + ('bien' if bien7 else 'MAL')
+        # las figuras de varios Nombres (cap. 7, §7): las nueve bordadas, sus cruces; las doce geométricas, sus esquinas, y se quitan al salir
+        i7 = next(i for i, x in enumerate(lec) if x['titulo'] == 'Figuras de varios Nombres')
+        fg = [i['figura'] for i in lec[i7]['items']]
+        corazon, circulos = (re.search(r'<g class="dibujo">(.*?)</g>', abre[q][0], re.S) for q in LF)
+        bienF = ([f'?l={i7}.6', f'?l={i7}.20'] == LF and [len(f.get('cruces', [])) for f in fg] == [5, 7, 7, 5, 7, 9, 14, 15, 17] + [0] * 12
+                 and corazon and corazon[1].count('<path') == 4 * 14 and circulos and circulos[1].count('class="forma"') == 2
+                 and circulos[1].count('class="vertice"') == 6 and 'class="dibujo"' not in abre['?n=1'][0])
+        res += ' figuras=' + ('bien' if bienF else 'MAL')
         res += ' apartados99=' + ('bien' if bienAp99 else f"MAL{sorted({str(x.get('grupo')) for x in lec})}")
         # cada categoría de los 99, completa con los 265 (2026-12-22, a petición del usuario): los que no están en ella van
         # en su lista «Fuera de esta tablilla» (los 67 de la extensión, los 95 del umbral y los 4 del Corán)

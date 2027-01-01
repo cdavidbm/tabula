@@ -369,6 +369,12 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 .busca[hidden] { display: none; }
 /* una palabra leída en la tablilla (bism, lawḥ, qalam), encima de los caminos */
 .caminos polyline.traza { fill: none; stroke: var(--rojo); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; opacity: .38; }
+/* lo que dibujan varios Nombres juntos, encima de sus caminos, que quedan tenues */
+.con-figura .nombre.activo { opacity: .16; filter: none; }
+.dibujo { fill: none; stroke: var(--rojo); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
+.dibujo .forma { fill: color-mix(in srgb, var(--rojo) 14%, transparent); }
+.dibujo .radio { stroke-width: 1.6; stroke-dasharray: 6 5; }
+.dibujo .vertice { fill: var(--hoja); }
 /* la nota de una casilla señalada (esquinas, centro, el 786) */
 .nota-casilla { margin: .3rem 0 .6rem; padding: .5rem .7rem; border-left: 3px solid var(--rojo); background: color-mix(in srgb, var(--rojo) 6%, transparent); }
 .indice .busca-n { margin: -.35rem 0 0 .9rem; font-size: .82rem; font-style: italic; color: var(--tinta-2); }

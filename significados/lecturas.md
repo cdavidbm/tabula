@@ -760,3 +760,87 @@ El *Sefer Yetsirá* dice que las siete dobles «se rigen a sí mismas con dos le
 ## Los 99 · Tres, siete, diez y doce · Una costumbre más antigua
 
 Dar a las letras planetas, signos y elementos no lo inventaron ni los hebreos ni los árabes. Kieren Barry sigue la costumbre hasta los griegos, y más atrás, hasta Babilonia, donde los dioses tenían ya sus números (Barry, 1999). Los griegos hicieron números de las letras, dieron las siete vocales a los siete planetas y repartieron las veinticuatro letras entre los doce signos. Tras Alejandro, otros pueblos tomaron el sistema, y entre ellos los judíos y los árabes. Para Barry, el reparto del *Sefer Yetsirá* fue «a lo sumo, una adaptación al alfabeto hebreo de una práctica cabalística griega ya existente, que tenía muchos siglos» (cap. 12). Esta lectura compara a dos herederos, sin buscar cábala en el alfabeto árabe. Lo que corresponde a cada letra árabe lo dicen Ibn ʿArabī, al-Būnī y los gramáticos árabes.
+
+## Los 99 · Figuras de varios Nombres · La T
+
+*Al-Wāḥid*, el Uno, pone el brazo de la letra, las tres casillas de arriba, y *al-Aḥad*, el Único, sube desde el pie hasta el final del brazo. En el camino comparten la ح y la د, las dos letras en que acaban ambos. Ibn ʿArabī les da una misma presencia (*Fut.* IV 293). El Uno es el que abre la cuenta, y detrás de él vienen los demás números; el Único no tiene segundo. En la figura, el uno con el que se empieza a contar se extiende hacia los lados, y lo sostiene desde abajo el que no entra en ninguna cuenta.
+
+## Los 99 · Figuras de varios Nombres · Un escudo
+
+*Al-Muqaddim*, el que Adelanta, y *al-Muʾajjir*, el que Retrasa, son contrarios, y juntos hacen un escudo de siete casillas: dos filas de tres y una punta debajo. La fila de arriba se lee م ق م, igual desde los dos lados. Un escudo cubre a quien lo lleva, y este cubre en el tiempo: por delante, lo que va a llegar; por detrás, lo que ya pasó o todavía tarda.
+
+## Los 99 · Figuras de varios Nombres · Otro escudo
+
+Tiene la misma forma que el anterior, casilla por casilla. Lo hacen *al-Wāsiʿ*, el Inmenso, y *al-ʿAlīm*, el que Sabe, que el Corán dice juntos en siete aleyas. Una de ellas enseña que el rostro de Dios está adondequiera que uno se vuelva (2:115). El primer escudo cubre en el tiempo y este en el espacio, porque quien está en todas partes y todo lo sabe rodea por todos los lados.
+
+## Los 99 · Figuras de varios Nombres · La puerta
+
+Es un dintel de tres casillas que se apoya en dos jambas. El dintel es también la segunda fila del escudo del Inmenso y el que Sabe. La hacen *al-Muʿizz*, el que Ennoblece, y *al-ʿAdl*, el Justo. Ibn ʿArabī nombra al primero cuando trata del segundo (*Fut.* IV 236). La puerta se puede leer así: a la nobleza se entra por la justicia, y quien quiere ser honrado sin ser justo se queda fuera.
+
+## Los 99 · Figuras de varios Nombres · El ave
+
+Son dos trazos que bajan y se encuentran en medio, como dibujan los niños un pájaro lejano. Una ala es de *al-Ganī*, el Rico, y la otra de *al-ʿAzīz*, el Inexpugnable. Ibn ʿArabī nombra al Rico en la presencia del Inexpugnable (*Fut.* IV 206). El Rico no necesita nada de nadie, y al Inexpugnable nadie lo alcanza. Las dos cosas se dicen también de un ave que vuela muy alto.
+
+## Los 99 · Figuras de varios Nombres · La copa
+
+Tiene una boca de cinco casillas, dos paredes que se cierran y un pie. Ibn ʿArabī se pregunta qué es la copa del amor y responde que es «el corazón del amante, no su intelecto ni su sentido» (*Fut.* II 113). Una copa de vidrio toma el color de lo que se echa en ella, y el que ama toma el color del Amado. Los tres Nombres cuentan lo que le pasa: tiene un amigo, *al-Walī*; no ve más que a uno, *al-Wāḥid*; y todo lo demás se le borra, que es lo que hace *al-ʿAfuww*. Justo al lado de la copa, tocándola, está el corazón.
+
+## Los 99 · Figuras de varios Nombres · El corazón
+
+Está al lado de la copa y la toca. Ibn ʿArabī dice que la copa del amor es «el corazón del amante» (*Fut.* II 113), y en la tablilla las dos figuras son vecinas. Sus cuatro Nombres dicen cómo es ese lugar: está oculto en el pecho (*al-Bāṭin*, el Oculto), reúne lo que le llega (*al-Ŷāmiʿ*, el que Reúne), permanece mientras todo cambia (*al-Bāqī*, el que Permanece) y empieza de nuevo en cada latido (*al-Badīʿ*, el Originador).
+
+## Los 99 · Figuras de varios Nombres · El arco y la flecha
+
+El arco lo hacen *al-Matīn*, el Firme; *al-Mumīt*, el que da la Muerte; *al-Muqīt*, el Sustentador, y *al-Qayyūm*, el Subsistente. La flecha es de *al-Qawiyy*, el Fuerte, y de *al-Raqīb*, el Vigilante, con dos letras que pone el arco. Sus dos plumas están a la derecha, y apunta a la izquierda, hacia donde avanza la escritura árabe. El que tira necesita un arco firme, fuerza en el brazo y la vista puesta en el blanco: el Firme, el Fuerte y el Vigilante. Los otros tres dicen lo que hace un arco. En la caza da la muerte a uno y el sustento a otro, y después de cada tiro vuelve a su forma y sigue siendo el mismo.
+
+## Los 99 · Figuras de varios Nombres · La flor
+
+Es la figura más grande, con diecisiete casillas: dos pétalos abiertos, un estambre arriba y el tallo debajo. Una flor es lo primero que da el año (*al-Awwal*, el Primero). Antes de abrirse estuvo encogida en el botón (*al-Qābiḍ*, el que Contrae), abierta da su olor sin pedir nada (*al-Karīm*, el Generoso) y tiene los días contados (*al-Ḥasīb*, el que Pide Cuentas). Al año siguiente, aunque se haya arrancado la anterior, la planta vuelve a darla (*al-Gaffār*, el que Perdona sin cesar).
+
+## Los 99 · Figuras de varios Nombres · Triángulo isósceles
+
+Tiene dos lados iguales. *Al-Nāfiʿ*, el que Beneficia, y *al-Ḍārr*, el que Daña, son contrarios y están en la misma columna; *al-Raḥmān*, el Omnicompasivo, queda a la misma distancia de los dos. Al-Tilimsānī lo dice con palabras (§§69–70): el que Beneficia recorre todos los grados de *al-Raḥmān*, y una de las dos vías del daño viene también de Él, de un exceso de misericordia, como en la lluvia que mata. El provecho y el daño están en la figura igual de cerca de la misericordia.
+
+## Los 99 · Figuras de varios Nombres · Triángulo casi equilátero
+
+Sus tres lados son casi iguales; en una cuadrícula no pueden serlo del todo. En dos esquinas están *al-Muḥyī*, el que da la Vida, y *al-Mumīt*, el que da la Muerte, y en la tercera, *al-Ājir*, el Último, el que queda cuando la una y la otra han pasado. Ninguno de los tres está más cerca de uno que de otro: lo que empieza, lo que acaba y lo que sigue después guardan la misma distancia.
+
+## Los 99 · Figuras de varios Nombres · Triángulo rectángulo
+
+Es la mitad de un cuadrado partido por su diagonal. En el ángulo recto está *al-Mubdiʾ*, el que Inicia, y en las otras dos esquinas, *al-Awwal*, el Primero, y *al-Muqaddim*, el que Adelanta. Son tres maneras de estar al comienzo: el Primero no tiene un antes, el que Inicia pone las cosas en marcha y el que Adelanta las lleva hacia delante, paso a paso. Los tres empiezan en la casilla de su valor, así que a este triángulo lo dibujan sus números, sin que cuente el orden en que se trazó la tablilla.
+
+## Los 99 · Figuras de varios Nombres · La escuadra de la custodia
+
+Tiene un ángulo recto y dos lados iguales, como la escuadra con que un albañil comprueba que un muro está derecho. La hacen los tres Nombres de la custodia: *al-Ḥafīẓ*, el Guardián, en el ángulo recto; *al-Māniʿ*, el que Impide, y *al-Muhaymin*, el Custodio. Meyer et al. leen *al-Māniʿ* en la defensa de una fortaleza, y en el *Kašf* de Ibn ʿArabī el Custodio contiene al Guardián (n.º 8). Guardar una casa empieza por que sus muros estén a escuadra.
+
+## Los 99 · Figuras de varios Nombres · Cuadrado
+
+Está de punta, y sus cuatro Nombres son de la familia que Meyer et al. llaman «Los misterios del amor». *Al-Raḥmān*, el Omnicompasivo, es la misericordia que alcanza a todos; *al-Raḥīm*, el Misericordioso, la que llega a cada uno; *al-Laṭīf*, el Sutil, la delicadeza, y *al-Ḥalīm*, el Indulgente, la paciencia. Son cuatro maneras de amar, y en el cuadrado ninguna está más lejos de la siguiente que las otras.
+
+## Los 99 · Figuras de varios Nombres · El cuadrado del Originador
+
+Tiene un Nombre en cada esquina y otro en el centro, *al-Badīʿ*, el Originador. Los cinco empiezan en la casilla de su valor, así que el cuadrado lo dibujan sus números; en toda la tablilla solo hay otros dos así. Del Originador y de la Luz dice el Corán lo mismo, que lo son de los cielos y de la tierra (2:117; 24:35). El que origina hace algo sin modelo, y alrededor tiene lo que toda obra necesita: un comienzo (*al-Mubdiʾ*, el que Inicia), sustento (*al-Razzāq*, el que Provee), fuerza (*al-Qawiyy*, el Fuerte) y luz (*al-Nūr*, la Luz).
+
+## Los 99 · Figuras de varios Nombres · Rectángulo
+
+Es el doble de largo que de ancho. En un lado corto están *al-Kabīr*, el Grande, y *al-Mutakabbir*, el Altivo, de la raíz ك ب ر, los dos en su ر; en el otro, *al-Mutaʿālī*, el Sublime, y *al-ʿAlī*, el Altísimo, de la raíz ع ل و, los dos en su ع. Los lados cortos unen a los de una misma raíz, y los largos llevan de la grandeza a la altura. El Corán hace lo mismo cuando dice juntos al Altísimo y al Grande, en cinco aleyas (22:62 es una).
+
+## Los 99 · Figuras de varios Nombres · Rombo
+
+Tiene los cuatro lados iguales y ningún ángulo recto, y sus cuatro lados son relaciones que ya estaban dichas. *Al-ʿAlīm*, el que Sabe, y *al-Ḥakīm*, el Sabio, van juntos en treinta y seis aleyas. Las otras tres son de al-Tilimsānī (§§9 y 51): *al-Raqīb*, el Vigilante, depende del que Sabe; entra en *al-Bāṭin*, el Oculto, para quien cree en Él sin verlo, y en el Oculto entra también la sabiduría que no se muestra. Quien da la vuelta al rombo pasa de lo que se sabe a lo que no se ve, y vuelve.
+
+## Los 99 · Figuras de varios Nombres · Trapecio
+
+Es una figura larga y estrecha, tendida desde el centro hacia el fondo. En el lado corto de arriba están los dos que miran, *al-Baṣīr*, el que Ve, y *al-Raqīb*, el Vigilante; abajo, *al-Bāṭin*, el Oculto, y *al-Jabīr*, el Conocedor de lo íntimo. Es la mirada que baja hasta lo que está escondido.
+
+## Los 99 · Figuras de varios Nombres · Pentágono
+
+Es casi regular, y sus cinco Nombres son de la familia que Meyer et al. llaman «El arco de ascenso y descenso», el ciclo en que lo oculto aparece por etapas y por etapas vuelve. Dar la vuelta a la figura es hacer ese recorrido: *al-Ḥayy*, el Viviente; *al-Awwal*, el Primero; *al-Muʿīd*, el que hace Volver; *al-Mumīt*, el que da la Muerte; *al-Mubdiʾ*, el que Inicia, y otra vez el Viviente. Después de la muerte viene el que Inicia, y a su lado está la vida.
+
+## Los 99 · Figuras de varios Nombres · Hexágono
+
+Ibn ʿArabī dice que «la más excelente y más sólida de las figuras es el hexágono» (*Fut.* II 675), y en otro lugar recuerda las celdas de las abejas, que se juntan sin dejar huecos (*Fut.* II 433). Este es casi regular, y sus seis Nombres son del Sol. En medio empieza *al-Gaffār*, el que Perdona sin cesar. La majestad, el testimonio, la luz, el comienzo, la misericordia y el rango rodean al perdón.
+
+## Los 99 · Figuras de varios Nombres · Dos círculos
+
+Son iguales, y cada uno pasa por el centro del otro. El centro de uno es *al-Raḥīm*, el Misericordioso, con *al-Hādī*, el Guía, y *al-Ḥakīm*, el Sabio, en su borde; el del otro, *al-Wadūd*, el Amoroso, con *al-Maŷīd*, el Glorioso, y *al-Tawwāb*, el que siempre Vuelve. El Corán dice juntos a los dos centros (11:90). El espacio que comparten los círculos lo cierran dos arcos, y el Corán mide con dos arcos la cercanía a que llegó el Profeta (53:9). Ibn ʿArabī explica que, cuando se quita la raya que los separa, «no queda sino un círculo, y no se determinan los dos arcos» (*Fut.* IV 40). La misericordia y el amor se distinguen mientras se los mira como dos, y cada uno pasa por el corazón del otro.

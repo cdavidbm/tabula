@@ -203,14 +203,14 @@ def lamina_viva(nombre):
         assert rj['lado'] == P['lado']
         rectas = [l[:3] for x in rj['raices'] for l in x['lec'] if l[4]] + [l[0] for x in rj['mas'] for l in x['lec'] if l[2]]
         return {'tipo': 'raices', 'tab': tab, 'rectas': rectas}, {tab}
-    if nombre in ('lamina_voz', 'lamina_cuenta', 'lamina_mansiones', 'lamina_esferas', 'lamina_trono'):   # su dibujo es el del PDF: lo pone figura()
+    if nombre in ('lamina_voz', 'lamina_cuenta', 'lamina_bordado', 'lamina_geometria', 'lamina_geometria2', 'lamina_mansiones', 'lamina_esferas', 'lamina_trono'):   # su dibujo es el del PDF: lo pone figura()
         return {'tipo': 'figura'}, set()
     return None
 
 
 # los colores de scripts/dibujar.py → los del tema
 TEMA = {'#1a1a1a': '--tinta', '#8b1e1e': '--rojo', '#a0750c': '--oro', '#6e6150': '--tinta-2', '#cbbd9f': '--tinta-3',
-        '#f7f1e4': '--banda', '#ecd9a6': '--resalte', '#fff': '--hoja'}
+        '#f7f1e4': '--banda', '#ecd9a6': '--resalte', '#fff': '--hoja', '#1f4e79': '--c0', '#3d6b35': '--c2', '#6a3d7a': '--c6', '#b5532a': '--c1'}
 
 
 def figura(nombre):
