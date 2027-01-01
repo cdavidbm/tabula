@@ -824,3 +824,19 @@ Los números de sus casillas suman 113, el valor de *al-Bāqī*, el que Permanec
 ## Los 99 · Figuras de varios Nombres · El rombo del Indulgente
 
 Sus esquinas llevan las letras de *al-Ḥalīm*, el Indulgente. Se leen dando la vuelta desde la derecha: ح, ل, ي, م. Valen 8, 30, 10 y 40, y suman 88. En el centro está la casilla número 88, y por ella pasa *al-Ṣabūr*, el Paciente. El Indulgente conserva la calma cuando hierve la ira, el Paciente aplaza el juicio, y Meyer et al. aconsejan recitarlos juntos. El valor de la indulgencia lleva aquí a una casilla de la paciencia, y sus letras la rodean.
+
+## Los 99 · Figuras de varios Nombres · El triángulo del dominio
+
+Las letras de *al-Malik*, el Rey, en las casillas 22, 89 y 79, hacen un triángulo, la mitad de un cuadrado. Si se corre por la tablilla sin girarlo, como una plantilla con tres agujeros, las mismas tres esquinas dicen otros cinco Nombres. Fuera de los que se hacen con casillas que se tocan, ningún otro triángulo dice tantos. Tres de los seis están en una aleya: «Tú das el dominio a quien quieres y se lo retiras a quien quieres, exaltas a quien quieres y humillas a quien quieres» (3:26). El dominio es de la raíz de *al-Malik*; exaltar, de la de *al-Muʿizz*, el que Ennoblece; humillar, de la de *al-Muḏill*, el que Humilla. Estos dos son contrarios y tienen el mismo triángulo, uno seis filas más abajo que el otro. *Al-Qawiyy*, el Fuerte, y *al-Ṣamad*, el Sostén absoluto, caben bien con ellos: dar y quitar el dominio pide fuerza, y a quien lo da acuden todos. *Al-Nūr*, la Luz, tiene la forma, y este libro no le ha encontrado sitio en el grupo.
+
+## Los 99 · Figuras de varios Nombres · El triángulo de los que crean
+
+Es un triángulo tumbado, con una casilla más en la base, y dice cuatro Nombres de cuatro letras: la primera letra siempre arriba, la segunda en la base, la tercera en la punta y la cuarta abajo. Ninguna otra forma de la tablilla dice así más de tres. *Al-Mubdiʾ* es el que Inicia; *al-Bāriʾ*, el Hacedor, y *al-Muḥyī*, el que da la Vida: alguien empieza a la criatura, la hace y le da vida. El cuarto es *al-Tawwāb*, el que siempre Vuelve, y el Corán lo une a los demás. Después del becerro, Moisés dice a los suyos: «Volveos a vuestro Creador» (2:54). *Volveos* es de la raíz de *al-Tawwāb*, el Creador es ahí *al-Bāriʾ*, y la aleya acaba con el Nombre del que siempre Vuelve. El que hizo a la criatura es el que vuelve a ella cuando ella se ha ido.
+
+## Los 99 · Figuras de varios Nombres · La estrella del Primero y del Único
+
+Son dos triángulos iguales, uno del revés del otro, y juntos hacen una estrella de seis puntas. El que apunta hacia abajo dice *al-Awwal*, el Primero; el que apunta hacia arriba, *al-Aḥad*, el Único. Ibn ʿArabī se pregunta cuál es el primero de los Nombres, y responde con dos palabras que toma por un solo Nombre: «el primero de los nombres es el Uno, el Único» (*Fut.* II 57). Su razón es que un nombre está para señalar a alguien, y ninguno lo señala a él solo como este. En la estrella, el Primero y el Único están uno dentro del otro, y para pasar de uno a otro basta con dar la vuelta.
+
+## Los 99 · Figuras de varios Nombres · El cuadrado del perdón
+
+Once cuadrados de la tablilla llevan un Nombre en sus cuatro esquinas, y solo este lo hace en dos sitios. En uno dice *al-Gafūr*, el Perdonador; en el otro, *al-Raʾūf*, el Benevolente. Los dos se leen en el sentido de las agujas del reloj, y la ف cae en la misma esquina. El Corán los junta en una oración, que empieza pidiendo perdón y acaba: «Tú eres manso, misericordioso» (59:10); *manso* traduce ahí *raʾūf*. Meyer et al. dicen de los dos que llegan hasta lo más hondo: el Perdonador, a lo peor que uno ha hecho o ha sufrido, y el Benevolente, al núcleo del ser, con suavidad. Perdonar pide las dos cosas, llegar al fondo y no hacer daño al llegar.

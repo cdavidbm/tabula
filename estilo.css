@@ -371,8 +371,10 @@ details[open] > summary.cabeza::before { transform: rotate(90deg); }
 .caminos polyline.traza { fill: none; stroke: var(--rojo); stroke-width: 14; stroke-linecap: round; stroke-linejoin: round; opacity: .38; }
 /* lo que dibujan varios Nombres juntos, encima de sus caminos, que quedan tenues */
 .con-figura .nombre.activo { opacity: .16; filter: none; }
+.con-moldes .nombre.activo { opacity: 0; }  /* sus letras no están en los caminos */
+.dibujo g { stroke: var(--c, var(--rojo)); }
 .dibujo { fill: none; stroke: var(--rojo); stroke-width: 3.2; stroke-linecap: round; stroke-linejoin: round; }
-.dibujo .forma { fill: color-mix(in srgb, var(--rojo) 14%, transparent); }
+.dibujo .forma { fill: color-mix(in srgb, var(--c, var(--rojo)) 14%, transparent); }
 .dibujo .radio { stroke-width: 1.6; stroke-dasharray: 6 5; }
 .dibujo .vertice { fill: var(--hoja); }
 /* la nota de una casilla señalada (esquinas, centro, el 786) */

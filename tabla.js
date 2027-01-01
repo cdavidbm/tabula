@@ -419,7 +419,7 @@ function fijar(v, volver) {
 }
 
 // lo que dibujan varios Nombres juntos (cap. 7, §7): sus casillas en punto de cruz, o una de cada uno unida con líneas
-function dibujarFigura({cruces = [], puntos = [], centro: medio, radio}) {
+function dibujarFigura({cruces = [], puntos = [], centro: medio, radio, formas = [], trazos = []}) {
   const g = el('g', {class: 'dibujo'}, caminos), q = T / 2, xy = p => { const [cx, cy] = centro(p); return {cx, cy}; };
   for (const p of cruces) {
     const [x, y] = centro(p);
@@ -431,6 +431,14 @@ function dibujarFigura({cruces = [], puntos = [], centro: medio, radio}) {
   const vertices = medio ? [...puntos, medio] : puntos;
   for (const p of vertices) el('circle', {...xy(p), r: 19, class: 'vertice'}, g);
   for (const p of [...cruces, ...vertices]) letra[p].classList.add('lit');
+  // los moldes: una misma forma por Nombre, cada una de un color, el de su fila en la ficha; y las cuatro esquinas, unidas con dos trazos
+  const sueltas = (ps, estilo, forma, clase) => {
+    const h = el('g', {style: estilo}, g);
+    el(forma, {points: ps.map(centro).join(' '), class: clase}, h);
+    for (const p of ps) { el('circle', {...xy(p), r: 19, class: 'vertice'}, h); letra[p].classList.add('lit'); }
+  };
+  formas.forEach((f, i) => sueltas(f, `--c: var(--c${i})`, 'polygon', 'forma'));
+  for (const t of trazos) sueltas(t, '', 'polyline', 'trazo');
 }
 
 function pintar() {
@@ -451,6 +459,7 @@ function pintar() {
   caminos.querySelector('.traza')?.remove();
   caminos.querySelector('.dibujo')?.remove();
   svg.classList.toggle('con-figura', !!v.figura);
+  svg.classList.toggle('con-moldes', !!v.figura?.formas);
   if (v.figura) dibujarFigura(v.figura);
   if (v.traza) {  // una palabra leída en la tablilla (bism, lawḥ, qalam): una banda, encima de los caminos y bajo las letras
     el('polyline', {points: v.traza.map(centro).join(' '), class: 'traza'}, caminos);
@@ -504,7 +513,7 @@ function rellenar(v) {
     const [s, it] = lectura(v.lectura);
     ficha.innerHTML = `<div class="cab"><h2 class="recto">${it.titulo}</h2></div>` +
       (it.largo ? `<div class="significado">${it.largo}</div>` : '') + (it.secs ? fichaLetra(it, v.lectura) : '') + (it.nota ? `<p>${it.nota}</p>` : '') +
-      `<p class="datos">${s.texto}${s.cap ? ` (capítulo ${s.cap})` : ''}</p>` + ns.map(n => fila(porN[n], it.papel?.[n])).join('') +
+      `<p class="datos">${s.texto}${s.cap ? ` (capítulo ${s.cap})` : ''}</p>` + ns.map((n, i) => fila(it.figura?.formas ? {...porN[n], color: i} : porN[n], it.papel?.[n])).join('') +
       (it.fuera ? `<p class="datos">${it.fuera_t || 'No caben en la tablilla:'}</p>` +
         it.fuera.map(i => filaFuera(i, it.papel?.[`f${i}`])).join('') : '') +
       (it.otros?.length ? `<p class="datos">No están en la lista: ` +

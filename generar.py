@@ -1115,9 +1115,19 @@ def lecturas_libro99(T, info):
              "paciencia.")]
     for k, t, _, txt in ESQ9:
         notas[k] = f'<b>{t}.</b> {txt}'
+    # las cuatro, en equis (figuras.py): dos trazos que escriben un Nombre
+    eq_, en_ = FIG.ESQUINAS
+    eqc_ = [list(FIG.casilla(n)) for n in en_]
+    assert eq_ == 'al-Samīʿ' and [co9(p) for p in eqc_] == ['14·14', '1·1', '14·1', '1·14']
     esquinas9 = {'titulo': 'Las esquinas y el centro', 'cap': 15,
                  'texto': escrito('Las esquinas y el centro'),
-                 'items': [it_libro(f'{k} · {t}', ns, txt, E[k]) for k, t, ns, txt in ESQ9]}
+                 'items': [it_libro(f'{k} · {t}', ns, txt, E[k]) for k, t, ns, txt in ESQ9] + [it_libro(
+                     'Las cuatro esquinas, en equis', ns_(eq_),
+                     f"Unidas con dos trazos, las cuatro esquinas escriben otra vez {ig(eq_)}. El primero va de la س de la 14·14, donde acaba la "
+                     "lectura, a la م de la 1·1, donde empieza; el segundo, de la ي de la 14·1, donde empieza la cuenta, a la ع de la 1·14, donde "
+                     "acaba. Los extremos de la lectura y los de la cuenta escriben el Nombre del que oye, como si todo lo que se lee y se cuenta en "
+                     "la tablilla pasara ante alguien que escucha. Cuatro letras tomadas al azar y puestas así dicen uno de los noventa y nueve "
+                     "Nombres en una de cada doscientas tablillas.") | {'figura': {'trazos': [eqc_[:2], eqc_[2:]]}}]}
 
     # la Tabla y el Cálamo (cap. 17, §1 y §4.3): las palabras, de las tres maneras de la capa de raíces (raices_noventa.js)
     rj = open(os.path.join(AQUI, 'raices_noventa.js'), encoding='utf-8').read()
@@ -1567,7 +1577,8 @@ TABLILLAS['noventa']['lecturas'].append(tres_siete_doce(TABLILLAS['noventa']))
 
 def figuras_de_varios(T):
     """Las del cap. 7, §7 (scripts/figuras.py). `figura`, lo que tabla.js dibuja: las casillas bordadas (`cruces`) o una de cada Nombre
-    (`puntos`, con su `centro` si lo tiene; en los dos círculos, `radio`: sus centros son los dos primeros)."""
+    (`puntos`, con su `centro` si lo tiene; en los dos círculos, `radio`: sus centros son los dos primeros); en los moldes, una forma por
+    Nombre (`formas`, en el orden de `ns`, que da su color)."""
     por_tr = {x['tr']: x['n'] for x in T['nombres']}
     its = [it_libro(t, [por_tr[x] for x in ns], f'{len(FIG.bordada(ns))} casillas bordadas') | {
            'figura': {'cruces': [list(p) for p in FIG.bordada(ns)]}} for t, ns in FIG.BORDADAS]
@@ -1584,6 +1595,10 @@ def figuras_de_varios(T):
             papel[por_tr[m]] = f'la suma, {FIG.VALOR[m]}' if vs[0][0] else f"sus letras, en las casillas {y_([str(n) for _, n in vs])}"
         its.append(it_libro(t, list(papel), f"{' + '.join(map(str, k))} = {FIG.VALOR[m]}, el valor de <i>{m}</i>") | {
             'papel': papel, 'figura': {'puntos': [list(FIG.casilla(n)) for _, n in vs]} | ({'centro': list(FIG.casilla(c))} if c else {})})
+    for t, vs in FIG.MOLDES:
+        its.append(it_libro(t, [por_tr[x] for x, _ in vs], f"{len(vs)} Nombres con una misma forma") | {
+            'papel': {por_tr[x]: f"{ar_([FIG.letra(n) for n in ns])}, casillas {y_([str(n) for n in ns])}" for x, ns in vs},
+            'figura': {'formas': [[list(p) for p in FIG.vuelta(ns)] for _, ns in vs]}})
     return {'titulo': 'Figuras de varios Nombres', 'cap': 7, 'texto': escrito('Figuras de varios Nombres'), 'items': its}
 
 
