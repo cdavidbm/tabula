@@ -1690,10 +1690,10 @@ def completar99(T):
         items.append(poner(it, fuera_))
     assert not viejos and len(items) == 44
     lec['Los parientes por el número']['items'] = items
-    # las figuras que suman 66: Allāh no está en la tablilla
+    # el triángulo del que Permanece suma 66 por sus letras: Allāh no está en la tablilla
     for it in lec['Figuras de varios Nombres']['items']:
-        if it['titulo'] in [x[0] for x in FIG.SUMAS if x[1] == 'Allāh'] + [FIG.SUMAS[1][0]]:
-            poner(it, ['Allāh'], {'Allāh': 'la suma, 66' if it['titulo'] != FIG.SUMAS[1][0] else 'la suma de las letras, 66'})
+        if it['titulo'] == FIG.SUMAS[1][0]:
+            poner(it, ['Allāh'], {'Allāh': 'la suma de las letras, 66'})
     # la semana: los Nombres de la lista que invoca cada oración
     for it in lec['La semana']['items']:
         poner(it, [t for t in SEM.ORACION[it['clave']]['nombres'] if t not in en99 and t in FI])
