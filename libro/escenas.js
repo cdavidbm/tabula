@@ -22,7 +22,7 @@ const GESTOS = (() => {
     // entre el primero y el último se manifiestan los demás
     abre: k => [[50, va(k, 36, 15), .95, 1, 1], [50, va(k, 64, 85), .95, 1, 1], `inset(${va(k, 50, 29)}% 0)`],
     // lo que está oculto para uno es claro para otro
-    vela: k => [[50, 30, 1.1, 1, .07], [50, 70, 1.1, 1, .07], `circle(31% at 50% ${va(k, 27, 74)}%)`],
+    vela: k => [[50, 30, 1.1, 1, .07], [50, 70, 1.1, 1, .07], `circle(29% at 50% ${va(k, 24, 77)}%)`],
     // la misma lluvia daña a uno y beneficia a otro
     llueve: k => [[50, 27, 1, 1, 1], [50, 74, 1, 1, 1], `polygon(0 ${va(k, 100, 62)}%, 100% ${va(k, 62, 38)}%, 100% 100%, 0 100%)`],
   };

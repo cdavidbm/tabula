@@ -481,7 +481,7 @@ span .sw.nudo { background: currentColor; }
 .arco i { display: block; font-size: 1.15rem; }
 .arco span { display: block; font-size: .95rem; color: #c9b98f; }
 .frase { max-width: 34em; text-align: center; }
-.pasa { position: absolute; left: 0; right: 0; top: 408px; display: flex; justify-content: center; align-items: center; gap: 18px; color: var(--tinta-2); font-size: .95rem; }
+.pasa { position: absolute; left: 0; right: 0; top: 386px; display: flex; justify-content: center; align-items: center; gap: 18px; color: var(--tinta-2); font-size: .95rem; }
 .pasa span { min-width: 6em; text-align: center; }
 .juego .pasa button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--regla); background: var(--hoja); color: var(--tinta); font-size: 1.4rem; line-height: 1; cursor: pointer; }
 .juego .pasa button:disabled { opacity: .35; cursor: default; }
