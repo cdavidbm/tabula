@@ -26,7 +26,7 @@ f.addEventListener('load', async () => {
       // como un lector: primero se llega a la escena (se prepara en su estado inicial), luego se baja hasta su último párrafo
       W.scrollTo(0, e.getBoundingClientRect().top + W.scrollY - 300); W.libroEscenas();
       await espera(700);
-      if (fija.querySelector('svg.tab, .grande, .letra-grande')) dibujadas++;
+      if (fija.querySelector('svg.tab, svg.lam, .grande, .letra-grande')) dibujadas++;
       const antes = fija.innerHTML.length + '|' + fija.textContent;
       const pasos = e.querySelectorAll('.paso');
       if (!pasos.length) { cambian++; continue; }
@@ -37,6 +37,18 @@ f.addEventListener('load', async () => {
       if (despues !== antes || (g && g.style.transform)) cambian++; else quietas.push(e.dataset.tipo + '@' + Math.round(ult.getBoundingClientRect().top));
     }
     out.push(`escenas=${escenas.length} dibujadas=${dibujadas} cambian=${cambian}` + (quietas.length ? ` quietas=${quietas.join(',')}` : ''));
+    // las láminas que se explican solas: en cada párrafo, encendidas las partes que pide (todas, al acabar una cascada) y ninguna más
+    const lams = escenas.filter(e => e.dataset.tipo === 'lamina'), mal_ = [];
+    for (const e of lams) {
+      const ds = JSON.parse(e.querySelector('script.datos').textContent).partes, ps = [...e.querySelectorAll('.paso p')];
+      for (let i = 0; i < ps.length; i++) {
+        const fin = ps[i + 1] ? ps[i + 1].getBoundingClientRect().top - W.innerHeight * .74 - 4 : ps[i].getBoundingClientRect().top - W.innerHeight * .1;   // al final de su lectura
+        W.scrollTo(0, fin + W.scrollY); W.libroEscenas(); await espera(30);
+        const on = [...e.querySelectorAll('.zoom [data-p].on')], pide = ds[i].n, nombres = new Set(on.flatMap(p => p.dataset.p.split(';')));
+        if (!pide.every(n => nombres.has(n)) || !on.every(p => p.dataset.p.split(';').some(n => pide.includes(n)))) mal_.push(`${lams.indexOf(e)}.${i}`);
+      }
+    }
+    if (lams.length) out.push(`lamina=${mal_.length ? 'MAL ' + mal_.join(',') : 'bien'} (${lams.length})`);
     // la escena de las letras: en cada tarjeta, la letra grande es la de su párrafo; ninguna ficha con huecos; tarjetas opacas
     const el_ = D.querySelector('.escena[data-tipo="letras"]');
     if (el_) {

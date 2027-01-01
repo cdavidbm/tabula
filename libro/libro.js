@@ -133,9 +133,13 @@ function abrirPantalla(b) {
   pantalla.setAttribute('role', 'dialog'); pantalla.setAttribute('aria-label', 'Lámina a pantalla completa');
   pantalla.desde = b;
   pantalla.innerHTML = '<button type="button" class="cerrar" aria-label="Cerrar">×</button>';
-  const viva = b.closest('figure') && $('.viva', b.closest('figure'));
+  const viva = $('.viva', b.closest('figure, .escena'));
   if (viva) pantalla.classList.add('viva-p');
-  pantalla.appendChild((viva || $('svg', b)).cloneNode(true));
+  const copia = (viva || $('svg', b)).cloneNode(true);
+  if (copia.classList.contains('marco')) {   // la lámina de una escena: entera y toda encendida
+    $('.zoom', copia).style.transform = ''; $('svg', copia).classList.remove('foco', 'lam'); copia.classList.remove('marco');
+  }
+  pantalla.appendChild(copia);
   document.body.appendChild(pantalla);
   $('.cerrar', pantalla).addEventListener('click', cerrarPantalla);
   $('.cerrar', pantalla).focus();
@@ -479,6 +483,7 @@ function montar(esc_) {
     ESCENAS.push(E); return;
   }
   if (d.tipo === 'letras') { montarLetras(E, fija, d); ESCENAS.push(E); return; }
+  if (NUEVAS[d.tipo]) { NUEVAS[d.tipo](E, fija, d, pie); ESCENAS.push(E); return; }   // escenas.js
   let fig = null;
   const poner = id => { fija.innerHTML = ''; fig = dibujar(id); fija.append(fig.svg, pie); };
   if (d.tipo === 'tablillas') {
@@ -646,16 +651,18 @@ for (const f of $$('figure.viva-fig')) {
   VIVAS[d.tipo](caja, d);
   if (d.tipo !== 'sellos') $('figcaption', f).insertAdjacentHTML('afterbegin', '<button type="button" class="ampliar ampliar-v" aria-label="Ver a pantalla completa">⤢</button>');
 }
-/* El anochecer y el amanecer de la escena de las letras, ligados a la posición y no al tiempo (subir los deshace): --noche
+/* El anochecer y el amanecer de las escenas de noche (la de las letras y las láminas con `noche`), ligados a la posición y no al tiempo (subir los deshace): --noche
    sube mientras el umbral de entrada pasa por arriba, de cuando su borde está a .3 de la pantalla a cuando el escenario
    se fija, y baja mientras el de salida pasa por abajo, de cuando asoma a cuando deja ver .3 de la pantalla. Así el texto
    corrido solo convive con la noche por debajo de .3 (se lee con la tinta del día) y nunca a media noche. */
-const NOCHE = $('.escena[data-tipo=letras]'), raiz = document.documentElement;
+const NOCHES = $$('.escena.de-noche'), raiz = document.documentElement;
 function noche() {
-  if (!NOCHE) return;
+  if (!NOCHES.length) return;
   const h = innerHeight, barra = parseFloat(getComputedStyle(raiz).getPropertyValue('--alto-barra')) || 52, cl = x => Math.max(0, Math.min(1, x));
-  const ent = $('.umbral.entrada', NOCHE).getBoundingClientRect(), sal = $('.umbral.salida', NOCHE).getBoundingClientRect();
-  const n = Math.min(cl((.3 * h - ent.top) / (ent.height + .3 * h - barra)), cl((sal.bottom - .7 * h) / (sal.height + .3 * h)));
+  const n = Math.max(...NOCHES.map(e => {
+    const ent = $('.umbral.entrada', e).getBoundingClientRect(), sal = $('.umbral.salida', e).getBoundingClientRect();
+    return Math.min(cl((.3 * h - ent.top) / (ent.height + .3 * h - barra)), cl((sal.bottom - .7 * h) / (sal.height + .3 * h)));
+  }));
   if (n === LETRAS_ESTADO.noche) return;
   LETRAS_ESTADO.noche = n;
   raiz.style.setProperty('--noche', n.toFixed(3));
@@ -672,6 +679,10 @@ function escenas() {
     let i = -1;
     E.pasos.forEach((p, j) => { if ($('p', p).getBoundingClientRect().top < lim) i = j; });
     if (i !== E.i) { E.i = i; E.poner(i); }
+    if (E.mover && i >= 0) {   // cuánto se ha leído del párrafo: llega a 1 antes de que empiece el siguiente, aunque sea corto
+      const arriba = j => $('p', E.pasos[j]).getBoundingClientRect().top, t = arriba(i), hasta = E.pasos[i + 1] ? .8 * (arriba(i + 1) - t) : Infinity;
+      E.mover(Math.max(0, Math.min(1, (lim - t) / Math.min(.55 * innerHeight, hasta))));
+    }
   }
 }
 let pendiente = false;

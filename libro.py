@@ -283,6 +283,10 @@ def escena(m, pag, texto_plano, usadas):
     tipo = a.get('tipo')
     ps = re.findall(r'<p[^>]*>.*?</p>', cuerpo, flags=re.S)
     donde = f'{pag}: escena «{tipo}»'
+    lam = re.search(r'<figure>\s*<img src="\.\./diagramas/(\w+)\.png" alt="([^"]*)" />\s*<figcaption[^>]*>(.*?)</figcaption>\s*</figure>', cuerpo, flags=re.S)
+    resto = re.sub(r'<p[^>]*>.*?</p>', '', cuerpo.replace(lam[0], '') if lam else cuerpo, flags=re.S).strip()
+    if resto or bool(lam) != (tipo == 'lamina'):   # una escena solo lleva párrafos (y la «lamina», su imagen): lo demás se perdería
+        raise SystemExit(f'libro: {donde}: lleva algo que no es un párrafo, o le falta su lámina: {resto[:90]}')
     if tipo == 'cita':
         txt = a.get('texto', '')
         if not txt or f'«{txt}' not in texto_plano:
@@ -338,15 +342,30 @@ def escena(m, pag, texto_plano, usadas):
         if any(len(v) != len(q) for v, q in zip(d['valores'], d['quien'])):
             raise SystemExit(f'libro: {donde}: cada valor, con su rótulo')
         del d['tab']
+    elif tipo == 'lamina':
+        del d['tab']
+        dibujo = figura(lam[1])
+        hay = {html.unescape(n) for p in re.findall(r'data-p="([^"]*)"', dibujo) for n in p.split(';')}
+        gs = grupos_de(a.get('partes', ''))
+        if len(gs) != len(ps):
+            raise SystemExit(f'libro: {donde}: {len(gs)} grupos de partes para {len(ps)} párrafos')
+        d['partes'] = [{'n': [n.strip() for n in g.lstrip('> ').split(';') if n.strip() not in ('', '-')]} | ({'c': 1} if g.startswith('>') else {}) for g in gs]
+        if falta := {n for g in d['partes'] for n in g['n']} - hay:
+            raise SystemExit(f'libro: {donde}: {lam[1]} no tiene las partes {sorted(falta)}; tiene {sorted(hay)}')
+        d['max'] = float(a.get('max', 4))
+        d['pie'] = html.unescape(re.sub('<[^>]+>', '', lam[3])).split('. ')[0].rstrip('.')
     else:
         raise SystemExit(f'libro: {donde}: tipo desconocido')
     if 'tab' in d:
         usadas.add(tab)
     pasos = ''.join(f'<section class="paso" data-i="{i}">{p}</section>' for i, p in enumerate(ps))
     fig = {'cifras': '<div class="cifra-fija"><div class="grande">0</div><div class="quien"></div><div class="regla"></div></div>',
-           'letras': '<div class="letras-fija"></div>'}.get(tipo, '')   # la de las letras la llena libro.js
-    entra, sale = ('<div class="umbral entrada"></div>', '<div class="umbral salida"></div>') if tipo == 'letras' else ('', '')
-    return (f'<div class="escena" data-tipo="{tipo}">{entra}<div class="fija">{fig}</div><div class="pasos">{pasos}</div>{sale}'
+           'letras': '<div class="letras-fija"></div>',   # la de las letras la llena libro.js; las nuevas, escenas.js
+           'lamina': lam and f'<div class="viva figura marco" role="img" aria-label="{html.escape(re.sub("<[^>]+>", "", lam[2]))}">{dibujo}</div>'
+                     '<button type="button" class="ampliar ampliar-v" aria-label="Ver a pantalla completa">⤢</button>'}.get(tipo, '')
+    noche = tipo == 'letras' or 'noche' in a
+    entra, sale = ('<div class="umbral entrada"></div>', '<div class="umbral salida"></div>') if noche else ('', '')
+    return (f'<div class="escena{" de-noche" if noche else ""}" data-tipo="{tipo}">{entra}<div class="fija">{fig}</div><div class="pasos">{pasos}</div>{sale}'
             f'<script type="application/json" class="datos">{json.dumps(d, ensure_ascii=False)}</script></div>')
 
 
@@ -471,7 +490,7 @@ def pagina(pag, pags, por):
     h = nombres_y_marcas(h, usados)
     h = notas(laminas(tablas(secciones(h)), n_lam, usadas))
     # lo que copia la salida exacta de pandoc 3.1 (escenas, notas, láminas): si otra versión la cambia, que falle aquí
-    if h.count('<div class="escena"') != h.count('<div class="fija">'):
+    if h.count('<div class="escena') != h.count('<div class="fija">'):
         raise SystemExit(f'libro: {i}: una escena sin convertir (¿un bloque con id u otra clase, o un div dentro?)')
     for resto, que in (('footnote', 'una nota'), ('../diagramas/', 'una lámina')):
         if resto in h:
@@ -509,7 +528,7 @@ def comun(pags, actual, datos):
             f'<template id="t-indice"><h3>Índice</h3><p class="volver"><a href="index.html">El libro</a> · <a href="../tablilla.html">La tablilla</a> · <a href="../grafo.html">El mapa de los Nombres</a></p>'
             f'{indice_html(pags, actual)}</template>\n'
             f'<script type="application/json" id="datos-libro">{json.dumps(datos, ensure_ascii=False, separators=(",", ":"))}</script>\n'
-            f'<script>const SITIO = {json.dumps(SITIO)};</script>\n<script src="../ficha.js"></script>\n<script src="../coran.js"></script>\n<script src="../voz.js"></script>\n<script src="libro.js"></script>\n')
+            f'<script>const SITIO = {json.dumps(SITIO)};</script>\n<script src="../ficha.js"></script>\n<script src="../coran.js"></script>\n<script src="../voz.js"></script>\n<script src="escenas.js"></script>\n<script src="libro.js"></script>\n')
 
 
 def portada_libro(pags, por):

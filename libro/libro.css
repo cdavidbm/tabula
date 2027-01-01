@@ -18,7 +18,7 @@
   color-scheme: light;
 }
 /* de noche (--noche ≥ .5), la barra lleva los colores del tema oscuro */
-:root[data-tema=oscuro], :root[data-noche] .barra {
+:root[data-tema=oscuro], :root[data-noche] .barra, .escena.de-noche > .fija {
   --papel: #14110d; --hoja: #1d1914; --tinta: #ece4d4; --tinta-2: #b5a890; --tinta-3: #7d705e; --tenue: #6a5f4f;
   --regla: #3b342b; --rojo: #d9735f; --oro: #c9a24a; --otro: #9c7f45;
   --resalte: rgb(201 162 74 / .26); --fondo-voz: rgb(217 115 95 / .08); --sombra: rgb(0 0 0 / .6);
@@ -120,10 +120,10 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
 .escena[data-tipo=letras] .fija { padding: 0; background: var(--noche-c); box-shadow: 0 10px 22px var(--noche-c); }
 /* los umbrales: sin texto, para que el paso del papel a la noche nunca deje texto a media luz; el texto corrido cambia de
    tinta a media noche y las tarjetas guardan la suya */
-.escena[data-tipo=letras] > .umbral { height: 75svh; }
-.escena[data-tipo=letras] .pasos { padding-bottom: 0; }
+.escena.de-noche > .umbral { height: 75svh; }
+.escena.de-noche .pasos { padding-bottom: 0; }
 :root[data-noche] .texto { color: #ece4d4; }
-.escena[data-tipo=letras] .paso p { color: var(--tinta); }
+.escena.de-noche .paso p { color: var(--tinta); }
 .letras-fija { --fuego: #f28a4c; --aire: #cfe6f6; --agua: #52b8de; --tierra: #cfa064; --alif: #f2d27c;
   --l1: var(--alif); --l2: var(--l1); --tinta-n: #f1eadb; --tinta-n2: #ada28d; --oro-n: #c9a24a;
   position: relative; height: calc(64svh - var(--alto-barra)); overflow: hidden; color: var(--tinta-n);
@@ -320,7 +320,7 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
   .escena:not(.cita):not(.tapa) .fija svg.tab { max-height: calc(84vh - var(--alto-barra)); }
   .escena .paso { min-height: 80vh; align-items: center; }
   .escena .pasos { padding-bottom: 20vh; }
-  .escena[data-tipo=letras] .pasos { padding-bottom: 0; }
+  .escena.de-noche .pasos { padding-bottom: 0; }
   .portada .gigante { right: 8vw; }
   .portada { padding-left: 8vw; }
 }
@@ -329,9 +329,10 @@ a.aleya, a.cap { text-decoration: underline dotted var(--tinta-3); text-underlin
   .escena[data-tipo=letras] { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 16px; }
   .escena[data-tipo=letras] > .fija { padding: 0; grid-column: 1; grid-row: 2; align-self: start; }
   .escena[data-tipo=letras] > .pasos { grid-column: 2; grid-row: 2; }
-  .escena[data-tipo=letras] > .umbral { grid-column: 1 / -1; }
-  .escena[data-tipo=letras] > .umbral.entrada { grid-row: 1; }
-  .escena[data-tipo=letras] > .umbral.salida { grid-row: 3; }
+  .escena.de-noche > .umbral { grid-column: 1 / -1; }
+  .escena.de-noche > .fija, .escena.de-noche > .pasos { grid-row: 2; }
+  .escena.de-noche > .umbral.entrada { grid-row: 1; }
+  .escena.de-noche > .umbral.salida { grid-row: 3; }
 }
 @media (orientation: landscape) and (max-height: 500px) and (max-width: 999px) {
   .letras-fija { height: calc(100svh - var(--alto-barra)); }
@@ -418,3 +419,24 @@ span .sw.nudo { background: currentColor; }
 .impresa > a { display: block; }
 .impresa img { display: block; width: 100%; height: auto; border-radius: 4px; box-shadow: 0 2px 14px rgb(0 0 0 / .18); }
 .impresa figcaption { font-size: .92rem; line-height: 1.4; color: var(--tinta-2); margin: .6rem 0 0; font-style: italic; }
+
+/* ── Las escenas del 2027-01-01 (escenas.js) ── */
+/* la lámina que se explica sola: el marco recorta, el dibujo se acerca; lo que no es del párrafo se apaga */
+.escena .marco { height: min(calc(54svh - var(--alto-barra)), 104vw); padding: 0; border: 0; border-radius: 4px; background: none; overflow: hidden; }
+.marco svg.lam { display: block; width: 100%; height: 100%; overflow: visible; }
+.lam .zoom { transform-box: view-box; transform-origin: 0 0; transition: transform 1.1s cubic-bezier(.6,0,.2,1); }
+.lam g[data-p] { transition: opacity .6s; }
+.lam path[data-p] { transition: fill .6s, stroke .6s; }
+.lam.foco g[data-p]:not(.on) { opacity: .2; }
+.lam.foco path[data-p][fill="var(--resalte)"]:not(.on) { fill: var(--banda); }
+.lam.foco path[data-p].on { fill: color-mix(in oklab, var(--oro) 24%, var(--hoja)); stroke: var(--oro); }   /* una esfera: tapa a las de fuera, así que no se transparenta */
+.escena .ampliar.ampliar-v { position: absolute; top: 12px; right: 14px; display: block; width: 34px; height: 34px; padding: 0; border: 1px solid var(--regla);
+  border-radius: 50%; background: var(--hoja); color: var(--tinta-2); font-size: 1.05rem; cursor: zoom-in; line-height: 1; }
+@media (max-width: 999px) { .escena[data-tipo=lamina] > .fija { padding-inline: 0; } }
+/* de noche, el escenario es del color de la página a oscuras, en los dos temas */
+.escena.de-noche > .fija { background: var(--noche-c); box-shadow: 0 10px 22px var(--noche-c); --hoja: #0f0d12; --banda: #16131a; color: var(--tinta); }
+.escena.de-noche .viva.figura { --banda: #16131a; }
+@media (min-width: 1000px) {
+  .escena:not(.cita):not(.tapa) .marco { height: calc(82vh - var(--alto-barra)); }
+}
+@media (prefers-reduced-motion: reduce) { .lam .zoom, .lam [data-p] { transition: none; } }
