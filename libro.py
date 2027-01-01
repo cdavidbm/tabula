@@ -277,10 +277,24 @@ def grupos_de(txt):
     return [g.strip() for g in txt.split('|')]
 
 
+def pasos_de_parte(g):
+    """Un grupo de `partes`: «a; b», encendidas juntas; «a > b; c», primero una cosa y luego otra, y la vista va detrás; «> a; b; c», se van
+    sumando; «+» delante, con la vista en todo lo que se encenderá; «=», sin acercarse; «-», la lámina entera."""
+    z, g = {'=': 'entera', '+': 'todos'}.get(g[:1]), g.lstrip('=+ ')
+    suman = g.startswith('>')
+    z = z or ('todos' if suman else None)
+    v = [[n.strip() for n in p.split(';') if n.strip() not in ('', '-')] for p in g.lstrip('> ').split('>')]
+    if suman:
+        v = [v[0][:k + 1] for k in range(len(v[0]))]
+    return {'v': v} | ({'z': z} if z else {})
+
+
 def escena(m, pag, texto_plano, usadas):
     a = atributos(m[1])
     cuerpo = m[2]
     tipo = a.get('tipo')
+    if tipo == 'lamina':   # los puntos de una lista son también párrafos de la escena
+        cuerpo = re.sub(r'<li>(.*?)</li>', r'<p>\1</p>', re.sub(r'</?ul>', '', cuerpo), flags=re.S)
     ps = re.findall(r'<p[^>]*>.*?</p>', cuerpo, flags=re.S)
     donde = f'{pag}: escena «{tipo}»'
     lam = re.search(r'<figure>\s*<img src="\.\./diagramas/(\w+)\.png" alt="([^"]*)" />\s*<figcaption[^>]*>(.*?)</figcaption>\s*</figure>', cuerpo, flags=re.S)
@@ -349,8 +363,8 @@ def escena(m, pag, texto_plano, usadas):
         gs = grupos_de(a.get('partes', ''))
         if len(gs) != len(ps):
             raise SystemExit(f'libro: {donde}: {len(gs)} grupos de partes para {len(ps)} párrafos')
-        d['partes'] = [{'n': [n.strip() for n in g.lstrip('> ').split(';') if n.strip() not in ('', '-')]} | ({'c': 1} if g.startswith('>') else {}) for g in gs]
-        if falta := {n for g in d['partes'] for n in g['n']} - hay:
+        d['partes'] = [pasos_de_parte(g) for g in gs]
+        if falta := {n for g in d['partes'] for v in g['v'] for n in v} - hay:
             raise SystemExit(f'libro: {donde}: {lam[1]} no tiene las partes {sorted(falta)}; tiene {sorted(hay)}')
         d['max'] = float(a.get('max', 4))
         d['pie'] = html.unescape(re.sub('<[^>]+>', '', lam[3])).split('. ')[0].rstrip('.')

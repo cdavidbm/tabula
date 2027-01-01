@@ -42,9 +42,9 @@ f.addEventListener('load', async () => {
     for (const e of lams) {
       const ds = JSON.parse(e.querySelector('script.datos').textContent).partes, ps = [...e.querySelectorAll('.paso p')];
       for (let i = 0; i < ps.length; i++) {
-        const fin = ps[i + 1] ? ps[i + 1].getBoundingClientRect().top - W.innerHeight * .74 - 4 : ps[i].getBoundingClientRect().top - W.innerHeight * .1;   // al final de su lectura
+        const fin = ps[i].getBoundingClientRect().bottom - W.innerHeight * .74;   // al final de su lectura
         W.scrollTo(0, fin + W.scrollY); W.libroEscenas(); await espera(30);
-        const on = [...e.querySelectorAll('.zoom [data-p].on')], pide = ds[i].n, nombres = new Set(on.flatMap(p => p.dataset.p.split(';')));
+        const on = [...e.querySelectorAll('.zoom [data-p].on')], pide = ds[i].v.at(-1), nombres = new Set(on.flatMap(p => p.dataset.p.split(';')));
         if (!pide.every(n => nombres.has(n)) || !on.every(p => p.dataset.p.split(';').some(n => pide.includes(n)))) mal_.push(`${lams.indexOf(e)}.${i}`);
       }
     }

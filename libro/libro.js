@@ -679,9 +679,9 @@ function escenas() {
     let i = -1;
     E.pasos.forEach((p, j) => { if ($('p', p).getBoundingClientRect().top < lim) i = j; });
     if (i !== E.i) { E.i = i; E.poner(i); }
-    if (E.mover && i >= 0) {   // cuánto se ha leído del párrafo: llega a 1 antes de que empiece el siguiente, aunque sea corto
-      const arriba = j => $('p', E.pasos[j]).getBoundingClientRect().top, t = arriba(i), hasta = E.pasos[i + 1] ? .8 * (arriba(i + 1) - t) : Infinity;
-      E.mover(Math.max(0, Math.min(1, (lim - t) / Math.min(.55 * innerHeight, hasta))));
+    if (E.mover && i >= 0) {   // cuánto se ha leído del párrafo: a la altura de «lim», 0 en su primera línea y 1 en la última
+      const c = $('p', E.pasos[i]).getBoundingClientRect();
+      E.mover(Math.max(0, Math.min(1, (lim - c.top) / c.height)));
     }
   }
 }

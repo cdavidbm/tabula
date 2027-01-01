@@ -4,7 +4,8 @@
 'use strict';
 const NUEVAS = {
   // La lámina que se explica sola: el dibujo entero, fijo; cada párrafo enciende las partes de las que habla y acerca la vista a ellas.
-  // d.partes[i] = {n: [nombres de parte], c: en cascada, al paso de la lectura}; las partes las marca scripts/dibujar.py (data-p).
+  // d.partes[i] = {v: [[nombres de parte], …], z}: lo que se enciende, un paso detrás de otro según se lee; z, dónde mira: sin ella, a lo
+  // encendido; «todos», a lo que se encenderá en todo el párrafo; «entera», a la lámina entera. Las partes las marca scripts/dibujar.py (data-p).
   lamina(E, fija, d, pie) {
     const marco = $('.marco', fija), svg = $('svg', marco), vb = svg.viewBox.baseVal, zoom = el('g', {class: 'zoom'});
     zoom.append(...svg.childNodes); svg.append(zoom); svg.classList.add('lam');
@@ -26,6 +27,7 @@ const NUEVAS = {
       zoom.style.transform = s < 1.03 ? '' : `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${s.toFixed(3)})`;
     }
     let g = null, k0 = -1;
+    const mira = () => acercar(!g || g.z === 'entera' ? [] : (g.z ? g.v.flat() : g.v[Math.max(k0, 0)]).flatMap(n => de[n]));
     const encender = ns => {
       const on = new Set(ns.flatMap(n => de[n]));
       svg.classList.toggle('foco', on.size > 0);
@@ -35,15 +37,13 @@ const NUEVAS = {
       return [...on];
     };
     E.poner = i => {
-      g = i < 0 ? {n: []} : d.partes[i]; k0 = -1;
-      acercar(g.n.flatMap(n => de[n]));
-      if (g.c && !quieto) E.mover(0); else encender(g.n);
+      g = i < 0 ? {v: [[]]} : d.partes[i]; k0 = -1;
+      E.mover(0);
     };
     E.mover = k => {
-      if (!g || !g.c || quieto) return;
-      const n = Math.min(g.n.length, 1 + Math.floor(k * g.n.length));
-      if (n !== k0) { k0 = n; encender(g.n.slice(0, n)); }
+      const n = Math.min(g.v.length - 1, Math.floor(k * g.v.length));
+      if (n !== k0) { k0 = n; encender(g.v[n]); mira(); }
     };
-    addEventListener('resize', () => { if (g) acercar(g.n.flatMap(n => de[n])); });
+    addEventListener('resize', mira);
   },
 };
