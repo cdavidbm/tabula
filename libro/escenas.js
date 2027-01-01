@@ -227,8 +227,9 @@ const NUEVAS = {
     };
   },
   // Cada uno Lo llama con su palabra, desde su sitio, y le contestan (18 §9; Fut. II 360)
-  lenguas(E, fija, d) {
+  lenguas(E, fija, d, pie) {
     const caja = $('.lenguas', fija);
+    fija.append(pie);
     let j = -1;
     E.poner = () => {};
     E.mover = k => {
@@ -236,6 +237,7 @@ const NUEVAS = {
       if (n === j || j >= 0 && JSON.stringify(d.voces[n]) === JSON.stringify(d.voces[j])) return;
       j = n;
       const [vs, resp] = d.voces[n], uno = vs.length === 1;
+      pie.textContent = uno ? '' : 'Las palabras, como las transcribe la traducción de las Futūḥāt (II 360); algunas son de lectura insegura';
       caja.innerHTML = vs.map(([quien, que], i) => {
         const a = (i / vs.length) * 2 * Math.PI - Math.PI / 2, x = uno ? 50 : 50 + 36 * Math.cos(a), y = uno ? 20 : 51 + 38 * Math.sin(a);
         return `<span class="llama" style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;animation-delay:${i * 160}ms"><b>${esc(que)}</b><small>${esc(quien)}</small></span>`;
