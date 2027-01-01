@@ -1,6 +1,6 @@
 # Prueba de arte/esfera.html en Chrome sin cabeza (WebGL por software): los datos cumplen las reglas de la esfera, la página dibuja sin
-# errores de consola, abre un Nombre por su dirección, y desde una sonda se toca una letra, se busca, se cambia de mirada y se ven los
-# caminos. Uso: python3 arte/prueba_esfera.py
+# errores de consola, abre un Nombre por su dirección, y desde una sonda se toca una letra, se busca, se cambia de mirada, se abre en dos
+# hemisferios y se ven los caminos. Uso: python3 arte/prueba_esfera.py
 import functools, http.server, json, os, re, subprocess, sys, tempfile, threading
 from concurrent.futures import ThreadPoolExecutor
 
@@ -48,6 +48,17 @@ const espera = ms => new Promise(r => setTimeout(r, ms));
   const b = $('#busca'); b.value = 'rahman'; b.dispatchEvent(new W.Event('input', {bubbles: true})); b.dispatchEvent(new W.KeyboardEvent('keydown', {key: 'Enter', bubbles: true})); await espera(300);
   dice('buscar', $('#ficha h2')?.textContent === 'al-Raḥmān');
   dice('pareja', [...D().querySelectorAll('#ficha h3')].some(h => h.textContent === 'Su pareja'));
+  const llegar = () => W.eval('if (vuelo) { volar(vuelo.desde + 750); volar(vuelo.desde + 1500); }');   // con el tiempo simulado, Chrome deja de pedir cuadros
+  $('[data-vista=hemisferios]').click(); llegar();
+  dice('hemisferios', W.location.search.includes('v=hemisferios') && W.eval('apertura') === 1);
+  // cada letra, dentro del círculo de su polo, y los paralelos en espejo, a la misma distancia del centro
+  dice('circulos', W.eval(`PUNTO.every((p, v) => { const d = v => enMapa(v).distanceTo(enMapa(PUNTO[v].y < 0 ? NP + 1 : NP)); return d(v) < 1 && (v >= NP || Math.abs(d(v) - d((27 - Math.floor(v / M)) * M + v % M)) < 1e-9); })`));
+  $('[data-zoom="0"]').click(); await espera(300);
+  const u = W.eval('(() => { camara.updateMatrixWorld(); const p = enMapa(NP).project(camara); return [p.x, p.y]; })()');
+  toca(q.left + q.width * (u[0] + 1) / 2, q.top + q.height * (1 - u[1]) / 2); await espera(100);
+  dice('hemisferios_letra', $('#ficha h2')?.textContent === 'La alif del polo de arriba');
+  $('[data-vista=fuera]').click(); llegar();
+  dice('cerrar', W.eval('apertura') === 0 && !W.location.search.includes('v='));
   $('#tema').click(); await espera(100);
   dice('tema', D().documentElement.dataset.tema === 'oscuro' || D().documentElement.dataset.tema === 'claro');
   dice('ancho', D().documentElement.scrollWidth <= W.innerWidth);
@@ -81,4 +92,4 @@ if __name__ == '__main__':
     dicho = dicho[1] if dicho else 'sonda sin respuesta'
     abre = 'data-esfera="lista"' in nombre[0] and '<h2>al-Nūr</h2>' in nombre[0]
     print(dicho, 'direccion=' + ('bien' if abre else 'MAL'), *sonda[1], *nombre[1], sep='\n' if sonda[1] or nombre[1] else ' ')
-    sys.exit('hay algo mal' if 'MAL' in dicho or dicho.count('=bien') < 11 or not abre or sonda[1] or nombre[1] else print('todo bien'))
+    sys.exit('hay algo mal' if 'MAL' in dicho or dicho.count('=bien') < 15 or not abre or sonda[1] or nombre[1] else print('todo bien'))

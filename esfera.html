@@ -20,7 +20,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 </header>
 <main class="mapa">
   <figure class="lienzo" id="lienzo">
-    <div class="vistas" role="group" aria-label="Desde dónde se mira"><button type="button" data-vista="fuera" aria-pressed="true">Desde fuera</button><button type="button" data-vista="centro" aria-pressed="false">Desde el centro</button><button type="button" id="caminos" aria-pressed="false">Caminos</button></div>
+    <div class="vistas" role="group" aria-label="Desde dónde se mira"><button type="button" data-vista="fuera" aria-pressed="true">Desde fuera</button><button type="button" data-vista="centro" aria-pressed="false">Desde el centro</button><button type="button" data-vista="hemisferios" aria-pressed="false">Dos hemisferios</button><button type="button" id="caminos" aria-pressed="false">Caminos</button></div>
     <canvas id="esfera" role="img" aria-label="Una esfera con 786 letras árabes y, sobre ellas, los caminos de los 265 Nombres"></canvas>
     <div class="zoom" role="group" aria-label="Acercar y alejar">
       <button type="button" data-zoom="1" aria-label="Acercar">+</button>
@@ -36,6 +36,8 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
         hacen 786 nodos, el número de la basmala. Cada nodo lleva una letra, y cada letra es de uno o de varios Nombres.</p>
       <p>Gírala con el dedo o con el ratón. Toca una letra para ver qué Nombres pasan por ella, o busca un Nombre. «Desde el
         centro» la muestra por dentro, vista desde el punto que queda a la misma distancia de todas las letras.</p>
+      <p>«Dos hemisferios» la abre por el ecuador en dos círculos, cada uno visto desde su polo, como en los mapas antiguos del
+        cielo. Acércate para leer las letras, y arrastra para recorrerlos.</p>
       <details class="como"><summary>Cómo está hecha</summary>
         <p><b>El número da el lugar.</b> Los nodos se cuentan de vuelta en vuelta, desde abajo y de derecha a izquierda, como se
           cuentan las casillas de la tablilla, y cada Nombre parte del que señala su valor. <span data-c="exactas"></span> de los
@@ -44,7 +46,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
         <p><b>Cada letra va a un nodo vecino.</b> Donde dos Nombres comparten una letra, se cruzan: <span data-c="cruces"></span>
           nodos son de dos o más Nombres.</p>
         <p><b>Los contrarios van en espejo.</b> Las doce parejas de contrarios, y con ellas <i>al-Raḥmān</i> y <i>al-Raḥīm</i>, parten a la misma
-          altura, uno en cada hemisferio.</p>
+          altura, uno en cada hemisferio. En los dos círculos, a la misma distancia del centro.</p>
         <p><b>La alif es el eje.</b> En los dos polos solo hay alif. Ibn ʿArabī dice de ella que «tiene el movimiento recto»
           (<i>Fut.</i> II 122) y que es «el punto central del círculo y su circunferencia» (<i>Fut.</i> I 65).</p>
         <p><b>No sobra ningún nodo.</b> Los 786 llevan la letra de algún Nombre.</p>
