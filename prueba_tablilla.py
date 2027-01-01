@@ -163,7 +163,7 @@ f.addEventListener('load', async () => {
 # la de los 99: las siete de antes (índices 0 a 6) y, de las del libro, la primera y la última
 SIETE = ['El alfabeto', 'Los encuentros', 'Las parejas', 'Los parientes por el número', 'Los ecos', 'El cielo', 'Los arcanos']
 L99 = ('?t=noventa&l=0.0', '?t=noventa&l=7.4', '?t=noventa&l=18.26')
-LF = ['?l=25.6', '?l=25.20']   # el corazón y los dos círculos
+LF = ['?l=25.6', '?l=25.14']   # el corazón y los dos círculos
 _d = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
 TAB = json.loads(re.search(r'^const TABLILLAS = (.*?);$', _d, re.M | re.S)[1])
 _NL = len(TAB['noventa']['lecturas'])   # las lecturas de datos.js; detrás, las agrupaciones de la lista y «Fuera de esta tablilla»
@@ -225,12 +225,12 @@ def main():
                  and len(t7['Las cubiertas y sus parejas']['ns']) == 6 and len(t7['Las cubiertas y sus parejas']['fuera']) == 1
                  and len(t7['Las diez categorías']['ns']) == 6)
         res += ' tres_siete_doce=' + ('bien' if bien7 else 'MAL')
-        # las figuras de varios Nombres (cap. 7, §7): las nueve bordadas, sus cruces; las doce geométricas y las tres que suman, sus esquinas, y se quitan al salir
+        # las figuras de varios Nombres (cap. 7, §7): las nueve bordadas, sus cruces; las seis geométricas y las tres que suman, sus esquinas, y se quitan al salir
         i7 = next(i for i, x in enumerate(lec) if x['titulo'] == 'Figuras de varios Nombres')
         fg = [i['figura'] for i in lec[i7]['items']]
         corazon, circulos = (re.search(r'<g class="dibujo">(.*?)</g>', abre[q][0], re.S) for q in LF)
-        bienF = ([f'?l={i7}.6', f'?l={i7}.20'] == LF and [len(f.get('cruces', [])) for f in fg] == [5, 7, 7, 5, 7, 9, 14, 15, 17] + [0] * 15
-                 and [len(f.get('puntos', [])) for f in fg[21:]] == [4, 3, 4] and [i for i, f in enumerate(fg[21:]) if f.get('centro')] == [0, 2]
+        bienF = ([f'?l={i7}.6', f'?l={i7}.14'] == LF and [len(f.get('cruces', [])) for f in fg] == [5, 7, 7, 5, 7, 9, 14, 15, 17] + [0] * 9
+                 and [len(f.get('puntos', [])) for f in fg[15:]] == [4, 3, 4] and [i for i, f in enumerate(fg[15:]) if f.get('centro')] == [0, 2]
                  and corazon and corazon[1].count('<path') == 4 * 14 and circulos and circulos[1].count('class="forma"') == 2
                  and circulos[1].count('class="vertice"') == 6 and 'class="dibujo"' not in abre['?n=1'][0])
         res += ' figuras=' + ('bien' if bienF else 'MAL')

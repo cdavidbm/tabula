@@ -801,21 +801,9 @@ Es la figura más grande, con diecisiete casillas: dos pétalos abiertos, un est
 
 Tiene dos lados iguales. *Al-Nāfiʿ*, el que Beneficia, y *al-Ḍārr*, el que Daña, son contrarios y están en la misma columna; *al-Raḥmān*, el Omnicompasivo, queda a la misma distancia de los dos. Al-Tilimsānī lo dice con palabras (§§69–70): el que Beneficia recorre todos los grados de *al-Raḥmān*, y una de las dos vías del daño viene también de Él, de un exceso de misericordia, como en la lluvia que mata. El provecho y el daño están en la figura igual de cerca de la misericordia.
 
-## Los 99 · Figuras de varios Nombres · Triángulo casi equilátero
-
-Sus tres lados son casi iguales; en una cuadrícula no pueden serlo del todo. En dos esquinas están *al-Muḥyī*, el que da la Vida, y *al-Mumīt*, el que da la Muerte, y en la tercera, *al-Ājir*, el Último, el que queda cuando la una y la otra han pasado. Ninguno de los tres está más cerca de uno que de otro: lo que empieza, lo que acaba y lo que sigue después guardan la misma distancia.
-
 ## Los 99 · Figuras de varios Nombres · Triángulo rectángulo
 
 Es la mitad de un cuadrado partido por su diagonal. En el ángulo recto está *al-Mubdiʾ*, el que Inicia, y en las otras dos esquinas, *al-Awwal*, el Primero, y *al-Muqaddim*, el que Adelanta. Son tres maneras de estar al comienzo: el Primero no tiene un antes, el que Inicia pone las cosas en marcha y el que Adelanta las lleva hacia delante, paso a paso. Los tres empiezan en la casilla de su valor, así que a este triángulo lo dibujan sus números, sin que cuente el orden en que se trazó la tablilla.
-
-## Los 99 · Figuras de varios Nombres · La escuadra de la custodia
-
-Tiene un ángulo recto y dos lados iguales, como la escuadra con que un albañil comprueba que un muro está derecho. La hacen los tres Nombres de la custodia: *al-Ḥafīẓ*, el Guardián, en el ángulo recto; *al-Māniʿ*, el que Impide, y *al-Muhaymin*, el Custodio. Meyer et al. leen *al-Māniʿ* en la defensa de una fortaleza, y en el *Kašf* de Ibn ʿArabī el Custodio contiene al Guardián (n.º 8). Guardar una casa empieza por que sus muros estén a escuadra.
-
-## Los 99 · Figuras de varios Nombres · Cuadrado
-
-Está de punta, y sus cuatro Nombres son de la familia que Meyer et al. llaman «Los misterios del amor». *Al-Raḥmān*, el Omnicompasivo, es la misericordia que alcanza a todos; *al-Raḥīm*, el Misericordioso, la que llega a cada uno; *al-Laṭīf*, el Sutil, la delicadeza, y *al-Ḥalīm*, el Indulgente, la paciencia. Son cuatro maneras de amar, y en el cuadrado ninguna está más lejos de la siguiente que las otras.
 
 ## Los 99 · Figuras de varios Nombres · El cuadrado del Originador
 
@@ -828,18 +816,6 @@ Es el doble de largo que de ancho. En un lado corto están *al-Kabīr*, el Grand
 ## Los 99 · Figuras de varios Nombres · Rombo
 
 Tiene los cuatro lados iguales y ningún ángulo recto, y sus cuatro lados son relaciones que ya estaban dichas. *Al-ʿAlīm*, el que Sabe, y *al-Ḥakīm*, el Sabio, van juntos en treinta y seis aleyas. Las otras tres son de al-Tilimsānī (§§9 y 51): *al-Raqīb*, el Vigilante, depende del que Sabe; entra en *al-Bāṭin*, el Oculto, para quien cree en Él sin verlo, y en el Oculto entra también la sabiduría que no se muestra. Quien da la vuelta al rombo pasa de lo que se sabe a lo que no se ve, y vuelve.
-
-## Los 99 · Figuras de varios Nombres · Trapecio
-
-Es una figura larga y estrecha, tendida desde el centro hacia el fondo. En el lado corto de arriba están los dos que miran, *al-Baṣīr*, el que Ve, y *al-Raqīb*, el Vigilante; abajo, *al-Bāṭin*, el Oculto, y *al-Jabīr*, el Conocedor de lo íntimo. Es la mirada que baja hasta lo que está escondido.
-
-## Los 99 · Figuras de varios Nombres · Pentágono
-
-Es casi regular, y sus cinco Nombres son de la familia que Meyer et al. llaman «El arco de ascenso y descenso», el ciclo en que lo oculto aparece por etapas y por etapas vuelve. Dar la vuelta a la figura es hacer ese recorrido: *al-Ḥayy*, el Viviente; *al-Awwal*, el Primero; *al-Muʿīd*, el que hace Volver; *al-Mumīt*, el que da la Muerte; *al-Mubdiʾ*, el que Inicia, y otra vez el Viviente. Después de la muerte viene el que Inicia, y a su lado está la vida.
-
-## Los 99 · Figuras de varios Nombres · Hexágono
-
-Ibn ʿArabī dice que «la más excelente y más sólida de las figuras es el hexágono» (*Fut.* II 675), y en otro lugar recuerda las celdas de las abejas, que se juntan sin dejar huecos (*Fut.* II 433). Este es casi regular, y sus seis Nombres son del Sol. En medio empieza *al-Gaffār*, el que Perdona sin cesar. La majestad, el testimonio, la luz, el comienzo, la misericordia y el rango rodean al perdón.
 
 ## Los 99 · Figuras de varios Nombres · Dos círculos
 
