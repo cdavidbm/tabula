@@ -695,11 +695,11 @@ En el reparto de al-Būnī, las dos م y la ه son de fuego, y la ل de tierra: 
 
 ## Sayyid
 
-*Sayyid*, el Soberano, viene de la raíz s-w-d. Esta raíz da a la vez lo negro, *aswad*, y el señorío, *siyāda*. En la súplica la palabra sale como *Sayyidanā*, nuestro Soberano. El Corán usa la raíz diez veces y la palabra tres. Los ángeles anuncian que Juan será un jefe (Corán 3:39). En la historia de José, *sayyid* es el marido, al que José y la mujer encuentran a la puerta (Corán 12:25).
+*Sayyid*, el Amo, viene de la raíz s-w-d. Esta raíz da a la vez lo negro, *aswad*, y el señorío, *siyāda*. En la súplica la palabra sale como *Sayyidanā*, nuestro Amo. El Corán usa la raíz diez veces y la palabra tres. Los ángeles anuncian que Juan será un jefe (Corán 3:39). En la historia de José, *sayyid* es el marido, al que José y la mujer encuentran a la puerta (Corán 12:25).
 
 Para los diccionarios que reúne Lane, el *sayyid* es el jefe, el señor o el dueño. Es el que está puesto sobre otros, el marido y el amo del esclavo. Es también el que aventaja a los demás en juicio y en bienes, en apartar el daño y en hacer el bien. Es el generoso, y el manso que soporta el daño de los suyos sin dejarse vencer por la ira. Se dice además de lo más eminente de cada cosa: el Corán es el señor de las palabras (Lane, p. 1462).
 
-Sabzawārī no explica la palabra por separado. Cita la sección entera, en otro orden, y la comenta de una vez. Dice que sus palabras ya están explicadas y que lo nuevo es el sufijo *-nā*, nuestro, que une cada Nombre a quien lo pronuncia. Esa unión honra al que invoca y le da orgullo y deleite (Sabzawārī, I 201–202). La sección 53 del *Ŷawšan* reúne diez Nombres con ese sufijo: nuestro Señor, nuestro Dios, nuestro Soberano, nuestro Patrono, y así hasta nuestro Médico.
+Sabzawārī no explica la palabra por separado. Cita la sección entera, en otro orden, y la comenta de una vez. Dice que sus palabras ya están explicadas y que lo nuevo es el sufijo *-nā*, nuestro, que une cada Nombre a quien lo pronuncia. Esa unión honra al que invoca y le da orgullo y deleite (Sabzawārī, I 201–202). La sección 53 del *Ŷawšan* reúne diez Nombres con ese sufijo: nuestro Señor, nuestro Dios, nuestro Amo, nuestro Patrono, y así hasta nuestro Médico.
 
 ### Las letras
 

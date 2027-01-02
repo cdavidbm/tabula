@@ -307,7 +307,7 @@ secs_ = lambda ss: ', '.join(map(str, dict.fromkeys(ss)))
 UMB = json.load(open(os.path.join(AQUI, '..', 'datos', 'umbral.json'), encoding='utf-8'))
 assert len(UMB) == 95
 UMB_I = {w['tr']: i for i, w in enumerate(UMB)}
-UMB_DE = lambda t: UMB_I.get({'Sayyidanā': 'Sayyid'}.get(t, t))      # en la oración, «nuestro Soberano»
+UMB_DE = lambda t: UMB_I.get({'Sayyidanā': 'Sayyid'}.get(t, t))      # en la oración, «nuestro Amo»
 
 
 def it_seccion(s, ntr_, de_='de la lista', umbral=True):

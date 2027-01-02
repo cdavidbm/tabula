@@ -422,6 +422,10 @@ def escena(m, pag, texto_plano, usadas):
         usadas.update(ids)
     elif tipo == 'letras':
         d['lado'], d['letras'] = T[tab]['lado'], letras_de(ps, donde, tab)
+        # cada tarjeta acaba con el enlace a la ficha de su letra (la lectura «El alfabeto»); `ir`: la voz no lo lee
+        abc = {x.get('letra'): j for j, x in enumerate(T['noventa']['lecturas'][0]['items'])}
+        ps = [re.sub('</p>$', f' <a class="ir ficha-letra" href="../tablilla.html?l=0.{abc[x["l"]]}">Leer más en la ficha de la {x["nombre"]} →</a></p>', p.strip())
+              for p, x in zip(ps, d['letras'])]
         del d['tab']
     elif tipo == 'cifras':
         vs, qs = grupos_de(a.get('valores', '')), grupos_de(a.get('quien', ''))

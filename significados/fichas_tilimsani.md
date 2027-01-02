@@ -44,7 +44,7 @@ Solo al-Bayhaqī menciona a *al-ʿĀlim*. Aparece en la aleya «Conocedor de lo 
 
 Solo Ibn Barraŷān cuenta a *al-Alīm al-Ajḏ* entre los Nombres divinos. Aparece en la sura de Hūd: «su apresamiento es doloroso, severo» (Corán 11:102). Doloroso quiere decir aquí que causa dolor. El apresamiento viene de pedir cuentas por los pecados y del cautiverio: el apresado es un cautivo. Un hadiz dice que Dios da plazo al injusto, pero cuando lo apresa no lo suelta. El Nombre equivale a *al-Šadīd al-ʿAḏāb*, el Severo en el Castigo.
 
-Actúa sobre todo en los grados del Nombre *Allāh*, y a *al-Raḥmān* solo se une en cuanto este lo abarca todo. Dios da a cada ser una medida propia, que lo distingue, y otra común, que es la existencia. Cuando una manifestación de *al-Qahhār*, el que Todo lo Vence, toca lo común de un ser, este la recibe con gusto, y ese deleite se atribuye a *al-Raḥmān*. Cuando toca lo propio, le resulta contraria, y *al-Wāqī*, el que Preserva, no puede apartarla. El dolor es sentir lo contrario: ante los Nombres divinos, se sufre en la medida en que uno no concuerda con ellos.
+Actúa sobre todo en los grados del Nombre *Allāh*, y a *al-Raḥmān* solo se une en cuanto este lo abarca todo. Dios da a cada ser una medida propia, que lo distingue, y otra común, que es la existencia. Cuando una manifestación de *al-Qahhār*, el que Todo lo Vence, toca lo común de un ser, este la recibe con gusto, y ese deleite se atribuye a *al-Raḥmān*. Cuando toca lo propio, le resulta contraria, y *al-Wāqī*, el que Protege, no puede apartarla. El dolor es sentir lo contrario: ante los Nombres divinos, se sufre en la medida en que uno no concuerda con ellos.
 
 El más castigado de los moradores del Fuego es el que menos concuerda; pero cuando prevalece la misericordia, es el que más disfruta en él. Todo castigo, aquí y en la otra vida, viene de un desacuerdo. Quien llega a concordar disfruta de lo que agrada y de lo que castiga.
 
@@ -174,7 +174,7 @@ Los tres sabios cuentan a *al-Ḍārr* entre los Nombres, y aparece en la sura d
 
 El daño viene por dos vías. Por la de *Allāh*, que ordena los grados, lo sufre quien no puede recibir el beneficio que necesita: es un daño por falta. Por la de *al-Raḥmān*, viene de un exceso de misericordia, como en quien come de más o en la lluvia que mata. La misericordia es existencia y busca el beneficio, pero en sus grados se une a lo que determina el que Daña. Quien tiene luz sabe llevar cada daño a su raíz. Como *al-Muḍill*, el Extraviador, este Nombre es del mundo del mandato y no del de la creación, porque el daño no forma parte del designio creador.
 
-El que sufre un daño puede llamar al Nombre opuesto o, sin palabras, a *al-Wāqī*, el que Preserva, a *Dāfiʿ*, el que Aparta el mal, o al Socorredor. La respuesta llega por fuera o por dentro, y haberse vuelto alguien que suplica ya es una respuesta. Puede recibir lo que pidió, o lo más bello y aún más (Corán 10:26), porque *al-Rāziq*, el que Da el Sustento, provee sin medida (Corán 2:212).
+El que sufre un daño puede llamar al Nombre opuesto o, sin palabras, a *al-Wāqī*, el que Protege, a *Dāfiʿ*, el que Aparta el mal, o al Socorredor. La respuesta llega por fuera o por dentro, y haberse vuelto alguien que suplica ya es una respuesta. Puede recibir lo que pidió, o lo más bello y aún más (Corán 10:26), porque *al-Rāziq*, el que Da el Sustento, provee sin medida (Corán 2:212).
 
 El daño de quien está velado ante la unidad viene casi siempre de *Allāh*, y rara vez de *al-Raḥmān*. Un ejemplo de lo segundo es la ira que nace del calor de la sangre y le impide someterse a su maestro. Lo mismo hace el exceso de peso, de comida, de riqueza o de juventud. En el retiro, este Nombre solo beneficia a quien tiene una estación como la de al-Basṭāmī, que decía amar a Dios por Su castigo y no por Su recompensa.
 
@@ -434,7 +434,7 @@ En resumen, Dios basta para todo lo que piden sus Nombres, que no tienen fin. To
 
 ## al-Kafīl
 
-Al-Bayhaqī e Ibn Barraŷān cuentan a *al-Kafīl* entre los Nombres divinos; al-Gazālī no. Aparece en la sura de la Abeja: «habéis puesto a Dios como garante sobre vosotros» (Corán 16:91). El garante es el fiador. Dios garantiza el sustento como *al-Rāziq*, el que Da el Sustento; la existencia, como *al-Jāliq*, el Creador; y aparta los daños como *al-Wāqī*, el que Preserva. *Kifl* es también lo doble: Dios da una doble porción de su misericordia (Corán 57:28).
+Al-Bayhaqī e Ibn Barraŷān cuentan a *al-Kafīl* entre los Nombres divinos; al-Gazālī no. Aparece en la sura de la Abeja: «habéis puesto a Dios como garante sobre vosotros» (Corán 16:91). El garante es el fiador. Dios garantiza el sustento como *al-Rāziq*, el que Da el Sustento; la existencia, como *al-Jāliq*, el Creador; y aparta los daños como *al-Wāqī*, el que Protege. *Kifl* es también lo doble: Dios da una doble porción de su misericordia (Corán 57:28).
 
 Dios devuelve cada cosa con un equivalente suyo, porque en la existencia nada se repite. Garantiza que vuelvan la noche y el día, la vigilia y el sueño, el movimiento, las miradas y la memoria. Garantiza que quien busca alcance. Sin esa garantía nadie esperaría nada, y el terror a la inexistencia, que llevamos dentro, borraría toda calma: ¿cómo llegaríamos hasta mañana?
 
@@ -652,7 +652,7 @@ El maestro manda invocar este Nombre al discípulo que se desprecia y pierde la 
 
 ## al-Muʾmin
 
-Los tres sabios cuentan a *al-Muʾmin* entre los Nombres divinos. Aparece en la sura de la Reunión: «la Paz, el Fiel» (Corán 59:23). Tiene dos sentidos: el que pone a salvo de los temores del Día de la Resurrección (Corán 43:68) y el fiel con los que fueron fieles a su pacto (Corán 33:23). En el primero le tocan *al-Ḥalīm*, el Indulgente, *al-Raḥīm*, el Misericordioso, y *al-Wāqī*, el que Preserva. Toda seguridad es acto suyo, y el bien y su contrario no tienen otro agente. En el segundo, todo asentimiento a la verdad viene de Él, que está en la lengua de todo el que habla. Invocado en el retiro, ayuda a quien dominan el miedo y el pavor.
+Los tres sabios cuentan a *al-Muʾmin* entre los Nombres divinos. Aparece en la sura de la Reunión: «la Paz, el Fiel» (Corán 59:23). Tiene dos sentidos: el que pone a salvo de los temores del Día de la Resurrección (Corán 43:68) y el fiel con los que fueron fieles a su pacto (Corán 33:23). En el primero le tocan *al-Ḥalīm*, el Indulgente, *al-Raḥīm*, el Misericordioso, y *al-Wāqī*, el que Protege. Toda seguridad es acto suyo, y el bien y su contrario no tienen otro agente. En el segundo, todo asentimiento a la verdad viene de Él, que está en la lengua de todo el que habla. Invocado en el retiro, ayuda a quien dominan el miedo y el pavor.
 
 ## al-Mumīt
 

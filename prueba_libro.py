@@ -104,6 +104,13 @@ f.addEventListener('load', async () => {
         if (a < 1) opaca = 'MAL';
       }
       out.push(`letras=${n}/${ps_.length} vacios=${vacios} opaca=${opaca}`);
+      // el enlace a la ficha de la letra, el final de cada tarjeta: lleva a la de esa letra, y la voz no lo lee
+      const abc = JSON.parse((await (await fetch('datos.js')).text()).match(/^const TABLILLAS = (.*);$/m)[1]).noventa.lecturas[0].items;
+      const malos = ps_.filter(q => {
+        const a = q.querySelector('a.ficha-letra'), j = a && (a.getAttribute('href').match(/^\.\.\/tablilla\.html\?l=0\.(\d+)$/) || [])[1];
+        return !j || abc[j].letra !== q.textContent.match(/\(([\u0600-\u06FF])/)[1] || /ficha/.test(W.eval('Voz').frases(q).pop().dicho);
+      });
+      out.push(`fichas_letra=${malos.length ? 'MAL ' + malos.length : 'bien'}`);
       // el fondo: sobre una letra de fuego (no la hamza), el bucle anda y el canvas pinta; pasada la escena, se para.
       // (el coste por fotograma no se puede medir aquí: con el tiempo virtual los relojes no avanzan; lo mide
       // investigacion/libro_web/medir_fondo.py en tiempo real)
