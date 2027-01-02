@@ -8,7 +8,7 @@
 <script>/* el tema, antes de pintar: el elegido (el mismo de la tablilla) o, si no, el del sistema */
 try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); } catch (e) {}</script>
 </head>
-<body class="pagina-libro">
+<body class="pagina-libro" data-fondo="1">
 <div class="barra" id="barra">
   <button type="button" class="redondo ind" id="ind" aria-label="Índice">☰</button>
   <a class="donde" href="index.html">7 · Los sellos</a>
@@ -18,6 +18,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <div class="avance" aria-hidden="true"><i id="avance"></i></div>
 <header class="portada"><span class="gigante" lang="ar" dir="rtl">٦</span><p class="num">07</p><h1>Los sellos</h1><div class="filete"></div><p class="entr">Ninguna mano les dio intención, y el ojo los llena.</p><p class="baja" aria-hidden="true">Desliza</p></header><main class="texto" id="texto">
 <p class="capitular">El capítulo anterior miró la tablilla como una obra de letras, y lo que dijo de ella vale para el conjunto: la masa de letras iguales, los colores que la separan, la orla. Queda por mirar el trazo de cada Nombre. Un Nombre, al escribirse, pasa de una casilla a la siguiente, y si se quitan las letras queda una línea con su forma: unas van rectas, otras doblan y alguna vuelve sobre sí misma. Este capítulo mira esas líneas como se miran unos dibujos, primero de una en una y después varias juntas; cuenta lo que el ojo ve en ellas, y acaba preguntando qué es un sello. Las hicieron unas reglas, y las reglas no saben qué es una copa ni una escalera. Por qué alguien las ve, y qué valor tiene lo que ve, es una pregunta que aquí se abre y que el capítulo <a class="cap" href="10.html">10</a> toma entera.</p>
+
 <h2 id="s1">1. La segunda escritura</h2>
 <p class="capitular">En la tablilla cada Nombre está escrito dos veces: con sus letras, que se leen casilla por casilla, y con su camino, la línea que une esas casillas. Las letras son las mismas en cualquier tablilla; el camino es propio de esta. El <strong>sello</strong> es esa segunda escritura vista sola (capítulo <a class="cap" href="04.html#s8">4</a>, §8), y la lámina 6 los reúne a los noventa y nueve. Los colores separan los caminos en la tablilla (capítulo <a class="cap" href="06.html#s3">6</a>, §3); la lámina 6 pone cada uno aparte.</p>
 <p>Paul Klee comparó la línea activa con un paseo sin meta. Los sellos son paseos de esa clase, pero sin dibujante: cada uno es lo que hicieron las reglas con unas letras y sus vecinas. Ninguna mano les dio intención, y el ojo los llena. Ver una figura en lo que nadie dibujó, como quien ve un animal en una nube, se llama pareidolia. Las pareidolias de este libro están en este capítulo, leídas con el Nombre al lado.</p>
@@ -100,5 +101,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <script src="../voz.js"></script>
 <script src="escenas.js"></script>
 <script src="libro.js"></script>
+<script src="adornos.js"></script>
+<script src="adornos/07.js"></script>
 </body>
 </html>

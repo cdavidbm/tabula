@@ -8,7 +8,7 @@
 <script>/* el tema, antes de pintar: el elegido (el mismo de la tablilla) o, si no, el del sistema */
 try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); } catch (e) {}</script>
 </head>
-<body class="pagina-libro">
+<body class="pagina-libro" data-fondo="1">
 <div class="barra" id="barra">
   <button type="button" class="redondo ind" id="ind" aria-label="Índice">☰</button>
   <a class="donde" href="index.html">8 · El cielo y las imágenes</a>
@@ -18,6 +18,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <div class="avance" aria-hidden="true"><i id="avance"></i></div>
 <header class="portada"><span class="gigante" lang="ar" dir="rtl">٧</span><p class="num">08</p><h1>El cielo y las imágenes</h1><div class="filete"></div><p class="entr">Ibn ʿArabī caracteriza los siete cielos, en el capítulo 371, por lo que Dios depositó junto a cada astro.</p><p class="baja" aria-hidden="true">Desliza</p></header><main class="texto" id="texto">
 <p class="capitular">El capítulo anterior miró los trazos de los Nombres, primero uno por uno y luego varios juntos, y el ojo encontró en ellos una copa, una escalera, un corazón. Con el cielo se ha hecho siempre algo parecido: las estrellas son puntos sueltos, y para reconocerlas los pueblos las unieron con líneas y dieron nombre a los dibujos, un carnero, un león, un escorpión. Este capítulo lleva los Nombres a ese cielo. Primero los reúne en torno a los siete planetas y a las cartas del tarot, dos agrupaciones que propone este libro; mira si en la tablilla han quedado juntos los que van con el mismo planeta o con la misma carta, y si en las oraciones de Ibn ʿArabī para la semana los Nombres siguen al planeta de su día (§§1–7). Después habla Ibn ʿArabī, que da a cada mansión de la Luna una letra y un Nombre, y cuenta cómo el mundo baja, esfera por esfera, del Trono a la tierra (§§8–9). Al final se ponen los grupos del libro frente a lo que juntan las fuentes (§10).</p>
+
 <h2 id="s1">1. Constelaciones de sentido</h2>
 <p class="capitular">Para reunir los Nombres en torno a los planetas, este libro da a cada uno de los siete un lema: la Luna, el vaso que recibe; Mercurio, el mensajero; Venus, la belleza que une; el Sol, la luz que ve; Marte, el poder que corta; Júpiter, la vida que se desborda; Saturno, la voluntad que delimita. No da a ningún planeta un Nombre único: reúne en torno a cada uno un séquito, una <strong>constelación de sentido</strong>.</p>
 <p>Juntar los astros y los nombres es un gesto de la cosmovisión antigua. Para al-Kindī, «cada estrella y cualquier signo tiene su propio nombre y su propio carácter conforme a él en virtud y en efecto» (al-Kindī, 1993, cap. 10), y las palabras se reparten entre los siete: «algunos encantamientos refuerzan la operación de Saturno, otros la de Júpiter, otros la de Marte, otros la del Sol, otros la de Venus, otros la de Mercurio, otros la de la Luna» (al-Kindī, 1993, cap. 6). Agripa pone sobre la tabla de cada planeta nombres divinos hebreos que valen alguno de sus números (Agripa, 1533/2021, II, 22; §3). En Biŷāya, el año 597 de la hégira (1200–1201), Ibn ʿArabī tuvo una visión en que se casaba con las estrellas y con las letras, que cuenta en el <em>Kitāb al-bāʾ</em>; Marconi la refiere, probablemente, a la ciencia de las letras, que entiende como una identificación con ellas (Marconi, 2022, p. 51 y n. 56). El reparto del capítulo <a class="cap" href="05.html#s1">5</a>, §1, da a cada planeta su constelación: los Nombres de su séquito, escritos en la tablilla entre los demás.</p>
@@ -155,7 +156,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <h2 id="s7">7. Los Nombres sin imagen</h2>
 <p class="capitular">Hubo Nombres sin planeta (§2), y hay también Nombres sin carta, porque un tema cercano no basta para dar una. En la tablilla, veinticinco de los noventa y nueve Nombres no tienen papel en ninguna carta. La ficha de cada Nombre, en la web, dice si tiene carta y cuál es su papel en ella.</p>
 <p><button type="button" class="nombre" data-tr="Ḏū l-Ŷalāl wa-l-Ikrām"><i>Ḏū l-Ŷalāl wa-l-Ikrām</i></button> es uno de ellos: ninguna carta lo tiene, porque ninguna reúne en un atributo la majestad y la munificencia.</p>
-<div class="orla" aria-hidden="true">✦</div>
+<div class="pausa de-noche" aria-hidden="true"><div class="umbral entrada"></div><div class="umbral salida"></div></div>
 <h2 id="s8">8. Las veintiocho mansiones</h2>
 <p class="capitular">Hasta aquí los grupos los ha hecho este libro, por el sentido de los Nombres y por el de las imágenes. Ibn ʿArabī tiene su propio orden, y lo saca de la letra. En el capítulo 198 cuenta cómo el mundo sale del Aliento del Misericordioso, igual que las letras salen del aliento del que habla, y da a cada cosa que sale un Nombre y una letra (capítulo <a class="cap" href="02.html#s7">2</a>, §7). Las letras son veintiocho, y las mansiones de la Luna también. Por eso cada letra, y con ella su Nombre, tiene además un sitio en el cielo.</p>
 <p>La Luna recorre el cielo en un mes, y cada noche se aloja en una mansión (<em>manzil</em>), un grupo de estrellas junto al camino del Sol: «tiene cada día una mansión, y recorre la esfera en veintiocho días» (<em>Fut.</em> II 446). En el capítulo 198, Ibn ʿArabī da a cada mansión una letra y un Nombre: el Nombre que produce un grado del mundo produce también su letra y su mansión. <button type="button" class="nombre" data-tr="al-Badīʿ"><i>Al-Badīʿ</i></button>, el Originador, produce el Cálamo, la <em>hamza</em> y al-Šaraṭān, la primera; <em>Rafīʿ al-daraŷāt</em>, el de los Grados Elevados, produce los rangos, la <span lang="ar" dir="rtl">و</span> y al-Rišāʾ, la última, «que es la cuerda; y la cuerda es la unión» (<em>Fut.</em> II 469). Lo hace para atarlo todo: la correspondencia «de los nombres divinos que hemos mencionado con las letras que hemos determinado y las mansiones que hemos traído, para que se ligue todo, unas partes con otras» (<em>Fut.</em> II 469). Las letras van en el orden en que salen, de la garganta a los labios (capítulo <a class="cap" href="02.html#s2">2</a>, §2), y los grados, del Cálamo, lo primero que existe, a los rangos de todo lo que existe.</p>
@@ -504,5 +505,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <script src="../voz.js"></script>
 <script src="escenas.js"></script>
 <script src="libro.js"></script>
+<script src="adornos.js"></script>
+<script src="adornos/08.js"></script>
 </body>
 </html>
