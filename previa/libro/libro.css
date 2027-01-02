@@ -534,13 +534,14 @@ span .sw.nudo { background: currentColor; }
 
 /* los adornos (docs/2027-01-01-adornos-diseno.md): el tejido del fondo, debajo del texto y más presente en los márgenes; la pausa, una pantalla
    entera sin texto; y los pequeños, entre secciones, en lugar de la orla */
-:root { --lapis: #27518f; }
-:root[data-tema=oscuro] { --lapis: #4f7fc4; }
+:root { --lapis: #27518f; --turquesa: #1f7f80; }
+:root[data-tema=oscuro] { --lapis: #4f7fc4; --turquesa: #3fa3a0; }
 .pagina-libro[data-fondo] { position: relative; }
-.tejido { position: absolute; z-index: -1; top: 0; left: 0; right: 0; overflow: hidden; pointer-events: none; opacity: calc(.13 * (1 - var(--noche, 0))); }
+.tejido { position: absolute; z-index: -1; top: 0; left: 0; right: 0; overflow: hidden; pointer-events: none; opacity: calc(var(--op, .13) * (1 - var(--noche, 0))); }
+.tejido.plena { -webkit-mask-image: none; mask-image: none; }   /* el que ya deja libre la columna */
 .tejido canvas { position: absolute; left: 0; width: 100%; height: 420px; }
 @media (min-width: 900px) {
-  .tejido { opacity: calc(.5 * (1 - var(--noche, 0)));
+  .tejido { opacity: calc(var(--op-ancha, .5) * (1 - var(--noche, 0)));
     -webkit-mask-image: linear-gradient(90deg, #000 0, #000 calc(50% - 27rem), rgb(0 0 0 / .17) calc(50% - 19rem), rgb(0 0 0 / .17) calc(50% + 19rem), #000 calc(50% + 27rem));
     mask-image: linear-gradient(90deg, #000 0, #000 calc(50% - 27rem), rgb(0 0 0 / .17) calc(50% - 19rem), rgb(0 0 0 / .17) calc(50% + 19rem), #000 calc(50% + 27rem)); }
 }
@@ -553,4 +554,5 @@ span .sw.nudo { background: currentColor; }
 .vidriera canvas { display: block; width: 100%; height: 100%; }
 .adorno { margin: 3.4rem 0 2.6rem; }
 .adorno canvas { display: block; width: 100%; }
+.adorno.ancha { width: var(--ancho, 100%); margin-left: calc(50% - var(--ancho, 100%) / 2); }
 @media (prefers-reduced-motion: reduce) { .pausa { height: 250svh; } }

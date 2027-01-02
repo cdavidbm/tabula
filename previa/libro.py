@@ -337,16 +337,26 @@ LINEAS = {
         ['al-Kindī', 92, 100, 'los nombres de Dios se los atribuyen los hombres']]}}
 
 
-# los adornos (docs/2027-01-01-adornos-diseno.md): bloques vacíos, sin texto; el «fondo» va una vez y vale para toda la página
-ADORNOS = {'fondo': '', 'pausa': '<div class="pausa de-noche" aria-hidden="true"><div class="umbral entrada"></div><div class="umbral salida"></div></div>'}
+# los adornos (docs/2027-01-01-adornos-diseno.md): bloques vacíos, sin texto; cada capítulo tiene los suyos en libro/adornos/NN.js. El «fondo» va una
+# vez y vale para toda la página; la «pausa» es de día, y «noche», la misma con la página a oscuras
+PAUSA = '<div class="pausa" aria-hidden="true"></div>'
+ADORNOS = {'fondo': '', 'pausa': PAUSA,
+           'noche': '<div class="pausa de-noche" aria-hidden="true"><div class="umbral entrada"></div><div class="umbral salida"></div></div>'}
 
 
 def adorno(m, pag):
     tipo = atributos(m[1]).get('tipo')
-    hay = set(re.findall(r'^    (\w+): \{', open(os.path.join(SAL, 'adornos.js'), encoding='utf-8').read().split('const PEQUENOS')[1].split('\n  };')[0], re.M))
-    if m[2].strip() or tipo not in hay | set(ADORNOS):
-        raise SystemExit(f'libro: {pag}: adorno «{tipo}»: o no existe o lleva algo dentro')
+    hay = set(re.findall(r'^  (\w+): \{', open(os.path.join(SAL, 'adornos', f'{pag}.js'), encoding='utf-8').read(), re.M))
+    if m[2].strip() or (tipo if tipo != 'noche' else 'pausa') not in hay:
+        raise SystemExit(f'libro: {pag}: adorno «{tipo}»: o no está en adornos/{pag}.js o lleva algo dentro')
     return ADORNOS.get(tipo, f'<div class="adorno" data-tipo="{tipo}" aria-hidden="true"></div>')
+
+
+def guiones_adornos(pag, adornos):
+    if not adornos:
+        return ''
+    datos = [f'adornos/{pag}_datos.js'] if os.path.exists(os.path.join(SAL, 'adornos', f'{pag}_datos.js')) else []
+    return ''.join(f'<script src="{f}"></script>\n' for f in ['adornos.js', *datos, f'adornos/{pag}.js'])
 
 
 def escena(m, pag, texto_plano, usadas):
@@ -643,10 +653,10 @@ def pagina(pag, pags, por):
                f'<h1>{html.escape(tit)}</h1><div class="filete"></div>'
                + (f'<p class="entr">{html.escape(po["entrada"])}</p>' if po.get('entrada') else '')
                + '<p class="baja" aria-hidden="true">Desliza</p></header>')
-    cuerpo = '<body class="pagina-libro"' + (' data-fondo="lazo"' if 'fondo' in adornos else '') + '>\n'
+    cuerpo = '<body class="pagina-libro"' + (' data-fondo="1"' if 'fondo' in adornos else '') + '>\n'
     return (cabeza(donde) + cuerpo + barra(html.escape(donde)) + portada +
             f'<main class="texto" id="texto">\n{h}\n</main>\n{pie}\n' + comun(pags, i, datos) +
-            ('<script src="adornos_datos.js"></script>\n<script src="adornos.js"></script>\n' if adornos else '') + '</body>\n</html>\n')
+            guiones_adornos(i, adornos) + '</body>\n</html>\n')
 
 
 def comun(pags, actual, datos):

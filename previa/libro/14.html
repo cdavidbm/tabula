@@ -8,7 +8,7 @@
 <script>/* el tema, antes de pintar: el elegido (el mismo de la tablilla) o, si no, el del sistema */
 try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); } catch (e) {}</script>
 </head>
-<body class="pagina-libro" data-fondo="lazo">
+<body class="pagina-libro" data-fondo="1">
 <div class="barra" id="barra">
   <button type="button" class="redondo ind" id="ind" aria-label="Índice">☰</button>
   <a class="donde" href="index.html">14 · Pasar unos por otros</a>
@@ -91,7 +91,8 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <script src="../voz.js"></script>
 <script src="escenas.js"></script>
 <script src="libro.js"></script>
-<script src="adornos_datos.js"></script>
 <script src="adornos.js"></script>
+<script src="adornos/14_datos.js"></script>
+<script src="adornos/14.js"></script>
 </body>
 </html>
