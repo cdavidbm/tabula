@@ -63,6 +63,7 @@ const ADORNO = (() => {
   function pausa(t, caja) {
     const d = Math.min(1.5, dpr());   // a pantalla entera, más puntos no se notan y van a saltos
     if (t.largo && !quieto) caja.style.height = t.largo + 'svh';
+    if (t.suelta) caja.classList.add('suelta');   // una figura en medio, que no llega a los bordes
     const cv = hace('canvas'), fija = hace('div', 'vidriera'); fija.appendChild(cv); caja.appendChild(fija);
     let w, h, ult;
     return {

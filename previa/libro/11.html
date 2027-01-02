@@ -8,7 +8,7 @@
 <script>/* el tema, antes de pintar: el elegido (el mismo de la tablilla) o, si no, el del sistema */
 try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); } catch (e) {}</script>
 </head>
-<body class="pagina-libro">
+<body class="pagina-libro" data-fondo="1">
 <div class="barra" id="barra">
   <button type="button" class="redondo ind" id="ind" aria-label="Índice">☰</button>
   <a class="donde" href="index.html">11 · El número</a>
@@ -18,6 +18,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <div class="avance" aria-hidden="true"><i id="avance"></i></div>
 <header class="portada"><span class="gigante" lang="ar" dir="rtl">٧٨٦</span><p class="num">11</p><h1>El número</h1><div class="filete"></div><p class="entr">En árabe, como en hebreo y en griego, cada letra vale un número.</p><p class="baja" aria-hidden="true">Desliza</p></header><main class="texto" id="texto">
 <p class="capitular">Dos palabras que suman lo mismo, ¿tienen algo que ver? La pregunta es de la lengua antes que de la tablilla, porque en árabe las letras son también cifras. Este capítulo empieza por esa costumbre, de dónde viene y qué dice Ibn ʿArabī del número (§1). Después la busca en los noventa y nueve: los que valen lo mismo (§2), los que valen un número que ya decía algo (§3) y uno que llena la tabla de Júpiter (§4). De la suma pasa a las letras que la hacen, a los Nombres escritos dentro de otros (§5) y a los que se leen en más de un sitio (§6). Y termina con tres cuentas de la tradición: el 786 de la basmala (§7), lo impar (§8) y la suma del alfabeto entero (§9).</p>
+
 <h2 id="s1">1. Una lengua que cuenta</h2>
 <p class="capitular">En árabe, como en hebreo y en griego, cada letra vale un número. Una palabra es, por eso, también una suma, y dos palabras de igual valor se tienen por emparentadas.</p>
 <p>La costumbre es más vieja que el islam y que la cábala (capítulo <a class="cap" href="09.html#s7">9</a>, §7), y junta dos cosas de distinto origen. El orden de las letras, alif, bāʾ, ŷīm, dāl, es el del alfabeto semítico del norte, que tenía veintidós y del que salieron el fenicio, el hebreo, el griego y el árabe (Barry, 1999, cap. 1); por eso los griegos dicen alfa, beta, gamma, delta. Los números se los pusieron los griegos, quizá en Mileto y quizá ya en el siglo VIII a. C., y de ellos pasaron a los demás pueblos (Barry, 1999, cap. 2). En hebreo aparecen por primera vez en monedas del siglo II a. C. (Barry, 1999, cap. 12). Contar un nombre es todavía más antiguo que ese sistema: una tablilla de Sargón II, rey de Asiria en el siglo VIII a. C., dice que la muralla de Jorsabad medía 16 283 codos, el número de su nombre (Barry, 1999, cap. 2).</p>
@@ -209,5 +210,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <script src="../voz.js"></script>
 <script src="escenas.js"></script>
 <script src="libro.js"></script>
+<script src="adornos.js"></script>
+<script src="adornos/11.js"></script>
 </body>
 </html>

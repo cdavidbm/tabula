@@ -19,7 +19,7 @@
     },
   },
   pausa: {
-    largo: 480,
+    suelta: true, largo: 480,
     pinta(c, w, h, k) {
       const u = Math.min(w, h) * (w < 700 ? .94 : .8) / (lado + 4) , va = tramo(k, .1, .86) * letras, g = Math.min(letras - 1, Math.floor(va)), v = (a, b) => suave(tramo(k, a, b));
       // el giro: un cuarto de vuelta al pasar de un lado al siguiente, y en las esquinas del teléfono el muro se encoge para no salirse

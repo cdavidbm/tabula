@@ -244,7 +244,7 @@ f.addEventListener('load', async () => {
     }
     // los adornos (2027-01-01): avanzan y se deshacen con la lectura, no dicen nada a quien escucha, no ensanchan la página
     const ads = [...D.querySelectorAll('.pausa, .adorno')];
-    if (ads.length) {
+    if (ads.length || D.body.dataset.fondo) {
       const A = W.eval('ADORNO'), mal = [], va = y => { W.scrollTo({top: y, behavior: 'instant'}); W.libroEscenas(); A.mover(); }, sin = W.matchMedia('(prefers-reduced-motion: reduce)').matches;
       await espera(500);   // que se midan
       for (const e of ads) {
@@ -257,6 +257,10 @@ f.addEventListener('load', async () => {
         if (e.getAttribute('aria-hidden') !== 'true' || e.textContent.trim()) mal.push(q + ':se lee');
       }
       if (D.body.dataset.fondo && !(D.querySelector('.tejido[aria-hidden=true] canvas') && W.getComputedStyle(D.querySelector('.tejido')).pointerEvents === 'none')) mal.push('fondo');
+      if (D.body.dataset.fondo) {   // en alguna de doce alturas, el fondo ha pintado algo
+        let pinta = false; for (let i = 1; i < 12 && !pinta; i++) { va(D.body.scrollHeight * i / 12); pinta = [...D.querySelectorAll('.tejido canvas')].some(cv => cv.width && cv.getContext('2d').getImageData(0, 0, cv.width, cv.height).data.some(v => v)); }
+        if (!pinta) mal.push('fondo:en blanco');
+      }
       if (D.documentElement.scrollWidth > W.innerWidth) mal.push('ancho');
       out.push(`adornos=${mal.length ? 'MAL[' + mal + ']' : 'bien'}`);
     }

@@ -12,7 +12,7 @@
   }
   ADORNO.monta({
   pausa: {
-    largo: 360,
+    suelta: true, largo: 360,
     pinta(c, w, h, k) {
       const u = Math.min(w * .92, h * .8) / 14.4, oro = color('--oro'), rojo = color('--rojo'), tinta = color('--tinta'), v = (a, b) => suave(tramo(k, a, b));
       c.translate(w / 2, h / 2 + 12); c.scale(u, u); c.lineWidth = 1 / u;

@@ -551,6 +551,7 @@ span .sw.nudo { background: currentColor; }
 .pausa > .umbral.salida { bottom: 0; }
 .vidriera { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; --velo: linear-gradient(#000 calc(80% + 20% * var(--noche, 0)), rgb(0 0 0 / var(--noche, 0)));   /* de día, el borde de abajo se disuelve */
   -webkit-mask-image: var(--velo); mask-image: var(--velo); }
+.suelta > .vidriera { --velo: none; }
 .vidriera canvas { display: block; width: 100%; height: 100%; }
 .adorno { margin: 3.4rem 0 2.6rem; }
 .adorno canvas { display: block; width: 100%; }
