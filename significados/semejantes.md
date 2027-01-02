@@ -23,7 +23,7 @@ Cuatro Nombres de la raíz *q-d-r*. *Al-Qādir* es el Capaz: puede hacer lo que 
 
 *al-ʿĀlim* · *al-ʿAlīm* · *al-ʿAllām* · *al-Jabīr*
 
-Tres formas de la raíz *ʿ-l-m* y un Nombre que la ahonda. Meyer et al. distinguen las formas: *ʿālim* es la única fuente del conocimiento, y *ʿalīm*, la emanación ilimitada de conocimiento que alcanza a todo (Meyer et al., 2011, cap. 22). Al-Tilimsānī recomienda *al-ʿĀlim* a los que empiezan el camino, porque mueve al examen de sí (TIL §139); *al-ʿAlīm* es el saber de Dios, que abarca lo interior y lo exterior (TIL §8); *al-ʿAllām*, en forma intensiva, es el que siempre sabe, y su saber es su Esencia (TIL §110).
+Tres formas de la raíz *ʿ-l-m* y un Nombre que la ahonda. Meyer et al. distinguen las formas: *ʿālim* es la única fuente del conocimiento, y *ʿalīm*, la emanación ilimitada de conocimiento que alcanza a todo (Meyer et al., 2011, cap. 22). Al-Tilimsānī recomienda *al-ʿĀlim* a los que empiezan el camino, porque mueve al examen de sí (TIL §139); *al-ʿAlīm* es el saber de Dios, que abarca en cada instante todo lo que se puede conocer (TIL §8); *al-ʿAllām*, en forma intensiva, es el que siempre sabe, y su saber es su Esencia (TIL §110).
 
 *Al-Jabīr* es una cualidad particular de ese saber: conoce lo interior de las cosas, como el que labra la tierra hasta lo hondo (TIL §30; Meyer et al., 2011, n.º 31).
 
@@ -55,7 +55,7 @@ Ninguno de los dos se apresura. *Al-Ḥalīm* no se apresura a castigar: al-Tili
 
 *al-Walī* · *al-Wālī* · *al-Mawlā*
 
-Tres Nombres de la cercanía. *Al-Walī* es el Amigo, el más cercano; al-Tilimsānī distingue grados en la *wilāya*: el auxilio, la tutela y, por encima, la amistad (TIL §14). *Al-Wālī* acentúa el lado protector de esa cercanía (Meyer et al., 2011, n.º 76). *Al-Mawlā* es el Patrono: el que ayuda, el vecino y el señor, metáforas, dice al-Tilimsānī, pero bellas (TIL §97).
+Tres Nombres de la cercanía. *Al-Walī* es el Amigo, el más cercano; al-Tilimsānī distingue grados en la *wilāya*: el auxilio, la tutela y, por encima, la excelencia, la de quien adora a Dios como si Lo viera (TIL §14). *Al-Wālī* acentúa el lado protector de esa cercanía (Meyer et al., 2011, n.º 76). *Al-Mawlā* es el Patrono: el que ayuda, el vecino y el señor, metáforas, dice al-Tilimsānī, pero bellas (TIL §97).
 
 ## La cercanía
 
@@ -107,7 +107,7 @@ Meyer et al. leen los tres primeros como tres tiempos de una misma obra, con la 
 
 *al-ʿAlī* · *al-Mutaʿālī* · *al-Rafīʿ* · *al-Rāfiʿ*
 
-*Al-ʿAlī* está por encima de todo, con una altura de cualidades que no es espacial (TIL §35). *Al-Mutaʿālī* es trascendente en su Esencia y, en ciertos grados de su revelación, visible con sus propios ojos (TIL §82). *Al-Rafīʿ* es el Sublime, y al-Tilimsānī admite que signifique el que eleva (TIL §114); *al-Rāfiʿ* es ese acto, el que hace subir a los seres por las estaciones espirituales (Meyer et al., 2011, n.º 23).
+*Al-ʿAlī* está por encima de todo. Unos sabios dicen que esa altura es de cualidades y no de lugar; otros la leen por el Trono, y al-Tilimsānī prefiere no entrar en la disputa (TIL §35). *Al-Mutaʿālī* es trascendente en su Esencia y, en ciertos grados de su revelación, visible con sus propios ojos (TIL §82). *Al-Rafīʿ* es el Sublime, y al-Tilimsānī admite que signifique el que eleva (TIL §114); *al-Rāfiʿ* es ese acto, el que hace subir a los seres por las estaciones espirituales (Meyer et al., 2011, n.º 23).
 
 ## La grandeza
 
@@ -187,7 +187,7 @@ Meyer et al. explican la diferencia por la forma: el Nombre compuesto dice *ŷal
 
 *al-Muntaqim* · *al-Šadīd al-ʿAḏāb* · *al-Šadīd al-Baṭš* · *al-Alīm al-Ajḏ*
 
-*Al-Muntaqim* castiga y restituye el equilibrio, y al-Tilimsānī explica cómo puede nacer de la misericordia (TIL §39). *Al-Šadīd al-ʿAḏāb* es la plenitud de la fuerza en el castigo (TIL §24), y *al-Šadīd al-Baṭš*, la acometida: al-Tilimsānī le hace pertenecer todos los Nombres de la venganza (TIL §141). *Al-Alīm al-Ajḏ* es el que causa dolor, como *samīʿ* puede significar el que hace oír (TIL §75).
+*Al-Muntaqim* castiga y restituye el equilibrio (Meyer et al., 2011, n.º 80), y al-Tilimsānī explica cómo puede nacer de la misericordia (TIL §39). *Al-Šadīd al-ʿAḏāb* es la plenitud de la fuerza en el castigo (TIL §24), y *al-Šadīd al-Baṭš*, la acometida: al-Tilimsānī le hace pertenecer todos los Nombres de la venganza (TIL §141). *Al-Alīm al-Ajḏ* es el que causa dolor, como *samīʿ* puede significar el que hace oír (TIL §75).
 
 ## La prueba
 
@@ -231,7 +231,7 @@ Meyer et al. explican la diferencia por la forma: el Nombre compuesto dice *ŷal
 
 *al-Quddūs* · *al-Salām* · *al-Ṭāhir*
 
-*Al-Quddūs* es la libertad de Dios de toda asociación, y su raíz es la de la pureza (TIL §127). *Al-Salām* es la paz y el estar a salvo; el *Kašf* lo distingue de *al-Quddūs* por el orden del camino: el siervo asume la trascendencia solo después de haberse santificado (*Kašf* n.º 6). *Al-Ṭāhir* es una pureza que es la misma santidad, y puede significar *al-Quddūs* (TIL §108).
+*Al-Quddūs* es la libertad de Dios de toda asociación, y su raíz es la de la pureza (TIL §127). *Al-Salām* es la paz y el estar a salvo. El *Kašf* lo distingue de *al-Quddūs* por el camino del siervo: con *al-Quddūs*, primero se purifica de un defecto; con *al-Salām* puede también estar a salvo de él desde el principio (*Kašf* n.º 6). *Al-Ṭāhir* es una pureza que es la misma santidad, y puede significar *al-Quddūs* (TIL §108).
 
 ## La confianza
 
@@ -285,7 +285,7 @@ Meyer et al. los distinguen: *al-Hādī* es la guía más general, la fuente de 
 
 *al-Muḥīṭ* · *al-Wāsiʿ*
 
-*Al-Muḥīṭ* rodea todas las cosas (TIL §6). *Al-Wāsiʿ* es la presencia que lo abarca todo sin contener ni estrechar, y al-Tilimsānī lo tiene por el Nombre que más se ajusta al nivel humano (TIL §16).
+*Al-Muḥīṭ* rodea todas las cosas (TIL §6). *Al-Wāsiʿ* es la presencia que lo abarca todo sin contener ni estrechar (Meyer et al., 2011, n.º 45), y al-Tilimsānī lo tiene por el Nombre que más se ajusta al nivel humano (TIL §16).
 
 ## La compañía
 

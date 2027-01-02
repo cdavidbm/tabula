@@ -1064,7 +1064,7 @@ El Corán dice: «Él los ama y ellos le aman» (Corán 5:54). El amor de Dios v
 
 Hay quien no sabe esto y explica el amor de Dios como misericordia. Dice que el Amoroso viene de *al-Raḥmān*, y en eso acierta. Pero pone a Dios por encima del amor, porque el amor supone que el amante necesita al amado. Olvida que la misericordia también es un lazo: *raḥma* viene de *raḥim*, el útero, y es un parentesco de madre.
 
-Otros creen que Dios solo ama a los piadosos o a los musulmanes. Al-Tilimsānī responde que eso vale en un grado, cuando el Amoroso actúa a través de *al-Hādī*, el Guía. Pero los grados de este Nombre no tienen fin, y Dios ama a todas sus criaturas. En rigor, las criaturas no forman un «todo», porque sus especies son infinitas; solo nuestro mundo es finito. Invocado en el retiro, da intimidad y amor.
+Otros creen que Dios solo ama a los piadosos o a los musulmanes. Al-Tilimsānī responde que eso vale en un grado, aquel en que el Amoroso procede de *al-Hādī*, el Guía. Pero los grados de este Nombre no tienen fin, y Dios ama a todas sus criaturas. En rigor, las criaturas no forman un «todo», porque sus especies son infinitas; solo nuestro mundo es finito. Invocado en el retiro, da intimidad y amor.
 
 ## al-Wafī
 

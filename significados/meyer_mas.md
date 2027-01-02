@@ -40,7 +40,7 @@ La ا abre también *al-Abadī*. En su poema es letra de las dos eternidades, la
 
 ## al-Muʾallif
 
-*al-Muʾallif*, el que Une los corazones, es el participio de *allafa*, juntar cosas distintas y hacer que se entiendan. El Corán no trae el Nombre, pero dice tres veces el verbo de Dios. Une las nubes antes de la lluvia (Corán 24:43). Unió los corazones de los que eran enemigos, y por Su favor amanecieron hermanos (3:103). Y al Profeta le dice que ni gastando todo lo que hay en la tierra los habría unido él (8:63).
+*al-Muʾallif*, el que Une los corazones, es el participio de *allafa*, juntar cosas distintas y hacer que se entiendan. El Corán no trae el Nombre, pero en tres aleyas dice de Dios el verbo. Une las nubes antes de la lluvia (Corán 24:43). Unió los corazones de los que eran enemigos, y por Su favor amanecieron hermanos (3:103). Y al Profeta le dice que ni gastando todo lo que hay en la tierra los habría unido él (8:63).
 
 Ibn ʿArabī lee dos veces esta última aleya. En una ve en ella la morada de la familiaridad, la de las bodas y la alegría (*Fut.* I 178). En la otra se fija en el pronombre: Dios no dice que unió sus corazones, dice que unió entre ellos. De ahí saca que Dios «unió entre los corazones de los creyentes y Él» (*Fut.* II 123). Los hombres se juntan unos con otros porque cada uno está unido a Dios.
 
@@ -53,7 +53,7 @@ La م la añade el molde, y es la letra del hombre. En el Aliento la produce *al
 La ف cierra. Tiene un mundo para ella sola, «el mundo mezclado» (*Fut.* I 58), porque se dice con el labio y con los dientes y está entre dos mundos. Su figura junta también dos naturalezas, la de la cabeza y la del cuerpo (*Fut.* I 74).
 
 - **Venus (propuesta):** Es el planeta de la amistad y de los acuerdos, el nexo que mantiene unido lo que Marte corta. *Al-Muʾallif* es ese nexo entre los corazones.
-- **XIX · El Sol:** Es los dos niños de la lámina: uno pone la mano en el cuello del otro, y el otro, en su corazón.
+- **XIX · El Sol:** Está en los dos niños de la lámina: uno pone la mano en el cuello del otro, y el otro, en su corazón.
 
 ## al-Mulhim
 
@@ -83,7 +83,7 @@ Ibn ʿArabī la trata como una estación del camino, en el capítulo 122. Empiez
 
 La raíz y-q-n da la primera ي, la ق y la ن. La segunda ي alarga la vocal y es la del molde de las cualidades que duran, el mismo de *al-Raḥīm*. La certeza que va y viene no es certeza.
 
-La ي que abre es para Ibn ʿArabī la letra del mensajero humano, «una letra que apareció en la tierra húmeda» (*Fut.* I 69): lo que viene de arriba y llega hasta el suelo. Así empieza la ciencia de la certeza, por algo que se oye decir. La ق lleva lo suyo arriba: «El secreto de la perfección de la *qāf* está en su cabeza» (*Fut.* I 67). En el Aliento la produce *al-Muḥīṭ*, el Abarcador, con el Trono, que rodea el mundo entero (*Fut.* II 436).
+La ي que abre es para Ibn ʿArabī la letra del mensajero humano (*Fut.* I 62), «una letra que apareció en la tierra húmeda» (*Fut.* I 69): lo que viene de arriba y llega hasta el suelo. Así empieza la ciencia de la certeza, por algo que se oye decir. La ق lleva lo suyo arriba: «El secreto de la perfección de la *qāf* está en su cabeza» (*Fut.* I 67). En el Aliento la produce *al-Muḥīṭ*, el Abarcador, con el Trono, que rodea el mundo entero (*Fut.* II 436).
 
 La ن cierra. De ella se ve la mitad; la otra, la de arriba, está oculta, y su punto la señala (*Fut.* I 53–54). Quien tiene certeza hace lo mismo con lo que no ve. Ibn ʿArabī pone el ejemplo de la orden de Dios, que el Corán da por venida «aunque no ha venido aún» (*Fut.* II 204).
 

@@ -86,7 +86,7 @@ en Böwering (2012), o Tustarī, en Garrido (2006), y, en algunos, los *Awrād*,
 ## El alfabeto
 
 Las letras de esta tablilla, en el orden en que salen de la boca, de la garganta a los labios: cada una con sus
-casillas encendidas. Son {letras} de las veintiocho. Abren la lista lo común a todas las letras, la
+casillas encendidas. Están las {letras}. Abren la lista lo común a todas las letras, la
 hamza, que no tiene casilla propia, y las tres vocales, que la tablilla no escribe.
 
 ## Las parejas

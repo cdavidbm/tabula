@@ -95,7 +95,7 @@ Los Nombres de la omnipresencia: sendas complementarias para realizar la presenc
 - PH *al-ʿAlī*
 - PH *al-Mutaʿālī*
 - PH *al-Walī*
-- *al-Muḥīṭ*: el que abarca, el que viene en el Corán justo después del Rey (TIL §6).
+- *al-Muḥīṭ*: el que abarca, el que viene después del Rey en el orden en que el Corán dice los Nombres (TIL §6).
 - *al-Qarīb*: el Cercano, el de la aleya en que Dios dice que está cerca de los siervos que preguntan por Él (TIL §26).
 - *al-Rafīʿ*: el Sublime, de la altura de *al-ʿAlī* y *al-Mutaʿālī* (TIL §114).
 - *Ḏū l-ʿArš*: el Señor del Trono (TIL §115).
@@ -238,7 +238,7 @@ La abundancia mirada en su totalidad, como clave para quienes padecen el sentimi
 - PH *al-Muqsiṭ*
 - *al-Rāziq*: el que provee; al-Tilimsānī lo explica en una palabra, el que da (TIL §136).
 - *Ḏū l-Ṭawl*: el Poseedor de la Gracia, la abundancia que Dios concede a quien quiere (TIL §113).
-- *al-Muzakkī*: el que purifica y acrecienta, de la palabra *zakāh* (TIL §98).
+- *al-Muzakkī*: el que purifica; al-Tilimsānī conoce también la lectura *al-Zakī*, y la entiende, por *zakāh*, como el que acrecienta sin fin (TIL §98).
 - *al-Wafī*: el que cumple a cada uno lo que le corresponde (TIL §99).
 - *al-Musaʿʿir*: el que Fija los Precios; su presencia rige los sustentos que se compran y se venden (*Futūḥāt*, cap. 558, §56).
 

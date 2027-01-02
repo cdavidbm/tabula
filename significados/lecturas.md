@@ -119,7 +119,7 @@ El cielo de este mundo es el de la Luna, el del lunes, y lo habita Adán, «que 
 
 ## El Aliento del Misericordioso · ت · al-Qābiḍ
 
-Con *al-Qābiḍ*, el que Contrae, salen la tāʾ y lo que aparece en el éter: los astros con cola y las combustiones. «El éter (*al-aṯīr*) es el elemento del fuego» (*Fut.* II 450), y cuando lo toca la humedad del aire, se enciende como las chispas que el abanico saca del fuego. Desde la misión del Profeta, esas centellas son proyectiles contra los demonios que suben a escuchar a los ángeles. Ibn ʿArabī cuenta que vio una en la circunvalación de la Kaaba, y que su luz duró más de una hora.
+Con *al-Qābiḍ*, el que Contrae, salen la tāʾ y lo que aparece en el éter: los astros con cola y las combustiones. «El éter (*al-aṯīr*) es el elemento del fuego» (*Fut.* II 450), y cuando toca la humedad del aire, una parte de ese aire se enciende, como las chispas que el abanico saca del fuego. Desde la misión del Profeta, esas centellas son proyectiles contra los demonios que suben a escuchar a los ángeles. Ibn ʿArabī cuenta que vio una en la circunvalación de la Kaaba, y que su luz duró más de una hora.
 
 ## El Aliento del Misericordioso · ز · al-Ḥayy
 
@@ -251,7 +251,7 @@ Dos parejas de forma se cruzan en esta ي. *Al-Muŷīb*, el que Responde, y *al-
 
 ## Los 99 · Los encuentros · 8·4 · م
 
-Tres de los cuatro recorren la Fātiḥa: la alabanza de *al-Ḥamīd*, el Alabado, la misericordia de *al-Raḥīm*, el Misericordioso, y el señorío de *Mālik al-Mulk*, el Dueño del Reino, que la sura da a Dios sobre el Día del Juicio. El cuarto, *al-Māŷid*, el Ilustre, es de la raíz de la gloria, y responde a esa aleya: según el hadiz que trae Ibn ʿArabī, cuando el orante dice «Rey del Día del Juicio», Dios dice: «Mi siervo me ha glorificado» (*Fut.* IV 261). La casilla pone la oración y su respuesta en un solo punto.
+Tres de los cuatro recorren la Fātiḥa: la alabanza de *al-Ḥamīd*, el Alabado, la misericordia de *al-Raḥīm*, el Misericordioso, y el señorío de *Mālik al-Mulk*, el Dueño del Reino, que la sura da a Dios sobre el Día del Juicio. El cuarto, *al-Māŷid*, el Ilustre, es de la raíz de la gloria, y responde a esa aleya: según el hadiz que trae Ibn ʿArabī al tratar del otro Nombre de esa raíz, *al-Maŷīd*, el Glorioso, cuando el orante dice «Rey del Día del Juicio», Dios dice: «Mi siervo me ha glorificado» (*Fut.* IV 261). La casilla pone la oración y su respuesta en un solo punto.
 
 ## Los 99 · Los encuentros · 7·4 · ل
 
@@ -283,11 +283,11 @@ Estos veintiún Nombres no añaden ninguna letra a la tablilla: cuando les llega
 
 ## Los 99 · Los parientes por el número · 20
 
-*Al-Wadūd*, el Amoroso, y *al-Hādī*, el Guía, valen veinte. En esta tablilla comparten casilla. Al-Tilimsānī los une cuando responde a quienes creen que Dios solo ama a los piadosos: eso vale en un grado, aquel en que el Amoroso actúa a través del Guía. Pero los grados del Amoroso no tienen fin, y Dios ama a todas sus criaturas.
+*Al-Wadūd*, el Amoroso, y *al-Hādī*, el Guía, valen veinte. En esta tablilla comparten casilla. Al-Tilimsānī los une cuando responde a quienes creen que Dios solo ama a los piadosos: eso vale en un grado, aquel en que el Amoroso procede del Guía. Pero los grados del Amoroso no tienen fin, y Dios ama a todas sus criaturas.
 
 ## Los 99 · Los parientes por el número · 62
 
-*Al-Ḥamīd*, el Alabado, y *al-Bāṭin*, el Oculto, valen sesenta y dos. Ibn ʿArabī da a *al-Ḥamīd* los dos sentidos de su forma: es el que alaba y el alabado, porque todo elogio vuelve a Dios. Y lee a *al-Bāṭin* por los vientres, lugares de la formación y del nacimiento: por ser Oculto, el mundo apareció de Él. Aquí están a un paso.
+*Al-Ḥamīd*, el Alabado, y *al-Bāṭin*, el Oculto, valen sesenta y dos. Ibn ʿArabī da a *al-Ḥamīd* los dos sentidos de su forma: es el que alaba y el alabado, porque todo elogio vuelve a Dios. Y lee a *al-Bāṭin* por los vientres, lugares de la formación y del nacimiento: por ser Oculto, el mundo apareció de Él. Y pide entenderlo con el intelecto y no con la fantasía, porque Dios no engendró (Corán 112:3). Aquí están a un paso.
 
 ## Los 99 · Los parientes por el número · 68
 
@@ -323,7 +323,7 @@ Ibn ʿArabī llama a este mundo el de la grandeza (*ʿaẓama*), al que Abū Ṭ
 
 ## Los 99 · Los mundos y las clases · El Malakūt
 
-La ḥāʾ, la jāʾ, la ʿayn y la gayn, el resto de la garganta, son del *Malakūt*, el mundo superior. En el capítulo 2 salen de las mismas esferas: «Del movimiento de ochenta y ocho esferas existen solo el frío y la sequedad» (*Fut.* I 52), y de ellas, estas cuatro. En el Aliento del capítulo 198 dan, por su orden, la Naturaleza, la sustancia polvorienta, el Cuerpo universal y la Figura. En esta tablilla, la ʿayn tiene 11 casillas, la ḥāʾ 6, la jāʾ 4 y la gayn 2: 23 en total.
+La ḥāʾ, la jāʾ, la ʿayn y la gayn, el resto de la garganta, son del *Malakūt*, el mundo superior. En el capítulo 2 salen de las mismas esferas: «Del movimiento de ochenta y ocho esferas existen solo el frío y la sequedad» (*Fut.* I 52), y de ellas, estas cuatro. En el Aliento del capítulo 198, la ʿayn da la Naturaleza; la ḥāʾ, la sustancia polvorienta; la gayn, el Cuerpo universal, y la jāʾ, la Figura. En esta tablilla, la ʿayn tiene 11 casillas, la ḥāʾ 6, la jāʾ 4 y la gayn 2: 23 en total.
 
 ## Los 99 · Los mundos y las clases · El mundo intermedio
 
@@ -351,7 +351,7 @@ La ŷīm, la ḍād, la jāʾ, la ḏāl, la gayn y la šīn no abren ni cierran
 
 ## Los 99 · Los mundos y las clases · Con punto
 
-El nombre árabe del alfabeto, *ḥurūf al-muʿŷam*, dice que las letras llevan puntos, y en su raíz está también lo oscuro: «Se llaman así porque su sentido es oscuro (uʿǧimat) para quien las examina» (*Fut.* I 52). Ibn ʿArabī lee los puntos: la gayn es una ʿayn, «ojo» y «esencia», velada por un punto. En esta tablilla, la ʿayn está en 11 casillas y la gayn, en 2. Las quince letras con punto ocupan 78 casillas y suman 114 puntos.
+El nombre árabe del alfabeto, *ḥurūf al-muʿŷam*, dice que las letras llevan puntos, y en su raíz está también lo oscuro: «Se llaman así porque su sentido es oscuro (uʿǧimat) para quien las examina» (*Fut.* I 52). En los *Awrād* de Ibn ʿArabī, la gayn es una ʿayn, «ojo» y «esencia», velada por un punto (Beneito y Hirtenstein, 2000, notas). En esta tablilla, la ʿayn está en 11 casillas y la gayn, en 2. Las quince letras con punto ocupan 78 casillas y suman 114 puntos.
 
 ## Los 99 · Los mundos y las clases · Sin punto
 
@@ -399,7 +399,7 @@ Con *al-Razzāq*, el que Provee, salen las plantas y la ṯāʾ. El capítulo ex
 
 ## Los 99 · El Aliento del Misericordioso · م · al-Ŷāmiʿ
 
-Con *al-Ŷāmiʿ*, el que Reúne, salen el hombre y la mīm. «El nombre que reúne es Allah» (*Fut.* II 468): para formar a Adán, Dios reunió Sus dos manos, «le dio todas las realidades del mundo, y se le manifestó en todos los nombres» (*Fut.* II 468). El hombre es el espíritu del mundo, y si se separara de él, el mundo moriría. En esta tablilla, la mīm tiene 18 casillas, tantas como la alif, y en las letras de los noventa y nueve Nombres es la que más se repite: 47 veces de 397.
+Con *al-Ŷāmiʿ*, el que Reúne, salen el hombre y la mīm. «El nombre que reúne es Allah» (*Fut.* II 468): para formar a Adán, Dios reunió Sus dos manos, «le dio todas las realidades del mundo, y se le manifestó en todos los nombres» (*Fut.* II 468). El hombre perfecto es el espíritu del mundo, y si se separara de él, el mundo moriría. En esta tablilla, la mīm tiene 18 casillas, tantas como la alif, y en las letras de los noventa y nueve Nombres es la que más se repite: 47 veces de 397.
 
 ## Los 99 · Figuras de los sellos · Las verticales
 
@@ -515,7 +515,7 @@ Son de tierra la ŷīm, la dāl, la hāʾ, la mīm, la nūn, la tāʾ y la ṯā
 
 ## Los 99 · Los elementos en las Futūḥāt · La qāf, de agua y de fuego
 
-En el capítulo 2, la qāf tiene dos elementos a partes iguales, el agua y el fuego, y para al-Būnī es de agua. El capítulo dice de ella: «El secreto de la perfección de la *qāf* está en su cabeza» (*Fut.* I 67), el círculo con su punto. En esta tablilla tiene 7 casillas. Está en dieciséis de los noventa y nueve Nombres, entre ellos los cuatro de la fuerza que Ibn ʿArabī da a la hamza, y al contar el elemento de un Nombre cuenta los dos.
+En el capítulo 2, la qāf tiene dos elementos a partes iguales, el agua y el fuego, y para al-Būnī es de agua. El capítulo dice de ella: «El secreto de la perfección de la *qāf* está en su cabeza» (*Fut.* I 67), el círculo con su punto. En esta tablilla tiene 7 casillas. Está en dieciséis de los noventa y nueve Nombres, entre ellos cuatro de los cinco de la fuerza que Ibn ʿArabī da a la hamza, y al contar el elemento de un Nombre cuenta los dos.
 
 ## Los 99 · Los elementos en las Futūḥāt · La alif, sin elemento
 
@@ -543,7 +543,7 @@ El aire es cálido y húmedo: lo caliente expande y lo húmedo une. Reúne 33 No
 
 ## Por el elemento · Agua
 
-El agua es fría y húmeda: lo frío contrae y lo húmedo une. Reúne 28 Nombres: 20 por el elemento mayor de sus letras, 7 por el menor y uno, *al-Qābiḍ*, el que Contrae, por su sentido. Sus letras en Ibn ʿArabī son la ḥāʾ, la ṭāʾ, la fāʾ, la šīn, la ḍād, la ẓāʾ, la gayn y, a medias, la qāf. Por la gayn y la fāʾ entran los tres Nombres del perdón, *al-Gāfir*, *al-Gaffār* y *al-Gafūr*: perdonar (*gafr*) es cubrir, como el agua cubre. Por la fāʾ, los que abren y hienden, *al-Fattāḥ*, *al-Fātiq* y *al-Fāṭir*. Y está *al-Ḥayy*, el Viviente: «Y hemos hecho del agua toda cosa viviente» (Corán 21:30; *Fut.* II 452).
+El agua es fría y húmeda: lo frío contrae y lo húmedo une. Reúne 28 Nombres: 20 por el elemento mayor de sus letras, 7 por el menor y uno, *al-Qābiḍ*, el que Contrae, por su sentido. Sus letras en Ibn ʿArabī son la ḥāʾ, la ṭāʾ, la fāʾ, la šīn, la ḍād, la ẓāʾ, la gayn y, a medias, la qāf. Por la gayn y la fāʾ entran los tres Nombres del perdón, *al-Gāfir*, *al-Gaffār* y *al-Gafūr*: perdonar (*gafr*) es cubrir, como el agua cubre. Por la fāʾ, los que abren y hienden, *al-Fattāḥ*, *al-Fātiq* y *al-Fāṭir*. Y está *al-Ḥayy*, el Viviente: «Y hemos hecho del agua toda cosa viviente» (Corán 21:30), la aleya con que Ibn ʿArabī empieza a hablar del agua en el capítulo 198 (*Fut.* II 452).
 
 ## Por el elemento · Tierra
 
@@ -715,7 +715,7 @@ La segunda sura empieza con estas tres letras sueltas. Ibn ʿArabī las lee como
 
 ## Los 99 · Tres, siete, diez y doce · La basmala, siete y doce
 
-La basmala tiene diecinueve letras: siete de *bismi Llāh* y doce de *al-Raḥmān al-Raḥīm*. Ibn ʿArabī las pone en correspondencia con «los doce signos y los siete astros» (*Fut.* I 180). En las siete primeras, la del medio es la alif de *Allāh*, con tres a cada lado. Las doce siguientes dan medio año a cada Nombre de la misericordia. Con las tres letras que abren la segunda sura son veintidós, las del alfabeto hebreo. Aquí se encienden las diez que son distintas, que ocupan más de la mitad de la tablilla.
+La basmala tiene diecinueve letras: siete de *bismi Llāh* y doce de *al-Raḥmān al-Raḥīm*. Ibn ʿArabī hace corresponder con unas mismas diecinueve moradas «los doce signos y los siete astros» y «las letras de la basmala» (*Fut.* I 180). En las siete primeras, la del medio es la alif de *Allāh*, con tres a cada lado. Las doce siguientes dan medio año a cada Nombre de la misericordia. Con las tres letras que abren la segunda sura son veintidós, las del alfabeto hebreo. Aquí se encienden las diez que son distintas, que ocupan más de la mitad de la tablilla.
 
 ## Los 99 · Tres, siete, diez y doce · Las cubiertas y sus parejas
 
@@ -751,7 +751,7 @@ De la ẓāʾ a la wāw, las letras de la punta de la lengua y de los labios. Co
 
 ## Los 99 · Tres, siete, diez y doce · Las diez categorías
 
-Las *sefirot* son «diez y no nueve», «diez y no once» (Kaplan, 1990/1994, p. 64). El diez de Ibn ʿArabī es el de las categorías, y cada una depende de algo de Dios (*Fut.* II 435). Siete se pueden decir con un Nombre: la sustancia, con *al-Qayyūm*; el tiempo, con *al-Awwal*; el lugar, con *al-Raḥmān*; la cantidad, con *al-Ḥasīb*; la relación, con *al-Rabb*; el actuar, con *al-Jāliq*, y el padecer, con *al-Muŷīb*, que atiende al que pide.
+Las *sefirot* son «diez y no nueve», «diez y no once» (Kaplan, 1990/1994, p. 64). El diez de Ibn ʿArabī es el de las categorías, y cada una depende de algo de Dios (*Fut.* II 435). Este libro dice siete de ellas con un Nombre: la sustancia, con *al-Qayyūm*; el tiempo, con *al-Awwal*; el lugar, con *al-Raḥmān*; la cantidad, con *al-Ḥasīb*; la relación, con *al-Rabb*; el actuar, con *al-Jāliq*, y el padecer, con *al-Muŷīb*, que atiende al que pide.
 
 ## Los 99 · Tres, siete, diez y doce · Los dos sonidos de las dobles
 
@@ -775,15 +775,15 @@ Tiene la misma forma que el anterior, casilla por casilla. Lo hacen *al-Wāsiʿ*
 
 ## Los 99 · Figuras de varios Nombres · La puerta
 
-Es un dintel de tres casillas que se apoya en dos jambas. El dintel es también la segunda fila del escudo del Inmenso y el que Sabe. La hacen *al-Muʿizz*, el que Ennoblece, y *al-ʿAdl*, el Justo. Ibn ʿArabī nombra al primero cuando trata del segundo (*Fut.* IV 236). La puerta se puede leer así: a la nobleza se entra por la justicia.
+Es un dintel de tres casillas que se apoya en dos jambas. El dintel es también la segunda fila del escudo del Inmenso y el que Sabe. La hacen *al-Muʿizz*, el que Ennoblece, y *al-ʿAdl*, el Justo. Ibn ʿArabī nombra al primero cuando trata del segundo (*Fut.* IV 237). La puerta se puede leer así: a la nobleza se entra por la justicia.
 
 ## Los 99 · Figuras de varios Nombres · El ave
 
-Son dos trazos que bajan y se encuentran en medio, como dibujan los niños un pájaro lejano. Una ala es de *al-Ganī*, el Rico, y la otra de *al-ʿAzīz*, el Inexpugnable. Ibn ʿArabī nombra al Rico en la presencia del Inexpugnable (*Fut.* IV 206). El Rico no necesita nada de nadie, y al Inexpugnable nadie lo alcanza. Las dos cosas se dicen también de un ave que vuela muy alto.
+Son dos trazos que bajan y se encuentran en medio, como dibujan los niños un pájaro lejano. Una ala es de *al-Ganī*, el Rico, y la otra de *al-ʿAzīz*, el Inexpugnable. Ibn ʿArabī nombra al Rico en la presencia del Inexpugnable (*Fut.* IV 207). El Rico no necesita nada de nadie, y al Inexpugnable nadie lo alcanza. Las dos cosas se dicen también de un ave que vuela muy alto.
 
 ## Los 99 · Figuras de varios Nombres · La copa
 
-Tiene una boca de cinco casillas, dos paredes que se cierran y un pie. Ibn ʿArabī se pregunta qué es la copa del amor y responde que es «el corazón del amante, no su intelecto ni su sentido» (*Fut.* II 113). Una copa de vidrio toma el color de lo que se echa en ella, y el que ama toma el color del Amado. Los tres Nombres cuentan lo que le pasa: tiene un amigo, *al-Walī*; no ve más que a uno, *al-Wāḥid*; y todo lo demás se le borra, que es lo que hace *al-ʿAfuww*. Justo al lado de la copa, tocándola, está el corazón.
+Tiene una boca de cinco casillas, dos paredes que se cierran y un pie. A la pregunta de al-Ḥakīm al-Tirmiḏī de qué es la copa del amor, Ibn ʿArabī responde que es «el corazón del amante, no su intelecto ni su sentido» (*Fut.* II 113). Una copa de vidrio toma el color de lo que se echa en ella, y el que ama toma el color del Amado. Los tres Nombres cuentan lo que le pasa: tiene un amigo, *al-Walī*; no ve más que a uno, *al-Wāḥid*; y todo lo demás se le borra, que es lo que hace *al-ʿAfuww*. Justo al lado de la copa, tocándola, está el corazón.
 
 ## Los 99 · Figuras de varios Nombres · El corazón
 
@@ -811,7 +811,7 @@ Tiene los cuatro lados iguales y ningún ángulo recto, y sus cuatro lados son r
 
 ## Los 99 · Figuras de varios Nombres · Dos círculos
 
-Son iguales, y cada uno pasa por el centro del otro. El centro de uno es *al-Raḥīm*, el Misericordioso, con *al-Hādī*, el Guía, y *al-Ḥakīm*, el Sabio, en su borde; el del otro, *al-Wadūd*, el Amoroso, con *al-Maŷīd*, el Glorioso, y *al-Tawwāb*, el que siempre Vuelve. El Corán dice juntos a los dos centros (11:90). El espacio que comparten los círculos lo cierran dos arcos, y el Corán mide con dos arcos la cercanía a que llegó el Profeta (53:9). Ibn ʿArabī explica que, cuando se quita la raya que los separa, «no queda sino un círculo, y no se determinan los dos arcos» (*Fut.* IV 40). La misericordia y el amor se distinguen mientras se los mira como dos, y cada uno pasa por el corazón del otro.
+Son iguales, y cada uno pasa por el centro del otro. El centro de uno es *al-Raḥīm*, el Misericordioso, con *al-Hādī*, el Guía, y *al-Ḥakīm*, el Sabio, en su borde; el del otro, *al-Wadūd*, el Amoroso, con *al-Maŷīd*, el Glorioso, y *al-Tawwāb*, el que siempre Vuelve. El Corán dice juntos a los dos centros (11:90). El espacio que comparten los círculos lo cierran dos arcos, y el Corán mide con dos arcos la cercanía a que llegó el Profeta (53:9). Ibn ʿArabī ve en esa medida un círculo que una raya supuesta, el siervo, parte en dos: cuando la raya se quita, «no queda sino un círculo, y no se determinan los dos arcos» (*Fut.* IV 40). La misericordia y el amor se distinguen mientras se los mira como dos, y cada uno pasa por el corazón del otro.
 
 ## Los 99 · Figuras de varios Nombres · El cuadrado de Júpiter
 
@@ -835,7 +835,7 @@ Es un triángulo tumbado, con una casilla más en la base, y dice cuatro Nombres
 
 ## Los 99 · Figuras de varios Nombres · La estrella del Primero y del Único
 
-Son dos triángulos iguales, uno del revés del otro, y juntos hacen una estrella de seis puntas. El que apunta hacia abajo dice *al-Awwal*, el Primero; el que apunta hacia arriba, *al-Aḥad*, el Único. Ibn ʿArabī se pregunta cuál es el primero de los Nombres, y responde con dos palabras que toma por un solo Nombre: «el primero de los nombres es el Uno, el Único» (*Fut.* II 57). Su razón es que un nombre está para señalar a alguien, y ninguno lo señala a él solo como este. En la estrella, el Primero y el Único están uno dentro del otro, y para pasar de uno a otro basta con dar la vuelta.
+Son dos triángulos iguales, uno del revés del otro, y juntos hacen una estrella de seis puntas. El que apunta hacia abajo dice *al-Awwal*, el Primero; el que apunta hacia arriba, *al-Aḥad*, el Único. Al-Ḥakīm al-Tirmiḏī preguntó cuál es el comienzo de los Nombres, e Ibn ʿArabī le responde con dos palabras que toma por un solo Nombre: «el primero de los nombres es el Uno, el Único» (*Fut.* II 57). Su razón es que un nombre está para señalar a alguien, y ninguno lo señala a él solo como este; el primero que obra en las cosas es otro, *al-Wahhāb*, el Dador. En la estrella, el Primero y el Único están uno dentro del otro, y para pasar de uno a otro basta con dar la vuelta.
 
 ## Los 99 · Figuras de varios Nombres · El cuadrado del perdón
 

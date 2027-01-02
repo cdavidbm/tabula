@@ -1011,7 +1011,7 @@ def lecturas_de(T, info):
         esc |= cas_[x['n']]
     encuentros = {'titulo': 'Los encuentros',
                   'texto': f'{sum(len(d) > 1 for d in du.values())} de las {L * L} casillas son de más de un Nombre; ' +
-                           ', '.join(f"{sum(len(du[q]) == k for q in nud)} reúnen a {NUM_ES[k]}"
+                           ', '.join(f"{(c := sum(len(du[q]) == k for q in nud))} {'reúne' if c == 1 else 'reúnen'} a {NUM_ES[k]}"
                                      for k in sorted({len(du[q]) for q in nud}, reverse=True)) + '.',
                   'items': [item(f'{coord(q, L)} · {grid[q[0]][q[1]]}', du[q], f'{NUM_ES[len(du[q])]} Nombres', list(q)) for q in nud] +
                            [item('Los que más tocan', [x['n'] for x in ns if len(x['toca']) == mx], f'cada uno toca a {mx} Nombres')] +
@@ -1269,7 +1269,7 @@ def lecturas_libro99(T, info):
               'items': [it_libro('La lista vale <i>ḥayy</i>', ns_('al-Ḥayy'), f'la lista tiene {len(ns9)} Nombres, y ninguno vale {len(ns9)}; '
                                  f'las cifras de {len(ns9)} suman {cif9}, el valor del Viviente, el único que lo vale'),
                         it_libro('Múltiplos de diecinueve', m19_, '19 son las letras de la basmala; ' +
-                                 ', '.join(str(por9[n]['valor']) for n in m19_) + f"; {i_('al-Ŷāmiʿ')}, 114, vale tantas como suras "
+                                 ', '.join(str(por9[n]['valor']) for n in m19_) + f"; {i_('al-Ŷāmiʿ')}, 114, vale tanto como el número de suras que "
                                  'tiene el Corán'),
                         it_libro('Los primos', pr_, f'diez Nombres de valor indivisible, entre ellos el Único (13), el Uno (19) y el '
                                  f"Primero (37); la lista entera se escribe con {info['total_letras']} letras, y {info['total_letras']} "
