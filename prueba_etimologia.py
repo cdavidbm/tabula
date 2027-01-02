@@ -1,5 +1,5 @@
 # Prueba de «La raíz y su etimología» en las fichas (docs/2026-12-29-raiz-y-etimologia-diseno.md) en Chrome sin cabeza: los
-# 265 Nombres llevan el apartado si alguna de sus raíces tiene texto en significados/etimologia.md, y solo entonces; va justo
+# 270 Nombres llevan el apartado si alguna de sus raíces tiene texto en significados/etimologia.md, y solo entonces; va justo
 # encima de «Las letras» y justo debajo de «En Meyer et al.», cuando la ficha los tiene; trae las letras de cada raíz suya con
 # texto, en su orden, su párrafo propio y las fuentes; el libro web (libro/fichas.json) lleva lo mismo; abre de verdad la ficha
 # de un Nombre de la tablilla y la de uno de fuera sin TEXTOS (al-Jallāq); ningún error.
@@ -65,7 +65,7 @@ def main():
     mal = [] if textos else ['etimologia.md no tiene ninguna raíz']
     libro = json.load(open(os.path.join(AQUI, 'libro', 'fichas.json'), encoding='utf-8'))
     if set(R['fichas']) != set(raices):
-        mal.append(f'no están los 265: {set(R["fichas"]) ^ set(raices)}')
+        mal.append(f'no están los 270: {set(R["fichas"]) ^ set(raices)}')
     for t, x in R['fichas'].items():
         rs = [r for r in raices[t] if r in textos]
         if (x['i'] >= 0) != bool(rs):

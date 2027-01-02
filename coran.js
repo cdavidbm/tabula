@@ -39,10 +39,11 @@ function enElCoranUmbral(x, S = CORAN.sitio) {
   const fuera = 'target="_blank" rel="noopener"';
   const aleya = r => { const [s, a] = r.split(':'); return `<a href="${S}/sura/${s.padStart(3, '0')}/#v${a}" ${fuera}>${r}</a>`; };
   const tal = d.tal ? d.tal.split(' ') : [];
-  let html = d.veces ? `<p class="datos">Su raíz, ${d.raiz}${d.sentido ? ` («${d.sentido}»)` : ''}, sale ${d.veces} veces en el ` +
-    `Corán, en ${d.suras} suras.</p>` : `<p class="datos">Su raíz, ${d.raiz}, no está en el Corán.</p>`;
+  let html = d.veces ? `<p class="datos">Su raíz, ${d.raiz}${d.sentido ? ` («${d.sentido}»)` : ''}, sale ${d.veces === 1 ? 'una vez' : `${d.veces} veces`} en el ` +
+    `Corán, en ${d.suras === 1 ? 'una sura' : `${d.suras} suras`}.</p>` : `<p class="datos">Su raíz, ${d.raiz}, no está en el Corán.</p>`;
   if (tal.length) html += `<p class="datos">La palabra sale tal cual en ${tal.length === 1 ? 'una aleya' : `${tal.length} aleyas`}.</p>` +
     `<details class="aleyas-coran"><summary>Ver las aleyas</summary><p>${tal.map(aleya).join(' · ')}</p></details>`;
-  else if (d.veces) html += '<p class="datos">La palabra misma no sale en el Corán.</p>';
+  else if (d.veces && !d.dice) html += '<p class="datos">La palabra misma no sale en el Corán.</p>';
+  if (d.dice && d.veces) html += `<p class="datos">${d.dice}</p>`;
   return `<div class="en-el-coran">${html}</div>`;
 }

@@ -4,7 +4,7 @@
 # curvos y sin dobles; en el afiche, «los sellos de los nombres… y la coordenada donde se encuentran»).
 #
 # Una figura, la šamsa: la tablilla de 14 × 14 con su orla, las letras sueltas sobre el fondo y los caminos curvos, cada
-# pieza del trazo una sola vez; alrededor, en un anillo, como rayos, los 166 Nombres de la lista que no están en ella, en
+# pieza del trazo una sola vez; alrededor, en un anillo, como rayos, los 171 Nombres de la lista que no están en ella, en
 # el orden de la lista (sin jerarquía entre ellos). Escribe en arte/imprimir/:
 #   cuadro.pdf (60 × 60 cm, vectorial): lapislázuli y oro, para enmarcar; cuadro.jpg, su vista previa. Desde el
 #   2026-12-23 (el usuario: «que las 28 letras son algo incluso externo a los nombres, y que podrían formar muchos
@@ -14,10 +14,10 @@
 #   caben: el navegador mide que ningún Nombre del anillo toque el marco, una estrella ni la tablilla (main).
 #   afiche.pdf (A0, 84,1 × 118,9 cm): en papel, la misma figura (desde el 2026-12-23: el usuario, «implementar esta
 #   versión en el afiche de estudio, para explicar las constelaciones que forman la basmala»), con los 99 a los lados (con su sello y sus casillas) y debajo
-#   los 166 (su árabe, cómo se lee, qué significa y dónde se encuentra), una clave de pronunciación y la leyenda;
+#   los 171 (su árabe, cómo se lee, qué significa y dónde se encuentra), una clave de pronunciación y la leyenda;
 #   afiche.jpg, su vista previa. Los enseña el apéndice H del libro web, «Para imprimir» (libro.py).
 # Datos: build/noventa.json, build/lista.json, arte/datos.js (el color de cada camino), datos/coran_nombres.json y
-# datos/umbral.json. Fuentes: Amiri, del sistema, y EB Garamond, de arte/fuentes (OFL), que van dentro del PDF.
+# datos/umbral.json y meyer_mas.json. Fuentes: Amiri, del sistema, y EB Garamond, de arte/fuentes (OFL), que van dentro del PDF.
 # Uso: python3 arte/imprimir.py   (necesita google-chrome y Pillow)
 import html, json, math, os, random, re, subprocess, tempfile
 
@@ -27,6 +27,7 @@ SAL = os.path.join(AQUI, 'imprimir')
 NV = json.load(open(os.path.join(PROY, 'build', 'noventa.json'), encoding='utf-8'))
 LI = json.load(open(os.path.join(PROY, 'build', 'lista.json'), encoding='utf-8'))['nombres']
 UMB = json.load(open(os.path.join(PROY, 'datos', 'umbral.json'), encoding='utf-8'))
+MAS = {c['tr']: c['aleyas'] or re.findall(r'\d+:\d+', c['coran']) for c in json.load(open(os.path.join(PROY, 'datos', 'meyer_mas.json'), encoding='utf-8'))['nombres']}   # las aleyas de su raíz
 COR = json.load(open(os.path.join(PROY, 'datos', 'coran_nombres.json'), encoding='utf-8'))['nombres']
 _dj = open(os.path.join(PROY, 'arte', 'datos.js'), encoding='utf-8').read()
 COLOR = {x['tr']: x['color'] for x in json.loads(re.search(r'^const TABLILLAS = (.*);$', _dj, re.M)[1])['noventa']['nombres']}
@@ -34,15 +35,15 @@ COLOR = {x['tr']: x['color'] for x in json.loads(re.search(r'^const TABLILLAS = 
 L = NV['lado']
 DENTRO = sorted((x for x in LI if x['tradicion']), key=lambda x: x['tradicion'])
 FUERA = sorted((x for x in LI if not x['tradicion']), key=lambda x: x['num'])
-assert L == 14 and len(DENTRO) == 99 and len(FUERA) == 166 and len(NV['orla']) == 4
+assert L == 14 and len(DENTRO) == 99 and len(FUERA) == 171 and len(NV['orla']) == 4
 assert {x['tr'] for x in DENTRO} == {x['tr'] for x in NV['nombres']} == set(COLOR)
 
-# la figura, en la lámina (la tablilla va reducida o ampliada, ESCALA; el anillo, fuera de esa escala): los 166 en dos
+# la figura, en la lámina (la tablilla va reducida o ampliada, ESCALA; el anillo, fuera de esa escala): los 171 en dos
 # anillos (2026-12-23, a petición del usuario: «dos anillos de 83 nombres, pero como intercruzados»), los impares D_RAYOS
 # más afuera y los pares D_RAYOS más adentro; menos que el largo de un Nombre (1,8 cuerpos de mediana), para que se metan
-# uno en otro: con 3,3 cuerpos se leían en parejas
-ESCALA, R_RAYOS, F_RAYO = 1, 410, 13.4
-D_RAYOS = .55 * F_RAYO
+# uno en otro: con 3,3 cuerpos se leían en parejas. Con 171 (antes, 166), el cuerpo baja de 13,4 a 13, en proporción
+ESCALA, R_RAYOS, F_RAYO = 1, 408, 13
+D_RAYOS = .75 * F_RAYO   # con .55 y 171 Nombres, diez rozaban al vecino; con .75, casi ninguno (medido sobre la tinta)
 
 # las dos paletas: el cuadro (lapislázuli y oro) y el afiche (papel y tinta); cielo: las letras de las constelaciones,
 # sus estrellas, su brillo y sus líneas
@@ -176,14 +177,14 @@ def figura(nombre):
         o.append(f'<circle cx="{C}" cy="{C}" r="500" fill="url(#halo)"/>')
     o.extend(constelacion(p, *c) for c in CIELO)
 
-    # los rayos: los 166 de fuera, en el orden de la lista, desde arriba y hacia la izquierda, como se escribe el árabe;
-    # en dos anillos, alternos y entrecruzados, que siguen el orden de la lista
+    # los rayos: los 171 de fuera, en el orden de la lista, desde arriba y hacia la izquierda, como se escribe el árabe;
+    # en dos anillos, alternos y entrecruzados, que siguen el orden de la lista; como son impares, el último, entre los dos
     textos = []
     for i, x in enumerate(FUERA):
         a = -90 - i * 360 / len(FUERA)
         ra = math.radians(a)
         dx = math.cos(ra)
-        r = R_RAYOS + (D_RAYOS if i % 2 == 0 else -D_RAYOS)
+        r = R_RAYOS + (0 if i == len(FUERA) - 1 and i % 2 == 0 else D_RAYOS if i % 2 == 0 else -D_RAYOS)
         texto = html.escape(x['ar'])
         if dx < -1e-9:   # a la izquierda: se lee hacia fuera
             textos.append(f'<text transform="rotate({f(a - 180)} {C} {C})" x="{f(C - r)}" y="{C}">{texto}</text>')
@@ -249,8 +250,8 @@ def figura(nombre):
     return '\n'.join(o)
 
 
-# ---- el afiche: la lista de los 265
-FUENTE = {'sitio': 'al-Tilimsānī', 'futuhat558': '<i>Futūḥāt</i>, cap. 558', 'meyer': 'Meyer et al.'}
+# ---- el afiche: la lista de los 270
+FUENTE = {'sitio': 'al-Tilimsānī', 'futuhat558': '<i>Futūḥāt</i>, cap. 558', 'meyer': 'Meyer et al.', 'meyer_mas': 'Meyer et al.'}
 
 
 def aleyas(v, n=3):
@@ -265,7 +266,7 @@ def donde(x):
         u = UMB[x['umbral']]
         s = f"<i>Ŷawšan</i>, secc. {u['sec']}"
         return s + (' · Corán ' + aleyas(u['coran']['aleyas']) if u['coran']['aleyas'] else '')
-    c = COR.get(x['tr'], {})
+    c = COR.get(x['tr'], {}) or {'raiz': MAS.get(x['tr'])}
     if c.get('tal'):
         return 'Corán ' + aleyas(c['tal'])
     s = 'la lista de al-Tirmiḏī' if x['tradicion'] else FUENTE[x['fuente']]
@@ -397,7 +398,7 @@ footer p { margin: 0 0 .2cm; }
 <header>
   <p class="rubrica">Tabula Nominum</p>
   <h1>La tabla de los Nombres de Dios</h1>
-  <p class="sub">Los noventa y nueve Nombres de la tradición en la tablilla de 14 × 14 y, a su alrededor, los 166 de la lista que están fuera de ella</p>
+  <p class="sub">Los noventa y nueve Nombres de la tradición en la tablilla de 14 × 14 y, a su alrededor, los 171 de la lista que están fuera de ella</p>
 </header>
 <section class="centro">
   <h2>Los noventa y nueve<small>En la tablilla, con su número en la tradición, su sello y sus casillas, de la primera a la última (fila·columna: las filas desde arriba, las columnas desde la derecha)</small></h2>
@@ -416,7 +417,7 @@ orla desde arriba a la derecha, forman la basmala, la primera aleya de la primer
 letras. Alrededor de cada una, sueltas, otras letras de los tres Nombres.</p>
 <hr class="filete">
 <section>
-  <h2>Fuera de la tablilla<small>Los 166, con su número en la lista, por orden alfabético</small></h2>
+  <h2>Fuera de la tablilla<small>Los 171, con su número en la lista, por orden alfabético</small></h2>
   <ol class="cols">FUERA</ol>
 </section>
 <footer>

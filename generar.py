@@ -1,5 +1,5 @@
 # Datos de la visualización (tablilla.html): lee ../build/noventa.json (la tablilla de los 99 de la tradición) y
-# ../build/lista.json (los 265). Da a cada Nombre de la tablilla un color de modo que dos Nombres que comparten casilla
+# ../build/lista.json (los 270). Da a cada Nombre de la tablilla un color de modo que dos Nombres que comparten casilla
 # nunca coincidan y dos que se tocan (casillas vecinas) coincidan lo menos posible, le añade lo que se lee en él (sello,
 # ecos, contrario, planeta, cartas) y arma las «lecturas». Escribe datos.js: TABLILLAS (la de los 99, con sus caminos y
 # sus textos), TEXTOS (lo que se lee de cada Nombre de la lista y del umbral, una vez), LETRAS y CORAN. Las parejas de
@@ -135,9 +135,10 @@ for linea in open(TAROT, encoding='utf-8'):
     pol, _, trasc = pol.partition('→')
     papel = {}
     for campo, rol in ((reg, 'regente'), (pol, 'polaridad'), (trasc, 'trascendente'), (corte, 'corte'), (temple, 'temple')):
-        # Yaqīn (corte del Colgado) va sin artículo; no está en la lista
+        # Yaqīn (corte del Colgado) va allí sin artículo
         for t in re.findall(r"(?:al-|Ḏū l-|Mālik al-)[^;,→\[\]|()]+|Yaqīn", campo):
-            papel.setdefault(llano(t.strip()), (t.strip(), rol))
+            t = 'al-Yaqīn' if t == 'Yaqīn' else t.strip()
+            papel.setdefault(llano(t), (t, rol))
     arcanos.append((m.group(1), m.group(2), papel))
 assert len(arcanos) == 22
 
@@ -608,7 +609,7 @@ def vocales_de(t):
 
 
 def listas_letra(l, en99):
-    """Los Nombres de la lista (los 265) que empiezan con la letra, la llevan dentro o acaban en ella, como los escribe la
+    """Los Nombres de la lista (los 270) que empiezan con la letra, la llevan dentro o acaban en ella, como los escribe la
     tablilla (sin el artículo inicial): los 99 por su número de la tradición, luego los demás por el de la lista."""
     out = {'empiezan': [], 'dentro': [], 'terminan': []}
     for t, x in _LJ.items():
@@ -782,8 +783,13 @@ for o in SEM.AW['oraciones']:   # en qué oraciones de los Awrād está: [clave 
         TEXTOS[t].setdefault('awrad', []).append([o['id'], TIT_OR[o['id']]])
 for t, ss in JW_SOLO.items():   # en qué secciones del Ŷawšan se invoca, solo o al frente de un compuesto: [clave, texto]
     TEXTOS[t]['jawshan'] = [[f'jawshan-{s}', f'sección {s}'] for s in dict.fromkeys(ss)]
-for t, ss in JW_COMP.items():
-    TEXTOS[t].setdefault('jawshan', []).append(['jawshan-compuestos', f'en un compuesto, secc. {secs_(ss)}'])
+def jw_comp(t):
+    if t in JW_COMP:
+        TEXTOS[t].setdefault('jawshan', []).append(['jawshan-compuestos', f'en un compuesto, secc. {secs_(JW_COMP[t])}'])
+
+
+for t in [t for t in JW_COMP if t in TEXTOS]:   # al-Mulhim, abajo, con los cinco de Meyer et al.
+    jw_comp(t)
 JW_RAIZ = defaultdict(dict)   # las invocaciones de su raíz que no están en la lista (nuevos.tsv, «pariente»): tr → [glosa, secc.]
 for it in JW['items']:
     for t in it.get('pariente') or []:
@@ -829,6 +835,33 @@ for w in UMB:
                        'cielo_prop': [[k, SIMBOLO.get(k, ''), html(v, False)] for k, v in prop.items()],
                        'coran_u': {'raiz': w['raiz'], 'sentido': rc['sentido'] if rc else '', 'veces': w['coran']['raiz_veces'],
                                    'suras': w['coran']['raiz_suras'], 'tal': ' '.join(w['coran']['aleyas'])}}
+# los cinco que la lista toma de «Más de 99 Nombres de Allah», de Meyer et al. (datos/meyer_mas.json; 2027-01-01), como los
+# del umbral: su texto, en significados/meyer_mas.md; su planeta, propuesto; sus cartas, de la tabla de los arcanos
+_MM = json.load(open(os.path.join(AQUI, '..', 'datos', 'meyer_mas.json'), encoding='utf-8'))
+MAS, txt_m = _MM['nombres'], apartados('meyer_mas.md')
+assert set(txt_m) == {c['tr'] for c in MAS}, f"meyer_mas.md: {set(txt_m) ^ {c['tr'] for c in MAS}}"
+assert not (_mal := {c['tr']: f for c in MAS if (f := _CU.fallos(c, txt_m[c['tr']]))}), f'meyer_mas.md: {_mal}'
+for c in MAS:
+    x = {k: _LJ[c['tr']][k] for k in ('tr', 'ar', 'letras')}
+    x['elemento'], x['escalon'] = elemento_y_escalon(x)
+    rc, suyas = _RC.get(c['raiz_ar'].replace(' ', '')), de_carta.get(llano(c['tr']), [])
+    lineas = dict(re.findall(r'^- \*\*([^*]+):\*\* (.+)$', txt_m[c['tr']], re.M))
+    prop = {k.removesuffix(' (propuesta)'): v for k, v in lineas.items() if k.endswith(' (propuesta)')}
+    assert set(prop) == {c['planeta']} - {None} and set(lineas) - {f'{k} (propuesta)' for k in prop} == \
+        {f'{num} · {carta}' for num, carta, _ in suyas}, f"meyer_mas.md, {c['tr']}: una línea por su planeta y por cada carta"
+    sig, _, let = re.sub(r'^- \*\*.+$', '', txt_m[c['tr']], flags=re.M).partition('### Las letras')
+    TEXTOS[c['tr']] = {'glosa': c['glosa'], 'planeta': None, 'cartas': suyas, 'significado': html(sig),
+                       'rel': {k.split(' · ')[0]: html(v, False) for k, v in lineas.items() if ' · ' in k},
+                       'elementos': [[l, ' y '.join(MAYOR[l]) or 'ninguno'] for l in x['letras']],
+                       'elemento': x['elemento'], 'escalon': x['escalon'], 'letras_datos': datos_letras(x), 'letras_txt': html(let),
+                       'cielo_prop': [[k, SIMBOLO[k], html(v, False)] for k, v in prop.items()],
+                       'coran_u': {'raiz': c['raiz'], 'sentido': rc['sentido'] if rc else '', 'veces': rc['veces'] if rc else 0,
+                                   'suras': rc['suras'] if rc else 0, 'tal': ' '.join(c['aleyas']), 'dice': c['coran']}}
+    jw_comp(c['tr'])
+# los otros siete de esa lista, de la raíz de un Nombre que ya está: en su ficha, con lo de Meyer et al.
+for v in _MM['de_su_raiz']:
+    for t in v['de']:
+        TEXTOS[t].setdefault('meyer_raiz', []).append(f"<i>{v['tr']}</i>, {v['glosa']}")
 # en qué presencia del capítulo 558 de las Futūḥāt está (investigacion/futuhat/cap558/presencias.json): la del Nombre del
 # encabezado o, si el encabezado no nombra ninguno de la lista, la de su siervo, y la de los otros siervos que nombra
 # (`tambien`: los que no encabezan ninguna; cap. 15, §1); su título, de la traducción, y su página
@@ -901,9 +934,11 @@ for t_, ss_ in _CF.X.TIL_DE.items():   # al-Tilimsānī: su sección (Ḏū l-Ŷ
 # Meyer et al.: su número (el de los extractos, «### PH N»; Allāh no lleva) y su síntesis
 _PH = {e.split(' · ', 1)[1].split(' (', 1)[0]: int(m.group(1)) for e in re.split(r'\n## ', open(os.path.join(
     AQUI, '..', 'investigacion', 'significados', 'fuentes_nombres.md'), encoding='utf-8').read())[1:] if (m := re.search(r'### PH (\d+)', e))}
-assert len(_PH) == 99 and set(SINT['meyer']) == set(_PH) | {'Allāh'}, f"fichas_meyer.md: {set(_PH) ^ (set(SINT['meyer']) - {'Allāh'})}"
+assert len(_PH) == 99 and set(SINT['meyer']) == set(_PH) | {'Allāh'} | set(txt_m), f"fichas_meyer.md: {set(SINT['meyer']) ^ (set(_PH) | {'Allāh'} | set(txt_m))}"
 for t_, s_ in SINT['meyer'].items():
     TEXTOS[t_]['meyer'] = {'n': _PH.get(t_), 's': html(s_)}
+    if t_ in txt_m:                # los cinco no llevan número: los da al final de su capítulo 5
+        TEXTOS[t_]['meyer']['mas'] = next(c['caps'] for c in MAS if c['tr'] == t_)
 # los que la tradición pone juntos: en una entrada del Kašf, en una presencia del capítulo 558; y su contrario en Meyer et al.
 for num_, nombres_ in re.findall(r'^## (\S+) · ([^\n]+)$', _KASF, re.M):
     ns_ = nombres_.split(', ')
@@ -1626,9 +1661,9 @@ for m_ in MAD['madres']:
 for t_, fs_ in _JT.items():
     if t_ in TEXTOS:
         TEXTOS[t_].setdefault('juntos', []).extend(fs_)
-# cada categoría de los 99, completa con los 265 (2026-12-22, a petición del usuario: «para que todas las categorias esten
-# completas, aunque sus nombres no se vean en esta tablilla»): los 166 que no están en ella (de la lista, del Ŷawšan y los
-# cuatro que el Corán dice de Dios tal cual, datos/coranicos.json, todos por igual) van en la lista «Fuera de esta tablilla» de
+# cada categoría de los 99, completa con los 270 (265 hasta el 2027-01-01; 2026-12-22, a petición del usuario: «para que todas las categorias esten
+# completas, aunque sus nombres no se vean en esta tablilla»): los 171 que no están en ella (de la lista, del Ŷawšan, los
+# cuatro que el Corán dice de Dios tal cual, datos/coranicos.json, y los cinco de datos/meyer_mas.json, todos por igual) van en la lista «Fuera de esta tablilla» de
 # cada entrada (`fuera`: índices de TABLILLAS['noventa']['fuera'], que abren su ficha). Las agrupaciones de la lista los
 # toman de lista.js en tabla.js. Los parientes nuevos van sin texto propio en lecturas.md (SIN_TEXTO): su nota los nombra.
 COR = json.load(open(os.path.join(AQUI, '..', 'datos', 'coranicos.json'), encoding='utf-8'))['nombres']
@@ -1648,7 +1683,9 @@ def completar99(T):
         F.append(x | {'glosa': c['glosa'], 'valor': sum(ABJ[l] for l in letras(c['ar'])), 'elemento': elemento_y_escalon(x)[0],
                       'cartas': [], 'senala': None, 'rc': None, 'seccion': 'fuera', 'nota': '',
                       'porque': f"El Corán lo dice de Dios tal cual: {', '.join(c['aleyas'])}."})
-    assert len(F) == 166 and len(F) + len(en99) == 265 and not en99 & {x['tr'] for x in F}
+    F += [{'tr': c['tr'], 'ar': c['ar'], 'glosa': c['glosa'], 'valor': _LJ[c['tr']]['valor'], 'senala': None, 'rc': None,   # al final: las direcciones ?f= no cambian
+           'seccion': 'fuera', 'nota': '', 'porque': ''} for c in MAS]
+    assert len(F) == 171 and len(F) + len(en99) == len(_LJ) == 270 and not en99 & {x['tr'] for x in F}
     NUM = {x['tr']: x['num'] for x in json.load(open(os.path.join(BUILD, 'lista.json'), encoding='utf-8'))['nombres']}
     for x in F:   # el usuario, 2026-12-22: «simplemente se comenta que son extensiones aunque no estén en la tabla»
         x['num'] = NUM[x['tr']]
@@ -1687,7 +1724,7 @@ def completar99(T):
         it['otros'] = [list(v) for k, v in papel.items() if k not in trs_ll]
         it['nota'] = cuenta(it)
     assert len(lec['Los arcanos']['items']) == len(arcanos)
-    # los parientes por el número: todos los valores que comparten dos o más de los 265
+    # los parientes por el número: todos los valores que comparten dos o más de los 270
     viejos = {it['titulo']: it for it in lec['Los parientes por el número']['items']}
     val = defaultdict(lambda: ([], []))
     for x in T['nombres']:
@@ -1703,7 +1740,7 @@ def completar99(T):
             it = item(str(v), [x['n'] for x in dentro], ' · '.join(i_(t) for t in [x['tr'] for x in dentro] + fuera_))
             SIN_TEXTO.add(('Los parientes por el número', str(v)))
         items.append(poner(it, fuera_))
-    assert not viejos and len(items) == 44
+    assert not viejos and len(items) == 47
     lec['Los parientes por el número']['items'] = items
     # el triángulo del que Permanece suma 66 por sus letras: Allāh no está en la tablilla
     for it in lec['Figuras de varios Nombres']['items']:

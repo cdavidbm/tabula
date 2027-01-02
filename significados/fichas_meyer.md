@@ -1,5 +1,13 @@
 <!-- Lo que dicen Meyer et al. (*Physicians of the Heart*, 2011) de cada Nombre, releído en lenguaje claro sobre su traducción española: «## tr», como la lista. Las citas, tal cual; donde no está la biblioteca, en `investigacion/fichas/fuente/meyer.md`. Las comprueba investigacion/fichas/comprobar.py (ENCARGO.md), y arte/generar.py lo exige. -->
 
+## al-Abadī
+
+Para Meyer et al., *al-Abadī* es el tiempo que no tiene final: «se halla libre del límite de un fin». Lo leen siempre con *al-Azalī*, el Eterno sin comienzo, porque cada uno es el reflejo del otro. Los dos son continuos y no se pueden partir en trozos, como sí se parten el ayer y el mañana. Por eso hablan de tiempo absoluto y no de mucho tiempo: decir que una duración es larga ya supone que acaba.
+
+La raíz tiene un sentido concreto, quedarse en un lugar sin irse de él. Tiene también otro, volverse esquivo, como el animal del monte que huye cuando se acerca el hombre. Así huye la mente ante un tiempo sin fin, que no puede concebir. El corazón, dicen los autores, no huye: «Eso es lo que hace que el corazón sea el corazón».
+
+Recomiendan repetirlo a quien vive pendiente de los objetos y cree que lo material va a durar siempre, aunque lo vea gastarse. *Al-Abadī* le enseña a ver una morada que no perece y a reconocer «la eternidad del espacio». Se recita junto a *al-Azalī*, los dos seguidos una y otra vez, y después se añade *al-Bāqī*, el que Permanece, que los reúne. Juntos deshacen la presión del tiempo y del espacio, y la imagen pequeña que uno tiene de sí.
+
 ## al-ʿAdl
 
 Para Meyer et al., *al-ʿAdl* es una cualidad fluida y misericordiosa que media entre todo lo que existe y lo pone en verdadero equilibrio y armonía. Es a la vez lo equilibrado, lo que equilibra y la balanza armoniosa de todas las cosas. Equilibra los Nombres de belleza y los de poder, y sobre todo los Nombres opuestos; equilibra incluso el equilibrio. Armoniza el sistema entero para que todo avance hacia el Uno. Su invocación es un remedio para quien está descompensado consigo mismo y con el mundo, y le devuelve la integridad.
@@ -79,6 +87,16 @@ Los autores lo leen con *al-Ājir*, *al-Ẓāhir* y *al-Bāṭin*, cuatro Nombre
 La mente racional piensa dentro del tiempo. Por eso estos Nombres sirven para descubrir una condición anterior a la mente y posterior a ella. Se definen con palabras negativas, como infinito o interminable, y esa forma negativa es una metáfora de lo que escapa a toda descripción. Lleva más allá de la mente, al conocimiento del corazón, que los sufíes llaman *maʿrifa*.
 
 Visto en movimiento, a todo lo que brota le antecede *al-Awwal*, y a todo lo que acaba le sucede *al-Ājir*; los dos son lo absoluto. Quien, en cada actividad, sintoniza con el Uno que está antes y después de la acción no se aparta nunca de lo absoluto. Ve surgir el tiempo y el espacio dentro de un campo más amplio. Así, su yo estrecho puede deshacer la falsa idea de sí, que se funda en la separación.
+
+## al-Azalī
+
+Para Meyer et al., *al-Azalī* es el tiempo que no tiene principio. Dicen que nombra «la existencia de algo a lo que no precede la inexistencia». Es la eternidad anterior a la primera causa de la que hablan los filósofos.
+
+Parten de un sentido concreto de la raíz: estrechar, encerrar, no dejar que el ganado salga a pastar. Así queda la mente ante un tiempo tan antiguo que no empieza. En cuanto dice «antes de la causa primera», tiene que pararse, porque no puede pensarlo. Ese alto es ya una parte de lo que el Nombre enseña.
+
+Los autores cuentan más de una eternidad. Una es la existencia de Dios, que nada precede. Otra es la de las cosas posibles, que están en el conocimiento de Dios antes de aparecer (*aʿyān ṯābita*). Y otra está entre un instante y el siguiente. Si Dios crea el mundo de nuevo en cada momento, las cosas vuelven a Él entre una creación y otra, y allí están fuera del tiempo.
+
+Recomiendan repetirlo a quien vive apremiado por el reloj, como el conejo blanco de *Alicia en el país de las maravillas*, que siempre llega tarde. Con este Nombre reconoce «la eternidad del tiempo». Se recita junto a *al-Abadī*, el Eterno sin fin, y después con *al-Bāqī*, el que Permanece, que los abarca a los dos.
 
 ## al-ʿAẓīm
 
@@ -432,6 +450,10 @@ Los autores lo estudian dentro del arco de ascenso y descenso, el ciclo sin fin 
 
 Invocar *Yā Muʾajjir* ayuda a quien tiene dificultad para encontrar el ritmo adecuado en la vida, alcanzar el éxito y cumplir sus metas. Puede recitarse con provecho en pareja con *Yā Muqaddim*.
 
+## al-Muʾallif
+
+Meyer et al. lo dan en «Más de 99 Nombres de Allah», la lista breve con que cierran su repaso de los Nombres. Lo explican en una línea: es «Aquel que otorga conexión íntima y sintonía del corazón». En el resto de su libro no vuelven a él.
+
 ## al-Mubdiʾ
 
 Para Meyer et al., *al-Mubdiʾ* es el que hace que algo comience por primera vez, como el primer pensamiento creativo. Se distingue de *al-Awwal*, el Primero. *Al-Awwal* es el primero sin segundo, más allá del tiempo; *al-Mubdiʾ* hace lo primero y luego sigue con lo segundo. Es un comienzo dentro del tiempo, y el principio de todo lo demás. Su forma gramatical es causativa: pone las cosas en marcha y sienta un precedente. Lleva por etapas lo que estaba oculto en la esencia hasta lo visible, hasta *al-Ẓāhir*, el Manifiesto.
@@ -517,6 +539,20 @@ Los dos se equilibran por dentro. Cuando el alma toca el fondo de la angustia, r
 Meyer et al. hablan de dos velos. Uno es de oscuridad: sentirse mal con uno mismo y con cómo lo ve el mundo. Otro es de luz: quien fuera tenido por el más inteligente, excelente y rico del mundo podría creer que su ego es la causa de esa honra. Para curar su orgullo, necesitaría ser visto como insignificante. Así como *al-Muḏill* libra del orgullo, *al-Muʿizz* libra de la desesperación a quien se ha identificado con lo más bajo. Cuando alguien toca fondo y siente que nada puede hacer, *al-Muʿizz* acude al rescate como una acción de Dios que da un verdadero avance espiritual.
 
 Si la herida en la propia valía es extrema, conviene antes *Yā ʿAzīz*, la fuerza que está detrás de *al-Muʿizz*, que une con el valor del alma inmortal. Cuando el par ha madurado, Meyer et al. proponen el Nombre que lo trasciende, *Mālik al-Mulk*, el Dueño del Reino: para él, ninguna cosa, por pasajera que sea, sale nunca de las manos de Dios. Con él se atraviesa el velo de oscuridad, y uno se abre a la presencia de Dios en todo. Así se eleva por encima de las causas segundas, las que parecen mover las cosas, hacia la causa primera.
+
+## al-Mulhim
+
+Para Meyer et al., *al-Mulhim* es la guía que llega al corazón directamente de Dios, sin intermediario. Con él empiezan hoy casi todos los que buscan. Algo los conmueve, les abre un mundo nuevo y a la vez rompe la idea que tenían de sí mismos.
+
+Entre los sentidos de la raíz están devorar, consumir como el fuego, tragar y ser tragado. Quien vive la inspiración hace las dos cosas: la desea y la consume, y ella lo consume a él. La raíz sale una sola vez en el Corán, en la sura del Sol, que habla del alma (*nafs*) inspirada. De ahí sacan los autores su regla: «cuando Allah, al-Mulhim, inspira al *nafs*, lo hace únicamente en la medida en que el *nafs* está íntegro o sano». La inspiración es siempre la misma; cambia el alma que la recibe.
+
+En los grados del alma que describe la tradición sufí, la inspirada es la tercera. Conoce el éxtasis y el entusiasmo, y lo que decide su camino es cómo responde a ellos. El estado es intenso y pasa; hace falta madurar para que lo recibido dé fruto en la vida de cada día.
+
+El peligro es creerse elegido. El yo se adueña de lo que ha recibido, tiene por necios a los demás y rechaza toda ayuda. Moisés, ante la zarza que ardía, hizo lo contrario y habló de su torpeza de lengua. Por eso quien ha sido inspirado necesita un guía que le ayude a distinguir de quién es la voz que oye.
+
+Los autores lo estudian con otros dos Nombres. *Al-Hādī* es el camino ancho de todos, el de la ley. *Al-Rašīd* es la senda de cada alma, la de las órdenes sufíes. *Al-Mulhim* es la verdad que viene directa de Dios (*ḥaqīqa*), la que el Corán atribuye a Jiḍr en el relato de Moisés.
+
+Recomiendan repetirlo al principio del camino, y también cuando la práctica se ha vuelto rutina. Lo unen a *al-Nūr*, la Luz, para quien nunca ha sentido la inspiración, y a *al-Rašīd* para quien está atascado y necesita orientación.
 
 ## al-Muʾmin
 
@@ -935,6 +971,12 @@ Los autores describen tres etapas. La primera es la pura expansión: en la noche
 En la segunda etapa se abren el ojo y el oído del corazón: Dios es el ojo con que uno ve y el oído con que oye. El canto de los grillos puede oírse como un coro de ángeles, y se descubre lo eterno en lo pasajero. Así María, en el parto, oye la voz de la palmera que la guía. Las órdenes sufíes cultivan esta etapa con la visualización, la meditación silenciosa, la música y el giro. La tercera es la *mušāhada*, un atestiguar continuo con todos los sentidos: la conciencia de Dios ya no se interrumpe. Quien llega aquí ve subir o bajar cualquier estación espiritual, también la suya, como obra de Dios.
 
 Según Ibn ʿArabī, para realizar el éxtasis de una estación hay que acoger con igual serenidad el verse elevado y el verse abatido. Lo mismo vale para la belleza y la majestad de Dios: un extremo contiene al otro. Por eso los autores recomiendan *Yā Rāfiʿ* y *Yā Jāfiḍ* en pareja, que protegen al caminante de su codicia espiritual, de subir demasiado alto o demasiado deprisa. Al realizar *al-Wāŷid*, el éxtasis se vuelve fiable y sirve de medida de la propia estación. Uno queda contento con el lugar en que Dios lo pone, y Dios responde con su complacencia.
+
+## al-Yaqīn
+
+Meyer et al. lo dan en «Más de 99 Nombres de Allah», la lista breve con que cierran su repaso de los Nombres, con una sola palabra: «Certeza». En el resto de su libro, *yaqīn* es un estado del que conoce. Lo alcanza, según la tradición sufí, aquel en cuya conciencia se refleja por entero *al-ʿAlīm*, el que Sabe.
+
+Lo explican con Moisés y la zarza que ardía. Primero oyó hablar de ella: es la ciencia de la certeza (*ʿilm al-yaqīn*). Luego la vio con sus ojos: es el ojo de la certeza (*ʿayn al-yaqīn*). Al final se arrojó a la llama y se hizo llama, y esa es la verdad de la certeza.
 
 ## al-Ŷabbār
 

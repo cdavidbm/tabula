@@ -3,8 +3,8 @@
 <!-- Formato (lo lee arte/lista.py): «## <capítulo> · <título>», un párrafo que la describe, y una línea por miembro:
      «- PH *tr*» (Physicians lo trata en ese capítulo con encabezado o con un pasaje propio),
      «- *tr*: razón (fuente)» (lo añade este libro: propuesta),
-     «- fuera: *Nombre*» (Physicians lo trata ahí y no está entre los 166 de las listas; si es uno de los del Ŷawšan o del
-     Corán, como al-Dāʾim, va con su ficha).
+     «- fuera: *Nombre*» (Physicians lo trata ahí y no está entre los 166 de las listas; si es uno de los demás de la lista,
+     como al-Dāʾim, va con su ficha).
      Fuentes: Meyer et al. = Physicians of the Heart (n.º de su capítulo 5, o cap.); TIL = al-Tilimsānī (§); Kašf = Ibn ʿArabī (n.º). -->
 
 ## 6 · Los misterios del amor

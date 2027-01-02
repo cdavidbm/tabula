@@ -605,7 +605,7 @@ En el Aliento la produce *al-Muṣawwir*, el Formador, y con ella existe el quin
 
 Su entrada remite a lo dicho: le tocan los que empiezan por una de sus letras simples, las de los nombres de la alif y la hamza (*Fut.* I 70). Las comparte con otras diez letras, y con ellas los Nombres (*Fut.* I 75). En el anexo de Marconi le tocan treinta, y entre ellos está *al-Muṣawwir*, su Nombre en el Aliento. Ninguna letra recibe por la regla los Nombres que empiezan con *rāʾ*, como *al-Raḥmān* o *al-Razzāq*, porque la *rāʾ* no es letra simple de ninguna.
 
-Es la letra con que acaban más Nombres de la lista: cuarenta y siete de los 265 y diecinueve de los 99. Ibn ʿArabī solo habla de la *rāʾ* final en las suras, donde le da el final del camino.
+Es la letra con que acaban más Nombres de la lista: cuarenta y siete de los 270 y diecinueve de los 99. Ibn ʿArabī solo habla de la *rāʾ* final en las suras, donde le da el final del camino.
 
 ### Números
 
@@ -749,7 +749,7 @@ Su entrada da los dos números juntos: «su número, cuatro y cuatrocientos» (*
 
 ### Con vocales
 
-Escrita redonda, ة, al final de una palabra, suena *tāʾ* cuando la palabra sigue y *hāʾ* en la pausa (Marconi, 2022, n. 221). De los 265 Nombres, solo *al-Jalīfa* acaba así, y la lista la cuenta como *hāʾ*, como en la pausa.
+Escrita redonda, ة, al final de una palabra, suena *tāʾ* cuando la palabra sigue y *hāʾ* en la pausa (Marconi, 2022, n. 221). De los 270 Nombres, solo *al-Jalīfa* acaba así, y la lista la cuenta como *hāʾ*, como en la pausa.
 
 ### Tres, siete, diez y doce
 
@@ -1039,7 +1039,7 @@ En el Aliento la produce *al-Ŷāmiʿ*, el que Reúne, y con ella existe el homb
 
 ### En los Nombres
 
-Es la inicial de más Nombres de la lista: veintiséis de los 99 y noventa y uno de los 265, casi todos con el *mu-* de los participios. Por la regla no recibe ninguno de ellos: una letra recibe los Nombres de sus letras simples, y la *mīm* no está entre las suyas. Le tocan los que empiezan por la *yāʾ*, la alif o la hamza (*Fut.* I 75): *Allāh*, *al-Aḥad*, *al-Ājir* y *al-Awwal*.
+Es la inicial de más Nombres de la lista: veintiséis de los 99 y noventa y tres de los 270, casi todos con el *mu-* de los participios. Por la regla no recibe ninguno de ellos: una letra recibe los Nombres de sus letras simples, y la *mīm* no está entre las suyas. Le tocan los que empiezan por la *yāʾ*, la alif o la hamza (*Fut.* I 75): *Allāh*, *al-Aḥad*, *al-Ājir* y *al-Awwal*.
 
 Los Nombres con *mīm* van a las letras que la tienen entre sus letras simples. Está en el nombre de la hamza, la *lām* y la *ŷīm*, y por ellas llega a diecisiete letras. Los primeros ejemplos de la regla son suyos: a la *jāʾ* «le corresponde todo el que comienza por *zāy* o *mīm*, como el Rey, el Potentísimo y el que Enaltece» (*Fut.* I 67). *Al-Ŷāmiʿ*, su Nombre en el Aliento, no le toca por la regla.
 

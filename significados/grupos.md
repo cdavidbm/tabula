@@ -117,7 +117,7 @@ Una mujer abre sin esfuerzo las fauces de un león; lleva el mismo sombrero de l
 
 Un joven colgado de un pie de una viga entre dos árboles, cabeza abajo, con las manos atadas a la espalda. Las *Meditaciones* parten de la gravitación: la religión es la gravitación espiritual hacia Dios, y el Colgado es el hombre en quien la atracción de arriba ha sustituido a la de abajo, a la vez beneficio y martirio. La ley de la vida terrena es enroscarse en torno a sus centros; la de la espiritual, irradiar desde un centro absoluto. El centro de la carta es la fe, «el saber de la voluntad», cuyo modelo es Abraham, que salió sin saber adónde iba (Anónimo, 1972/1987, arcano XII).
 
-*Al-Muʾmin*, el que da Seguridad, rige la carta: «Soy yo, no temáis», la fe de primera mano. La corte es la de esa fe: *Yaqīn*, la Certeza, que no está en la lista; *al-Wakīl*, la confianza de Abraham; *Ḏū l-Maʿāriŷ*, la irresistible atracción de arriba; *al-Qayyūm*, el sol que se sostiene a sí mismo y sostiene a los demás; *al-Mugīṯ*, la mano tendida a Pedro que se hunde, y *al-Ṣabūr*, el eterno Job. En el temple, *al-Raḥīm* corrige la idea de una misericordia limitada y *al-Mulhim*, el que Inspira, la fe de segunda mano.
+*Al-Muʾmin*, el que da Seguridad, rige la carta: «Soy yo, no temáis», la fe de primera mano. La corte es la de esa fe: *al-Yaqīn*, la Certeza; *al-Wakīl*, la confianza de Abraham; *Ḏū l-Maʿāriŷ*, la irresistible atracción de arriba; *al-Qayyūm*, el sol que se sostiene a sí mismo y sostiene a los demás; *al-Mugīṯ*, la mano tendida a Pedro que se hunde, y *al-Ṣabūr*, el eterno Job. En el temple, *al-Raḥīm* corrige la idea de una misericordia limitada y *al-Mulhim*, el que Inspira, la fe de segunda mano.
 
 ## XIII · La Muerte
 
@@ -129,7 +129,7 @@ Un esqueleto con guadaña que siega solo lo que asoma de la tierra negra: manos,
 
 Un ángel vestido mitad de rojo y mitad de azul hace fluir agua entre dos vasijas sostenidas en ángulo, lejos una de otra. La carta enseña la polaridad que coopera: el agua brota gracias a las dos alas, los dos brazos, las dos vasijas. Las vasijas son la imagen de Dios en el hombre, que sigue intacta, y la semejanza, que se perdió en parte; el ángel custodio, figurado como madre, suple lo perdido: guarda, sostiene, protege, visita y defiende. Templanza es la justa medida en esa corriente, principio de la salud del espíritu, del alma y del cuerpo, y la carta es el arcano de la inspiración (Anónimo, 1972/1987, arcano XIV).
 
-Su regente, *al-Mulhim*, el que Inspira, no está en ninguna lista de Nombres, y la carta se compone aquí por su corte. *Al-Gāfir* es el ángel que cubre al protegido; *al-Ḥafīẓ*, el ángel que guarda la memoria; *al-Muqaddir*, la justa medida; *al-Muŷīb*, la respuesta a la pregunta; *al-Ḥannān*, la ternura del amor materno, y *al-Ŷāmiʿ*, la dualidad integrada. En el temple, *al-Wahhāb* corrige la idea de la inspiración como salario.
+*Al-Mulhim*, el que Inspira, rige la carta, que es el arcano de la inspiración. En la corte, *al-Gāfir* es el ángel que cubre al protegido; *al-Ḥafīẓ*, el ángel que guarda la memoria; *al-Muqaddir*, la justa medida; *al-Muŷīb*, la respuesta a la pregunta; *al-Ḥannān*, la ternura del amor materno, y *al-Ŷāmiʿ*, la dualidad integrada. En el temple, *al-Wahhāb* corrige la idea de la inspiración como salario.
 
 ## XV · El Diablo
 

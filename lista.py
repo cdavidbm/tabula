@@ -20,7 +20,7 @@ ROMANOS = {r: i for i, r in enumerate('I II III IV V VI VII VIII IX X XI XII XII
 
 def leer_datos():
     """(la lista, TEXTOS, la tablilla de los 99). La lista: los 166 de las listas de Nombres (los que tienen `n`), de
-    ../build/lista.json (scripts/la_lista.py); sus agrupaciones se completan con los demás de los 265 en `completos`. La
+    ../build/lista.json (scripts/la_lista.py); sus agrupaciones se completan con los demás de los 270 en `completos`. La
     tablilla, la de los 99 del datos.js que ya hizo generar.py (la única desde el 2026-12-22): las letras, las cifras y las
     curiosidades se cuentan en ella."""
     s = open(os.path.join(AQUI, 'datos.js'), encoding='utf-8').read()
@@ -418,7 +418,7 @@ def construir(P, T, P99):
 def cercanos(L, N):
     """Los Nombres cercanos de cada uno, para su ficha (2026-12-26, a petición del usuario: «nombres relacionados por
     significado o por la tradición»): los de su grupo de semejantes (por el sentido), los de su familia de Meyer et al. (si
-    lo pone allí este libro, se dice) y los de su raíz, con los 265. {tr: [[cómo, el grupo, [tr…]]…]}"""
+    lo pone allí este libro, se dice) y los de su raíz, con los 270. {tr: [[cómo, el grupo, [tr…]]…]}"""
     tr = {x['n']: x['tr'] for x in N}
     sis = {s_['id']: s_ for s_ in L['sistemas']}
     out = {}
@@ -441,19 +441,19 @@ def cercanos(L, N):
     return out
 
 
-# la de los 99 lee cada agrupación con los 265 (2026-12-22, a petición del usuario: «para que todas las categorias esten
-# completas»): los del umbral y los cuatro que el Corán dice de Dios tal cual (datos/umbral.json, datos/coranicos.json)
+# la de los 99 lee cada agrupación con los 270 (265 hasta el 2027-01-01; 2026-12-22, a petición del usuario: «para que todas las categorias esten
+# completas»): los del umbral, los cuatro que el Corán dice de Dios tal cual y los cinco de Meyer et al. (datos/umbral.json, coranicos.json y meyer_mas.json)
 # entran por sus letras, su valor, su elemento, su raíz y su molde; tabla.js los pone aparte, «Fuera de esta tablilla».
 # Por la raíz los grupos se rehacen con todos: los del umbral que comparten raíz hacen grupo, y al-Jallāq va con al-Jāliq.
 def completos(S, R, N):
     from elementos import elemento_y_escalon
     umb = json.load(open(os.path.join(AQUI, '..', 'datos', 'umbral.json'), encoding='utf-8'))
-    cor = json.load(open(os.path.join(AQUI, '..', 'datos', 'coranicos.json'), encoding='utf-8'))['nombres']
+    cor = [c for f in ('coranicos', 'meyer_mas') for c in json.load(open(os.path.join(AQUI, '..', 'datos', f'{f}.json'), encoding='utf-8'))['nombres']]
     E = [{'tr': w['tr'], 'ls': w['letras'], 'valor': int(w['valor']), 'elemento': w['elemento'],
           'raiz': ' '.join(w['raiz_ar'].replace('ء', 'أ'))} for w in umb]
     E += [{'tr': c['tr'], 'ls': letras(c['ar']), 'valor': sum(ABJAD[l] for l in letras(c['ar'])),
-           'elemento': elemento_y_escalon({'tr': c['tr'], 'ar': c['ar']})[0], 'raiz': c['raiz_ar']} for c in cor]
-    assert len(E) == 99 and len({x['tr'] for x in E}) == 99
+           'elemento': elemento_y_escalon({'tr': c['tr'], 'ar': c['ar']})[0], 'raiz': c['raiz_ar'].replace('ء', 'أ')} for c in cor]
+    assert len(E) == 104 and len({x['tr'] for x in E}) == 104
     sis = {x['id']: x for x in S}
     por_titulo = lambda id_, f: {g['titulo']: [x for x in E if f(x) == g['titulo']] for g in sis[id_]['grupos']}
     out = {}
@@ -463,9 +463,9 @@ def completos(S, R, N):
         assert sum(map(len, de.values())) == len(E), f'{id_}: alguno de fuera sin grupo'
         out[id_] = [g | {'fuera': [[x['tr'], ''] for x in sorted(de[g['titulo']], key=lambda x: (x['valor'], x['tr']))]}
                     for g in sis[id_]['grupos']]
-    for g in out['elemento']:      # el texto cuenta los 265 del grupo (lecturas.md, «Por el elemento»)
+    for g in out['elemento']:      # el texto cuenta los 270 del grupo (lecturas.md, «Por el elemento»)
         assert f"Reúne {len(g['nombres']) + len(g['fuera'])} Nombres" in g['texto'], f"lecturas.md, Por el elemento · {g['titulo']}: la cifra"
-    # la raíz: un grupo por cada raíz de dos o más de los 265; los demás, en «Raíces de un solo Nombre»
+    # la raíz: un grupo por cada raíz de dos o más de los 270; los demás, en «Raíces de un solo Nombre»
     rc = {r['raiz']: r for r in json.load(open(os.path.join(AQUI, '..', 'datos', 'raices_coranicas.json'), encoding='utf-8'))['raices']}
     viejos = {g['titulo']: g for g in sis['raiz']['grupos']}
     solos_l = {m['n']: m for m in viejos['Raíces de un solo Nombre']['nombres']}
@@ -499,13 +499,13 @@ def completos(S, R, N):
             f"{sum(len(g['nombres']) + len(g['fuera']) for g in multi)}") in raiz[-2]['texto'], 'lecturas.md, Raíces de un solo Nombre: las cifras'
     out['raiz'] = raiz
     # el molde: los de fuera que caen en un molde que tiene su texto (formas.md); los demás moldes, sin cotejar, se quedan fuera
-    # shortcut: 9 del umbral con un molde que la lista no tiene (fuʿlān, fiʿlān, mustafʿal, fayʿil, mafʿūl, fuʿʿūl, faʿlal) no
-    # entran; escribir su texto en formas.md para que entren. Cuatro, a mano: la superficie de una raíz débil sobre su molde
+    # shortcut: 9 del umbral con un molde que la lista no tiene (fuʿlān, fiʿlān, mustafʿal, fayʿil, mafʿūl, fuʿʿūl, faʿlal) y los
+    # dos adjetivos de relación, al-Abadī y al-Azalī (-ī), no entran; escribir su texto en formas.md para que entren. Cuatro, a mano: la superficie de una raíz débil sobre su molde
     DEBILES = {'al-Aʿlā': 'afʿal', 'Dāʾim': 'fāʿil', 'Mujtār': 'muftaʿil', 'Murtāḥ': 'muftaʿil'}
     pat = {x['tr']: DEBILES.get(x['tr']) or formas.patron(x['tr'], x['raiz']) for x in E}
     out['forma'] = [g | {'fuera': [[t, ''] for t in sorted(pat) if pat[t] == g['titulo'].split(' · ')[0]]}
                     for g in next(s_ for s_ in S if s_['id'] == 'forma')['grupos']]
-    assert sum(len(g['fuera']) for g in out['forma']) == 90, sum(len(g['fuera']) for g in out['forma'])
+    assert sum(len(g['fuera']) for g in out['forma']) == 93, sum(len(g['fuera']) for g in out['forma'])
     return out
 
 
@@ -610,7 +610,7 @@ def CIFRAS(P):
         'mismo': ([sum(1 for c in cv.values() if c > 1), max(cv.values()) == 2] + [sorted(t for t in v if v[t] == k) for k in (298, 1100)],
                   [7, True, ['al-Raḥmān', 'al-Ṣabūr'], ['al-Mugnī', 'Ḏū l-Ŷalāl wa-l-Ikrām']]),
         'anagramas': ([len(ana), sum(1 for g in ana if any(t in v for t in g)), max(sum(t in v for t in g) for g in ana) == 1] + sorted(sorted(g) for g in ana),
-                      [10, 7, True] + sorted(sorted(g) for g in [['al-Barr', 'al-Rabb'], ['al-Gaffār', 'al-Gāfir'], ['al-Ḥalīm', 'Muḥīl'],
+                      [12, 7, True] + sorted(sorted(g) for g in [['al-Abadī', 'al-Bādiʾ'], ['al-Mulhim', 'Mumhil'], ['al-Barr', 'al-Rabb'], ['al-Gaffār', 'al-Gāfir'], ['al-Ḥalīm', 'Muḥīl'],
                                                               ['al-Jāliq', 'al-Jallāq'], ['al-Qahhār', 'al-Qāhir'], ['al-Qarīb', 'al-Raqīb'],
                                                               ['al-Rāziq', 'al-Razzāq'], ['al-ʿĀlim', 'al-ʿAllām'], ['Qāsim', 'Sāmiq'], ['Sātir', 'Sattār']])),
         'dentro': (sorted((a, b) for a, b in itertools.permutations(ls, 2) if len(ls[a]) >= 3 and ls[a] in ls[b]),

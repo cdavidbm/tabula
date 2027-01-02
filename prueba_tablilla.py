@@ -195,7 +195,7 @@ def main():
         noventa = h1('') == 'La tabla de los Nombres de Dios' and abre[''][0].count('class="fila"') == 99 and 'aleya' not in abre[''][0] and 'id="tablillas"' not in abre[''][0]
         res += ' por_defecto=' + ('los99' if noventa else f'MAL[{h1("")}]')
         # al-ʿAdl (n 1) está en ella; Allāh (n 9) no: su ?n= abre su ficha de fuera, que dice que es de la extensión de la lista
-        allah = all('<h2>Allāh</h2>' in abre[q][0] and 'Es de la extensión de la lista (n.º 11 de 265)' in abre[q][0] for q in ('?n=9', '?t=principal&n=9'))
+        allah = all('<h2>Allāh</h2>' in abre[q][0] and 'Es de la extensión de la lista (n.º 12 de 270)' in abre[q][0] for q in ('?n=9', '?t=principal&n=9'))
         res += ' viejas=' + ('los99' if h1('?n=1') == h1('?t=principal') == h1('') and '<h2>al-ʿAdl' in abre['?n=1'][0] and allah else 'MAL')
         res += ' capas=' + ('bien' if all('Las raíces del Corán' in h1(q) for q in ('?t=raices', '?t=raices99'))
                             and re.search(r'<a href="\?" aria-current="page">Nombres', abre[''][0])
@@ -238,7 +238,7 @@ def main():
                  and circulos[1].count('class="vertice"') == 6 and 'class="dibujo"' not in abre['?n=1'][0])
         res += ' figuras=' + ('bien' if bienF else 'MAL')
         res += ' apartados99=' + ('bien' if bienAp99 else f"MAL{sorted({str(x.get('grupo')) for x in lec})}")
-        # cada categoría de los 99, completa con los 265 (2026-12-22, a petición del usuario): los que no están en ella van
+        # cada categoría de los 99, completa con los 270 (265 hasta el 2027-01-01; 2026-12-22, a petición del usuario): los que no están en ella van
         # en su lista «Fuera de esta tablilla» (los 67 de la extensión, los 95 del umbral y los 4 del Corán)
         F9, trs99 = TAB['noventa']['fuera'], {x['tr'] for x in TAB['noventa']['nombres']}
         de = lambda t: next(x for x in lec if x['titulo'] == t)['items']
@@ -250,7 +250,7 @@ def main():
         for x in TAB['noventa']['nombres'] + F9:
             valores.setdefault(x['valor'], set()).add(x['tr'])
         fic = abre[FUEGO][0].split('id="ficha"', 1)[-1]
-        bienF = (len(F9) == 166 and len(todos) == 265 and not trs99 & {x['tr'] for x in F9}
+        bienF = (len(F9) == 171 and len(todos) == 270 and not trs99 & {x['tr'] for x in F9}
                  and sorted(t for i in de('El cielo') for t in miembros(i)) == sorted(todos)
                  and {t for i in de('Los arcanos') for t in miembros(i)} == con_carta & todos
                  and {frozenset(miembros(i)) for i in de('Los parientes por el número')} == {frozenset(v) for v in valores.values() if len(v) > 1}
@@ -261,7 +261,7 @@ def main():
         # al final de todas, la lectura de los que están fuera de la tablilla (2026-12-22, a petición del usuario): todos
         # juntos, sin repartirlos entre la extensión, el umbral y el Corán («simplemente todos estan fuera y ya»)
         fu = abre[FUERA][0].split('id="ficha"', 1)[-1]
-        bienFu = (h2(FUERA) == 'Todos' and fu.count('class="fila fuera"') == 166 and {x['seccion'] for x in F9} == {'fuera'}
+        bienFu = (h2(FUERA) == 'Todos' and fu.count('class="fila fuera"') == 171 and {x['seccion'] for x in F9} == {'fuera'}
                   and not re.search(r'en la extensión|en el umbral', fu + fic))
         res += ' fuera99=' + ('bien' if bienFu else f'MAL[{h2(FUERA)}, {fu.count(chr(34) + "fila fuera")}]')
         malos = {q: e for q, (_, e) in abre.items() if e}

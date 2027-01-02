@@ -630,7 +630,7 @@ La ي es también la única con puntos, y debajo. Las letras con puntos debajo, 
 
 ### Las letras
 
-*Al-Wadūd*, el Amoroso, ama con un amor que se queda. El *Kašf* explica la raíz por la estaca de la tienda, que en árabe se llama igual: el afecto es el amor que arraigó y ya no se mueve. El Nombre se escribe con cuatro trazos sueltos. Es el único de los 265 hecho solo de letras que no se unen a la siguiente, las que Ibn ʿArabī llama santificadas. No se apoyan en otra letra, y otras se apoyan en ellas: el amor que va primero, sin esperar respuesta.
+*Al-Wadūd*, el Amoroso, ama con un amor que se queda. El *Kašf* explica la raíz por la estaca de la tienda, que en árabe se llama igual: el afecto es el amor que arraigó y ya no se mueve. El Nombre se escribe con cuatro trazos sueltos. Es el único de los 270 hecho solo de letras que no se unen a la siguiente, las que Ibn ʿArabī llama santificadas. No se apoyan en otra letra, y otras se apoyan en ellas: el amor que va primero, sin esperar respuesta.
 
 La raíz dobla la د, e Ibn ʿArabī la llama sociable. Lo explica así: «la cosa ama a su semejante» (*Fut.* I 84), y cita la aleya que dice que Dios puso entre los esposos amor y misericordia (30:21). La palabra de la aleya para el amor, *mawadda*, es de la raíz misma de este Nombre. En el capítulo 198, Ibn ʿArabī lee en ella la firmeza: Dios se llamó *al-Wadūd* «por la firmeza de Su amor» (*Fut.* II 428).
 

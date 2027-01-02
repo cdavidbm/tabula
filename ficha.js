@@ -37,8 +37,9 @@ function fichaNombre(x, {h = 'h3', enlace = (k, t) => t, nombre = t => `<i>${t}<
       `<div class="significado">${x.kasf.s}</div>`) +
     sec('En al-Tilimsānī', x.til && fuente(`Su comentario de los Nombres del Corán (al-Tilimsānī, ca. 1291/2023, ${x.til.secs}), ` +
         `en lenguaje claro. Al empezar dice cuáles de los tres sabios que consulta, al-Bayhaqī, al-Gazālī e Ibn Barraŷān, cuentan el Nombre entre los de Dios, y de qué aleya lo saca él, que a veces trae solo su verbo o su raíz.`) + `<div class="significado">${x.til.s}</div>`) +
-    sec('En Meyer et al.', x.meyer && fuente(`<i>Physicians of the Heart</i> (Meyer et al., 2011${x.meyer.n ? `, n.º ${x.meyer.n}` : ''}), ` +
-        `en lenguaje claro.`) + `<div class="significado">${x.meyer.s}</div>`) +
+    sec('En Meyer et al.', (x.meyer ? fuente(`<i>Physicians of the Heart</i> (Meyer et al., 2011${x.meyer.n ? `, n.º ${x.meyer.n}` : x.meyer.mas ? `, cap${/y/.test(x.meyer.mas) ? 's' : ''}. ${x.meyer.mas}` : ''}), ` +
+        `en lenguaje claro.`) + `<div class="significado">${x.meyer.s}</div>` : '') +
+      (x.meyer_raiz ? `<p class="rel">De su raíz, en su lista «Más de 99 Nombres»: ${x.meyer_raiz.join(' · ')}</p>` : '')) +
     sec('La raíz y su etimología', (x.etim || []).map(e => `<p class="elems" lang="ar" dir="rtl">` +
         e.r.split(' ').map((l, i) => `<span class="elem"><b>${l}</b><small dir="ltr">${e.l[i]}</small></span>`).join('') + '</p>' +
         `<p class="datos">${e.c}</p><div class="significado">${e.s}</div><div class="significado" data-propio>${e.n}</div>` +

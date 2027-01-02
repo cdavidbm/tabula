@@ -21,7 +21,7 @@ const APARTADOS = [['letras', 'Las letras'], ['lugares', 'Los lugares'], ['numer
 // las lecturas acaban con las agrupaciones de los Nombres que hace lista.py (lista.js); se leen solo aquí,
 // no en nombres.html:
 // por el valor, por el número de letras, los semejantes y las familias de Physicians, cada grupo con sus Nombres
-// en la de los 99, cada grupo completo con los 265 (2026-12-22): los que no están en ella van aparte, con su ficha
+// en la de los 99, cada grupo completo con los 270 (265 hasta el 2027-01-01; 2026-12-22): los que no están en ella van aparte, con su ficha
 // (TABULA.fuera): los de la extensión por su número, los del umbral por su nombre (LISTA.completos, de lista.py)
 if (TABULA.lecturas && typeof LISTA !== 'undefined') {   // con solo sus Nombres
   const suyos = new Set(TABULA.nombres.map(x => x.n));

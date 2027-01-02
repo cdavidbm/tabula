@@ -2,7 +2,7 @@
 
 <!-- Formato (lo lee arte/lista.py): el párrafo de entrada, y luego «## <id> · <título>» y su párrafo. Cada id tiene su
      comprobación en CIFRAS (lista.py): las cifras se calculan, y cada número y cada Nombre que la comprobación da tienen
-     que estar en el párrafo. Desde el 2026-12-22, sobre la tablilla de los 99; lo que mira la lista entera, sobre los 265. -->
+     que estar en el párrafo. Desde el 2026-12-22, sobre la tablilla de los 99; lo que mira la lista entera, sobre los 270. -->
 
 Coincidencias que salen al contar las letras, sumar los valores o mirar dónde cayó cada Nombre en la tablilla de los
 noventa y nueve. Todas las cifras las calcula un programa.
@@ -45,7 +45,7 @@ Entre los noventa y nueve hay 7 valores que comparten dos Nombres, y ninguno lo 
 
 ## anagramas · Las mismas letras
 
-En la lista entera, 10 parejas de Nombres se escriben con las mismas letras en otro orden, y por eso valen lo mismo. En 7 de ellas, uno está en la tablilla y el otro fuera: *al-Barr* y *al-Rabb*, el Bondadoso y el Señor; *al-Gaffār* y *al-Gāfir*, dos maneras de perdonar; *al-Ḥalīm*, el Indulgente, y Muḥīl, el que Transforma; *al-Jāliq* y *al-Jallāq*, el Creador y el que Crea sin cesar; *al-Qahhār* y *al-Qāhir*, dos maneras de vencer; *al-Raqīb* y *al-Qarīb*, el Vigilante y el Cercano; *al-Razzāq* y *al-Rāziq*, dos maneras de proveer. Las otras tres quedan enteras fuera: *al-ʿĀlim* y *al-ʿAllām*, el Conocedor y el Conocedor Supremo; Qāsim y Sāmiq, el que Reparte y el Elevado; Sātir y Sattār, el que Cubre y el que Encubre las faltas. Entre los noventa y nueve no hay ninguna pareja.
+En la lista entera, 12 parejas de Nombres se escriben con las mismas letras en otro orden, y por eso valen lo mismo. En 7 de ellas, uno está en la tablilla y el otro fuera: *al-Barr* y *al-Rabb*, el Bondadoso y el Señor; *al-Gaffār* y *al-Gāfir*, dos maneras de perdonar; *al-Ḥalīm*, el Indulgente, y Muḥīl, el que Transforma; *al-Jāliq* y *al-Jallāq*, el Creador y el que Crea sin cesar; *al-Qahhār* y *al-Qāhir*, dos maneras de vencer; *al-Raqīb* y *al-Qarīb*, el Vigilante y el Cercano; *al-Razzāq* y *al-Rāziq*, dos maneras de proveer. Las otras cinco quedan enteras fuera: *al-Bādiʾ* y *al-Abadī*, el que Comienza y el Eterno sin fin; *al-Mulhim* y Mumhil, el que Inspira y el que da Plazo; *al-ʿĀlim* y *al-ʿAllām*, el Conocedor y el Conocedor Supremo; Qāsim y Sāmiq, el que Reparte y el Elevado; Sātir y Sattār, el que Cubre y el que Encubre las faltas. Entre los noventa y nueve no hay ninguna pareja.
 
 ## dentro · Un Nombre dentro de otro
 

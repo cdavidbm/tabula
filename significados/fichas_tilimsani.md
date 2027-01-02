@@ -372,7 +372,7 @@ Fuera de la mente no hay ideas generales, solo individuos. El existente y el ine
 
 ## al-Ḥasīb
 
-Los tres sabios cuentan a *al-Ḥasīb* entre los Nombres, y aparece en la sura de las Mujeres, donde Dios basta como contable (Corán 4:6). Al-Tilimsānī le da tres sentidos. Puede ser el que da lo suficiente, como *al-Kāfī*, el Suficiente. Puede ser el que pide cuentas, sentido que ya explicó en *Sarīʿ al-Ḥisāb*, el Rápido en el Cómputo. Y puede ser el Poderoso, que puede sobre todas las cosas (Corán 4:86).
+Los tres sabios cuentan a *al-Ḥasīb* entre los Nombres, y aparece en la sura de las Mujeres, donde Dios basta como contable (Corán 4:6). Al-Tilimsānī le da tres sentidos. Puede ser el que da lo suficiente, como *al-Kāfī*, el Suficiente. Puede ser el que pide cuentas, sentido que ya explicó en *al-Sarīʿ al-Ḥisāb*, el Rápido en el Cómputo. Y puede ser el Poderoso, que puede sobre todas las cosas (Corán 4:86).
 
 Como el que da lo suficiente, se une a otros Nombres según lo que da. Si basta en la forma exterior de las criaturas, entra en *al-Jāliq*, el Creador; si da un rasgo de carácter, en *al-Wahhāb*, el Dador. Si da el sustento, entra en *al-Rāziq*, el que Da el Sustento. Para la escuela de al-Tilimsānī, Dios basta porque no hay nadie más con Él. Por eso se une también a *al-Wakīl*, el Fiduciario: solo se confía en quien basta.
 

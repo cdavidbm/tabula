@@ -1,7 +1,7 @@
 """El mapa de los Nombres (2026-12-27, a petición del usuario: «un mapa de relaciones entre nombres, algo así como un árbol de
 nodos, o una especie de grafo, que muestre cómo se interconectan o qué tan cercanos o distantes son ciertos nombres»).
 
-Los 265 de la lista son los nodos; las aristas, las relaciones que ya tienen las fichas, por tipo: el Corán los dice
+Los 270 de la lista son los nodos; las aristas, las relaciones que ya tienen las fichas, por tipo: el Corán los dice
 seguidos, contrarios en Meyer et al., los enlaza una fuente, las madres de Ibn ʿArabī, la misma presencia del cap. 558 o
 entrada del Kašf, la misma raíz, el mismo sentido y la misma familia de Meyer et al. La disposición (fuerzas, con semilla)
 se calcula aquí, una vez, con las relaciones que salen encendidas; la página (grafo.html, grafo.js) solo la dibuja.
@@ -145,7 +145,7 @@ def disponer(miembros, aristas):
 
 
 en99 = {x['tr']: x for x in T['nombres']}
-pos, nsueltos = disponer(range(n), aristas)                   # los 265
+pos, nsueltos = disponer(range(n), aristas)                   # los 270
 pos99, nsueltos99 = disponer([i for i, t in enumerate(nodos) if t in en99], aristas)   # solo los 99 de la tablilla
 
 # los datos de cada Nombre: árabe con vocales, glosa, si está en la tablilla y cómo se abre su ficha
@@ -157,7 +157,7 @@ N = [{'tr': t, 'ar': VOC.get(t) or num[t]['ar'], 'glosa': num[t]['glosa'], 'num'
 E = [[i, j, [[k, ts[k]] for k in ORDEN if k in ts]] for (i, j), ts in sorted(ar.items())]
 
 # comprobaciones: los 99 están todos, las parejas del Corán y los contrarios son aristas, y casi todos se alcanzan
-assert len(N) == 265 and sum('t' in x for x in N) == 99 == sum('x99' in x for x in N)
+assert len(N) == 270 and sum('t' in x for x in N) == 99 == sum('x99' in x for x in N)
 assert all(any(k == 'coran' for k, _ in e[2]) for e in E if (nodos[e[0]], nodos[e[1]]) in {('al-Gafūr', 'al-Raḥīm'), ('al-Raḥīm', 'al-Gafūr')})
 vec = defaultdict(set)
 for i, j, _ in aristas:

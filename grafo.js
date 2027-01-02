@@ -1,6 +1,6 @@
 // El mapa de los Nombres (grafo.html): dibuja GRAFO (grafo_datos.js, de grafo.py) y deja elegir un Nombre (sus relaciones
 // y a cuántos pasos quedan los demás) o buscar el camino más corto entre dos, con las relaciones que estén encendidas.
-// Dos mapas: los 99 de la tablilla, el primero, y los 265 de la lista (?m=265), cada uno con su disposición, que viene calculada; aquí
+// Dos mapas: los 99 de la tablilla, el primero, y los 270 de la lista (?m=lista; ?m=265, la dirección vieja), cada uno con su disposición, que viene calculada; aquí
 // solo se acerca, se aleja y se arrastra. ?a=Nombre (y &b=Nombre) abre uno o un camino.
 'use strict';
 const NS = 'http://www.w3.org/2000/svg', $ = id => document.getElementById(id);
@@ -178,7 +178,7 @@ function pintar() {
   lineas.forEach(l => l.classList.remove('toca', 'camino'));
   svg.classList.toggle('con-sel', estado.sel !== null);
   svg.classList.toggle('con-camino', !!estado.camino);
-  const q = new URLSearchParams(estado.solo99 ? {} : {m: 265});
+  const q = new URLSearchParams(estado.solo99 ? {} : {m: 'lista'});
   if (estado.sel !== null) {
     const s = estado.sel, {d} = anchura(s), x = N[s];
     q.set('a', x.tr);
@@ -191,7 +191,7 @@ function pintar() {
     });
     const cuenta = c => d.filter((v, i) => dentro(i) && c(v)).length;
     ficha.innerHTML = `<h2>${x.tr}</h2><p class="ar" lang="ar" dir="rtl">${x.ar}</p>` +
-      `<p>${x.glosa}. ${x.t ? `N.º ${x.t} de la tradición: está en la tablilla.` : `De la extensión de la lista (n.º ${x.num} de 265).`}</p>` +
+      `<p>${x.glosa}. ${x.t ? `N.º ${x.t} de la tradición: está en la tablilla.` : `De la extensión de la lista (n.º ${x.num} de 270).`}</p>` +
       `<p><a href="tablilla.html?${x.f}">Abrir su ficha</a> · <button type="button" class="nom" data-desde="${s}">Buscar un camino desde aquí</button></p>` +
       (GRAFO.tipos.filter(([k]) => porTipo[k]).map(([k]) => `<h3><span class="muestra ar-${k}"></span>${ETIQUETA[k]}</h3>` +
         Object.entries(porTipo[k]).map(([nota, js]) => `<p>${js.map(nom).join(' · ')} <span class="nota">— ${nota}</span></p>`).join('')).join('') ||
@@ -229,7 +229,7 @@ function verMapa(solo99) {
   estado.solo99 = solo99;
   for (const b of document.querySelectorAll('[data-vista]')) b.setAttribute('aria-pressed', (b.dataset.vista === '99') === solo99);
   svg.classList.toggle('v99', solo99);
-  $('grafo-titulo').textContent = solo99 ? 'Los 99 Nombres de la tablilla y sus relaciones' : 'Los 265 Nombres de la lista y sus relaciones';
+  $('grafo-titulo').textContent = solo99 ? 'Los 99 Nombres de la tablilla y sus relaciones' : 'Los 270 Nombres de la lista y sus relaciones';
   colocar(); pintarAristas();
   if (estado.sel !== null && !dentro(estado.sel)) estado.sel = null;
   if (estado.camino && !estado.camino.every(dentro)) estado.camino = null;
@@ -242,7 +242,7 @@ document.querySelector('.vistas').addEventListener('click', e => { const b = e.t
 addEventListener('resize', aplicar);
 {   // ?m=…, ?a=… y ?b=…: sin m, el de los 99, salvo que se pida un Nombre de fuera de la tablilla
   const Q = new URLSearchParams(location.search), pedidos = ['a', 'b'].map(p => buscarTodos(Q.get(p) || '')[0]).filter(i => i !== undefined);
-  verMapa(Q.get('m') === '99' || (Q.get('m') !== '265' && pedidos.every(i => N[i].t)));
+  verMapa(Q.get('m') === '99' || (!['lista', '265'].includes(Q.get('m')) && pedidos.every(i => N[i].t)));
   const a = buscar(Q.get('a') || ''), b = buscar(Q.get('b') || '');
   if (a >= 0 && b >= 0 && a !== b) { estado.camino = [a, b]; pintar(); encuadrar([...document.querySelectorAll('.n.paso')].map(g => +g.dataset.i).concat(a, b)); }
   else if (a >= 0) { elegir(a); encuadrar(vecindad(a)); }

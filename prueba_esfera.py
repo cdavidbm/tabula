@@ -11,7 +11,7 @@ M, N = 28, E['nombres']
 
 def datos():
     """Las promesas de la página, contadas otra vez desde esfera_datos.js."""
-    assert len(N) == 265 and len(E['letras']) == 786 and E['letras'][784:] == 'اا'
+    assert len(N) == 270 and len(E['letras']) == 786 and E['letras'][784:] == 'اا'
     assert {v for x in N for v in x['c']} == set(range(786)), 'nodos vacíos'
     for x in N:
         n, v = (x['valor'] - 1) % 784, x['c'][0]

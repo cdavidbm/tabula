@@ -21,7 +21,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <main class="mapa">
   <figure class="lienzo" id="lienzo">
     <div class="vistas" role="group" aria-label="Desde dónde se mira"><button type="button" data-vista="fuera" aria-pressed="true">Desde fuera</button><button type="button" data-vista="centro" aria-pressed="false">Desde el centro</button><button type="button" data-vista="hemisferios" aria-pressed="false">Dos hemisferios</button><button type="button" id="caminos" aria-pressed="false">Caminos</button></div>
-    <canvas id="esfera" role="img" aria-label="Una esfera con 786 letras árabes y, sobre ellas, los caminos de los 265 Nombres"></canvas>
+    <canvas id="esfera" role="img" aria-label="Una esfera con 786 letras árabes y, sobre ellas, los caminos de los 270 Nombres"></canvas>
     <div class="zoom" role="group" aria-label="Acercar y alejar">
       <button type="button" data-zoom="1" aria-label="Acercar">+</button>
       <button type="button" data-zoom="-1" aria-label="Alejar">−</button>
@@ -32,7 +32,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
     <input type="search" class="busca" id="busca" placeholder="Buscar un Nombre" aria-label="Buscar un Nombre" autocomplete="off" spellcheck="false">
     <div id="ficha" class="ficha-grafo" aria-live="polite"></div>
     <div class="intro">
-      <p>Los 265 Nombres de la lista, escritos sobre una esfera. La recorren 28 meridianos y 28 paralelos, que con los dos polos
+      <p>Los 270 Nombres de la lista, escritos sobre una esfera. La recorren 28 meridianos y 28 paralelos, que con los dos polos
         hacen 786 nodos, el número de la basmala. Cada nodo lleva una letra, y cada letra es de uno o de varios Nombres.</p>
       <p>Gírala con el dedo o con el ratón. Toca una letra para ver qué Nombres pasan por ella, o busca un Nombre. «Desde el
         centro» la muestra por dentro, vista desde el punto que queda a la misma distancia de todas las letras.</p>
@@ -41,7 +41,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
       <details class="como"><summary>Cómo está hecha</summary>
         <p><b>El número da el lugar.</b> Los nodos se cuentan de vuelta en vuelta, desde abajo y de derecha a izquierda, como se
           cuentan las casillas de la tablilla, y cada Nombre parte del que señala su valor. <span data-c="exactas"></span> de los
-          265 parten justo de ese nodo. Los demás suben por su mismo meridiano hasta otra vuelta. Ninguno sale de su meridiano.
+          270 parten justo de ese nodo. Los demás suben por su mismo meridiano hasta otra vuelta. Ninguno sale de su meridiano.
           Tres Nombres valen 66, <i>Allāh</i>, <i>Nāhī</i> y <i>al-Wakīl</i>, y en un nodo solo cabe una letra: el 66 es de <i>Allāh</i>.</p>
         <p><b>Cada letra va a un nodo vecino.</b> Donde dos Nombres comparten una letra, se cruzan: <span data-c="cruces"></span>
           nodos son de dos o más Nombres.</p>
@@ -53,7 +53,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
         <p><b>Los hermanos parten juntos.</b> Seis parejas tienen la misma raíz y las mismas letras, y por eso el mismo número y el mismo nodo:
           <i>al-Qāhir</i> y <i>al-Qahhār</i>, <i>al-Gāfir</i> y <i>al-Gaffār</i>, <i>al-Jāliq</i> y <i>al-Jallāq</i>, <i>al-Rāziq</i> y <i>al-Razzāq</i>, <i>al-ʿĀlim</i> y
           <i>al-ʿAllām</i>, <i>Sātir</i> y <i>Sattār</i>.</p>
-        <p>Repartidos los números al azar entre los Nombres, también se hallan esferas completas. En tres repartos, con una búsqueda de cinco minutos, parten de su nodo 159, 160 y 169 Nombres; con los números
+        <p>Repartidos los números al azar entre los Nombres, también se hallan esferas completas. Se midió cuando la lista tenía 265 Nombres. En tres repartos, con una búsqueda de cinco minutos, parten de su nodo 159, 160 y 169 Nombres; con los números
           verdaderos y en el mismo tiempo, 179 y 187 en dos intentos.</p>
       </details>
     </div>

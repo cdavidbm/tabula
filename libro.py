@@ -23,7 +23,7 @@ T, CORAN, TEXTOS = leer_datos()
 SITIO = CORAN['sitio']
 # los Nombres cercanos de cada uno (por el sentido, la familia, la raíz), de ../lista.js (lista.py, que corre antes)
 CERCANOS = json.loads(re.search(r'^const LISTA = (.*);$', open(os.path.join(AQUI, 'lista.js'), encoding='utf-8').read(), re.M).group(1))['cercanos']
-LI = json.load(open(os.path.join(PROY, 'build', 'lista.json'), encoding='utf-8'))['nombres']   # la lista entera, los 265
+LI = json.load(open(os.path.join(PROY, 'build', 'lista.json'), encoding='utf-8'))['nombres']   # la lista entera, los 270
 GLOSA = {x['tr']: x['glosa'] for x in LI}
 TRAZA = {'noventa': {x['tr']: x['traza'] for x in json.load(open(os.path.join(PROY, 'build', 'noventa.json'), encoding='utf-8'))['nombres']}}
 llano = lambda tr: tr[:1].lower() + tr[1:]   # «Al-Muhaymin» a principio de frase es al-Muhaymin (y allāh, Allāh)
@@ -529,7 +529,7 @@ def letras_de(ps, donde, tab='noventa'):
 
 
 def todos_los_nombres():
-    """Los 265: [n, árabe, glosa, valor, si está entre los 99, la consulta de su ficha en la tablilla (n= o f=)]."""
+    """Los 270: [n, árabe, glosa, valor, si está entre los 99, la consulta de su ficha en la tablilla (n= o f=)]."""
     en99 = {x['tr']: x['n'] for x in T['noventa']['nombres']}
     q = lambda x: f"n={en99[x['tr']]}" if x['tr'] in en99 else f"f={FUERA[x['tr']]}"
     voc = {x['tr']: x['voc'] for x in T['noventa']['nombres'] + T['noventa']['fuera']}   # el árabe con vocales, para la cabecera
@@ -703,7 +703,7 @@ def portada_libro(pags, por):
 
 # lo que pinta ../ficha.js (la ficha de la tablilla) de los campos de TEXTOS
 FICHA = ('significado', 'letras_txt', 'elementos', 'letras_datos', 'planeta', 'rel', 'cielo_prop', 'cartas', 'awrad', 'jawshan',
-         'jawshan_raiz', 'futuhat', 'futuhat100', 'kasf', 'til', 'meyer', 'juntos', 'contrario', 'coran_u', 'abadila', 'lecturas', 'etim')
+         'jawshan_raiz', 'futuhat', 'futuhat100', 'kasf', 'til', 'meyer', 'meyer_raiz', 'juntos', 'contrario', 'coran_u', 'abadila', 'lecturas', 'etim')
 
 
 def fichas():
@@ -722,7 +722,7 @@ def fichas():
             ({'cercanos': CERCANOS[x['tr']]} if x['tr'] in CERCANOS else {})
     # cada uno con alguna fuente: las síntesis (el cap. 558, al-Tilimsānī, Meyer et al.), el Kašf o, los del Ŷawšan, su texto
     sin = [t for t, v in out.items() if not any(v.get(k) for k in ('futuhat', 'kasf', 'til', 'meyer', 'significado'))]
-    assert len(out) == len(PRINCIPAL) == 265 and len(sin) == 4, sin   # los cuatro del Corán, pendientes
+    assert len(out) == len(PRINCIPAL) == 270 and len(sin) == 4, sin   # los cuatro del Corán, pendientes
     return out
 
 
@@ -750,17 +750,17 @@ def pagina_imprimir(pags):
                 f'loading="lazy" alt="{alt}"></a><figcaption>{pie} <a href="{pdf}">PDF</a>, {mb(n)}.</figcaption></figure>')
     texto = ('<p>Dos láminas de la tablilla de los noventa y nueve, para imprimir. Las dos llevan la misma figura: la tablilla, '
              'las letras sueltas sobre el fondo y los caminos en curva. Donde varios Nombres pasan por el mismo tramo, el trazo '
-             'se dibuja una vez, y donde se separan, se abre en dos curvas. Alrededor, los 166 Nombres de la lista que no están en '
+             'se dibuja una vez, y donde se separan, se abre en dos curvas. Alrededor, los 171 Nombres de la lista que no están en '
              'la tablilla, en el orden de la lista, en dos anillos entrecruzados, uno sí y otro no. Por fuera de todo, como marco, '
              'la orla: las letras solares, arriba y abajo, y las lunares, a los lados. En las esquinas, las letras son estrellas '
              'que, una esquina tras otra, forman la basmala, <i>bism</i>, <i>Allāh</i>, <i>al-Raḥmān</i> y <i>al-Raḥīm</i>, con sus '
              'diecinueve letras.</p>' +
-             lamina('cuadro', 'El cuadro: la tablilla de los noventa y nueve sobre lapislázuli, con los 166 de fuera en dos anillos entrecruzados, la orla como marco y cuatro constelaciones en las esquinas',
+             lamina('cuadro', 'El cuadro: la tablilla de los noventa y nueve sobre lapislázuli, con los 171 de fuera en dos anillos entrecruzados, la orla como marco y cuatro constelaciones en las esquinas',
                     'El cuadro, de 60 × 60 cm, en lapislázuli y oro, con las letras solares de la orla en oro y las lunares en plata.') +
-             lamina('afiche', 'El afiche: la misma figura en papel, con la lista de los 265 Nombres',
+             lamina('afiche', 'El afiche: la misma figura en papel, con la lista de los 270 Nombres',
                     'El afiche, A0 (84,1 × 118,9 cm): la misma figura en papel, y debajo un texto que explica la orla y las '
                     'constelaciones; a sus lados, los noventa y nueve, cada uno con su '
-                    'número en la tradición, su sello y sus casillas, y debajo los 166 de fuera, por su número en la lista. De cada '
+                    'número en la tradición, su sello y sus casillas, y debajo los 171 de fuera, por su número en la lista. De cada '
                     'Nombre da el árabe, cómo se lee, qué significa y dónde se encuentra.') +
              '<p>Los PDF son vectoriales: se imprimen nítidos a su tamaño y a otros mayores.</p>')
     k = IMPRIMIR[2]

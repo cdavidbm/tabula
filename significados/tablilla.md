@@ -69,7 +69,7 @@ Los noventa y nueve Nombres de la lista más difundida, la de al-Tirmiḏī comp
 con *al-Māŷid* en lugar de *al-Muʿṭī*), cada uno con su número en la tradición, trazados con las reglas del libro en
 una tablilla de {lado} × {lado}, la más pequeña en que la búsqueda los encajó a todos. {en_su_casilla} parten de
 la casilla exacta de su valor. Alrededor, las catorce letras solares, arriba y abajo, y las catorce lunares, a los
-lados. Los demás Nombres de la lista, hasta 265, son su extensión, y cada uno tiene su ficha en la
+lados. Los demás Nombres de la lista, hasta 270, son su extensión, y cada uno tiene su ficha en la
 lectura «Fuera de esta tablilla».
 
 ## La tablilla · pie

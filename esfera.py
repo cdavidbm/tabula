@@ -1,5 +1,5 @@
 """La esfera de los Nombres (2027-01-01, a petición del usuario: «que esa superficie esférica sirviera como base para la
-"tablilla" (esférica) para los 265 nombres, que fueran sigilos que se forman sobre una superficie esférica»; «pieza aparte
+"tablilla" (esférica) para los 265 nombres [270 desde el mismo día], que fueran sigilos que se forman sobre una superficie esférica»; «pieza aparte
 para la web, igual que el mapa»).
 
 Lee datos/esfera.json (el camino de cada Nombre, que dio la búsqueda de investigacion/esfera/rigor.py), arte/grafo_datos.js
