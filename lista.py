@@ -674,7 +674,7 @@ def comprobar(L, P, P99):
     assert set(L['raiz']) == {str(n) for n in ns}
     tit = [g['titulo'] for g in S['raiz']['grupos']]
     assert tit[-2:] == ['Raíces de un solo Nombre', 'Raíz pendiente'], tit[-2:]
-    assert len(L['raiz_sitio']) == 25 and len(S['raiz']['grupos'][-1]['nombres']) == 2   # el sitio completa 25; quedan 2 compuestos
+    assert len(L['raiz_sitio']) == 4 and len(S['raiz']['grupos'][-1]['nombres']) == 2   # el sitio completa 4 (el Apéndice G de Nomina Dei, las demás desde el 2027-01-01); quedan 2 compuestos
     assert len({t for v in familias_ph.familias().values() for t in v}) == 91   # con al-Dahr (cap. 15), desde la lista de 166
     F = S['familias']   # las familias de Physicians (familias.md)
     assert len(F['grupos']) == 18, len(F['grupos'])

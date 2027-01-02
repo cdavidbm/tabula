@@ -656,7 +656,7 @@ for (const f of $$('figure.viva-fig')) {
    sube mientras el umbral de entrada pasa por arriba, de cuando su borde está a .3 de la pantalla a cuando el escenario
    se fija, y baja mientras el de salida pasa por abajo, de cuando asoma a cuando deja ver .3 de la pantalla. Así el texto
    corrido solo convive con la noche por debajo de .3 (se lee con la tinta del día) y nunca a media noche. */
-const NOCHES = $$('.escena.de-noche'), raiz = document.documentElement;
+const NOCHES = $$('.de-noche'), raiz = document.documentElement;
 function noche() {
   if (!NOCHES.length) return;
   const h = innerHeight, barra = parseFloat(getComputedStyle(raiz).getPropertyValue('--alto-barra')) || 52, cl = x => Math.max(0, Math.min(1, x));

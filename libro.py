@@ -337,6 +337,28 @@ LINEAS = {
         ['al-Kindī', 92, 100, 'los nombres de Dios se los atribuyen los hombres']]}}
 
 
+# los adornos (docs/2027-01-01-adornos-diseno.md): bloques vacíos, sin texto; cada capítulo tiene los suyos en libro/adornos/NN.js. El «fondo» va una
+# vez y vale para toda la página; la «pausa» es de día, y «noche», la misma con la página a oscuras
+PAUSA = '<div class="pausa" aria-hidden="true"></div>'
+ADORNOS = {'fondo': '', 'pausa': PAUSA,
+           'noche': '<div class="pausa de-noche" aria-hidden="true"><div class="umbral entrada"></div><div class="umbral salida"></div></div>'}
+
+
+def adorno(m, pag):
+    tipo = atributos(m[1]).get('tipo')
+    hay = set(re.findall(r'^  (\w+): \{', open(os.path.join(SAL, 'adornos', f'{pag}.js'), encoding='utf-8').read(), re.M))
+    if m[2].strip() or (tipo if tipo != 'noche' else 'pausa') not in hay:
+        raise SystemExit(f'libro: {pag}: adorno «{tipo}»: o no está en adornos/{pag}.js o lleva algo dentro')
+    return ADORNOS.get(tipo, f'<div class="adorno" data-tipo="{tipo}" aria-hidden="true"></div>')
+
+
+def guiones_adornos(pag, adornos):
+    if not adornos:
+        return ''
+    datos = [f'adornos/{pag}_datos.js'] if os.path.exists(os.path.join(SAL, 'adornos', f'{pag}_datos.js')) else []
+    return ''.join(f'<script src="{f}"></script>\n' for f in ['adornos.js', *datos, f'adornos/{pag}.js'])
+
+
 def escena(m, pag, texto_plano, usadas):
     a = atributos(m[1])
     cuerpo = m[2]
@@ -596,8 +618,11 @@ def pagina(pag, pags, por):
     h = re.sub(r'<h1[^>]*>.*?</h1>\s*', '', h, count=1, flags=re.S)
     h = re.sub(r'<div class="solo-pdf">.*?</div>', '', h, flags=re.S)   # ::: solo-pdf: lo que la web ya muestra de otro modo
     h = re.sub(r'<div class="escena"([^>]*)>(.*?)</div>', lambda m: escena(m, i, texto_plano, usadas), h, flags=re.S)
+    adornos = re.findall(r'<div class="adorno" data-tipo="(\w+)"', h)
+    h = re.sub(r'<div class="adorno"([^>]*)>(.*?)</div>', lambda m: adorno(m, i), h, flags=re.S)
     h = nombres_y_marcas(h, usados)
     h = notas(laminas(tablas(secciones(h)), n_lam, usadas))
+    h = re.sub(r'(<div class="(?:adorno|pausa)[^\n]*</div>\s*)<div class="orla" aria-hidden="true">✦</div>\n', r'\1', h)   # el adorno hace de orla
     # lo que copia la salida exacta de pandoc 3.1 (escenas, notas, láminas): si otra versión la cambia, que falle aquí
     if h.count('<div class="escena') != h.count('<div class="fija">'):
         raise SystemExit(f'libro: {i}: una escena sin convertir (¿un bloque con id u otra clase, o un div dentro?)')
@@ -628,8 +653,10 @@ def pagina(pag, pags, por):
                f'<h1>{html.escape(tit)}</h1><div class="filete"></div>'
                + (f'<p class="entr">{html.escape(po["entrada"])}</p>' if po.get('entrada') else '')
                + '<p class="baja" aria-hidden="true">Desliza</p></header>')
-    return (cabeza(donde) + '<body class="pagina-libro">\n' + barra(html.escape(donde)) + portada +
-            f'<main class="texto" id="texto">\n{h}\n</main>\n{pie}\n' + comun(pags, i, datos) + '</body>\n</html>\n')
+    cuerpo = '<body class="pagina-libro"' + (' data-fondo="1"' if 'fondo' in adornos else '') + '>\n'
+    return (cabeza(donde) + cuerpo + barra(html.escape(donde)) + portada +
+            f'<main class="texto" id="texto">\n{h}\n</main>\n{pie}\n' + comun(pags, i, datos) +
+            guiones_adornos(i, adornos) + '</body>\n</html>\n')
 
 
 def comun(pags, actual, datos):

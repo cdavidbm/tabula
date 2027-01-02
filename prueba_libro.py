@@ -242,6 +242,28 @@ f.addEventListener('load', async () => {
       }
       h.querySelector('.cerrar').click();
     }
+    // los adornos (2027-01-01): avanzan y se deshacen con la lectura, no dicen nada a quien escucha, no ensanchan la página
+    const ads = [...D.querySelectorAll('.pausa, .adorno')];
+    if (ads.length || D.body.dataset.fondo) {
+      const A = W.eval('ADORNO'), mal = [], va = y => { W.scrollTo({top: y, behavior: 'instant'}); W.libroEscenas(); A.mover(); }, sin = W.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      await espera(500);   // que se midan
+      for (const e of ads) {
+        const y = e.getBoundingClientRect().top + W.scrollY, ks = [];
+        for (const f of [-.9, .05, .9]) { va(y + (f < .9 ? f * W.innerHeight : e.offsetHeight * .7 - W.innerHeight * .3)); ks.push(+e.dataset.k); }
+        va(y - .9 * W.innerHeight); const vuelve = +e.dataset.k;
+        const cv = e.querySelector('canvas'), q = e.dataset.tipo || 'pausa';
+        if (sin ? ks.some(k => k !== 1) : !(ks[0] < .2 && ks[0] < ks[1] && ks[1] <= ks[2] && ks[2] === 1 && vuelve === ks[0])) mal.push(q + ':' + ks + ',' + vuelve);
+        va(y); if (!cv.width || !cv.getContext('2d').getImageData(0, 0, cv.width, cv.height).data.some(v => v)) mal.push(q + ':en blanco');
+        if (e.getAttribute('aria-hidden') !== 'true' || e.textContent.trim()) mal.push(q + ':se lee');
+      }
+      if (D.body.dataset.fondo && !(D.querySelector('.tejido[aria-hidden=true] canvas') && W.getComputedStyle(D.querySelector('.tejido')).pointerEvents === 'none')) mal.push('fondo');
+      if (D.body.dataset.fondo) {   // en alguna de doce alturas, el fondo ha pintado algo
+        let pinta = false; for (let i = 1; i < 12 && !pinta; i++) { va(D.body.scrollHeight * i / 12); pinta = [...D.querySelectorAll('.tejido canvas')].some(cv => cv.width && cv.getContext('2d').getImageData(0, 0, cv.width, cv.height).data.some(v => v)); }
+        if (!pinta) mal.push('fondo:en blanco');
+      }
+      if (D.documentElement.scrollWidth > W.innerWidth) mal.push('ancho');
+      out.push(`adornos=${mal.length ? 'MAL[' + mal + ']' : 'bien'}`);
+    }
     const t0 = D.documentElement.dataset.tema; D.getElementById('tema').click();
     out.push(`tema=${D.documentElement.dataset.tema !== t0 ? 'bien' : 'MAL'}`); D.getElementById('tema').click();
     // la voz, con una síntesis simulada que «dice» cada frase en 5 ms

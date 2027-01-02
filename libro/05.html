@@ -8,7 +8,7 @@
 <script>/* el tema, antes de pintar: el elegido (el mismo de la tablilla) o, si no, el del sistema */
 try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); } catch (e) {}</script>
 </head>
-<body class="pagina-libro">
+<body class="pagina-libro" data-fondo="1">
 <div class="barra" id="barra">
   <button type="button" class="redondo ind" id="ind" aria-label="Índice">☰</button>
   <a class="donde" href="index.html">5 · Los repartos y la lista</a>
@@ -18,6 +18,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <div class="avance" aria-hidden="true"><i id="avance"></i></div>
 <header class="portada"><span class="gigante" lang="ar" dir="rtl">٢٦٥</span><p class="num">05</p><h1>Los repartos y la lista</h1><div class="filete"></div><p class="entr">Este capítulo da los dos repartos con que el libro agrupa la lista: cada Nombre en un planeta, o en ninguno, y cada Nombre en un elemento.</p><p class="baja" aria-hidden="true">Desliza</p></header><main class="texto" id="texto">
 <p class="capitular">El capítulo anterior puso cada Nombre en una casilla. Los Nombres se pueden también juntar en grupos, y el libro lo hace con dos series antiguas, la de los siete planetas y la de los cuatro elementos. Hay una tercera, la de los arcanos del tarot, que se explica donde se usa (capítulo <a class="cap" href="08.html#s6">8</a>, §6). Este capítulo da los dos repartos con que el libro agrupa la lista: cada Nombre en un planeta, o en ninguno, y cada Nombre en un elemento. Da sobre todo las reglas, para que se vea por qué cada Nombre está donde está. Los grupos se leen sobre la tablilla en la segunda parte (capítulos <a class="cap" href="08.html">8</a> y <a class="cap" href="09.html">9</a>). Al final dice cómo alcanzan a la lista entera, también a los Nombres que no están en la tablilla (§3).</p>
+
 <h2 id="s1">1. El reparto de los planetas</h2>
 <p class="capitular">Un Nombre va con un planeta cuando los dos hablan de lo mismo, como <button type="button" class="nombre" data-tr="al-Muḥṣī"><i>al-Muḥṣī</i></button>, el que Enumera, y Mercurio, el planeta de las cuentas. El libro parte de un reparto propio, el reparto de base, que reúne en torno a cada planeta un grupo de Nombres. Los dispone como una corte alrededor de un rey, y cada uno está en ella con un título, que dice por qué está ahí. Para leer cada planeta como un grupo, cada Nombre tiene que estar en uno solo, y el libro los reparte con las cuatro reglas que siguen. El apéndice A da el planeta que le toca a cada uno.</p>
 <ol type="1">
@@ -278,5 +279,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <script src="../voz.js"></script>
 <script src="escenas.js"></script>
 <script src="libro.js"></script>
+<script src="adornos.js"></script>
+<script src="adornos/05.js"></script>
 </body>
 </html>

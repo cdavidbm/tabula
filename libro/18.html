@@ -8,7 +8,7 @@
 <script>/* el tema, antes de pintar: el elegido (el mismo de la tablilla) o, si no, el del sistema */
 try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro'); } catch (e) {}</script>
 </head>
-<body class="pagina-libro">
+<body class="pagina-libro" data-fondo="1">
 <div class="barra" id="barra">
   <button type="button" class="redondo ind" id="ind" aria-label="Índice">☰</button>
   <a class="donde" href="index.html">18 · Qué es la tablilla</a>
@@ -18,6 +18,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <div class="avance" aria-hidden="true"><i id="avance"></i></div>
 <header class="portada"><span class="gigante" lang="ar" dir="rtl">٢</span><p class="num">18</p><h1>Qué es la tablilla</h1><div class="filete"></div><p class="entr">La tablilla deja fuera lo que no entra en su cuenta.</p><p class="baja" aria-hidden="true">Desliza</p></header><main class="texto" id="texto">
 <p class="capitular">El primer capítulo enseñó un cuadro de letras y dejó preguntado qué se ve en él. Los demás han ido por partes, y este las junta: ¿qué es la tablilla? Empieza por la figura, qué clase de escritura es (§1), hasta dónde se parece a la Tabla de la que toma el nombre (§2) y qué hace y qué no (§3). Una escritura pide a alguien que la lea, y de él tratan las cuatro secciones que siguen: pronuncia los Nombres (§4), los cuenta (§5), entra en relación con cada uno (§6) y vuelve a ellos (§7). Lo que lo hace volver es la belleza, y con ella vienen la verdad y la bondad (§8). La belleza llama, y de ahí sale la pregunta de por qué hay Nombres, que los maestros contestan con el amor (§9). Después el capítulo mira lo que se queda fuera (§10), y al final recorre otra vez, en pocas palabras, el camino del libro (§11).</p>
+
 <h2 id="s1">1. Una escritura</h2>
 <p class="capitular">Lo primero que se puede decir de ella es que es una escritura. Las hay de muchas clases. Christopher Lehrich, lector de Agripa (capítulo <a class="cap" href="10.html#s2">10</a>, §2), ordena los signos de la <em>De occulta philosophia</em> en una escala, la de las formas elementales del lenguaje: el número, la figura y la imagen, el carácter y el jeroglífico, y el nombre, que se apoya en todos los demás (Lehrich, 2003, pp. 124–133). En un extremo, la imagen ya es escritura: «una imagen es una forma de escritura que, como el aliento divino, imprime vida sobre el medio» (p. 137). En el otro, el nombre está hecho de los grados de abajo, pues según la <em>De occulta philosophia</em> «todo nombre perfecto está compuesto por elementos constituyentes, desde el número, pasando por el jeroglífico, hasta el carácter hebreo» (p. 133). Nombres e imágenes son grados de una misma escritura.</p>
 <section class="escena cita"><blockquote><p>todo nombre perfecto está compuesto por elementos constituyentes, desde el número, pasando por el jeroglífico, hasta el carácter hebreo</p><footer>Lehrich, 2003, p. 133</footer></blockquote></section>
@@ -113,5 +114,7 @@ try { document.documentElement.dataset.tema = localStorage.getItem('tema') || (m
 <script src="../voz.js"></script>
 <script src="escenas.js"></script>
 <script src="libro.js"></script>
+<script src="adornos.js"></script>
+<script src="adornos/18.js"></script>
 </body>
 </html>
