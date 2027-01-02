@@ -8,7 +8,7 @@ investigacion/umbral/comprobar.py (fallos_meyer), que arte/generar.py exige. -->
 
 *al-Abadī*, el Eterno sin fin, es el que no tiene término. Viene de *abad*, la duración que no acaba. El Corán usa la raíz veintiocho veces, siempre en el adverbio *abadan*, «para siempre». Así dice de los que entran en el Jardín que estarán en él para siempre (Corán 4:57). Como Nombre de Dios no está en el Corán, ni en el capítulo 558 de las *Futūḥāt*, ni en al-Tilimsānī.
 
-Ibn ʿArabī sí explica la idea. La eternidad sin fin (*abad*) «es la negación del ser último» (*Fut.* I 189): decir que Dios es eterno es quitarle un final. En otro lugar la une con su pareja, la eternidad sin comienzo (*azal*). La una niega lo primero y la otra niega lo último, y así «no quedan dos extremos: no hay sino un solo tiempo» (*Fut.* I 692).
+Ibn ʿArabī sí explica la idea. La eternidad sin fin (*abad*) «es la negación del ser último» (*Fut.* I 189): decir que Dios es eterno es quitarle un final. En otro lugar la une con su pareja, la eternidad sin comienzo (*azal*). La una niega lo primero y la otra niega lo último, y así «no quedan dos extremos: no hay sino un solo tiempo» (*Fut.* I 692). En sus oraciones se lo dice a Dios mismo, la víspera del jueves: las dos eternidades «coinciden en Tu Realidad» (Ibn ʿArabī, en Beneito y Hirtenstein, 2000).
 
 ### Las letras
 
@@ -25,6 +25,8 @@ Entre las dos va la ب, la primera letra de la basmala, que abre todas las suras
 *al-Azalī*, el Eterno sin comienzo, es el que no ha empezado nunca. Viene de *azal*, la eternidad sin comienzo. Su raíz no está en el Corán, y tampoco cuentan este Nombre el capítulo 558 de las *Futūḥāt* ni al-Tilimsānī.
 
 La idea, en cambio, es de las mayores de Ibn ʿArabī. El *azal* «designa la negación de la primacía» (*Fut.* I 189): dice que a Dios nada lo precede, y no añade a Él otra cosa. Dios se nombró a Sí mismo desde entonces. Ya era el que Oye y el que Ve cuando lo que iba a ser oído y visto no existía aún, porque lo conocía. Ibn ʿArabī lo compara con lo que tenemos más cerca: el *azal* es para Dios lo que el tiempo es para nosotros, y los dos son relaciones, sin un ser propio (*Fut.* I 290–291).
+
+Y con esta palabra llama a Dios. En su oración de la mañana del domingo la pone en una fila de Nombres: «Tú eres Existente, Permanente, Viviente, Subsistente por Sí, Anciano de Días, Eterno» (Ibn ʿArabī, en Beneito y Hirtenstein, 2000). Ese «Eterno» es, en árabe, *azalī*. La oración lo dice sin artículo, como los que lo acompañan.
 
 ### Las letras
 

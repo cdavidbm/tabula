@@ -135,10 +135,8 @@ for linea in open(TAROT, encoding='utf-8'):
     pol, _, trasc = pol.partition('→')
     papel = {}
     for campo, rol in ((reg, 'regente'), (pol, 'polaridad'), (trasc, 'trascendente'), (corte, 'corte'), (temple, 'temple')):
-        # Yaqīn (corte del Colgado) va allí sin artículo
-        for t in re.findall(r"(?:al-|Ḏū l-|Mālik al-)[^;,→\[\]|()]+|Yaqīn", campo):
-            t = 'al-Yaqīn' if t == 'Yaqīn' else t.strip()
-            papel.setdefault(llano(t), (t, rol))
+        for t in re.findall(r"(?:al-|Ḏū l-|Mālik al-)[^;,→\[\]|()]+", campo):
+            papel.setdefault(llano(t.strip()), (t.strip(), rol))
     arcanos.append((m.group(1), m.group(2), papel))
 assert len(arcanos) == 22
 
